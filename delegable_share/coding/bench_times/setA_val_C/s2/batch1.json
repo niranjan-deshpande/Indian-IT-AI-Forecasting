@@ -1,0 +1,1117 @@
+[
+ {
+  "item_id": "PAGES-240",
+  "kind": "CMS app config task (descriptor changes plus UI check) in the Magnolia pages module",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read migration guideline",
+    "min": 20
+   },
+   {
+    "stage": "find app descriptor and config",
+    "min": 15
+   },
+   {
+    "stage": "set group, position, hide old app",
+    "min": 20
+   },
+   {
+    "stage": "fix column captions and widths",
+    "min": 30
+   },
+   {
+    "stage": "build and check in UI",
+    "min": 25
+   },
+   {
+    "stage": "fix review comments",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "Stage sum is close to the typical figure.",
+  "risks": "Guideline wiki may be unclear or app group wiring may need extra debugging (about 25%).",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_30",
+  "kind": "Financial analyst projection from 10-K figures with a calculator",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find 10-K and revenue, cost figures",
+    "min": 10
+   },
+   {
+    "stage": "work out 2024 gross margin",
+    "min": 5
+   },
+   {
+    "stage": "apply growth and margin compression",
+    "min": 3
+   },
+   {
+    "stage": "check and round",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 21,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Ambiguity over how gross margin is defined for this company (about 30%).",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "vals_28",
+  "kind": "Financial analyst lookup of a KPI table in an annual report",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "locate 10-K",
+    "min": 5
+   },
+   {
+    "stage": "find operating statistics table",
+    "min": 5
+   },
+   {
+    "stage": "transcribe KPIs and totals",
+    "min": 10
+   },
+   {
+    "stage": "verify against source",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Stage sum slightly above typical; transcription of many rows justifies it.",
+  "risks": "KPIs spread across several tables (about 20%).",
+  "estimate_min": 24,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "OLMIS-4743",
+  "kind": "Jenkins CI pipeline setup for a UI repo",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read example Jenkinsfile and repo",
+    "min": 20
+   },
+   {
+    "stage": "write declarative Jenkinsfile",
+    "min": 40
+   },
+   {
+    "stage": "create multibranch Jenkins job",
+    "min": 20
+   },
+   {
+    "stage": "debug pipeline runs",
+    "min": 60
+   },
+   {
+    "stage": "branch-conditional push and trigger reference-ui",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 185,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Jenkins or Sonar or Docker environment issues, and access problems (about 30%).",
+  "estimate_min": 180,
+  "low_min": 80,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_27",
+  "kind": "Financial analyst lookup in 10-K contractual obligations",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find 10-K",
+    "min": 4
+   },
+   {
+    "stage": "locate obligations section",
+    "min": 6
+   },
+   {
+    "stage": "sum or confirm total",
+    "min": 6
+   }
+  ],
+  "stage_sum_min": 16,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Total not stated directly and components need adding (about 25%).",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "MGNLUI-2614",
+  "kind": "Front-end styling bug fix in a CMS UI",
+  "typical_min": 100,
+  "stages": [
+   {
+    "stage": "reproduce with missing i18n key",
+    "min": 20
+   },
+   {
+    "stage": "find the styles",
+    "min": 20
+   },
+   {
+    "stage": "write fix",
+    "min": 25
+   },
+   {
+    "stage": "test in browsers and themes",
+    "min": 20
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Layout side effects on other buttons (about 25%).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 280
+ },
+ {
+  "item_id": "MGNLDAM-759",
+  "kind": "Build or packaging bug in a CMS DAM module with a JS editor plugin",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "reproduce in demo author",
+    "min": 30
+   },
+   {
+    "stage": "investigate packaging and widgetset",
+    "min": 60
+   },
+   {
+    "stage": "compare with 5.6 behavior",
+    "min": 30
+   },
+   {
+    "stage": "implement fix",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review fixes",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 215,
+  "reconcile": "Stage sum a bit below typical; use something in between.",
+  "risks": "Root cause in build tooling that takes a long time to find (about 30%).",
+  "estimate_min": 210,
+  "low_min": 80,
+  "high_min": 600
+ },
+ {
+  "item_id": "FOLIO-958",
+  "kind": "DevOps bug in a packer build upload to an external service",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read and reproduce",
+    "min": 30
+   },
+   {
+    "stage": "investigate cause (upload size, plugin version)",
+    "min": 60
+   },
+   {
+    "stage": "try fixes",
+    "min": 60
+   },
+   {
+    "stage": "verify upload works",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 180,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Cause is external service behavior and needs workaround or long trials (about 35%).",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 600
+ },
+ {
+  "item_id": "django__django-14493",
+  "kind": "Small bug fix in an open-source Python library with tests",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "read issue",
+    "min": 5
+   },
+   {
+    "stage": "locate code",
+    "min": 5
+   },
+   {
+    "stage": "fix initialization",
+    "min": 5
+   },
+   {
+    "stage": "write test",
+    "min": 10
+   },
+   {
+    "stage": "run test suite",
+    "min": 10
+   },
+   {
+    "stage": "review fixes",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Stage sum slightly above typical; use midpoint.",
+  "risks": "Review asks for different handling of zero passes (about 15%).",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 120
+ },
+ {
+  "item_id": "ZBX-26539",
+  "kind": "Front-end display bug in a monitoring web UI",
+  "typical_min": 80,
+  "stages": [
+   {
+    "stage": "set up and reproduce",
+    "min": 15
+   },
+   {
+    "stage": "find code",
+    "min": 20
+   },
+   {
+    "stage": "fix escaping",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Tooltip generated by a shared widget affecting other places (about 20%).",
+  "estimate_min": 80,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_17",
+  "kind": "Financial analyst lookup of a definition in filings",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "find filing or release",
+    "min": 4
+   },
+   {
+    "stage": "find retention definition",
+    "min": 5
+   },
+   {
+    "stage": "write answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 12,
+  "reconcile": "Stage sum close to typical.",
+  "risks": "Definition spread across documents (about 15%).",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "MGNLUI-4721",
+  "kind": "Front-end restyling of several component types against a mock",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "read mock and criteria",
+    "min": 20
+   },
+   {
+    "stage": "find button styles",
+    "min": 30
+   },
+   {
+    "stage": "implement icon buttons",
+    "min": 40
+   },
+   {
+    "stage": "implement primary and secondary",
+    "min": 40
+   },
+   {
+    "stage": "implement default and dialog buttons",
+    "min": 80
+   },
+   {
+    "stage": "visual checks across the UI",
+    "min": 40
+   },
+   {
+    "stage": "review fixes",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 290,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Many button variants with shared styles causing regressions (about 30%).",
+  "estimate_min": 290,
+  "low_min": 120,
+  "high_min": 800
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "kind": "Self-contained ML exercise on a Linux machine",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "set up and load model",
+    "min": 15
+   },
+   {
+    "stage": "extract hidden states",
+    "min": 20
+   },
+   {
+    "stage": "train probe",
+    "min": 15
+   },
+   {
+    "stage": "evaluate and tune",
+    "min": 15
+   },
+   {
+    "stage": "predict and write output",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Environment or memory problems (about 20%).",
+  "estimate_min": 65,
+  "low_min": 30,
+  "high_min": 150
+ },
+ {
+  "item_id": "CRUC-6315",
+  "kind": "Backend robustness bug fix in a Java server writing config",
+  "typical_min": 130,
+  "stages": [
+   {
+    "stage": "find write code",
+    "min": 30
+   },
+   {
+    "stage": "implement atomic write via temp file and rename",
+    "min": 40
+   },
+   {
+    "stage": "test disk-full simulation",
+    "min": 35
+   },
+   {
+    "stage": "review fixes",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "File-system semantics across platforms (about 20%).",
+  "estimate_min": 130,
+  "low_min": 50,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_38",
+  "kind": "Financial analyst lookup of outlook items in earnings releases",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find recent earnings release",
+    "min": 4
+   },
+   {
+    "stage": "read outlook section",
+    "min": 6
+   },
+   {
+    "stage": "list metrics",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 14,
+  "reconcile": "Stage sum close to typical.",
+  "risks": "Metrics vary between quarters so need checking several releases (about 25%).",
+  "estimate_min": 14,
+  "low_min": 6,
+  "high_min": 35
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "kind": "Learning an unknown esoteric language and writing a program on a Linux machine",
+  "typical_min": 100,
+  "stages": [
+   {
+    "stage": "study sample programs",
+    "min": 30
+   },
+   {
+    "stage": "experiment with interpreter",
+    "min": 30
+   },
+   {
+    "stage": "write program",
+    "min": 30
+   },
+   {
+    "stage": "test on inputs",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Language lacks easy loops or arithmetic making Collatz hard (about 30%).",
+  "estimate_min": 110,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "STCOR-16",
+  "kind": "Front-end feature in a JS framework core following an existing pattern",
+  "typical_min": 140,
+  "stages": [
+   {
+    "stage": "read how setLocale works",
+    "min": 20
+   },
+   {
+    "stage": "implement action and reducer",
+    "min": 30
+   },
+   {
+    "stage": "wire into settings",
+    "min": 25
+   },
+   {
+    "stage": "write tests",
+    "min": 30
+   },
+   {
+    "stage": "manual check",
+    "min": 20
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 145,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Review requires different state design (about 25%).",
+  "estimate_min": 145,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "FE-3043",
+  "kind": "Browser-specific rendering bug in a web app",
+  "typical_min": 170,
+  "stages": [
+   {
+    "stage": "reproduce on Mac Chrome",
+    "min": 40
+   },
+   {
+    "stage": "investigate CSS and JS",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test across browsers",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 175,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Hard to reproduce without the right browser version (about 30%).",
+  "estimate_min": 175,
+  "low_min": 60,
+  "high_min": 500
+ },
+ {
+  "item_id": "OLMIS-1497",
+  "kind": "Backend refactor across two services to set a security pattern",
+  "typical_min": 450,
+  "stages": [
+   {
+    "stage": "read PoC code",
+    "min": 40
+   },
+   {
+    "stage": "refactor facilities check into shared method",
+    "min": 80
+   },
+   {
+    "stage": "update requisition service",
+    "min": 100
+   },
+   {
+    "stage": "add checks to rights endpoints",
+    "min": 80
+   },
+   {
+    "stage": "tests",
+    "min": 90
+   },
+   {
+    "stage": "review fixes",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 450,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Cross-service dependencies and build setup (about 30%).",
+  "estimate_min": 450,
+  "low_min": 200,
+  "high_min": 1100
+ },
+ {
+  "item_id": "video-processing",
+  "kind": "Linux command-line task writing a computer vision script",
+  "typical_min": 130,
+  "stages": [
+   {
+    "stage": "inspect video",
+    "min": 20
+   },
+   {
+    "stage": "explore detection approach",
+    "min": 30
+   },
+   {
+    "stage": "write script",
+    "min": 40
+   },
+   {
+    "stage": "tune on example",
+    "min": 30
+   },
+   {
+    "stage": "test output format",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Approach fails to generalise to hidden videos (about 30%).",
+  "estimate_min": 130,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_04",
+  "kind": "Financial analyst lookup in a proxy statement",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "find 2024 proxy",
+    "min": 5
+   },
+   {
+    "stage": "read nominees",
+    "min": 4
+   },
+   {
+    "stage": "write answer",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 11,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Proxy hard to locate (about 10%).",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "vals_09",
+  "kind": "Financial analyst CAGR calculation",
+  "typical_min": 6,
+  "stages": [
+   {
+    "stage": "find 2022 and 2024 revenue",
+    "min": 4
+   },
+   {
+    "stage": "compute CAGR",
+    "min": 2
+   },
+   {
+    "stage": "check",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 7,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Revenue figures differ across sources (about 10%).",
+  "estimate_min": 6,
+  "low_min": 3,
+  "high_min": 15
+ },
+ {
+  "item_id": "astropy__astropy-13579",
+  "kind": "Bug fix in a scientific Python library with hidden tests",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read and reproduce",
+    "min": 20
+   },
+   {
+    "stage": "debug WCS code",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "write tests",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Subtle coordinate semantics (about 25%).",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 360
+ },
+ {
+  "item_id": "django__django-11964",
+  "kind": "Bug fix in a web framework library with hidden tests",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read and reproduce",
+    "min": 10
+   },
+   {
+    "stage": "investigate",
+    "min": 15
+   },
+   {
+    "stage": "fix",
+    "min": 5
+   },
+   {
+    "stage": "write tests",
+    "min": 15
+   },
+   {
+    "stage": "docs and release note",
+    "min": 10
+   },
+   {
+    "stage": "review fixes",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 65,
+  "reconcile": "Stage sum a little above typical; use midpoint.",
+  "risks": "Fix affects other enum behavior (about 20%).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 200
+ },
+ {
+  "item_id": "ZBX-24500",
+  "kind": "Frontend and config bug in a monitoring system",
+  "typical_min": 220,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 40
+   },
+   {
+    "stage": "investigate",
+    "min": 60
+   },
+   {
+    "stage": "implement validation",
+    "min": 50
+   },
+   {
+    "stage": "test",
+    "min": 40
+   },
+   {
+    "stage": "review fixes",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Needs design decision on shared PSK identity (about 30%).",
+  "estimate_min": 220,
+  "low_min": 80,
+  "high_min": 600
+ },
+ {
+  "item_id": "write-compressor",
+  "kind": "Linux command-line task writing an encoder for a custom decoder",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read decoder source",
+    "min": 30
+   },
+   {
+    "stage": "understand format",
+    "min": 40
+   },
+   {
+    "stage": "write encoder",
+    "min": 60
+   },
+   {
+    "stage": "debug",
+    "min": 40
+   },
+   {
+    "stage": "verify size and output",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 185,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Format is arithmetic coding needing exact model match (about 30%).",
+  "estimate_min": 180,
+  "low_min": 80,
+  "high_min": 480
+ },
+ {
+  "item_id": "sympy__sympy-17630",
+  "kind": "Bug fix in a symbolic maths library with hidden tests",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read and reproduce",
+    "min": 10
+   },
+   {
+    "stage": "debug",
+    "min": 25
+   },
+   {
+    "stage": "fix zero block handling",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Internals trickier than expected (about 25%).",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 280
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "kind": "Debugging small library until tests pass",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "run tests",
+    "min": 5
+   },
+   {
+    "stage": "read failures",
+    "min": 10
+   },
+   {
+    "stage": "fix bugs",
+    "min": 25
+   },
+   {
+    "stage": "rerun and confirm",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Stage sum slightly above typical; use midpoint.",
+  "risks": "Many failing tests with subtle regex bugs (about 25%).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_23",
+  "kind": "Financial analyst calculation from debt note in 10-K",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find 10-K",
+    "min": 5
+   },
+   {
+    "stage": "find debt note",
+    "min": 8
+   },
+   {
+    "stage": "identify sustainability notes",
+    "min": 5
+   },
+   {
+    "stage": "compute total",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 23,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Debt table does not give face value directly (about 25%).",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "sympy__sympy-18199",
+  "kind": "Bug fix in a symbolic maths library with hidden tests",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "read issue",
+    "min": 5
+   },
+   {
+    "stage": "locate function",
+    "min": 8
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "tests",
+    "min": 12
+   },
+   {
+    "stage": "review fixes",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Edge cases around n and p (about 20%).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "django__django-16032",
+  "kind": "Bug fix in ORM query code with hidden tests",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "reproduce test",
+    "min": 10
+   },
+   {
+    "stage": "investigate query code",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "ORM internals are intricate (about 25%).",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 280
+ },
+ {
+  "item_id": "CRUC-4928",
+  "kind": "Concurrency bug fix in a Java server",
+  "typical_min": 140,
+  "stages": [
+   {
+    "stage": "read trace and code",
+    "min": 25
+   },
+   {
+    "stage": "reproduce",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 145,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Concurrency bug hard to reproduce (about 30%).",
+  "estimate_min": 145,
+  "low_min": 50,
+  "high_min": 420
+ },
+ {
+  "item_id": "chess-best-move",
+  "kind": "Linux command-line task reading a chess position from an image",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "read position from image",
+    "min": 8
+   },
+   {
+    "stage": "analyze best move",
+    "min": 10
+   },
+   {
+    "stage": "verify possibly with an engine",
+    "min": 8
+   },
+   {
+    "stage": "write file",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 28,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Misread board or several winning moves (about 20%).",
+  "estimate_min": 28,
+  "low_min": 8,
+  "high_min": 90
+ },
+ {
+  "item_id": "vals_35",
+  "kind": "Financial analyst lookup in an acquisition press release",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find press release",
+    "min": 5
+   },
+   {
+    "stage": "extract price and values",
+    "min": 5
+   },
+   {
+    "stage": "verify",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 13,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Enterprise value needs calculation (about 20%).",
+  "estimate_min": 13,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "ZBX-25824",
+  "kind": "Server-side C bug in a monitoring system poller scheduling",
+  "typical_min": 330,
+  "stages": [
+   {
+    "stage": "set up and reproduce",
+    "min": 60
+   },
+   {
+    "stage": "read poller code",
+    "min": 60
+   },
+   {
+    "stage": "investigate",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 60
+   },
+   {
+    "stage": "test",
+    "min": 50
+   },
+   {
+    "stage": "review fixes",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 330,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Hard to reproduce without the device and scheduling subtleties (about 35%).",
+  "estimate_min": 330,
+  "low_min": 120,
+  "high_min": 900
+ }
+]

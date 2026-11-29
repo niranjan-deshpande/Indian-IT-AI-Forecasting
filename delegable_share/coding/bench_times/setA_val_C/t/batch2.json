@@ -1,0 +1,1001 @@
+[
+ {
+  "item_id": "metr_make_web_server__hello",
+  "kind": "Minimal web endpoint on Linux",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Read request and check port",
+    "min": 3
+   },
+   {
+    "stage": "Implement and start server",
+    "min": 5
+   },
+   {
+    "stage": "Test endpoint and background process",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 12,
+  "reconcile": "Slightly below typical because the endpoint and response are fully specified.",
+  "risks": "Port conflict or background-process issues are uncommon but could require several times longer.",
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 30
+ },
+ {
+  "item_id": "django__django-13821",
+  "kind": "Database support policy change in Django",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Find version checks, documentation and compatibility branches",
+    "min": 45
+   },
+   {
+    "stage": "Update minimum version and remove obsolete paths",
+    "min": 90
+   },
+   {
+    "stage": "Update tests and release documentation",
+    "min": 65
+   },
+   {
+    "stage": "Run tests and review changes",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The typical figure fits a cross-cutting backend support change.",
+  "risks": "Scattered version-dependent behavior or unexpected test failures are moderately likely to extend the work.",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 540
+ },
+ {
+  "item_id": "vals_39",
+  "kind": "Non-GAAP reconciliation research in company filings",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Find recent Airbnb EBITDA reconciliation",
+    "min": 10
+   },
+   {
+    "stage": "Extract adjustments and verify labels",
+    "min": 10
+   },
+   {
+    "stage": "Write and check answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "A single reconciliation table should cover the request.",
+  "risks": "Adjustments may differ by reporting period, making source selection or reconciliation moderately time-consuming.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "CRUC-6315",
+  "kind": "Configuration persistence bug in a server application",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Trace shutdown and reproduce failed write",
+    "min": 75
+   },
+   {
+    "stage": "Design and implement safe replacement and error handling",
+    "min": 120
+   },
+   {
+    "stage": "Add failure and recovery tests",
+    "min": 100
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 65
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "The typical figure reflects the need to preserve the previous file under partial-write failures.",
+  "risks": "Filesystem portability or difficulty simulating disk-full failures could moderately plausibly multiply the effort.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "OLMIS-1497",
+  "kind": "Cross-service authorization implementation in OpenLMIS",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "Study proof of concept and endpoint rights",
+    "min": 120
+   },
+   {
+    "stage": "Refactor shared permission checking",
+    "min": 180
+   },
+   {
+    "stage": "Implement checks in facilities, another service and rights endpoints",
+    "min": 300
+   },
+   {
+    "stage": "Add and run authorization tests",
+    "min": 240
+   },
+   {
+    "stage": "Review and integrate changes",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 930,
+  "reconcile": "The estimate is close to typical for a security pattern spanning multiple services.",
+  "risks": "Permission semantics or integration test failures have a moderate chance of substantially expanding scope.",
+  "estimate_min": 930,
+  "low_min": 420,
+  "high_min": 2100
+ },
+ {
+  "item_id": "django__django-11138",
+  "kind": "Cross-backend timezone bug fix in Django ORM",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "Reproduce and trace date conversions across backends",
+    "min": 120
+   },
+   {
+    "stage": "Implement database-timezone-aware conversion",
+    "min": 180
+   },
+   {
+    "stage": "Add regression tests for timezones and backends",
+    "min": 180
+   },
+   {
+    "stage": "Run available backend tests and review",
+    "min": 120
+   }
+  ],
+  "stage_sum_min": 600,
+  "reconcile": "Typical cross-backend ORM work is plausible given differing SQL and timezone behavior.",
+  "risks": "Backend-specific SQL and unavailable database test environments are moderately likely to multiply effort.",
+  "estimate_min": 600,
+  "low_min": 270,
+  "high_min": 1440
+ },
+ {
+  "item_id": "MGNLUI-4457",
+  "kind": "Disabled field styling change in a CMS UI",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect designs and disabled field styles",
+    "min": 30
+   },
+   {
+    "stage": "Implement shared styling",
+    "min": 55
+   },
+   {
+    "stage": "Check field variants and visual regressions",
+    "min": 65
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "Near typical; the shared styling is simple but needs checking across field types.",
+  "risks": "Inconsistent component markup or inaccessible design assets are moderately likely to add substantial investigation.",
+  "estimate_min": 170,
+  "low_min": 70,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_28",
+  "kind": "Operating KPI extraction from airline annual reporting",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Locate FY2024 operating statistics",
+    "min": 12
+   },
+   {
+    "stage": "Extract KPI names, totals and units",
+    "min": 20
+   },
+   {
+    "stage": "Cross-check and format answer",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "Slightly above typical because a complete KPI list must be transcribed and checked.",
+  "risks": "Metrics spread across tables or ambiguity about which are operating KPIs is moderately likely to increase time.",
+  "estimate_min": 40,
+  "low_min": 18,
+  "high_min": 90
+ },
+ {
+  "item_id": "UIIN-4",
+  "kind": "Inventory record detail view implementation",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "Inspect metadata specification and existing pane patterns",
+    "min": 120
+   },
+   {
+    "stage": "Implement detail pane and data binding",
+    "min": 360
+   },
+   {
+    "stage": "Handle field variants and missing data",
+    "min": 120
+   },
+   {
+    "stage": "Add tests and verify against requirements",
+    "min": 210
+   },
+   {
+    "stage": "Review and integrate",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 900,
+  "reconcile": "Typical for a new detail view with many externally specified metadata fields.",
+  "risks": "Large or evolving metadata scope and incomplete API data have a moderate chance of making this several times longer.",
+  "estimate_min": 900,
+  "low_min": 420,
+  "high_min": 2100
+ },
+ {
+  "item_id": "django__django-11163",
+  "kind": "Small Django form utility bug fix",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Locate code and existing tests",
+    "min": 10
+   },
+   {
+    "stage": "Fix empty-fields condition",
+    "min": 5
+   },
+   {
+    "stage": "Add regression tests for fields and exclusions",
+    "min": 25
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 55,
+  "reconcile": "Below typical because the report identifies the exact faulty condition and fix.",
+  "risks": "Unexpected interactions with field exclusion or test setup are uncommon but could extend the task.",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 130
+ },
+ {
+  "item_id": "MGNLUI-8708",
+  "kind": "Configurable query limit in a CMS UI",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Trace footer query and configuration",
+    "min": 55
+   },
+   {
+    "stage": "Implement configurable default and query limit",
+    "min": 90
+   },
+   {
+    "stage": "Add tests for default and overrides",
+    "min": 90
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 280,
+  "reconcile": "Close to typical for a small configuration change with query and test coverage.",
+  "risks": "Multiple query paths or configuration compatibility issues are moderately likely to extend the work.",
+  "estimate_min": 280,
+  "low_min": 120,
+  "high_min": 650
+ },
+ {
+  "item_id": "FOLIO-451",
+  "kind": "Systemd deployment and undeployment bug fix",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Inspect service files and deployment lifecycle",
+    "min": 70
+   },
+   {
+    "stage": "Fix instance identification and readiness handling",
+    "min": 120
+   },
+   {
+    "stage": "Exercise deploy, restart and undeploy flows",
+    "min": 120
+   },
+   {
+    "stage": "Document and review changes",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 350,
+  "reconcile": "Near typical because correct lifecycle behavior requires integration verification.",
+  "risks": "Okapi instance ID handling or realistic systemd integration setup could moderately plausibly multiply the effort.",
+  "estimate_min": 350,
+  "low_min": 150,
+  "high_min": 850
+ },
+ {
+  "item_id": "UIU-175",
+  "kind": "Loans table column change in a library UI",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect design, table and item status data",
+    "min": 35
+   },
+   {
+    "stage": "Replace column and map status",
+    "min": 55
+   },
+   {
+    "stage": "Update tests and check display",
+    "min": 65
+   },
+   {
+    "stage": "Review and integrate",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 175,
+  "reconcile": "Near typical for a small UI change with data and regression checks.",
+  "risks": "Item status may not be available in the existing response; this is a moderate risk of a larger API change.",
+  "estimate_min": 175,
+  "low_min": 70,
+  "high_min": 450
+ },
+ {
+  "item_id": "FE-931",
+  "kind": "Java logging configuration regression investigation",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce and compare log4j parsing behavior",
+    "min": 100
+   },
+   {
+    "stage": "Implement compatible substitution mechanism",
+    "min": 120
+   },
+   {
+    "stage": "Add configuration regression tests",
+    "min": 90
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 350,
+  "reconcile": "Near typical because the failing extension point is known but the replacement needs investigation.",
+  "risks": "Upstream API changes or class-loading interactions have a moderate chance of substantially increasing investigation.",
+  "estimate_min": 350,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_48",
+  "kind": "Historical guidance versus actual EPS research",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Find FY2023 and FY2024 guidance and results",
+    "min": 30
+   },
+   {
+    "stage": "Compare guidance with actuals and find FY2025 guidance",
+    "min": 20
+   },
+   {
+    "stage": "Check periods and write sourced answer",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Typical for comparing several earnings releases and guidance periods.",
+  "risks": "Ambiguity between initial, revised and quarterly guidance is moderately likely to require further research.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "torch-tensor-parallelism",
+  "kind": "Distributed PyTorch linear-layer implementation",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Clarify sharding conventions and distributed autograd",
+    "min": 60
+   },
+   {
+    "stage": "Implement both layers and collectives",
+    "min": 110
+   },
+   {
+    "stage": "Build multi-rank forward and gradient tests",
+    "min": 110
+   },
+   {
+    "stage": "Debug edge cases and verify",
+    "min": 80
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "Typical for a small distributed implementation where gradient correctness is essential.",
+  "risks": "Collective autograd semantics and row/column orientation ambiguity are moderately likely to cause multiple iterations.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_01",
+  "kind": "Company revenue-per-user trend research",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Find comparable Netflix ARPU disclosures",
+    "min": 20
+   },
+   {
+    "stage": "Extract 2019 and 2024 values and compute change",
+    "min": 15
+   },
+   {
+    "stage": "Check definitions and write answer",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Typical because changes in Netflix reporting may complicate comparison.",
+  "risks": "Different regional definitions or discontinued disclosure are moderately likely to require alternative sources.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "qemu-startup",
+  "kind": "QEMU serial-console setup on Linux",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Inspect ISO and available QEMU tools",
+    "min": 10
+   },
+   {
+    "stage": "Configure boot and telnet serial console",
+    "min": 20
+   },
+   {
+    "stage": "Verify login prompt and persistent background process",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Slightly below typical if the image supports a serial console without modification.",
+  "risks": "Missing serial console configuration or QEMU networking issues are moderately likely to take several times longer.",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "kind": "Dataset index invariant bug fix in xarray",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce and trace coordinate and variable invariants",
+    "min": 55
+   },
+   {
+    "stage": "Implement fix in the appropriate index or dataset path",
+    "min": 65
+   },
+   {
+    "stage": "Add regression tests for reset and representations",
+    "min": 70
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 230,
+  "reconcile": "Near typical because the reproducer is compact but the correct invariant requires investigation.",
+  "risks": "Related index operations or assumptions elsewhere may moderately plausibly expand the fix.",
+  "estimate_min": 230,
+  "low_min": 95,
+  "high_min": 600
+ },
+ {
+  "item_id": "merge-diff-arc-agi-task",
+  "kind": "Git bundle merge and example-driven grid algorithm",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Initialize repository and inspect bundle references",
+    "min": 25
+   },
+   {
+    "stage": "Merge branches and resolve conflicts",
+    "min": 45
+   },
+   {
+    "stage": "Infer mapping from examples",
+    "min": 100
+   },
+   {
+    "stage": "Implement and test generalized algorithm",
+    "min": 100
+   },
+   {
+    "stage": "Verify merge and final repository",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 290,
+  "reconcile": "Above typical because inferring a general rule from unseen examples adds substantial uncertainty.",
+  "risks": "Ambiguous examples or complex merge conflicts are moderately likely to make the task several times longer.",
+  "estimate_min": 290,
+  "low_min": 100,
+  "high_min": 900
+ },
+ {
+  "item_id": "BAM-4212",
+  "kind": "Java dependency and class-loading failure in functional tests",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect provider and classpath",
+    "min": 120
+   },
+   {
+    "stage": "Identify dependency or service-loader conflict",
+    "min": 120
+   },
+   {
+    "stage": "Implement build or test-environment fix",
+    "min": 100
+   },
+   {
+    "stage": "Run functional tests and review",
+    "min": 120
+   }
+  ],
+  "stage_sum_min": 460,
+  "reconcile": "Near typical for diagnosing a class-loading problem in an integration environment.",
+  "risks": "OSGi class-loader boundaries or conflicting Xerces dependencies are moderately likely to multiply debugging time.",
+  "estimate_min": 460,
+  "low_min": 180,
+  "high_min": 1200
+ },
+ {
+  "item_id": "UIIN-49",
+  "kind": "Detail-view heading adjustment in a library UI",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Inspect existing pane and design",
+    "min": 25
+   },
+   {
+    "stage": "Add heading and styling",
+    "min": 40
+   },
+   {
+    "stage": "Update tests and verify layout",
+    "min": 55
+   },
+   {
+    "stage": "Review and integrate",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Slightly below typical because the existing view and component already exist.",
+  "risks": "Shared component constraints or unavailable design details could moderately increase the scope.",
+  "estimate_min": 135,
+  "low_min": 55,
+  "high_min": 350
+ },
+ {
+  "item_id": "ZBX-24779",
+  "kind": "Server process-lifecycle bug in external script execution",
+  "typical_min": 720,
+  "stages": [
+   {
+    "stage": "Set up and reproduce forked-script timeout",
+    "min": 120
+   },
+   {
+    "stage": "Trace process and signal handling",
+    "min": 210
+   },
+   {
+    "stage": "Implement robust child handling",
+    "min": 150
+   },
+   {
+    "stage": "Add timeout and process regression tests",
+    "min": 180
+   },
+   {
+    "stage": "Review and run broader checks",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 750,
+  "reconcile": "Near typical for a server shutdown bug involving processes and signals.",
+  "risks": "Platform-specific process semantics or intermittent reproduction are moderately likely to multiply the work.",
+  "estimate_min": 750,
+  "low_min": 300,
+  "high_min": 1800
+ },
+ {
+  "item_id": "vals_13",
+  "kind": "Cash-flow margin calculation from filings",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Find annual CFO, capex and revenue figures",
+    "min": 15
+   },
+   {
+    "stage": "Calculate FCF and margins for three years",
+    "min": 12
+   },
+   {
+    "stage": "Check signs and summarize trend",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Typical for extracting three years of data and calculating a consistent margin series.",
+  "risks": "Capex classification or restated figures may moderately plausibly require extra source reconciliation.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 80
+ },
+ {
+  "item_id": "vals_17",
+  "kind": "Retention metric disclosure research",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "Search annual and quarterly disclosures",
+    "min": 20
+   },
+   {
+    "stage": "Check investor materials and metric definition",
+    "min": 15
+   },
+   {
+    "stage": "Summarize and cite findings",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Slightly above typical because confirming absence of a disclosure requires broader searching.",
+  "risks": "Indirect or differently named retention disclosures are moderately likely to lengthen the search.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_19",
+  "kind": "Effective tax rate comparison from annual filing",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Locate Oracle tax rate disclosure",
+    "min": 8
+   },
+   {
+    "stage": "Calculate basis-point change",
+    "min": 5
+   },
+   {
+    "stage": "Check format and source",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 17,
+  "reconcile": "Below typical because the two annual rates are normally presented together.",
+  "risks": "Differences between reported and computed effective rates are uncommon but may require reconciliation.",
+  "estimate_min": 17,
+  "low_min": 8,
+  "high_min": 40
+ },
+ {
+  "item_id": "OLMIS-6317",
+  "kind": "Service-account token expiry bug in authentication",
+  "typical_min": 540,
+  "stages": [
+   {
+    "stage": "Trace token issuance, storage and expiry",
+    "min": 110
+   },
+   {
+    "stage": "Implement service-account expiry and deletion behavior",
+    "min": 150
+   },
+   {
+    "stage": "Add security and expiration regression tests",
+    "min": 150
+   },
+   {
+    "stage": "Run integration checks and review",
+    "min": 100
+   }
+  ],
+  "stage_sum_min": 510,
+  "reconcile": "Near typical for an authentication change requiring careful separation from normal tokens.",
+  "risks": "Shared token storage semantics or compatibility with existing tokens may moderately plausibly multiply effort.",
+  "estimate_min": 510,
+  "low_min": 210,
+  "high_min": 1200
+ },
+ {
+  "item_id": "CRUC-3922",
+  "kind": "Legacy table-header cleanup in a web UI",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Find faux-header calls and affected pages",
+    "min": 45
+   },
+   {
+    "stage": "Remove calls and adjust native header styles",
+    "min": 80
+   },
+   {
+    "stage": "Check affected tables and scrolling behavior",
+    "min": 85
+   },
+   {
+    "stage": "Review and integrate",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 235,
+  "reconcile": "Near typical because the code removal is simple but multiple views need checking.",
+  "risks": "Inconsistent table implementations or visual regressions are moderately likely to expand the work.",
+  "estimate_min": 235,
+  "low_min": 95,
+  "high_min": 600
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "kind": "Report layout bug for products without lots",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Trace report data and reproduce no-lot case",
+    "min": 70
+   },
+   {
+    "stage": "Correct grouping or layout",
+    "min": 75
+   },
+   {
+    "stage": "Add tests for lot and no-lot reports",
+    "min": 90
+   },
+   {
+    "stage": "Verify generated report and review",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 285,
+  "reconcile": "Near typical for a report bug with a multi-step reproduction.",
+  "risks": "Report engine quirks or complex test data setup have a moderate chance of substantially increasing time.",
+  "estimate_min": 285,
+  "low_min": 120,
+  "high_min": 700
+ },
+ {
+  "item_id": "build-pov-ray",
+  "kind": "Build and install legacy C software on Linux",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Find and verify historical source archives",
+    "min": 60
+   },
+   {
+    "stage": "Extract and inspect build instructions",
+    "min": 35
+   },
+   {
+    "stage": "Port build and compile",
+    "min": 150
+   },
+   {
+    "stage": "Install and verify reference scene",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 335,
+  "reconcile": "Near typical because old source commonly needs modern compiler and platform fixes.",
+  "risks": "Archive availability or extensive legacy portability issues are moderately likely to make the work several times longer.",
+  "estimate_min": 335,
+  "low_min": 120,
+  "high_min": 1000
+ },
+ {
+  "item_id": "ZBX-24719",
+  "kind": "Windows agent crash and remote script execution bug",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "Set up Windows agent, PSK and reproduction",
+    "min": 180
+   },
+   {
+    "stage": "Trace remote execution and crash",
+    "min": 240
+   },
+   {
+    "stage": "Implement and test fix",
+    "min": 210
+   },
+   {
+    "stage": "Verify frontend flow and regressions",
+    "min": 180
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 870,
+  "reconcile": "Near typical for a platform-specific distributed crash requiring an end-to-end setup.",
+  "risks": "Windows-only debugging and interaction between encryption and command execution are moderately likely to multiply effort.",
+  "estimate_min": 870,
+  "low_min": 360,
+  "high_min": 2100
+ },
+ {
+  "item_id": "vals_09",
+  "kind": "Two-year revenue CAGR calculation",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find 2022 and 2024 revenues",
+    "min": 8
+   },
+   {
+    "stage": "Calculate two-year CAGR",
+    "min": 4
+   },
+   {
+    "stage": "Check and present answer",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 16,
+  "reconcile": "Below typical because the required inputs are readily found in a single annual filing.",
+  "risks": "Using mismatched revenue periods is an uncommon issue that may require rechecking sources.",
+  "estimate_min": 16,
+  "low_min": 7,
+  "high_min": 35
+ },
+ {
+  "item_id": "ZBX-26313",
+  "kind": "SNMP preprocessing parser bug fix",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Reproduce with supplied walk and trace parser",
+    "min": 90
+   },
+   {
+    "stage": "Determine correct handling of malformed type lines",
+    "min": 90
+   },
+   {
+    "stage": "Implement isolated parsing behavior",
+    "min": 100
+   },
+   {
+    "stage": "Add regression tests for affected and unaffected OIDs",
+    "min": 130
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 470,
+  "reconcile": "Near typical because the example is detailed but parser behavior and error isolation need care.",
+  "risks": "Other SNMP formats or ambiguity in handling malformed values may moderately plausibly expand the fix.",
+  "estimate_min": 470,
+  "low_min": 190,
+  "high_min": 1100
+ },
+ {
+  "item_id": "MGNLREST-160",
+  "kind": "REST reference resolution refactor in a CMS",
+  "typical_min": 720,
+  "stages": [
+   {
+    "stage": "Study existing expanders, writer and component injection",
+    "min": 120
+   },
+   {
+    "stage": "Implement canonical-format expander",
+    "min": 120
+   },
+   {
+    "stage": "Move resolver lookup into writer and wire servlet",
+    "min": 180
+   },
+   {
+    "stage": "Add reference resolution and configuration tests",
+    "min": 180
+   },
+   {
+    "stage": "Run integration checks and review",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 690,
+  "reconcile": "Near typical for a multi-component refactor with dependency injection and compatibility checks.",
+  "risks": "Writer lifecycle or existing expansion semantics are moderately likely to create additional integration work.",
+  "estimate_min": 690,
+  "low_min": 300,
+  "high_min": 1650
+ },
+ {
+  "item_id": "vals_43",
+  "kind": "Regional booking metric research",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "Locate regional nights and bookings disclosures",
+    "min": 20
+   },
+   {
+    "stage": "Calculate or extract average nights per booking",
+    "min": 10
+   },
+   {
+    "stage": "Check period and geographic scope",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Slightly below typical if both inputs are available in the same disclosure.",
+  "risks": "Regional booking counts may be unavailable or require alternative sources; this is a moderate risk of a much longer search.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 100
+ }
+]

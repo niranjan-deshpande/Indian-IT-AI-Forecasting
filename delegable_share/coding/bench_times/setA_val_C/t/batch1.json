@@ -1,0 +1,1045 @@
+[
+ {
+  "item_id": "tune-mjcf",
+  "kind": "Simulation performance tuning at the Linux command line",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect model, evaluation script, and baseline",
+    "min": 30
+   },
+   {
+    "stage": "Identify and try physics-preserving optimizations",
+    "min": 130
+   },
+   {
+    "stage": "Measure speed and state accuracy; iterate",
+    "min": 90
+   },
+   {
+    "stage": "Verify final files and handoff",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 260,
+  "reconcile": "The estimate is slightly above typical because the strict state tolerance and 40% speedup both constrain the solution.",
+  "risks": "The model may have few safe optimization opportunities (moderate likelihood), or numerical differences may require extensive tuning (moderate likelihood).",
+  "estimate_min": 260,
+  "low_min": 90,
+  "high_min": 720
+ },
+ {
+  "item_id": "django__django-14493",
+  "kind": "Python library bug fix with regression tests",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect post-processing and reproduce failure",
+    "min": 20
+   },
+   {
+    "stage": "Determine zero-pass behavior and fix",
+    "min": 25
+   },
+   {
+    "stage": "Add regression coverage",
+    "min": 30
+   },
+   {
+    "stage": "Run tests and review patch",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "The estimate is below typical because the issue identifies the failing variable and a direct reproduction.",
+  "risks": "Expected manifest behavior for zero passes may need clarification or additional fixes; this is moderately likely.",
+  "estimate_min": 95,
+  "low_min": 45,
+  "high_min": 220
+ },
+ {
+  "item_id": "django__django-11400",
+  "kind": "Django admin ordering bug fix",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Trace both filters and ordering behavior",
+    "min": 35
+   },
+   {
+    "stage": "Implement ordering fallback and propagation",
+    "min": 35
+   },
+   {
+    "stage": "Add tests for model and admin ordering",
+    "min": 55
+   },
+   {
+    "stage": "Run tests and review changes",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "The stage sum matches typical work for a two-path admin behavior fix.",
+  "risks": "Existing choice-query behavior or inherited admin ordering may expose additional cases; moderately likely.",
+  "estimate_min": 150,
+  "low_min": 70,
+  "high_min": 330
+ },
+ {
+  "item_id": "FOLIO-567",
+  "kind": "Demo-site outage investigation and recovery",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Check HTTP, host, and service availability",
+    "min": 25
+   },
+   {
+    "stage": "Diagnose and restore the failing service",
+    "min": 65
+   },
+   {
+    "stage": "Verify site and inspect recurrence risk",
+    "min": 25
+   },
+   {
+    "stage": "Document resolution",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "The estimate is close to typical incident recovery, with the cause unknown from the report.",
+  "risks": "Infrastructure or deployment failure may require deeper recovery (moderate likelihood); ICMP may simply be blocked while another fault exists (moderate likelihood).",
+  "estimate_min": 125,
+  "low_min": 35,
+  "high_min": 420
+ },
+ {
+  "item_id": "FE-3976",
+  "kind": "Cross-platform Java startup bug fix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect monitor and platform assumptions",
+    "min": 30
+   },
+   {
+    "stage": "Implement platform-safe monitoring behavior",
+    "min": 45
+   },
+   {
+    "stage": "Add cross-platform regression tests",
+    "min": 50
+   },
+   {
+    "stage": "Verify startup and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "The clear failing cast makes this somewhat quicker than a typical cross-platform defect.",
+  "risks": "Windows-specific test setup or assumptions in downstream monitoring may complicate validation; moderately likely.",
+  "estimate_min": 160,
+  "low_min": 70,
+  "high_min": 360
+ },
+ {
+  "item_id": "STCOR-16",
+  "kind": "Frontend session-state feature in a library platform",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Trace locale, bindings, and plugin preferences",
+    "min": 45
+   },
+   {
+    "stage": "Implement preference update and consumer wiring",
+    "min": 90
+   },
+   {
+    "stage": "Add tests for immediate preference changes",
+    "min": 60
+   },
+   {
+    "stage": "Integration check and review",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The estimate matches typical feature work involving shared state and settings integration.",
+  "risks": "Plugin consumers may cache preferences or the settings integration may span repositories; moderately likely.",
+  "estimate_min": 240,
+  "low_min": 110,
+  "high_min": 540
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "kind": "React and CMS personalization demo implementation",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Inspect demo and personalization integration",
+    "min": 75
+   },
+   {
+    "stage": "Configure page, variants, and request context",
+    "min": 150
+   },
+   {
+    "stage": "Implement age form and frontend state",
+    "min": 100
+   },
+   {
+    "stage": "Test variants and document demo usage",
+    "min": 100
+   },
+   {
+    "stage": "Polish and address review",
+    "min": 55
+   }
+  ],
+  "stage_sum_min": 480,
+  "reconcile": "The estimate is typical for a small full-stack demo involving CMS configuration and frontend integration.",
+  "risks": "The supported personalization context mechanism or CMS setup may be difficult to establish; moderately likely.",
+  "estimate_min": 480,
+  "low_min": 220,
+  "high_min": 1080
+ },
+ {
+  "item_id": "pytest-dev__pytest-10081",
+  "kind": "Python test-runner lifecycle bug fix",
+  "typical_min": 210,
+  "stages": [
+   {
+    "stage": "Reproduce and trace unittest and pdb lifecycle",
+    "min": 55
+   },
+   {
+    "stage": "Implement skip-aware teardown behavior",
+    "min": 45
+   },
+   {
+    "stage": "Add class and method skip regression tests",
+    "min": 55
+   },
+   {
+    "stage": "Run related suite and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 190,
+  "reconcile": "The existing related issue and minimal reproduction reduce investigation relative to a typical lifecycle bug.",
+  "risks": "Interaction between unittest internals, pytest fixtures, and debugging may reveal subtle regressions; moderately likely.",
+  "estimate_min": 190,
+  "low_min": 80,
+  "high_min": 450
+ },
+ {
+  "item_id": "ZBX-26056",
+  "kind": "Monitoring server database and logging bug investigation",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Set up and reproduce template relinking failure",
+    "min": 80
+   },
+   {
+    "stage": "Trace transaction failure and null error message",
+    "min": 100
+   },
+   {
+    "stage": "Implement correction",
+    "min": 70
+   },
+   {
+    "stage": "Add regression tests and verify logs",
+    "min": 90
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "The estimate matches a typical server-side database defect with a multi-step reproduction.",
+  "risks": "The triggering template data or earlier transaction failure may be difficult to reproduce (moderate likelihood); the null message may mask a separate defect (moderate likelihood).",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 840
+ },
+ {
+  "item_id": "vals_02",
+  "kind": "Financial guidance-versus-actual research and calculation",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find Q4 guidance and actual margin",
+    "min": 20
+   },
+   {
+    "stage": "Check fiscal period and calculate basis points",
+    "min": 10
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "The estimate is slightly above typical because guidance and actuals may be in separate releases.",
+  "risks": "Adjusted versus reported margin or guidance range may require reconciliation; moderately likely.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 80
+ },
+ {
+  "item_id": "fix-git",
+  "kind": "Git history recovery and merge at the command line",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Inspect repository status, branches, reflog, and stash",
+    "min": 25
+   },
+   {
+    "stage": "Identify and recover the changes",
+    "min": 30
+   },
+   {
+    "stage": "Merge into master and resolve issues",
+    "min": 25
+   },
+   {
+    "stage": "Verify final history and working tree",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "The estimate is near typical because the location and state of the missing changes are unspecified.",
+  "risks": "Changes may be dangling or uncommitted rather than on a branch (moderate likelihood); merge conflicts may require investigation (moderate likelihood).",
+  "estimate_min": 95,
+  "low_min": 30,
+  "high_min": 260
+ },
+ {
+  "item_id": "django__django-13344",
+  "kind": "Django async middleware lifecycle bug fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce and trace async middleware adaptation",
+    "min": 60
+   },
+   {
+    "stage": "Implement correction for first middleware",
+    "min": 60
+   },
+   {
+    "stage": "Add async and sync regression tests",
+    "min": 65
+   },
+   {
+    "stage": "Run related tests and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "The reproduction narrows the investigation, but async boundary behavior still needs careful testing.",
+  "risks": "Mixed synchronous and asynchronous middleware or exception handling may expose additional regressions; moderately likely.",
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 520
+ },
+ {
+  "item_id": "vals_25",
+  "kind": "Annual-report workforce calculation",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find employee geography in the 2024 filing",
+    "min": 10
+   },
+   {
+    "stage": "Calculate and verify percentage",
+    "min": 5
+   },
+   {
+    "stage": "Write sourced answer with figures",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "The estimate matches a straightforward filing lookup and calculation.",
+  "risks": "The source may report rounded counts or use a different geographic denominator; low likelihood.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "CRUC-4928",
+  "kind": "Java indexing and collection-mutation bug fix",
+  "typical_min": 210,
+  "stages": [
+   {
+    "stage": "Trace author normalization and map iteration",
+    "min": 45
+   },
+   {
+    "stage": "Reproduce mixed-case zero-change scenario",
+    "min": 45
+   },
+   {
+    "stage": "Fix mutation and add regression tests",
+    "min": 70
+   },
+   {
+    "stage": "Run indexing tests and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 195,
+  "reconcile": "The report identifies the relevant method and trigger, reducing diagnosis time somewhat.",
+  "risks": "The indexing test setup or author identity semantics may require broader investigation; moderately likely.",
+  "estimate_min": 195,
+  "low_min": 85,
+  "high_min": 450
+ },
+ {
+  "item_id": "UIU-67",
+  "kind": "Frontend search results and count consistency bug",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce filter sequence and inspect requests",
+    "min": 45
+   },
+   {
+    "stage": "Trace result and count state updates",
+    "min": 60
+   },
+   {
+    "stage": "Fix query or state synchronization",
+    "min": 55
+   },
+   {
+    "stage": "Add regression coverage and verify",
+    "min": 65
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The estimate is typical for a reproducible but not yet localized UI data-flow bug.",
+  "risks": "Asynchronous races or backend count behavior may make the fault harder to isolate; moderately likely.",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 540
+ },
+ {
+  "item_id": "django__django-16263",
+  "kind": "ORM query optimization with correctness-sensitive regression testing",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "Trace count query construction and annotation dependencies",
+    "min": 110
+   },
+   {
+    "stage": "Design safe pruning rules",
+    "min": 100
+   },
+   {
+    "stage": "Implement query changes",
+    "min": 110
+   },
+   {
+    "stage": "Add tests for grouping, dependencies, slicing, and filters",
+    "min": 160
+   },
+   {
+    "stage": "Run suites, investigate regressions, and review",
+    "min": 100
+   }
+  ],
+  "stage_sum_min": 580,
+  "reconcile": "The estimate is near typical for an ORM optimization because seemingly unused annotations can affect grouping and row counts.",
+  "risks": "Implicit grouping or dependency semantics may require substantial redesign (moderate likelihood); backend-specific SQL regressions are also possible (moderate likelihood).",
+  "estimate_min": 580,
+  "low_min": 250,
+  "high_min": 1440
+ },
+ {
+  "item_id": "sparql-university",
+  "kind": "SPARQL query development against a supplied knowledge graph",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect ontology, data, and date representation",
+    "min": 45
+   },
+   {
+    "stage": "Design EU, employment, and enrollment constraints",
+    "min": 40
+   },
+   {
+    "stage": "Write grouped query and country aggregation",
+    "min": 45
+   },
+   {
+    "stage": "Run and check edge cases and output file",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "The estimate is slightly below typical because the desired output and reference date are explicit.",
+  "risks": "Unexpected ontology structure or ambiguous enrollment and employment dates may require substantial query revisions; moderately likely.",
+  "estimate_min": 170,
+  "low_min": 70,
+  "high_min": 390
+ },
+ {
+  "item_id": "django__django-14376",
+  "kind": "Django database backend compatibility fix",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Inspect connection parameters and option precedence",
+    "min": 20
+   },
+   {
+    "stage": "Update keyword names",
+    "min": 15
+   },
+   {
+    "stage": "Add or adjust tests",
+    "min": 30
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "The reported replacement and supported driver versions make this a relatively direct backend fix.",
+  "risks": "Legacy options and precedence between aliases may require extra compatibility work; moderately likely.",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "astropy__astropy-13579",
+  "kind": "Scientific coordinate transformation bug fix",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect sliced WCS transformations",
+    "min": 90
+   },
+   {
+    "stage": "Analyze coupled-axis inverse behavior",
+    "min": 120
+   },
+   {
+    "stage": "Implement a general correction",
+    "min": 100
+   },
+   {
+    "stage": "Add numerical and slicing regression tests",
+    "min": 100
+   },
+   {
+    "stage": "Run suite and review limitations",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 460,
+  "reconcile": "The estimate is near typical for a numerical WCS defect whose fix must generalize beyond the example.",
+  "risks": "Coupled axes may make inversion ambiguous or require a more complex algorithm (moderate likelihood); numerical regressions across WCS types are possible (moderate likelihood).",
+  "estimate_min": 460,
+  "low_min": 190,
+  "high_min": 1200
+ },
+ {
+  "item_id": "OKAPI-252",
+  "kind": "Backend tenant lifecycle behavior change",
+  "typical_min": 210,
+  "stages": [
+   {
+    "stage": "Trace disassociation and tenant deletion paths",
+    "min": 45
+   },
+   {
+    "stage": "Change lifecycle invocation safely",
+    "min": 45
+   },
+   {
+    "stage": "Update integration and regression tests",
+    "min": 70
+   },
+   {
+    "stage": "Verify other deletion workflows and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 195,
+  "reconcile": "The requested behavior is concise, but the destructive tenant lifecycle warrants integration checks.",
+  "risks": "Disable and purge operations may share code or contractual assumptions with other modules; moderately likely.",
+  "estimate_min": 195,
+  "low_min": 80,
+  "high_min": 450
+ },
+ {
+  "item_id": "astropy__astropy-7166",
+  "kind": "Python metaclass docstring inheritance bug fix",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect inheritance logic and property semantics",
+    "min": 25
+   },
+   {
+    "stage": "Implement property handling",
+    "min": 30
+   },
+   {
+    "stage": "Test inherited and explicit property docstrings",
+    "min": 40
+   },
+   {
+    "stage": "Run suite and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "The identified function check makes this close to a typical small library fix.",
+  "risks": "Property mutability and inheritance edge cases may require a less direct implementation; moderately likely.",
+  "estimate_min": 115,
+  "low_min": 45,
+  "high_min": 260
+ },
+ {
+  "item_id": "MGNLFE-100",
+  "kind": "React editor integration lifecycle bug fix",
+  "typical_min": 210,
+  "stages": [
+   {
+    "stage": "Reproduce dynamic editable area and trace refresh",
+    "min": 45
+   },
+   {
+    "stage": "Implement appropriate lifecycle notification",
+    "min": 50
+   },
+   {
+    "stage": "Add tests for dynamic area and component updates",
+    "min": 65
+   },
+   {
+    "stage": "Verify editor behavior and review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 200,
+  "reconcile": "The reproduction and workaround narrow the problem, though editor lifecycle testing remains necessary.",
+  "risks": "Refresh timing or repeated updates may cause loops or regressions in nested components; moderately likely.",
+  "estimate_min": 200,
+  "low_min": 85,
+  "high_min": 470
+ },
+ {
+  "item_id": "FE-4220",
+  "kind": "Directory synchronization and identity normalization bug fix",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce synchronization and inspect group mapping",
+    "min": 90
+   },
+   {
+    "stage": "Trace username normalization through sync",
+    "min": 75
+   },
+   {
+    "stage": "Implement consistent identity matching",
+    "min": 60
+   },
+   {
+    "stage": "Add mixed-case and existing-user tests",
+    "min": 85
+   },
+   {
+    "stage": "Verify and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 345,
+  "reconcile": "The estimate is near typical because a multi-system identity setup and group synchronization need careful validation.",
+  "risks": "LDAP and Jira integration setup may be difficult (moderate likelihood); normalization changes may affect existing identities (moderate likelihood).",
+  "estimate_min": 345,
+  "low_min": 140,
+  "high_min": 800
+ },
+ {
+  "item_id": "ZBX-25868",
+  "kind": "Template permissions and seeded-data investigation",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Reproduce permissions and compare affected templates",
+    "min": 60
+   },
+   {
+    "stage": "Trace group membership and access checks",
+    "min": 75
+   },
+   {
+    "stage": "Fix seed data or permission logic",
+    "min": 60
+   },
+   {
+    "stage": "Add regression coverage and test upgrades",
+    "min": 80
+   },
+   {
+    "stage": "Review and document",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "The estimate matches a typical permissions defect where the report does not establish whether code or data is at fault.",
+  "risks": "Templates may belong to additional restricted groups by design, or existing installations may require a migration; moderately likely.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_45",
+  "kind": "Equity research synthesis of acquisitions and revenue mix",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Find acquisitions and strategic explanations",
+    "min": 45
+   },
+   {
+    "stage": "Research segment revenue trends through the cutoff",
+    "min": 35
+   },
+   {
+    "stage": "Synthesize alignment and cite sources",
+    "min": 30
+   },
+   {
+    "stage": "Check dates and claims",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "The estimate is typical for a multi-source qualitative financial research question.",
+  "risks": "Relevant acquisitions or comparable segment revenue data may be scattered across releases and filings; moderately likely.",
+  "estimate_min": 125,
+  "low_min": 55,
+  "high_min": 270
+ },
+ {
+  "item_id": "MGNLUI-3440",
+  "kind": "CMS UI accessibility and localization improvement",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Inspect status rendering and accessibility conventions",
+    "min": 50
+   },
+   {
+    "stage": "Implement translatable accessible status",
+    "min": 75
+   },
+   {
+    "stage": "Add translations and UI tests",
+    "min": 80
+   },
+   {
+    "stage": "Check screen-reader and visual behavior",
+    "min": 65
+   },
+   {
+    "stage": "Review and polish",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "The estimate matches a cross-cutting UI accessibility change with localization and manual verification.",
+  "risks": "Status rendering may be shared across multiple apps or translation infrastructure may need additional work; moderately likely.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 660
+ },
+ {
+  "item_id": "vals_04",
+  "kind": "Proxy-statement director nominee lookup",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find the relevant 2024 proxy or announcement",
+    "min": 10
+   },
+   {
+    "stage": "Verify nominees and distinguish new appointments",
+    "min": 10
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "The estimate is slightly above a basic lookup because the question may refer to a slate rather than one person.",
+  "risks": "Multiple 2024 nominations or amended proxy disclosures may need reconciliation; low likelihood.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 55
+ },
+ {
+  "item_id": "mailman",
+  "kind": "Mailman and Postfix integration and end-to-end configuration",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Inspect installed services and evaluation setup",
+    "min": 35
+   },
+   {
+    "stage": "Configure Mailman, Postfix routing, and local mail delivery",
+    "min": 100
+   },
+   {
+    "stage": "Create list and set subscription and posting policies",
+    "min": 40
+   },
+   {
+    "stage": "Test join, confirmation, posting, and leave flows",
+    "min": 100
+   },
+   {
+    "stage": "Fix failures and verify persistent configuration",
+    "min": 55
+   }
+  ],
+  "stage_sum_min": 330,
+  "reconcile": "The estimate is above typical for basic service configuration because all confirmation and delivery flows must work end to end.",
+  "risks": "Postfix routing or Mailman permissions and service configuration may require repeated debugging; moderately likely.",
+  "estimate_min": 330,
+  "low_min": 140,
+  "high_min": 780
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "kind": "Cross-validation algorithm bug fix with statistical invariants",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect stratified splitting",
+    "min": 60
+   },
+   {
+    "stage": "Design independent within-class shuffling",
+    "min": 65
+   },
+   {
+    "stage": "Implement and update documentation",
+    "min": 65
+   },
+   {
+    "stage": "Test reproducibility, balance, and edge cases",
+    "min": 100
+   },
+   {
+    "stage": "Run related suite and review compatibility",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 335,
+  "reconcile": "The report identifies the failure clearly, but maintaining split invariants and compatibility needs substantial testing.",
+  "risks": "Existing tests or downstream expectations may depend on old splits (moderate likelihood); unequal class sizes may expose algorithmic edge cases (moderate likelihood).",
+  "estimate_min": 335,
+  "low_min": 140,
+  "high_min": 780
+ },
+ {
+  "item_id": "MAGNOLIA-7194",
+  "kind": "CMS configuration decoration and event lifecycle bug fix",
+  "typical_min": 420,
+  "stages": [
+   {
+    "stage": "Reproduce invalid decoration and removal scenarios",
+    "min": 90
+   },
+   {
+    "stage": "Trace provider validation and event propagation",
+    "min": 100
+   },
+   {
+    "stage": "Implement safe provider and event handling",
+    "min": 80
+   },
+   {
+    "stage": "Add integration regression tests",
+    "min": 100
+   },
+   {
+    "stage": "Verify endpoint recovery and review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 410,
+  "reconcile": "The estimate is near typical for a multi-stage configuration lifecycle defect with two reported scenarios.",
+  "risks": "Provider replacement and removal may have intertwined failure modes or complex integration setup; moderately likely.",
+  "estimate_min": 410,
+  "low_min": 170,
+  "high_min": 960
+ },
+ {
+  "item_id": "STRIPES-96",
+  "kind": "Frontend navigation persistence improvement",
+  "typical_min": 210,
+  "stages": [
+   {
+    "stage": "Inspect console routing and menu state",
+    "min": 40
+   },
+   {
+    "stage": "Implement persistent submenu behavior",
+    "min": 65
+   },
+   {
+    "stage": "Add navigation tests",
+    "min": 55
+   },
+   {
+    "stage": "Verify routes and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 195,
+  "reconcile": "The estimate is slightly below typical because the requested navigation behavior is narrowly scoped.",
+  "risks": "Routing and menu ownership may span components or repositories; moderately likely.",
+  "estimate_min": 195,
+  "low_min": 80,
+  "high_min": 450
+ },
+ {
+  "item_id": "django__django-13807",
+  "kind": "SQLite backend quoting bug fix",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect constraint checking and reproduce",
+    "min": 25
+   },
+   {
+    "stage": "Quote identifiers in both pragma paths",
+    "min": 20
+   },
+   {
+    "stage": "Add reserved-name and violation regression tests",
+    "min": 45
+   },
+   {
+    "stage": "Run SQLite tests and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "The report identifies both affected statements, making the fix relatively direct.",
+  "risks": "Identifier escaping or fixture tests may reveal additional SQLite paths; moderately likely.",
+  "estimate_min": 115,
+  "low_min": 50,
+  "high_min": 250
+ },
+ {
+  "item_id": "vals_12",
+  "kind": "Proxy-statement director compensation calculation",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find 2023 director compensation table",
+    "min": 15
+   },
+   {
+    "stage": "Sum applicable director totals and verify",
+    "min": 10
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "The estimate matches a straightforward proxy-table lookup and sum.",
+  "risks": "Executive directors or partial-year service may make the relevant total ambiguous; moderately likely.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 70
+ },
+ {
+  "item_id": "vals_08",
+  "kind": "Financial guidance-versus-actual basis-point calculation",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find Micron Q3 guidance and actual GAAP margin",
+    "min": 20
+   },
+   {
+    "stage": "Calculate and verify basis-point difference",
+    "min": 10
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "The estimate is slightly above typical because the guidance and actual may be in different earnings releases.",
+  "risks": "Fiscal-quarter identification or GAAP versus non-GAAP guidance may require reconciliation; moderately likely.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 75
+ },
+ {
+  "item_id": "OLMIS-4236",
+  "kind": "Database migration compatibility bug fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect migration and reproduce with existing data",
+    "min": 50
+   },
+   {
+    "stage": "Determine safe backfill and migration strategy",
+    "min": 55
+   },
+   {
+    "stage": "Implement correction",
+    "min": 40
+   },
+   {
+    "stage": "Test populated and fresh database migrations",
+    "min": 70
+   },
+   {
+    "stage": "Review and document",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 235,
+  "reconcile": "The estimate is near typical because populated-database upgrade safety matters even though the failing statement is identified.",
+  "risks": "Existing data may require nontrivial type inference, or immutable migration checksums may require an alternate upgrade path; moderately likely.",
+  "estimate_min": 235,
+  "low_min": 100,
+  "high_min": 550
+ }
+]

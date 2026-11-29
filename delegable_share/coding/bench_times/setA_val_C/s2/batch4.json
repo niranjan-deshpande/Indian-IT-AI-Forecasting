@@ -1,0 +1,1137 @@
+[
+ {
+  "item_id": "BAM-5783",
+  "kind": "Java server bug (NPE in build result processing) fixed by a project developer",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read trace, locate line 133",
+    "min": 10
+   },
+   {
+    "stage": "find which field is null and why (code, data, logs)",
+    "min": 45
+   },
+   {
+    "stage": "fix plus null handling",
+    "min": 15
+   },
+   {
+    "stage": "unit test",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "Trace gives a precise line but the root cause (why null) is unclear without repro; stage sum fits typical.",
+  "risks": "Cause only occurs under a race or odd data and cannot be reproduced (about 25%); then a defensive null check is accepted.",
+  "estimate_min": 105,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-4236",
+  "kind": "Database migration bug in a Java microservice; fixed by a developer",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read error, find migration",
+    "min": 8
+   },
+   {
+    "stage": "reproduce on 3.2 data",
+    "min": 20
+   },
+   {
+    "stage": "write fix (add column nullable, backfill, then set not null)",
+    "min": 15
+   },
+   {
+    "stage": "test migration on old and fresh DB",
+    "min": 20
+   },
+   {
+    "stage": "PR review and fixes",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 78,
+  "reconcile": "Cause is obvious from the message; time goes to reproducing and verifying on realistic data.",
+  "risks": "Already-released migration checksum issues or needing a new migration scheme (about 25%).",
+  "estimate_min": 78,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "FE-4220",
+  "kind": "Java web app auth/LDAP sync bug; developer fix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "understand setup, locate sync/group code",
+    "min": 30
+   },
+   {
+    "stage": "reproduce with LDAP/JIRA sync",
+    "min": 45
+   },
+   {
+    "stage": "identify case-sensitivity mismatch",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 155,
+  "reconcile": "Reproduction needs an external directory setup, so I lean to the typical figure.",
+  "risks": "Multiple code paths compare group membership by case (about 35%).",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "ZBX-26586",
+  "kind": "Build-script bug on Windows (Makefile and windres defines); developer fix",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "read log, find the Makefile rule",
+    "min": 10
+   },
+   {
+    "stage": "set up Windows build or reason about quoting",
+    "min": 20
+   },
+   {
+    "stage": "fix define quoting",
+    "min": 15
+   },
+   {
+    "stage": "test build",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "The cause is visible (nolint comment leaking into version defines), so the fix is small but needs a Windows test.",
+  "risks": "Version parsing from Go source differs per plugin and fix touches shared build templates (about 30%).",
+  "estimate_min": 65,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "kind": "black-box function identification by probing with curl over a list of hypotheses, checked by automatic answer",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "read task and hypotheses, start probing",
+    "min": 5
+   },
+   {
+    "stage": "design and run probes (list inputs)",
+    "min": 10
+   },
+   {
+    "stage": "narrow candidates",
+    "min": 5
+   },
+   {
+    "stage": "submit",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 21,
+  "reconcile": "List-valued inputs of any length means more hypotheses and more probes.",
+  "risks": "Several hypotheses agree on most probes and need adversarial inputs (about 25%).",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "django__django-15503",
+  "kind": "Python library bug fix (JSONField has_key with numeric keys on SQLite, MySQL, Oracle); hidden tests",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "read issue, find KeyTransform code",
+    "min": 15
+   },
+   {
+    "stage": "reproduce on SQLite",
+    "min": 10
+   },
+   {
+    "stage": "fix for sqlite/mysql/oracle lookups",
+    "min": 25
+   },
+   {
+    "stage": "add tests, run suite",
+    "min": 15
+   },
+   {
+    "stage": "cleanup",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Needs care with three backends, so I take the stage sum.",
+  "risks": "Fix for Oracle/MySQL quoting differs and cannot be tested locally (about 30%).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "sympy__sympy-13878",
+  "kind": "Python math library feature; precompute CDFs for about 13 distributions with tests",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "read issue and docs",
+    "min": 15
+   },
+   {
+    "stage": "look up formulas per distribution",
+    "min": 40
+   },
+   {
+    "stage": "write 13 _cdf methods",
+    "min": 70
+   },
+   {
+    "stage": "test each by differentiation/numerics",
+    "min": 60
+   },
+   {
+    "stage": "fix failing cases, fix hangs",
+    "min": 40
+   },
+   {
+    "stage": "cleanup and tests",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Many separate distributions, each with its own formula and edge case, so work is large.",
+  "risks": "Some CDFs (StudentT, UniformSum, Laplace piecewise) take long to get right and evaluate without hanging (about 50%).",
+  "estimate_min": 240,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "django__django-14238",
+  "kind": "Python library bug fix (AutoFieldMeta subclass check); hidden tests",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "read issue, find AutoFieldMeta",
+    "min": 8
+   },
+   {
+    "stage": "fix _subclasses",
+    "min": 5
+   },
+   {
+    "stage": "test and add test",
+    "min": 10
+   },
+   {
+    "stage": "run related tests",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "The issue basically names the fix.",
+  "risks": "Interaction with other AutoField checks and docs (about 15%).",
+  "estimate_min": 28,
+  "low_min": 12,
+  "high_min": 75
+ },
+ {
+  "item_id": "vals_47",
+  "kind": "Financial research question on one public company from filings (Lemonade FY2024 vs guidance)",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "find the guidance given in Q3 call/letter",
+    "min": 10
+   },
+   {
+    "stage": "find FY2024 actuals",
+    "min": 8
+   },
+   {
+    "stage": "compare several metrics",
+    "min": 7
+   },
+   {
+    "stage": "write answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Several metrics (revenue, IFP, adj. EBITDA, loss) need comparing.",
+  "risks": "Guidance spread across documents and ambiguous interpretation (about 25%).",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 75
+ },
+ {
+  "item_id": "django__django-15629",
+  "kind": "Python ORM bug fix (db_collation propagation to FK columns); hidden tests",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read issue, find schema editor and related_fields code",
+    "min": 20
+   },
+   {
+    "stage": "reproduce on mysql/sqlite SQL output",
+    "min": 15
+   },
+   {
+    "stage": "implement propagation in alter field",
+    "min": 25
+   },
+   {
+    "stage": "tests including sqlite",
+    "min": 20
+   },
+   {
+    "stage": "cleanup",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Touches schema editor across backends, which is delicate.",
+  "risks": "Fix needs changes in many alter-field paths and the db_parameters/FK type (about 35%).",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ {
+  "item_id": "MGNLUI-4457",
+  "kind": "Front-end UI styling story (disabled field opacity) in a CMS UI",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read ticket and design links",
+    "min": 8
+   },
+   {
+    "stage": "find field styles",
+    "min": 10
+   },
+   {
+    "stage": "implement opacity 40%",
+    "min": 10
+   },
+   {
+    "stage": "check across field types",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 53,
+  "reconcile": "Simple CSS but spans many field types.",
+  "risks": "Disabled state differs per component in Vaadin and needs custom handling (about 30%).",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "kind": "Front-end task: CSS text-transform for Find Bar group labels",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "read ticket, find component",
+    "min": 10
+   },
+   {
+    "stage": "apply sentence case via CSS",
+    "min": 10
+   },
+   {
+    "stage": "check results",
+    "min": 10
+   },
+   {
+    "stage": "review",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 38,
+  "reconcile": "Decision already made, a small CSS change.",
+  "risks": "Capitalize transform gives title case, needs ::first-letter workaround (about 25%).",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_41",
+  "kind": "Financial research: FY24 dividend payout ratio of Coca-Cola versus competitors, ranked",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "pick competitors",
+    "min": 8
+   },
+   {
+    "stage": "find net income and dividends for each from filings",
+    "min": 30
+   },
+   {
+    "stage": "compute ratios",
+    "min": 10
+   },
+   {
+    "stage": "rank and write up",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 55,
+  "reconcile": "Peer set ambiguity and several filings.",
+  "risks": "Competitor set and definition (dividends/net income vs EPS) disagree with expert (about 30%).",
+  "estimate_min": 55,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "kind": "black-box function identification, pair of integers, answer by letter",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "read task, start probing",
+    "min": 3
+   },
+   {
+    "stage": "probe pairs",
+    "min": 6
+   },
+   {
+    "stage": "narrow candidates",
+    "min": 3
+   },
+   {
+    "stage": "submit",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 13,
+  "reconcile": "Two integer inputs are simple to probe.",
+  "risks": "Candidates look similar on small inputs (about 20%).",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 35
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11510",
+  "kind": "Python docs tool bug fix (source-read not applied to included files); hidden tests",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "trace include directive handling in parser",
+    "min": 35
+   },
+   {
+    "stage": "design fix (apply event to included source)",
+    "min": 25
+   },
+   {
+    "stage": "implement",
+    "min": 15
+   },
+   {
+    "stage": "tests, full test suite",
+    "min": 25
+   },
+   {
+    "stage": "cleanup",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Needs understanding of docutils include mechanics.",
+  "risks": "Fix via custom Include directive and parallel/read issues is intricate (about 35%).",
+  "estimate_min": 120,
+  "low_min": 55,
+  "high_min": 300
+ },
+ {
+  "item_id": "compile-compcert",
+  "kind": "Linux command-line task: build CompCert 3.13.1 from source with Coq/OCaml dependencies",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read task, check environment",
+    "min": 5
+   },
+   {
+    "stage": "install dependencies (opam, Coq, Menhir)",
+    "min": 15
+   },
+   {
+    "stage": "download and configure",
+    "min": 5
+   },
+   {
+    "stage": "build (mostly waiting excluded)",
+    "min": 10
+   },
+   {
+    "stage": "debug build issues",
+    "min": 15
+   },
+   {
+    "stage": "verify ccomp works",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 55,
+  "reconcile": "Machine build time is excluded, but dependency version fiddling is typical.",
+  "risks": "Coq/OCaml version mismatch or missing opam packages (about 35%).",
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_46",
+  "kind": "Financial research: Fourth (FOUR) Q3 2024 end-to-end volume vs Q1 2024 guidance midpoint",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "find Q1 2024 guidance for Q3",
+    "min": 10
+   },
+   {
+    "stage": "find Q3 actual",
+    "min": 8
+   },
+   {
+    "stage": "compute vs midpoint",
+    "min": 5
+   },
+   {
+    "stage": "write answer",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 27,
+  "reconcile": "Guidance in Q1 might be for the full year and quarter implied, which needs care.",
+  "risks": "Guidance is given in a different form and needs derivation (about 30%).",
+  "estimate_min": 28,
+  "low_min": 12,
+  "high_min": 75
+ },
+ {
+  "item_id": "bn-fit-modify",
+  "kind": "Linux data task: learn Bayesian network structure, intervene, and sample",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read task, load data",
+    "min": 8
+   },
+   {
+    "stage": "structure learning (pgmpy etc.), check six edges and orientation",
+    "min": 25
+   },
+   {
+    "stage": "fit BN, perform intervention",
+    "min": 15
+   },
+   {
+    "stage": "sample and write files",
+    "min": 10
+   },
+   {
+    "stage": "checks",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 65,
+  "reconcile": "Structure recovery with orientation constraints and library quirks.",
+  "risks": "Structure learning does not give exactly six edges and requires manual iteration (about 35%).",
+  "estimate_min": 65,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "kind": "Front-end bug (loading spinner persists on unauthorized error); developer",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read steps, reproduce intermittent hang",
+    "min": 30
+   },
+   {
+    "stage": "find loading modal handling in error path",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "test manually",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "Intermittent reproduction slows things.",
+  "risks": "Race between error handler and loading modal (about 35%).",
+  "estimate_min": 105,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "django__django-11400",
+  "kind": "Python admin filter bug fix (ordering fallback to Meta.ordering); hidden tests",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "read issue, find filters code",
+    "min": 8
+   },
+   {
+    "stage": "implement ordering fallback in both filters",
+    "min": 12
+   },
+   {
+    "stage": "add tests",
+    "min": 12
+   },
+   {
+    "stage": "run suite",
+    "min": 8
+   },
+   {
+    "stage": "cleanup",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Clear fix location.",
+  "risks": "Subtle semantic corner cases (ModelAdmin ordering vs Meta) (about 20%).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_01",
+  "kind": "Financial research: Netflix ARPU change from 2019 to 2024",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "find revenue and paying memberships by year",
+    "min": 15
+   },
+   {
+    "stage": "compute ARPU or find reported",
+    "min": 8
+   },
+   {
+    "stage": "write answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 28,
+  "reconcile": "Netflix reports ARM, so data is direct, but older filings need retrieval.",
+  "risks": "Definition (average revenue per membership vs per paying member) mismatch (about 20%).",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "ZBX-26056",
+  "kind": "C server bug fix (template linking failure log message) in database code; developer",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read steps, set up autoregistration reproduction",
+    "min": 35
+   },
+   {
+    "stage": "find failing query in transaction",
+    "min": 30
+   },
+   {
+    "stage": "identify cause (trigger query in failed tx, null error)",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Reproduction requires a Zabbix server with DB and the template file.",
+  "risks": "Underlying DB error hidden, with deadlock/many-template limit (about 35%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-7590",
+  "kind": "Python docs tool feature (C++ user-defined literals in cpp domain parser); hidden tests",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read issue, study cpp.py literal parsing",
+    "min": 25
+   },
+   {
+    "stage": "implement UDL parsing in literals",
+    "min": 35
+   },
+   {
+    "stage": "AST classes, id generation",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "debug and full suite",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "Parser feature work with AST and ID changes.",
+  "risks": "Interaction with number literal parsing and id versioning (about 35%).",
+  "estimate_min": 140,
+  "low_min": 70,
+  "high_min": 360
+ },
+ {
+  "item_id": "django__django-11163",
+  "kind": "Python library bug fix (model_to_dict fields check); hidden tests",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "read issue",
+    "min": 2
+   },
+   {
+    "stage": "change condition",
+    "min": 2
+   },
+   {
+    "stage": "add test",
+    "min": 5
+   },
+   {
+    "stage": "run tests",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 13,
+  "reconcile": "Fix is stated verbatim in the issue.",
+  "risks": "Tests elsewhere rely on old behaviour (about 10%).",
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 35
+ },
+ {
+  "item_id": "kv-store-grpc",
+  "kind": "Linux command-line task: set up a gRPC KV store server",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "read task",
+    "min": 3
+   },
+   {
+    "stage": "install packages",
+    "min": 5
+   },
+   {
+    "stage": "write proto and generate",
+    "min": 6
+   },
+   {
+    "stage": "write server",
+    "min": 8
+   },
+   {
+    "stage": "run and check",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 27,
+  "reconcile": "Routine setup with known steps.",
+  "risks": "Pip install version issues or naming mismatch with hidden tests (about 20%).",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-15569",
+  "kind": "Python library change (clear lookup cache in _unregister_lookup); hidden tests",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "read issue, find code",
+    "min": 5
+   },
+   {
+    "stage": "add cache clear",
+    "min": 3
+   },
+   {
+    "stage": "update schema test",
+    "min": 8
+   },
+   {
+    "stage": "run tests",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Issue names the fix.",
+  "risks": "Test changes in other suites needed (about 15%).",
+  "estimate_min": 18,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "MGNLFE-100",
+  "kind": "JavaScript React helper library bug; developer",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read, set up sample app and editor",
+    "min": 30
+   },
+   {
+    "stage": "find how update bubbles to page",
+    "min": 35
+   },
+   {
+    "stage": "implement fix to trigger refresh",
+    "min": 25
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Needs a CMS editor environment to see green bars.",
+  "risks": "Editor integration is hard to test, needs design (about 35%).",
+  "estimate_min": 135,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "BAM-4212",
+  "kind": "Java server bug (classpath in functional tests, missing xerces for JAXB); developer",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read trace",
+    "min": 8
+   },
+   {
+    "stage": "reproduce in functional test environment",
+    "min": 30
+   },
+   {
+    "stage": "find dependency exclusion/inclusion",
+    "min": 25
+   },
+   {
+    "stage": "fix pom/classpath",
+    "min": 15
+   },
+   {
+    "stage": "run test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 108,
+  "reconcile": "Classpath issue needs test env runs.",
+  "risks": "Dependency conflict across several modules and long builds (about 40%).",
+  "estimate_min": 105,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "cobol-modernization",
+  "kind": "Linux task: reimplement a COBOL program in Python so data files match",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read COBOL program",
+    "min": 20
+   },
+   {
+    "stage": "set up GnuCOBOL, run baseline",
+    "min": 15
+   },
+   {
+    "stage": "write Python version",
+    "min": 40
+   },
+   {
+    "stage": "compare outputs with varied inputs",
+    "min": 25
+   },
+   {
+    "stage": "fix mismatches (fixed-width, rounding)",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Fixed-width records and numeric semantics need exact match.",
+  "risks": "Hidden formatting and edge case differences (about 40%).",
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "MGNLUI-3440",
+  "kind": "Front-end accessibility improvement in CMS UI (activation status text)",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read ticket, find status renderer",
+    "min": 15
+   },
+   {
+    "stage": "design solution (label or alt text)",
+    "min": 15
+   },
+   {
+    "stage": "implement with i18n",
+    "min": 30
+   },
+   {
+    "stage": "test with screen reader/browsers",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "Requires i18n and testing alongside other apps.",
+  "risks": "Applies to many apps/columns and design sign-off (about 35%).",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "UIIN-57",
+  "kind": "Front-end feature (location filter in inventory search) in a Stripes UI",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "clarify requirements, read code",
+    "min": 30
+   },
+   {
+    "stage": "add filter config and options fetch",
+    "min": 60
+   },
+   {
+    "stage": "wire to query",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 195,
+  "reconcile": "Needs discussion per ticket and backend data fetch.",
+  "risks": "Backend query/CQL support or requirement change (about 40%).",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 600
+ },
+ {
+  "item_id": "OLMIS-4473",
+  "kind": "Java API bug (NPE for older orders); developer",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read trace, find line",
+    "min": 8
+   },
+   {
+    "stage": "reproduce with legacy data",
+    "min": 20
+   },
+   {
+    "stage": "fix null handling",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 78,
+  "reconcile": "Cause visible from trace, needs test with null legacy data.",
+  "risks": "Data needs migration as well as code fix (about 25%).",
+  "estimate_min": 78,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "MGNLUI-5956",
+  "kind": "UI framework improvement: add wide property for dialogs",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read ticket and old M5 behavior, find dialog code",
+    "min": 20
+   },
+   {
+    "stage": "add definition property",
+    "min": 15
+   },
+   {
+    "stage": "implement CSS/layout",
+    "min": 25
+   },
+   {
+    "stage": "test layouts",
+    "min": 25
+   },
+   {
+    "stage": "tests and docs",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "Definition and layout changes across modules.",
+  "risks": "Layout sizing issues in Vaadin and test setup (about 35%).",
+  "estimate_min": 115,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_37",
+  "kind": "Financial research: Lyft Q4'24 adjusted EBITDA margin vs Q3'24 guidance midpoint, in bps",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "find Q3 guidance for Q4",
+    "min": 10
+   },
+   {
+    "stage": "find Q4 actuals",
+    "min": 10
+   },
+   {
+    "stage": "compute margin and bps",
+    "min": 8
+   },
+   {
+    "stage": "write answer",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 32,
+  "reconcile": "Several documents and a calculation.",
+  "risks": "Guidance defined as percent of gross bookings or range inconsistency (about 25%).",
+  "estimate_min": 32,
+  "low_min": 15,
+  "high_min": 80
+ },
+ {
+  "item_id": "django__django-13344",
+  "kind": "Python web framework async middleware bug fix; hidden tests",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read issue, reproduce with ASGI",
+    "min": 20
+   },
+   {
+    "stage": "trace handler/middleware adaptation code",
+    "min": 30
+   },
+   {
+    "stage": "implement fix",
+    "min": 25
+   },
+   {
+    "stage": "tests (async)",
+    "min": 25
+   },
+   {
+    "stage": "suite and cleanup",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "Async handler chain is subtle.",
+  "risks": "Multiple ordering paths in adapt_method_mode (about 35%).",
+  "estimate_min": 115,
+  "low_min": 50,
+  "high_min": 300
+ }
+]

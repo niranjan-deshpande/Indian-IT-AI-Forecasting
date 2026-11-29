@@ -1,0 +1,818 @@
+[
+ {
+  "item_id": "tune-mjcf",
+  "stages": [
+   {
+    "stage": "Inspect model, evaluator, and baseline performance",
+    "min": 40
+   },
+   {
+    "stage": "Investigate and iterate on physics-preserving tuning",
+    "min": 240
+   },
+   {
+    "stage": "Validate state accuracy and timing across runs",
+    "min": 90
+   },
+   {
+    "stage": "Finalize and check output files",
+    "min": 20
+   }
+  ],
+  "estimate_min": 390,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "django__django-14493",
+  "stages": [
+   {
+    "stage": "Inspect post-processing and reproduce issue",
+    "min": 25
+   },
+   {
+    "stage": "Implement zero-pass handling",
+    "min": 20
+   },
+   {
+    "stage": "Add regression tests and run relevant suite",
+    "min": 45
+   },
+   {
+    "stage": "Review and finalize",
+    "min": 10
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 200
+ },
+ {
+  "item_id": "django__django-11400",
+  "stages": [
+   {
+    "stage": "Inspect filter ordering and reproduce cases",
+    "min": 40
+   },
+   {
+    "stage": "Implement ordering fallback and related-only behavior",
+    "min": 45
+   },
+   {
+    "stage": "Add tests for model and admin ordering",
+    "min": 70
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 90,
+  "high_min": 340
+ },
+ {
+  "item_id": "FOLIO-567",
+  "stages": [
+   {
+    "stage": "Check service availability and diagnose host",
+    "min": 35
+   },
+   {
+    "stage": "Restore demo service and investigate cause",
+    "min": 60
+   },
+   {
+    "stage": "Verify application and report resolution",
+    "min": 25
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 360
+ },
+ {
+  "item_id": "FE-3976",
+  "stages": [
+   {
+    "stage": "Inspect startup and platform-specific monitoring",
+    "min": 35
+   },
+   {
+    "stage": "Implement portable or guarded monitoring",
+    "min": 55
+   },
+   {
+    "stage": "Add tests and verify Windows and Unix behavior",
+    "min": 75
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 80,
+  "high_min": 360
+ },
+ {
+  "item_id": "STCOR-16",
+  "stages": [
+   {
+    "stage": "Trace preference state and analogous setters",
+    "min": 50
+   },
+   {
+    "stage": "Implement preference update and integration",
+    "min": 90
+   },
+   {
+    "stage": "Test immediate plugin selection and persistence",
+    "min": 80
+   },
+   {
+    "stage": "Review and document usage",
+    "min": 20
+   }
+  ],
+  "estimate_min": 240,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "stages": [
+   {
+    "stage": "Inspect demo and personalization integration",
+    "min": 90
+   },
+   {
+    "stage": "Build React page and age preference handling",
+    "min": 150
+   },
+   {
+    "stage": "Configure personalized content and request context",
+    "min": 150
+   },
+   {
+    "stage": "Test scenarios and document demo",
+    "min": 90
+   }
+  ],
+  "estimate_min": 480,
+  "low_min": 240,
+  "high_min": 960
+ },
+ {
+  "item_id": "pytest-dev__pytest-10081",
+  "stages": [
+   {
+    "stage": "Reproduce and trace unittest and pdb lifecycle",
+    "min": 60
+   },
+   {
+    "stage": "Implement skip-aware teardown behavior",
+    "min": 50
+   },
+   {
+    "stage": "Add regression tests for class and method skips",
+    "min": 70
+   },
+   {
+    "stage": "Run suite and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 200,
+  "low_min": 100,
+  "high_min": 400
+ },
+ {
+  "item_id": "ZBX-26056",
+  "stages": [
+   {
+    "stage": "Reproduce autoregistration and failed transaction",
+    "min": 100
+   },
+   {
+    "stage": "Trace failure and missing error message",
+    "min": 120
+   },
+   {
+    "stage": "Implement correction and regression coverage",
+    "min": 150
+   },
+   {
+    "stage": "Validate logs and template-linking behavior",
+    "min": 70
+   }
+  ],
+  "estimate_min": 440,
+  "low_min": 180,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_02",
+  "stages": [
+   {
+    "stage": "Find Q4 guidance and reported margin",
+    "min": 20
+   },
+   {
+    "stage": "Calculate basis-point difference and verify",
+    "min": 10
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 70
+ },
+ {
+  "item_id": "fix-git",
+  "stages": [
+   {
+    "stage": "Inspect repository status, branches, and reflog",
+    "min": 20
+   },
+   {
+    "stage": "Recover changes and merge into master",
+    "min": 30
+   },
+   {
+    "stage": "Resolve conflicts and verify result",
+    "min": 25
+   },
+   {
+    "stage": "Check final repository state",
+    "min": 10
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "django__django-13344",
+  "stages": [
+   {
+    "stage": "Reproduce and trace async middleware adaptation",
+    "min": 70
+   },
+   {
+    "stage": "Implement middleware handling fix",
+    "min": 70
+   },
+   {
+    "stage": "Add async and sync middleware regression tests",
+    "min": 90
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 260,
+  "low_min": 130,
+  "high_min": 520
+ },
+ {
+  "item_id": "vals_25",
+  "stages": [
+   {
+    "stage": "Locate employee figures in annual filing",
+    "min": 10
+   },
+   {
+    "stage": "Calculate and check percentage",
+    "min": 5
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 40
+ },
+ {
+  "item_id": "CRUC-4928",
+  "stages": [
+   {
+    "stage": "Reproduce case-sensitive author scenario and trace map",
+    "min": 70
+   },
+   {
+    "stage": "Fix mutation and author handling",
+    "min": 60
+   },
+   {
+    "stage": "Add regression tests and verify indexing",
+    "min": 100
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "estimate_min": 250,
+  "low_min": 120,
+  "high_min": 500
+ },
+ {
+  "item_id": "UIU-67",
+  "stages": [
+   {
+    "stage": "Reproduce filter sequence and inspect requests",
+    "min": 60
+   },
+   {
+    "stage": "Trace count and results state",
+    "min": 75
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 100
+   },
+   {
+    "stage": "Verify filter combinations and review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 280,
+  "low_min": 130,
+  "high_min": 560
+ },
+ {
+  "item_id": "django__django-16263",
+  "stages": [
+   {
+    "stage": "Investigate aggregation query construction and dependencies",
+    "min": 120
+   },
+   {
+    "stage": "Design and implement safe annotation pruning",
+    "min": 180
+   },
+   {
+    "stage": "Add tests for joins, filters, grouping, and subqueries",
+    "min": 180
+   },
+   {
+    "stage": "Run suites, resolve regressions, and review",
+    "min": 90
+   }
+  ],
+  "estimate_min": 570,
+  "low_min": 280,
+  "high_min": 1100
+ },
+ {
+  "item_id": "sparql-university",
+  "stages": [
+   {
+    "stage": "Inspect ontology and data, including date conventions",
+    "min": 60
+   },
+   {
+    "stage": "Construct query and EU country set",
+    "min": 75
+   },
+   {
+    "stage": "Run query and verify aggregation and edge cases",
+    "min": 75
+   },
+   {
+    "stage": "Save and check solution",
+    "min": 10
+   }
+  ],
+  "estimate_min": 220,
+  "low_min": 100,
+  "high_min": 450
+ },
+ {
+  "item_id": "django__django-14376",
+  "stages": [
+   {
+    "stage": "Inspect connection parameter handling and tests",
+    "min": 20
+   },
+   {
+    "stage": "Replace deprecated keyword arguments",
+    "min": 15
+   },
+   {
+    "stage": "Update and run relevant tests",
+    "min": 35
+   },
+   {
+    "stage": "Review compatibility and finalize",
+    "min": 10
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 160
+ },
+ {
+  "item_id": "astropy__astropy-13579",
+  "stages": [
+   {
+    "stage": "Reproduce and analyze sliced WCS transformations",
+    "min": 120
+   },
+   {
+    "stage": "Design and implement correction",
+    "min": 150
+   },
+   {
+    "stage": "Add numerical regression and slicing tests",
+    "min": 120
+   },
+   {
+    "stage": "Run suite and resolve edge cases",
+    "min": 60
+   }
+  ],
+  "estimate_min": 450,
+  "low_min": 200,
+  "high_min": 900
+ },
+ {
+  "item_id": "OKAPI-252",
+  "stages": [
+   {
+    "stage": "Trace tenant disable and purge lifecycle",
+    "min": 50
+   },
+   {
+    "stage": "Change disassociation behavior",
+    "min": 50
+   },
+   {
+    "stage": "Update lifecycle tests and verify explicit deletion",
+    "min": 90
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "estimate_min": 210,
+  "low_min": 100,
+  "high_min": 420
+ },
+ {
+  "item_id": "astropy__astropy-7166",
+  "stages": [
+   {
+    "stage": "Inspect metaclass and property inheritance behavior",
+    "min": 30
+   },
+   {
+    "stage": "Implement property docstring inheritance",
+    "min": 45
+   },
+   {
+    "stage": "Add tests for overrides and descriptors",
+    "min": 55
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 70,
+  "high_min": 300
+ },
+ {
+  "item_id": "MGNLFE-100",
+  "stages": [
+   {
+    "stage": "Reproduce dynamic editable area behavior",
+    "min": 45
+   },
+   {
+    "stage": "Trace refresh lifecycle and implement fix",
+    "min": 75
+   },
+   {
+    "stage": "Add tests for dynamic area and component updates",
+    "min": 75
+   },
+   {
+    "stage": "Verify editor behavior and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 230,
+  "low_min": 110,
+  "high_min": 460
+ },
+ {
+  "item_id": "FE-4220",
+  "stages": [
+   {
+    "stage": "Set up or reproduce mixed-case synchronization",
+    "min": 90
+   },
+   {
+    "stage": "Trace username normalization and group association",
+    "min": 90
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 120
+   },
+   {
+    "stage": "Verify synchronization scenarios and review",
+    "min": 60
+   }
+  ],
+  "estimate_min": 360,
+  "low_min": 180,
+  "high_min": 720
+ },
+ {
+  "item_id": "ZBX-25868",
+  "stages": [
+   {
+    "stage": "Reproduce permissions and inspect template membership",
+    "min": 80
+   },
+   {
+    "stage": "Trace access rules and identify data or code cause",
+    "min": 90
+   },
+   {
+    "stage": "Implement correction and regression coverage",
+    "min": 120
+   },
+   {
+    "stage": "Verify permissions and upgrade behavior",
+    "min": 60
+   }
+  ],
+  "estimate_min": 350,
+  "low_min": 160,
+  "high_min": 700
+ },
+ {
+  "item_id": "vals_45",
+  "stages": [
+   {
+    "stage": "Research acquisitions and strategic rationale",
+    "min": 45
+   },
+   {
+    "stage": "Find and compare revenue mix in filings",
+    "min": 35
+   },
+   {
+    "stage": "Synthesize and verify sourced answer",
+    "min": 25
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 50,
+  "high_min": 210
+ },
+ {
+  "item_id": "MGNLUI-3440",
+  "stages": [
+   {
+    "stage": "Inspect activation status rendering and translations",
+    "min": 45
+   },
+   {
+    "stage": "Implement accessible translated status",
+    "min": 90
+   },
+   {
+    "stage": "Add tests and check screen-reader and visual behavior",
+    "min": 90
+   },
+   {
+    "stage": "Review and finalize",
+    "min": 20
+   }
+  ],
+  "estimate_min": 245,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_04",
+  "stages": [
+   {
+    "stage": "Locate 2024 proxy and director nominees",
+    "min": 15
+   },
+   {
+    "stage": "Verify names and write sourced answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "mailman",
+  "stages": [
+   {
+    "stage": "Inspect installed services and evaluator",
+    "min": 45
+   },
+   {
+    "stage": "Configure Mailman, Postfix routing, and list",
+    "min": 120
+   },
+   {
+    "stage": "Exercise join, leave, posting, and local delivery",
+    "min": 120
+   },
+   {
+    "stage": "Fix integration issues and verify final state",
+    "min": 75
+   }
+  ],
+  "estimate_min": 360,
+  "low_min": 180,
+  "high_min": 720
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "stages": [
+   {
+    "stage": "Reproduce and analyze stratified fold generation",
+    "min": 60
+   },
+   {
+    "stage": "Implement independent shuffling with preserved invariants",
+    "min": 100
+   },
+   {
+    "stage": "Add tests for seeds, stratification, and fold sizes",
+    "min": 110
+   },
+   {
+    "stage": "Run suite and update documentation or review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 310,
+  "low_min": 150,
+  "high_min": 620
+ },
+ {
+  "item_id": "MAGNOLIA-7194",
+  "stages": [
+   {
+    "stage": "Reproduce invalid and removed decoration scenarios",
+    "min": 100
+   },
+   {
+    "stage": "Trace provider validation and event lifecycle",
+    "min": 120
+   },
+   {
+    "stage": "Implement fix for invalid and removed decorations",
+    "min": 150
+   },
+   {
+    "stage": "Add regression tests and verify endpoints",
+    "min": 120
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 30
+   }
+  ],
+  "estimate_min": 520,
+  "low_min": 250,
+  "high_min": 1000
+ },
+ {
+  "item_id": "STRIPES-96",
+  "stages": [
+   {
+    "stage": "Inspect console navigation and route handling",
+    "min": 40
+   },
+   {
+    "stage": "Implement persistent submenu",
+    "min": 65
+   },
+   {
+    "stage": "Test navigation and active states",
+    "min": 60
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 85,
+  "high_min": 360
+ },
+ {
+  "item_id": "django__django-13807",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect SQLite constraint checks",
+    "min": 25
+   },
+   {
+    "stage": "Quote identifiers in affected pragmas",
+    "min": 20
+   },
+   {
+    "stage": "Add regression tests and run SQLite suite",
+    "min": 50
+   },
+   {
+    "stage": "Review and finalize",
+    "min": 10
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 50,
+  "high_min": 210
+ },
+ {
+  "item_id": "vals_12",
+  "stages": [
+   {
+    "stage": "Find director compensation table in proxy",
+    "min": 15
+   },
+   {
+    "stage": "Determine applicable total and check arithmetic",
+    "min": 15
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 70
+ },
+ {
+  "item_id": "vals_08",
+  "stages": [
+   {
+    "stage": "Locate guidance and reported GAAP margin",
+    "min": 20
+   },
+   {
+    "stage": "Calculate and verify basis-point difference",
+    "min": 10
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 70
+ },
+ {
+  "item_id": "OLMIS-4236",
+  "stages": [
+   {
+    "stage": "Reproduce upgrade and inspect migration history",
+    "min": 60
+   },
+   {
+    "stage": "Determine safe backfill and migration strategy",
+    "min": 65
+   },
+   {
+    "stage": "Implement migration correction",
+    "min": 55
+   },
+   {
+    "stage": "Test existing and fresh database upgrades",
+    "min": 90
+   },
+   {
+    "stage": "Review and document deployment implications",
+    "min": 20
+   }
+  ],
+  "estimate_min": 290,
+  "low_min": 140,
+  "high_min": 580
+ }
+]

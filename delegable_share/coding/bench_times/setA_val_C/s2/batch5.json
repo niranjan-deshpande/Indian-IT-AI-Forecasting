@@ -1,0 +1,1201 @@
+[
+ {
+  "item_id": "OLMIS-2292",
+  "kind": "Documentation task: RAML/Swagger docs and JSON schemas for three endpoints in a Java service repo",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "find RAML and existing search schema",
+    "min": 20
+   },
+   {
+    "stage": "write descriptions for 3 endpoints",
+    "min": 25
+   },
+   {
+    "stage": "define request/response JSON schemas",
+    "min": 45
+   },
+   {
+    "stage": "build and check Swagger page",
+    "min": 30
+   },
+   {
+    "stage": "PR review fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Stage sum agrees with typical for a small docs task with schema authoring.",
+  "risks": "User schema is large and nested so aligning with search schema takes much longer (30%); slow Docker build.",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_48",
+  "kind": "Financial research question from filings: count EPS beats vs guidance over two years plus FY25 guidance",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "find FY23/FY24 earnings releases and guidance",
+    "min": 15
+   },
+   {
+    "stage": "compare actual adjusted EPS vs guidance for each",
+    "min": 15
+   },
+   {
+    "stage": "find FY25 guidance",
+    "min": 8
+   },
+   {
+    "stage": "verify and write answer",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Sum fits typical for an analyst lookup across several releases.",
+  "risks": "Guidance revised through the year so defining 'beat' is ambiguous (30%).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 100
+ },
+ {
+  "item_id": "OKAPI-191",
+  "kind": "Bug fix in Okapi Java server: error handling for empty LaunchDescriptor",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce with module post and discovery",
+    "min": 25
+   },
+   {
+    "stage": "trace code path to 500 with message 0",
+    "min": 25
+   },
+   {
+    "stage": "implement validation and proper error",
+    "min": 30
+   },
+   {
+    "stage": "add test",
+    "min": 25
+   },
+   {
+    "stage": "run suite and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Stage sum matches typical for a small bug in a known codebase.",
+  "risks": "Async Vert.x handler tracing is tricky and tests slow (25%).",
+  "estimate_min": 125,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "sam-cell-seg",
+  "kind": "Command-line ML scripting: write MobileSAM-based mask conversion script on CPU with non-overlap constraints",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "read task and inspect demo data",
+    "min": 20
+   },
+   {
+    "stage": "get MobileSAM loading on CPU and weights",
+    "min": 30
+   },
+   {
+    "stage": "prompt SAM with boxes and get masks",
+    "min": 40
+   },
+   {
+    "stage": "resolve overlaps, keep single contiguous component, polyline conversion",
+    "min": 60
+   },
+   {
+    "stage": "argparse, CSV output format, no hardcoding",
+    "min": 25
+   },
+   {
+    "stage": "test on demo and debug",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Stage sum is close to typical for a novel ML pipeline script with hidden tests.",
+  "risks": "Weights or install problems and mask quality edge cases, overlap handling producing hidden-test failures (35%).",
+  "estimate_min": 230,
+  "low_min": 100,
+  "high_min": 600
+ },
+ {
+  "item_id": "pytest-dev__pytest-10081",
+  "kind": "Python library bug fix in pytest unittest plugin: skip check for class-level skip with --pdb",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "read issue and reproduce",
+    "min": 10
+   },
+   {
+    "stage": "locate unittest.py runtest postponement logic",
+    "min": 15
+   },
+   {
+    "stage": "understand fix: check class skipped too",
+    "min": 15
+   },
+   {
+    "stage": "implement",
+    "min": 10
+   },
+   {
+    "stage": "write regression test",
+    "min": 15
+   },
+   {
+    "stage": "run test suite",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Sum agrees with typical for a small targeted fix in a familiar codebase.",
+  "risks": "Unfamiliar internals could add investigation time (20%).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "kind": "Python library bug fix in scikit-learn StratifiedKFold shuffle behaviour",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read issue and reproduce",
+    "min": 15
+   },
+   {
+    "stage": "read _make_test_folds code",
+    "min": 20
+   },
+   {
+    "stage": "design fix to shuffle within strata while keeping tests compatible",
+    "min": 30
+   },
+   {
+    "stage": "implement",
+    "min": 20
+   },
+   {
+    "stage": "update tests and docs",
+    "min": 25
+   },
+   {
+    "stage": "run model_selection tests",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Stage sum matches typical for a behavioural change with test updates.",
+  "risks": "Existing tests and doctests rely on old order, many fixes needed; maintainers' compat concerns (30%).",
+  "estimate_min": 125,
+  "low_min": 55,
+  "high_min": 320
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "kind": "Frontend task: add React personalization demo page to Magnolia headless SPA demo repo",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "set up demo project and read existing structure",
+    "min": 40
+   },
+   {
+    "stage": "create Personalization page in Magnolia config/content",
+    "min": 40
+   },
+   {
+    "stage": "React form storing age group",
+    "min": 40
+   },
+   {
+    "stage": "pass value to Magnolia as cookie or header",
+    "min": 50
+   },
+   {
+    "stage": "configure personalization segments and variants",
+    "min": 60
+   },
+   {
+    "stage": "test end to end",
+    "min": 40
+   },
+   {
+    "stage": "review fixes",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "Sum agrees with typical for a demo feature needing both Magnolia config and React.",
+  "risks": "Personalization configuration across Magnolia versions poorly documented (40%).",
+  "estimate_min": 300,
+  "low_min": 130,
+  "high_min": 800
+ },
+ {
+  "item_id": "STCOR-48",
+  "kind": "JavaScript build tooling feature: combine module translations per language in stripes-core",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "understand stripes build/webpack setup and module discovery",
+    "min": 60
+   },
+   {
+    "stage": "design plugin approach",
+    "min": 40
+   },
+   {
+    "stage": "implement merge of translation files",
+    "min": 90
+   },
+   {
+    "stage": "integrate loading in stripes-core runtime",
+    "min": 60
+   },
+   {
+    "stage": "test with several modules",
+    "min": 50
+   },
+   {
+    "stage": "review rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 340,
+  "reconcile": "Sum is consistent with typical for a webpack plugin style feature.",
+  "risks": "Webpack plugin APIs and module resolution cause surprises (40%).",
+  "estimate_min": 340,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "FE-3300",
+  "kind": "Java feature in FishEye: add include/exclude support to Mercurial slurping, with tests",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "study git include/exclude handling",
+    "min": 60
+   },
+   {
+    "stage": "refactor shared code",
+    "min": 90
+   },
+   {
+    "stage": "implement hg include/exclude",
+    "min": 90
+   },
+   {
+    "stage": "handle copies and moves into and out of watched space",
+    "min": 90
+   },
+   {
+    "stage": "write slurp tests with hg repos",
+    "min": 90
+   },
+   {
+    "stage": "debug and run suite",
+    "min": 60
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 510,
+  "reconcile": "Sum matches the large scope with several edge cases.",
+  "risks": "Hg changeset semantics for copies/moves are subtle, and test repo setup is slow (40%).",
+  "estimate_min": 510,
+  "low_min": 240,
+  "high_min": 1300
+ },
+ {
+  "item_id": "OKAPI-264",
+  "kind": "Test fix in Okapi: adjust unit tests to proper module paths after rename",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "find affected tests",
+    "min": 15
+   },
+   {
+    "stage": "understand auth module path conflicts",
+    "min": 15
+   },
+   {
+    "stage": "modify tests so they exercise intended behavior",
+    "min": 25
+   },
+   {
+    "stage": "run suite",
+    "min": 10
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Sum agrees with typical for a small test cleanup.",
+  "risks": "Several tests depend on path and it takes longer to find them all (25%).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "OLMIS-7519",
+  "kind": "Angular UI task in OpenLMIS: show requisition-less orders in View Orders with Edit action",
+  "typical_min": 540,
+  "stages": [
+   {
+    "stage": "read existing view orders module",
+    "min": 50
+   },
+   {
+    "stage": "backend data and service for such orders",
+    "min": 60
+   },
+   {
+    "stage": "table changes: show orders and empty period columns",
+    "min": 60
+   },
+   {
+    "stage": "edit action with redirect to create order draft",
+    "min": 70
+   },
+   {
+    "stage": "unit tests",
+    "min": 70
+   },
+   {
+    "stage": "manual testing in UI",
+    "min": 50
+   },
+   {
+    "stage": "review changes",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 410,
+  "reconcile": "Sum fits typical for a multi-part front end feature.",
+  "risks": "Backend API may not return these orders and needs service change (35%).",
+  "estimate_min": 410,
+  "low_min": 180,
+  "high_min": 1000
+ },
+ {
+  "item_id": "vals_02",
+  "kind": "Financial research question: TJX Q4 FY25 pretax margin guidance vs actual in bps",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "find Q3 earnings release guidance",
+    "min": 8
+   },
+   {
+    "stage": "find Q4 results release",
+    "min": 8
+   },
+   {
+    "stage": "compute difference",
+    "min": 4
+   },
+   {
+    "stage": "verify",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Sum agrees with typical for a quick filings lookup.",
+  "risks": "Guidance given as range makes comparison point ambiguous (25%).",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "kind": "Java bug fix in Magnolia UI: make ContentTypeRegistry injection optional via Provider",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce failing CE build",
+    "min": 25
+   },
+   {
+    "stage": "read UiFrameworkModule",
+    "min": 15
+   },
+   {
+    "stage": "switch to Provider and conditional registration",
+    "min": 25
+   },
+   {
+    "stage": "tests and build",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Sum matches typical; fix is hinted in the description.",
+  "risks": "Guice injection and module order issues, slow Maven builds (25%).",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "ZBX-24779",
+  "kind": "C bug in Zabbix server: external script with forked child causes server to exit",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "reproduce with perl IPC::Run",
+    "min": 45
+   },
+   {
+    "stage": "trace timeout kill handling in zbx_execute",
+    "min": 60
+   },
+   {
+    "stage": "find why child process death triggers exit",
+    "min": 60
+   },
+   {
+    "stage": "implement fix",
+    "min": 45
+   },
+   {
+    "stage": "test across scripts",
+    "min": 40
+   },
+   {
+    "stage": "review iterations",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 285,
+  "reconcile": "Sum fits a process-handling bug in C.",
+  "risks": "Platform-specific process group behavior and signals hard to pin down (35%).",
+  "estimate_min": 270,
+  "low_min": 110,
+  "high_min": 720
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "kind": "Java bug backport in Magnolia: light module descriptor node left in config workspace",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "understand light module descriptor loading",
+    "min": 50
+   },
+   {
+    "stage": "decide approach",
+    "min": 30
+   },
+   {
+    "stage": "implement removal or avoiding node",
+    "min": 90
+   },
+   {
+    "stage": "handle file observation",
+    "min": 50
+   },
+   {
+    "stage": "tests",
+    "min": 70
+   },
+   {
+    "stage": "backport to 5.4.x and verify",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 330,
+  "reconcile": "Sum agrees with typical for design-decision bug in a large CMS.",
+  "risks": "Design undecided and needs discussion; interaction with module install (40%).",
+  "estimate_min": 340,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "distribution-search",
+  "kind": "Command-line numerical task: find a probability vector with forward and backward KL both 10 for vocabulary 150000",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read task and derive structure",
+    "min": 15
+   },
+   {
+    "stage": "parametrize two-level distribution",
+    "min": 20
+   },
+   {
+    "stage": "solve with scipy for both KLs",
+    "min": 25
+   },
+   {
+    "stage": "verify and save npy",
+    "min": 15
+   },
+   {
+    "stage": "check validity",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Sum matches typical for a math puzzle with a scripted solution.",
+  "risks": "Two-parameter solving is numerically fragile at extreme values (30%).",
+  "estimate_min": 80,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "fix-git",
+  "kind": "Command-line git recovery: find lost commits via reflog and merge into master",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "inspect branches and reflog",
+    "min": 6
+   },
+   {
+    "stage": "find commit",
+    "min": 5
+   },
+   {
+    "stage": "merge and resolve conflicts",
+    "min": 7
+   },
+   {
+    "stage": "verify",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 21,
+  "reconcile": "Sum agrees with typical for a git recovery.",
+  "risks": "Merge conflicts or detached head state (25%).",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60
+ },
+ {
+  "item_id": "ZBX-24719",
+  "kind": "Go bug in Zabbix Agent 2 on Windows: agent stops when running global script with long timeout",
+  "typical_min": 420,
+  "stages": [
+   {
+    "stage": "reproduce on Windows with PSK",
+    "min": 60
+   },
+   {
+    "stage": "analyze debug logs",
+    "min": 40
+   },
+   {
+    "stage": "trace system.run handling and timeouts",
+    "min": 90
+   },
+   {
+    "stage": "find cause of agent stop",
+    "min": 60
+   },
+   {
+    "stage": "implement fix",
+    "min": 50
+   },
+   {
+    "stage": "test",
+    "min": 50
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 380,
+  "reconcile": "Sum fits typical for a Windows-specific hard bug.",
+  "risks": "Root cause unobvious, needs Windows environment setup (45%).",
+  "estimate_min": 380,
+  "low_min": 140,
+  "high_min": 1000
+ },
+ {
+  "item_id": "FOLIO-567",
+  "kind": "Ops incident: demo site unreachable, restart and verify AWS host",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "check ping and AWS instance",
+    "min": 10
+   },
+   {
+    "stage": "restart or recover instance",
+    "min": 15
+   },
+   {
+    "stage": "verify services up",
+    "min": 10
+   },
+   {
+    "stage": "report",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "Sum agrees with typical for a simple outage.",
+  "risks": "Deeper infra failure requires rebuild (20%).",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_10",
+  "kind": "Financial lookup: ABNB common shares outstanding by class",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "find latest 10-K or 10-Q cover",
+    "min": 6
+   },
+   {
+    "stage": "extract class A and B counts",
+    "min": 3
+   },
+   {
+    "stage": "format",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 10,
+  "reconcile": "Sum agrees with typical for quick lookup.",
+  "risks": "Ambiguity about which date to use (15%).",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "kind": "Python library bug fix in Sphinx: rst_prolog interfering with domain directive headings",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "read prepend_prolog in rst.py",
+    "min": 20
+   },
+   {
+    "stage": "identify docinfo regex matching :mod: as field",
+    "min": 30
+   },
+   {
+    "stage": "implement fix",
+    "min": 25
+   },
+   {
+    "stage": "write tests",
+    "min": 30
+   },
+   {
+    "stage": "run test suite",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Sum agrees with typical for a parsing bug.",
+  "risks": "Regex nuance with docutils field lists causes iterations (30%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-5159",
+  "kind": "Angular/Java bug in OpenLMIS fulfillment: blank Order Quantity in View Shipment",
+  "typical_min": 420,
+  "stages": [
+   {
+    "stage": "set up data and reproduce",
+    "min": 70
+   },
+   {
+    "stage": "trace UI shipment view model",
+    "min": 60
+   },
+   {
+    "stage": "find where order quantity computed from requested quantity",
+    "min": 70
+   },
+   {
+    "stage": "implement fix",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 70
+   },
+   {
+    "stage": "manual verification",
+    "min": 40
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 400,
+  "reconcile": "Sum fits typical for a data-flow bug across services.",
+  "risks": "Cause may be in backend across services and needs data setup (40%).",
+  "estimate_min": 400,
+  "low_min": 150,
+  "high_min": 1000
+ },
+ {
+  "item_id": "OLMIS-829",
+  "kind": "Backend feature in OpenLMIS: configurable FTP/local folder properties per facility",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "design data model and API",
+    "min": 90
+   },
+   {
+    "stage": "implement entity and migration",
+    "min": 120
+   },
+   {
+    "stage": "endpoints and RAML",
+    "min": 100
+   },
+   {
+    "stage": "repository/service logic, validation",
+    "min": 100
+   },
+   {
+    "stage": "unit and integration tests",
+    "min": 140
+   },
+   {
+    "stage": "secure password storage",
+    "min": 50
+   },
+   {
+    "stage": "docs and review",
+    "min": 100
+   }
+  ],
+  "stage_sum_min": 700,
+  "reconcile": "Sum fits a full microservice feature.",
+  "risks": "Scope and design decisions get contested; password storage (40%).",
+  "estimate_min": 720,
+  "low_min": 330,
+  "high_min": 1800
+ },
+ {
+  "item_id": "ZBX-24708",
+  "kind": "PHP/JS frontend bug in Zabbix: graph widget hover tooltip rendering with duplicate item names",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "reproduce with templates",
+    "min": 40
+   },
+   {
+    "stage": "inspect hover rendering JS",
+    "min": 50
+   },
+   {
+    "stage": "locate cause in label or CSS",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 35
+   },
+   {
+    "stage": "test across browsers",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Sum matches typical for a UI rendering bug.",
+  "risks": "Canvas rendering quirk hard to locate (30%).",
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_06",
+  "kind": "Quick lookup: CFO of Airbnb on a date",
+  "typical_min": 5,
+  "stages": [
+   {
+    "stage": "search and confirm",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 5,
+  "reconcile": "Single quick lookup.",
+  "risks": "Recent change in role (15%).",
+  "estimate_min": 5,
+  "low_min": 2,
+  "high_min": 15
+ },
+ {
+  "item_id": "vals_39",
+  "kind": "Financial lookup: Airbnb adjusted EBITDA reconciliation items",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find earnings release or 10-K reconciliation",
+    "min": 8
+   },
+   {
+    "stage": "list adjustments",
+    "min": 6
+   },
+   {
+    "stage": "verify",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 17,
+  "reconcile": "Sum agrees with typical.",
+  "risks": "Several reporting years differ in adjustment list (20%).",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "ZBX-25139",
+  "kind": "PHP frontend bug in Zabbix: HTTP agent item test fails with empty query field",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 25
+   },
+   {
+    "stage": "find where empty query pair is sent",
+    "min": 35
+   },
+   {
+    "stage": "fix validation and removal in form",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 155,
+  "reconcile": "Sum agrees with typical for form bug.",
+  "risks": "Frontend and API layers both involved (30%).",
+  "estimate_min": 160,
+  "low_min": 70,
+  "high_min": 420
+ },
+ {
+  "item_id": "pydata__xarray-6599",
+  "kind": "Python library bug fix in xarray: polyval with timedelta coordinates",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "read polyval and _ensure_numeric",
+    "min": 25
+   },
+   {
+    "stage": "find datetime64 vs timedelta64 handling",
+    "min": 25
+   },
+   {
+    "stage": "implement fix",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "run suite",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Sum agrees with typical.",
+  "risks": "Dim ordering regression compounding the issue (30%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "django__django-13807",
+  "kind": "Python framework bug fix in Django: quote table names in SQLite check_constraints",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "understand and locate",
+    "min": 10
+   },
+   {
+    "stage": "apply quoting",
+    "min": 8
+   },
+   {
+    "stage": "write test with keyword table",
+    "min": 20
+   },
+   {
+    "stage": "run tests",
+    "min": 12
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Sum fits typical for a one-line fix with test.",
+  "risks": "Tests need model with reserved name, setup slow (20%).",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 140
+ },
+ {
+  "item_id": "FOLIO-1161",
+  "kind": "CI/devops bug: snapshot builds failing due to missing diku_admin user",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read Jenkins logs",
+    "min": 20
+   },
+   {
+    "stage": "find which load step failed",
+    "min": 30
+   },
+   {
+    "stage": "fix reference data or ordering",
+    "min": 35
+   },
+   {
+    "stage": "rerun builds",
+    "min": 25
+   },
+   {
+    "stage": "verify",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Sum agrees.",
+  "risks": "Several upstream module regressions and slow CI cycles (30%).",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 360
+ },
+ {
+  "item_id": "sympy__sympy-15599",
+  "kind": "Python library fix in sympy Mod: simplify Mod(3*i,2)",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read patch and Mod.eval",
+    "min": 20
+   },
+   {
+    "stage": "apply change",
+    "min": 10
+   },
+   {
+    "stage": "run Mod tests",
+    "min": 15
+   },
+   {
+    "stage": "check regressions in other tests",
+    "min": 25
+   },
+   {
+    "stage": "add test",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Sum agrees; the patch is given.",
+  "risks": "Regressions across other tests require iteration (30%).",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "ZBX-25868",
+  "kind": "SQL/PHP bug in Zabbix: built-in templates missing for non-super admin",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 40
+   },
+   {
+    "stage": "compare data for 3 templates",
+    "min": 40
+   },
+   {
+    "stage": "find permission query cause",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Sum matches typical.",
+  "risks": "Cause may be in template data with group links rather than code (35%).",
+  "estimate_min": 230,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "UIU-195",
+  "kind": "JS bug in ui-users: error alert after creating a user",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 20
+   },
+   {
+    "stage": "find handler that triggers alert",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Sum agrees.",
+  "risks": "Backend response timing causes (25%).",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "UIU-67",
+  "kind": "JS bug in ui-users: record count wrong when applying filter",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 25
+   },
+   {
+    "stage": "trace stripes-connect resources and count",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 35
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "Sum agrees.",
+  "risks": "Race in async data requests (30%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "UIIN-4",
+  "kind": "UI feature in ui-inventory: instance detail view pane",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "review existing patterns",
+    "min": 40
+   },
+   {
+    "stage": "set up route and pane",
+    "min": 60
+   },
+   {
+    "stage": "layout fields from metadata page",
+    "min": 80
+   },
+   {
+    "stage": "data fetching",
+    "min": 50
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 320,
+  "reconcile": "Sum fits a new pane feature.",
+  "risks": "Metadata field mapping ambiguities (30%).",
+  "estimate_min": 320,
+  "low_min": 140,
+  "high_min": 800
+ }
+]

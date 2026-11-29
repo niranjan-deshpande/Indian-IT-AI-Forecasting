@@ -1,0 +1,910 @@
+[
+ {
+  "item_id": "pytest-dev__pytest-6197",
+  "stages": [
+   {
+    "stage": "read issue, find regression in collection of __init__.py",
+    "min": 15
+   },
+   {
+    "stage": "reproduce",
+    "min": 8
+   },
+   {
+    "stage": "bisect/inspect changes in 5.2.3 python.py",
+    "min": 20
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "add test and changelog",
+    "min": 15
+   },
+   {
+    "stage": "run test suite, review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 83,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "stages": [
+   {
+    "stage": "find AR report pdf",
+    "min": 2
+   },
+   {
+    "stage": "locate agent results with pdfgrep",
+    "min": 5
+   },
+   {
+    "stage": "read and verify number",
+    "min": 5
+   }
+  ],
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "MGNLUI-6693",
+  "stages": [
+   {
+    "stage": "understand issue, set up env",
+    "min": 30
+   },
+   {
+    "stage": "reproduce in both UIs",
+    "min": 30
+   },
+   {
+    "stage": "trace locale handling in UI-6 pages app",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 45
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "estimate_min": 235,
+  "low_min": 120,
+  "high_min": 420
+ },
+ {
+  "item_id": "ZBX-24779",
+  "stages": [
+   {
+    "stage": "read report, build zabbix server and perl env",
+    "min": 40
+   },
+   {
+    "stage": "reproduce crash",
+    "min": 25
+   },
+   {
+    "stage": "investigate child reaping/timeout code",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 45
+   },
+   {
+    "stage": "test and verify",
+    "min": 30
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "estimate_min": 230,
+  "low_min": 120,
+  "high_min": 420
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 8
+   },
+   {
+    "stage": "find ModuleDocumenter get_object_members",
+    "min": 10
+   },
+   {
+    "stage": "fix empty __all__ check",
+    "min": 7
+   },
+   {
+    "stage": "add test",
+    "min": 12
+   },
+   {
+    "stage": "run tests",
+    "min": 10
+   }
+  ],
+  "estimate_min": 47,
+  "low_min": 20,
+  "high_min": 70
+ },
+ {
+  "item_id": "CRUC-4928",
+  "stages": [
+   {
+    "stage": "read stack trace, find code",
+    "min": 15
+   },
+   {
+    "stage": "understand concurrent modification",
+    "min": 20
+   },
+   {
+    "stage": "fix with copy/sync",
+    "min": 15
+   },
+   {
+    "stage": "write test",
+    "min": 20
+   },
+   {
+    "stage": "review/handoff",
+    "min": 15
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_28",
+  "stages": [
+   {
+    "stage": "find FY2024 10-K/investor KPI table",
+    "min": 8
+   },
+   {
+    "stage": "extract KPIs and totals",
+    "min": 8
+   },
+   {
+    "stage": "verify",
+    "min": 4
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 40
+ },
+ {
+  "item_id": "kv-store-grpc",
+  "stages": [
+   {
+    "stage": "install grpc packages",
+    "min": 5
+   },
+   {
+    "stage": "write proto",
+    "min": 6
+   },
+   {
+    "stage": "generate code",
+    "min": 3
+   },
+   {
+    "stage": "write server",
+    "min": 10
+   },
+   {
+    "stage": "run in background and test",
+    "min": 8
+   }
+  ],
+  "estimate_min": 32,
+  "low_min": 15,
+  "high_min": 45
+ },
+ {
+  "item_id": "MGNLUI-3440",
+  "stages": [
+   {
+    "stage": "read issue, find status renderer",
+    "min": 25
+   },
+   {
+    "stage": "design text status vs alt text",
+    "min": 20
+   },
+   {
+    "stage": "implement with i18n keys",
+    "min": 45
+   },
+   {
+    "stage": "test, accessibility check",
+    "min": 30
+   },
+   {
+    "stage": "review rework",
+    "min": 25
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 80,
+  "high_min": 280
+ },
+ {
+  "item_id": "vals_11",
+  "stages": [
+   {
+    "stage": "find Q1 2025 guidance",
+    "min": 8
+   },
+   {
+    "stage": "gather monthly revenue Mar 2022-2024 and Jan/Feb 2025",
+    "min": 15
+   },
+   {
+    "stage": "compute growth and projection",
+    "min": 10
+   },
+   {
+    "stage": "write up",
+    "min": 7
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 25,
+  "high_min": 70
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-9658",
+  "stages": [
+   {
+    "stage": "read issue, reproduce with mocked base",
+    "min": 20
+   },
+   {
+    "stage": "trace mock handling in autodoc",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "add test",
+    "min": 20
+   },
+   {
+    "stage": "run tests, review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 60,
+  "high_min": 200
+ },
+ {
+  "item_id": "sympy__sympy-18199",
+  "stages": [
+   {
+    "stage": "read issue, inspect nthroot_mod",
+    "min": 10
+   },
+   {
+    "stage": "fix with zero root handling",
+    "min": 12
+   },
+   {
+    "stage": "tests",
+    "min": 12
+   },
+   {
+    "stage": "run tests",
+    "min": 8
+   }
+  ],
+  "estimate_min": 42,
+  "low_min": 20,
+  "high_min": 70
+ },
+ {
+  "item_id": "raman-fitting",
+  "stages": [
+   {
+    "stage": "inspect data file format",
+    "min": 10
+   },
+   {
+    "stage": "load data, choose peaks and baseline",
+    "min": 15
+   },
+   {
+    "stage": "write fit with lorentzian",
+    "min": 20
+   },
+   {
+    "stage": "check fit, tune",
+    "min": 15
+   },
+   {
+    "stage": "write json",
+    "min": 5
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 30,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_12",
+  "stages": [
+   {
+    "stage": "find 3D Systems proxy statement",
+    "min": 8
+   },
+   {
+    "stage": "find director compensation table total",
+    "min": 8
+   },
+   {
+    "stage": "sum and verify",
+    "min": 4
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 35
+ },
+ {
+  "item_id": "BAM-5140",
+  "stages": [
+   {
+    "stage": "read issue, find UpgradeManagerImpl",
+    "min": 20
+   },
+   {
+    "stage": "understand import flow",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review rework",
+    "min": 20
+   }
+  ],
+  "estimate_min": 115,
+  "low_min": 60,
+  "high_min": 220
+ },
+ {
+  "item_id": "OLMIS-829",
+  "stages": [
+   {
+    "stage": "read story, design data model",
+    "min": 40
+   },
+   {
+    "stage": "implement entity, migration, repository",
+    "min": 90
+   },
+   {
+    "stage": "API endpoints and upload",
+    "min": 90
+   },
+   {
+    "stage": "tests",
+    "min": 80
+   },
+   {
+    "stage": "docs, review rework",
+    "min": 50
+   }
+  ],
+  "estimate_min": 350,
+  "low_min": 240,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_36",
+  "stages": [
+   {
+    "stage": "find WBD 10-K merger-related restructuring note",
+    "min": 8
+   },
+   {
+    "stage": "extract cumulative total",
+    "min": 7
+   },
+   {
+    "stage": "verify",
+    "min": 3
+   }
+  ],
+  "estimate_min": 18,
+  "low_min": 8,
+  "high_min": 35
+ },
+ {
+  "item_id": "django__django-15103",
+  "stages": [
+   {
+    "stage": "read ticket, find json_script",
+    "min": 5
+   },
+   {
+    "stage": "make argument optional in filter and util",
+    "min": 10
+   },
+   {
+    "stage": "tests and docs",
+    "min": 15
+   },
+   {
+    "stage": "run tests",
+    "min": 8
+   }
+  ],
+  "estimate_min": 38,
+  "low_min": 20,
+  "high_min": 60
+ },
+ {
+  "item_id": "qemu-startup",
+  "stages": [
+   {
+    "stage": "inspect iso, qemu options",
+    "min": 6
+   },
+   {
+    "stage": "configure serial telnet",
+    "min": 8
+   },
+   {
+    "stage": "start background, wait for login prompt",
+    "min": 7
+   },
+   {
+    "stage": "verify telnet",
+    "min": 4
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 45
+ },
+ {
+  "item_id": "django__django-15957",
+  "stages": [
+   {
+    "stage": "read ticket, find prefetch code",
+    "min": 15
+   },
+   {
+    "stage": "understand slice restriction",
+    "min": 25
+   },
+   {
+    "stage": "implement window-function based slicing",
+    "min": 50
+   },
+   {
+    "stage": "tests, docs",
+    "min": 30
+   },
+   {
+    "stage": "run tests, review rework",
+    "min": 30
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "django__django-11964",
+  "stages": [
+   {
+    "stage": "read ticket, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "investigate enum choices, field descriptors",
+    "min": 25
+   },
+   {
+    "stage": "fix __str__ on Choices",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "run tests",
+    "min": 15
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "django__django-16950",
+  "stages": [
+   {
+    "stage": "read ticket, set up reproduction",
+    "min": 20
+   },
+   {
+    "stage": "investigate inline formsets, to_field",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "run tests, review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 75,
+  "high_min": 240
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "stages": [
+   {
+    "stage": "read issue, locate light module descriptor code",
+    "min": 25
+   },
+   {
+    "stage": "decide approach",
+    "min": 15
+   },
+   {
+    "stage": "implement removal on observation/startup",
+    "min": 50
+   },
+   {
+    "stage": "test",
+    "min": 35
+   },
+   {
+    "stage": "backport and review rework",
+    "min": 35
+   }
+  ],
+  "estimate_min": 160,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-1975",
+  "stages": [
+   {
+    "stage": "reproduce offline",
+    "min": 15
+   },
+   {
+    "stage": "find font awesome source, how loaded",
+    "min": 20
+   },
+   {
+    "stage": "bundle fonts locally",
+    "min": 25
+   },
+   {
+    "stage": "test offline, build",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 150
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "stages": [
+   {
+    "stage": "write flask app",
+    "min": 4
+   },
+   {
+    "stage": "run in background",
+    "min": 2
+   },
+   {
+    "stage": "test",
+    "min": 3
+   }
+  ],
+  "estimate_min": 9,
+  "low_min": 5,
+  "high_min": 15
+ },
+ {
+  "item_id": "MGNLREST-108",
+  "stages": [
+   {
+    "stage": "read story, understand rest framework",
+    "min": 40
+   },
+   {
+    "stage": "decide format",
+    "min": 20
+   },
+   {
+    "stage": "implement expand with depth",
+    "min": 120
+   },
+   {
+    "stage": "shaping, links",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 60
+   },
+   {
+    "stage": "docs, review rework",
+    "min": 40
+   }
+  ],
+  "estimate_min": 340,
+  "low_min": 240,
+  "high_min": 720
+ },
+ {
+  "item_id": "OLMIS-4398",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "find state config",
+    "min": 10
+   },
+   {
+    "stage": "add params",
+    "min": 5
+   },
+   {
+    "stage": "test",
+    "min": 10
+   },
+   {
+    "stage": "review",
+    "min": 5
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 80
+ },
+ {
+  "item_id": "path-tracing",
+  "stages": [
+   {
+    "stage": "inspect image",
+    "min": 8
+   },
+   {
+    "stage": "work out scene geometry and shading",
+    "min": 45
+   },
+   {
+    "stage": "write c program",
+    "min": 35
+   },
+   {
+    "stage": "compare similarity and iterate",
+    "min": 50
+   },
+   {
+    "stage": "size check",
+    "min": 10
+   }
+  ],
+  "estimate_min": 148,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_48",
+  "stages": [
+   {
+    "stage": "find General Mills guidance and results FY23, FY24",
+    "min": 15
+   },
+   {
+    "stage": "compare",
+    "min": 8
+   },
+   {
+    "stage": "FY25 guidance",
+    "min": 5
+   },
+   {
+    "stage": "write up",
+    "min": 4
+   }
+  ],
+  "estimate_min": 32,
+  "low_min": 15,
+  "high_min": 50
+ },
+ {
+  "item_id": "vals_31",
+  "stages": [
+   {
+    "stage": "find loanDepot Q3 2024 10-Q",
+    "min": 8
+   },
+   {
+    "stage": "extract nine-month purchase and refinance volumes",
+    "min": 8
+   },
+   {
+    "stage": "verify",
+    "min": 4
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_46",
+  "stages": [
+   {
+    "stage": "find Q1 2024 guidance",
+    "min": 8
+   },
+   {
+    "stage": "find Q3 2024 actual",
+    "min": 6
+   },
+   {
+    "stage": "compute midpoint and percent",
+    "min": 6
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 12,
+  "high_min": 40
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "stages": [
+   {
+    "stage": "run tests, read code",
+    "min": 8
+   },
+   {
+    "stage": "fix failures",
+    "min": 20
+   },
+   {
+    "stage": "re-run",
+    "min": 5
+   }
+  ],
+  "estimate_min": 33,
+  "low_min": 10,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-13807",
+  "stages": [
+   {
+    "stage": "read ticket, find check_constraints",
+    "min": 8
+   },
+   {
+    "stage": "quote table names",
+    "min": 8
+   },
+   {
+    "stage": "test with keyword table",
+    "min": 15
+   },
+   {
+    "stage": "run tests",
+    "min": 8
+   }
+  ],
+  "estimate_min": 39,
+  "low_min": 20,
+  "high_min": 60
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "stages": [
+   {
+    "stage": "read HACKING, build compiler",
+    "min": 25
+   },
+   {
+    "stage": "read GC diff and sweep code",
+    "min": 40
+   },
+   {
+    "stage": "find crash in bootstrap",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "rebuild and run tests",
+    "min": 30
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-2292",
+  "stages": [
+   {
+    "stage": "read endpoints and existing RAML",
+    "min": 20
+   },
+   {
+    "stage": "write descriptions",
+    "min": 15
+   },
+   {
+    "stage": "define JSON schemas",
+    "min": 25
+   },
+   {
+    "stage": "check Swagger render, consistency",
+    "min": 15
+   },
+   {
+    "stage": "review rework",
+    "min": 10
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 45,
+  "high_min": 150
+ }
+]

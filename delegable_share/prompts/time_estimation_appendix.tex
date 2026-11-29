@@ -1,0 +1,64 @@
+% The two subsections can be pasted directly into the report.
+\ifdefined\section
+  \let\finishprompts\relax
+\else
+  \documentclass[11pt]{article}
+  \usepackage[margin=1in]{geometry}
+  \pagestyle{empty}
+  \def\finishprompts{\end{document}}
+  \begin{document}
+\fi
+
+\subsection*{Prompt 1. Define the O*NET work units}
+{\small
+\begin{verbatim}
+Occupation: [occupation and description]
+Full O*NET task list: [list with task IDs]
+Task to define: [target ID and statement]
+
+Describe how an experienced worker does the target task without AI. Use
+the other statements to identify work already covered elsewhere.
+
+Define one unit at the level where the worker hands something over or
+someone checks the result. Say what starts the unit, what counts as
+finished, and who uses or checks the result. If the worker handles a
+batch, say what one batch contains when known.
+
+Split the task if it produces distinct outputs or is done partly live
+and partly after the customer leaves. Keep different ways of producing
+the same output together. If there is no distinct output, say so.
+
+Return one row per unit: work unit | start | end | who checks or uses it
+| share of the task's active working time (%). Shares must total 100.
+Flag any boundary you had to assume.
+\end{verbatim}
+}
+
+\subsection*{Prompt 2. Estimate completion and review times}
+{\small
+\begin{verbatim}
+Input: [occupation, original task and defined unit, or the assignment
+as given to a benchmark participant]
+
+Estimate active minutes for an experienced worker to complete this unit
+without AI. Include the worker's own checks. Exclude waiting and a
+colleague's review. For live service, count the whole contact.
+
+List the main ways to complete the unit. Count each case once. Keep
+steps that occur in the same case together. For a benchmark assignment,
+keep its stated facts fixed. If only one way applies, give it 100%.
+
+For each way, estimate its percentage of cases and the 10th, 50th and
+90th percentiles of completion time among those cases. For each of
+those three cases, also estimate how many minutes a competent colleague
+would need to check the result, excluding time to fix it.
+
+Return one row per way: method | % of cases | completion minutes
+(p10, p50, p90) | review minutes for those same three cases.
+The case percentages must total 100. State any assumption that
+materially affects the times. If a benchmark catalog is supplied,
+name the closest match by work and completion criteria, or write "none".
+\end{verbatim}
+}
+
+\finishprompts

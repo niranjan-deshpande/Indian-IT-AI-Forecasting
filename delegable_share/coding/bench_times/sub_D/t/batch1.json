@@ -1,0 +1,247 @@
+[
+ {
+  "item_id": "ZBX-24500",
+  "reasoning": "Investigate shared PSK identity handling and permissions, implement a safe validation or isolation fix, and test proxy and agent configurations. This is a security-sensitive interaction across configuration and connectivity.",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 900
+ },
+ {
+  "item_id": "video-processing",
+  "reasoning": "Inspect and annotate the example, develop a background-subtraction and motion-based jump detector, and test its frame output. Robustly distinguishing takeoff and landing without pose-estimation libraries is substantial and uncertain.",
+  "estimate_min": 600,
+  "low_min": 240,
+  "high_min": 1440
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "reasoning": "Reproduce the authorization workflow, trace the misleading error after a successful action, and fix and test the responsible frontend or backend interaction. The report gives little diagnostic detail.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 720
+ },
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "reasoning": "Locate the paper and its CrowS-Pairs table, then compare the category values for the two models.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_07",
+  "reasoning": "Find the relevant acquisition and closing-date consideration in TKO's transaction disclosures, distinguishing it from the headline deal value.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 60
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "The report points to the injection and conditional registration fix; implement it and verify startup and tests with and without the optional module.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "ZBX-26256",
+  "reasoning": "Reproduce the scheduled-report date cases, trace recurrence and date handling, and add regression tests for the affected schedules. Setup and potentially documentation add work.",
+  "estimate_min": 300,
+  "low_min": 90,
+  "high_min": 780
+ },
+ {
+  "item_id": "qemu-startup",
+  "reasoning": "Configure QEMU's serial console and telnet listener, boot the ISO, and verify that a login prompt is reachable. The main uncertainty is whether the image is already configured for serial login.",
+  "estimate_min": 35,
+  "low_min": 10,
+  "high_min": 120
+ },
+ {
+  "item_id": "FOLIO-451",
+  "reasoning": "Inspect module deployment and undeployment scripts, correct instance ID handling and Okapi readiness, and test the service lifecycle.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 600
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "reasoning": "Determine the appropriate light-module cleanup behavior, implement or backport it, and test removal and reinstallation. Persistent configuration and startup behavior make this more than a simple deletion.",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 900
+ },
+ {
+  "item_id": "UIIN-57",
+  "reasoning": "Add a location filter populated from settings and connect it to inventory search, checking the resulting UI and queries. The brief specification leaves some integration and design uncertainty.",
+  "estimate_min": 300,
+  "low_min": 90,
+  "high_min": 780
+ },
+ {
+  "item_id": "django__django-11400",
+  "reasoning": "Adjust the two related-field filters' ordering behavior and add regression tests for model and admin ordering precedence. The report identifies the relevant code paths.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 210
+ },
+ {
+  "item_id": "vals_16",
+  "reasoning": "Find Airbnb's annual revenue and gross booking values, calculate three ratios, and summarize their trend.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "Normally this requires selecting discriminating inputs and comparing black-box results with the candidates. Here the candidate list is explicitly unavailable, so the correct letter cannot reliably be determined from the supplied text; the time estimate assumes it can be recovered.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 150
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "reasoning": "Update schema references and the RAML utility location, then run the repository's validation or build tests.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "Run the supplied tests, trace failures in the small converter, implement corrections, and rerun the suite. The number and complexity of defects are not specified.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 180
+ },
+ {
+  "item_id": "CRUC-6315",
+  "reasoning": "Make configuration writes resilient to failure, likely using a temporary file and atomic replacement, and test disk-full or simulated write errors. Care is needed not to introduce other persistence regressions.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_10",
+  "reasoning": "Locate Airbnb's latest relevant filing and extract the outstanding share count for each common-stock class. The absence of an explicit as-of date creates some ambiguity.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 35
+ },
+ {
+  "item_id": "ZBX-24708",
+  "reasoning": "Reproduce the graph tooltip with duplicate item names, identify the layout or content collision, and fix and verify the hover display.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-26410",
+  "reasoning": "Investigate HA lease and recovery semantics, implement safe demotion or fencing after a pause, and test failover and recovery. Concurrency and split-brain safety warrant extensive verification.",
+  "estimate_min": 600,
+  "low_min": 180,
+  "high_min": 1500
+ },
+ {
+  "item_id": "vals_31",
+  "reasoning": "Locate loanDepot's relevant nine-month 2024 disclosure and extract the purchase and refinancing origination breakdown, calculating proportions if needed.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "ZBX-25824",
+  "reasoning": "Reproduce or simulate flapping SNMP availability, trace poller scheduling and the suspected regression, then fix and test retry and interval behavior. The environment and timing-dependent interactions make diagnosis costly.",
+  "estimate_min": 540,
+  "low_min": 180,
+  "high_min": 1440
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "Inspect the datasets, extract GPT-2-medium representations, train and validate a sentiment probe, and generate predictions in the required format. Model setup and batch processing add uncertainty.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 480
+ },
+ {
+  "item_id": "FOLIO-567",
+  "reasoning": "Diagnose the demo host or service outage, restore availability, and verify access. The report gives no cause, so the effort could vary widely.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_25",
+  "reasoning": "Find the employee geography counts in Microsoft's 2024 annual report and calculate the percentage outside the United States.",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "Trace pytest's report serialization and reconstruction, preserve chained exception representations, and test both explicit and implicit chains. The change must remain compatible with distributed reporting.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "reasoning": "Find where autodoc treats an empty __all__ as absent, correct the distinction, and add regression tests for empty and missing exports.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_22",
+  "reasoning": "Find a reliable company or project announcement giving the expected start date, and verify that it refers to the McCalla facility.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 40
+ },
+ {
+  "item_id": "CWD-1589",
+  "reasoning": "Trace the user-picker query and align its matching with the user browser's full-name search, then test partial matches and existing fields.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_24",
+  "reasoning": "Read Paylocity's 2024 risk factors and related regulatory disclosures, then summarize the material risks without omitting major categories.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 75
+ },
+ {
+  "item_id": "PAGES-240",
+  "reasoning": "Update app grouping, legacy-app visibility, and column presentation according to migration guidelines, then verify the migrated app visually.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "reasoning": "Trace the digest notification's escaping and rendering, correct the newline, and test that the URL appears on a separate line.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "reasoning": "Find the paper's zero-shot common-sense reasoning table and compare the 33B and 65B columns across tasks.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 30
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "reasoning": "Reproduce the no-lot report case, adjust the report grouping or row rendering, and check both lot and no-lot cases. The described workflow may take time to set up.",
+  "estimate_min": 210,
+  "low_min": 70,
+  "high_min": 540
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "reasoning": "Reproduce the interaction between rst_prolog and domain-role headings, trace document parsing or prolog insertion, and add regression coverage for titles and toctrees.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 420
+ }
+]

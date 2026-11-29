@@ -1,0 +1,981 @@
+[
+ {
+  "item_id": "tune-mjcf",
+  "kind": "Command-line performance tuning of a MuJoCo model against a timing and state-equality check",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Read task, run eval.py, baseline timing",
+    "min": 10
+   },
+   {
+    "stage": "Profile and identify costly settings (solver, iterations, contacts, integrator)",
+    "min": 25
+   },
+   {
+    "stage": "Try edits and re-run eval for speed and 1e-5 match",
+    "min": 40
+   },
+   {
+    "stage": "Final verification and cleanup",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Typical tuning loops take 1-2 hours; the stage sum is slightly lower because an experienced person knows the usual knobs.",
+  "risks": "Most likely overrun is that the obvious knobs break the atol, requiring several failed iterations (about 30 percent).",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_25",
+  "kind": "Financial analyst lookup in a company filing with a simple percent calculation",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find MSFT FY2024 10-K human capital section",
+    "min": 6
+   },
+   {
+    "stage": "Locate US vs international employee counts",
+    "min": 6
+   },
+   {
+    "stage": "Calculate percentage and write up numbers",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 17,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "The 10-K gives total and US-based employees, but the split may need to be derived from a differing definition (about 25 percent chance of extra digging).",
+  "estimate_min": 17,
+  "low_min": 8,
+  "high_min": 40
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "kind": "Writing a program in an unknown esoteric language learned from samples and an interpreter",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Read sample programs and infer semantics",
+    "min": 25
+   },
+   {
+    "stage": "Experiment to learn unclear instructions",
+    "min": 20
+   },
+   {
+    "stage": "Write Fibonacci loop",
+    "min": 15
+   },
+   {
+    "stage": "Test on several n and fix",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Language may lack easy looping or arithmetic primitives, making the program much harder (about 30 percent).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "bn-fit-modify",
+  "kind": "Data-science task: structure learning, parameter fitting, intervention and sampling in Python",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Inspect data and choose structure learning approach",
+    "min": 15
+   },
+   {
+    "stage": "Recover DAG with 6 edges, resolving ambiguous directions",
+    "min": 25
+   },
+   {
+    "stage": "Fit BN and implement do-intervention",
+    "min": 20
+   },
+   {
+    "stage": "Sample and write outputs, check formats",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Structure recovery may not match the hidden DAG on first tries, or the library lacks the needed intervention support (about 35 percent).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "sparql-university",
+  "kind": "Writing a nontrivial SPARQL query over an unfamiliar ontology in a file",
+  "typical_min": 50,
+  "stages": [
+   {
+    "stage": "Explore ontology and data patterns",
+    "min": 15
+   },
+   {
+    "stage": "Write query with EU country filter, full professor, student count",
+    "min": 20
+   },
+   {
+    "stage": "Test and debug on the graph, date handling",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Enrollment date semantics and class-department links may be tricky and require several rewrites (about 30 percent).",
+  "estimate_min": 50,
+  "low_min": 22,
+  "high_min": 130
+ },
+ {
+  "item_id": "ZBX-25264",
+  "kind": "Zabbix PHP frontend bug in a widget form causing a 500 error",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Set up and reproduce",
+    "min": 20
+   },
+   {
+    "stage": "Locate the field handling and trace the server error",
+    "min": 30
+   },
+   {
+    "stage": "Fix in PHP/JS and test",
+    "min": 25
+   },
+   {
+    "stage": "Review and handover",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Typical project bug fix is 1-3 hours; the stage sum is slightly lower since the cause is probably a simple missing field.",
+  "risks": "Cause may be in a shared form validation layer, requiring wider changes (about 25 percent).",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 260
+ },
+ {
+  "item_id": "sympy__sympy-17630",
+  "kind": "Small bugfix in an open-source Python library with known reproduction",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Reproduce and read blockmatrix code",
+    "min": 12
+   },
+   {
+    "stage": "Find where Zero replaces ZeroMatrix in _blockmul",
+    "min": 12
+   },
+   {
+    "stage": "Implement fix and handle colblocksizes",
+    "min": 10
+   },
+   {
+    "stage": "Run tests, add test",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 44,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Fix may need to touch a core zero-handling path and break other tests (about 20 percent).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "pylint-dev__pylint-7277",
+  "kind": "Small fix to a conditional in an open-source library's startup code",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Read issue and locate the sys.path removal",
+    "min": 8
+   },
+   {
+    "stage": "Implement check for first item",
+    "min": 7
+   },
+   {
+    "stage": "Write test and run suite",
+    "min": 12
+   }
+  ],
+  "stage_sum_min": 27,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Test setup with runpy and sys.path state is fiddly (about 20 percent).",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 80
+ },
+ {
+  "item_id": "UIU-175",
+  "kind": "UI change in a React app adding a column and removing another in a table",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Find the loans list component",
+    "min": 15
+   },
+   {
+    "stage": "Add item status column with translations",
+    "min": 25
+   },
+   {
+    "stage": "Remove loan status column, update sort and tests",
+    "min": 25
+   },
+   {
+    "stage": "Review and fix feedback",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Typical frontend story is 1-2 hours including review; stage sum is consistent.",
+  "risks": "Design may need item status mapping or tests that need extensive changes (about 25 percent).",
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 220
+ },
+ {
+  "item_id": "django__django-16263",
+  "kind": "ORM optimization in a mature framework requiring understanding of query internals",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Read issue and understand annotation handling in get_count",
+    "min": 30
+   },
+   {
+    "stage": "Design logic to strip unreferenced annotations",
+    "min": 40
+   },
+   {
+    "stage": "Implement and run query tests",
+    "min": 40
+   },
+   {
+    "stage": "Edge cases (filters, other annotations, ordering) and tests",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Stage sum is a bit below typical for core ORM changes because the experienced person knows the code.",
+  "risks": "Subtle cases such as annotations referenced by aggregates or filters lead to repeated redesign (about 35 percent).",
+  "estimate_min": 130,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "STCOR-16",
+  "kind": "Small feature in a JS framework core adding a setter function mirroring existing ones",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Look at setLocale and setBindings patterns",
+    "min": 15
+   },
+   {
+    "stage": "Add action, reducer, and function",
+    "min": 25
+   },
+   {
+    "stage": "Wire into settings UI",
+    "min": 20
+   },
+   {
+    "stage": "Tests and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Interaction with redux and plugin lookup may require more wiring than expected (about 25 percent).",
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "vals_00",
+  "kind": "Financial analyst writing a short narrative from filings and news",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find 10-K and 8-K disclosures",
+    "min": 12
+   },
+   {
+    "stage": "Read merger-related statements",
+    "min": 10
+   },
+   {
+    "stage": "Write summary",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Many documents and updates over time may need longer reading (about 25 percent).",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 70
+ },
+ {
+  "item_id": "vals_35",
+  "kind": "Financial analyst lookup of a deal announcement",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Search press release",
+    "min": 5
+   },
+   {
+    "stage": "Extract price, equity and enterprise values",
+    "min": 6
+   },
+   {
+    "stage": "Verify",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Enterprise value may not be stated and need to be derived (about 20 percent).",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "astropy__astropy-7166",
+  "kind": "Small fix in a metaclass extending to properties in an open-source library",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Read InheritDocstrings",
+    "min": 6
+   },
+   {
+    "stage": "Change isfunction check to include property",
+    "min": 8
+   },
+   {
+    "stage": "Test with property and run tests",
+    "min": 12
+   }
+  ],
+  "stage_sum_min": 26,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Property docstrings are read-only so assignment needs a replacement property (about 30 percent).",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 80
+ },
+ {
+  "item_id": "django__django-9296",
+  "kind": "Small feature adding __iter__ to a class with spec in the issue",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Read Paginator",
+    "min": 5
+   },
+   {
+    "stage": "Add __iter__",
+    "min": 3
+   },
+   {
+    "stage": "Add test and docs",
+    "min": 12
+   },
+   {
+    "stage": "Run tests",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Review may ask for docs and release notes (low risk).",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 60
+ },
+ {
+  "item_id": "MGNLUI-2614",
+  "kind": "CSS/styling fix in a UI action bar",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Reproduce with a missing i18n key",
+    "min": 15
+   },
+   {
+    "stage": "Find the styles clipping the label",
+    "min": 20
+   },
+   {
+    "stage": "Adjust CSS and check across buttons",
+    "min": 20
+   },
+   {
+    "stage": "Review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 65,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Styling interacts with theme and layout in other places, requiring more cross-checking (about 30 percent).",
+  "estimate_min": 65,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "openssl-selfsigned-cert",
+  "kind": "Command-line certificate generation with a small script",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Read requirements",
+    "min": 3
+   },
+   {
+    "stage": "Run openssl commands for key, cert, pem",
+    "min": 8
+   },
+   {
+    "stage": "Write verification file",
+    "min": 5
+   },
+   {
+    "stage": "Write and test check_cert.py",
+    "min": 9
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Date format or Python cryptography library availability issues (about 20 percent).",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "astropy__astropy-13579",
+  "kind": "Subtle bug in WCS slicing code needing mathematical understanding",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Reproduce issue",
+    "min": 15
+   },
+   {
+    "stage": "Understand SlicedLowLevelWCS.world_to_pixel and dropped-axis handling",
+    "min": 40
+   },
+   {
+    "stage": "Identify the wrong fill value for dropped world dimensions",
+    "min": 30
+   },
+   {
+    "stage": "Implement fix",
+    "min": 15
+   },
+   {
+    "stage": "Tests and edge cases",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Stage sum is a bit lower than typical; I take the stage sum.",
+  "risks": "Root cause could be harder to find because of the coupled PC matrix (about 30 percent).",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_07",
+  "kind": "Financial analyst lookup of consideration at deal close",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find TKO 8-K or 10-Q",
+    "min": 8
+   },
+   {
+    "stage": "Read the consideration breakdown",
+    "min": 8
+   },
+   {
+    "stage": "Verify total",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Several components (cash, stock, assumed debt) may be ambiguous (about 25 percent).",
+  "estimate_min": 20,
+  "low_min": 9,
+  "high_min": 50
+ },
+ {
+  "item_id": "vals_14",
+  "kind": "Financial analyst calculation from 10-K statements",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Fetch 10-K cost of sales and inventory",
+    "min": 7
+   },
+   {
+    "stage": "Compute turnover",
+    "min": 3
+   },
+   {
+    "stage": "Check average inventory definition",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 14,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Definition of average versus ending inventory may require reconsideration (low).",
+  "estimate_min": 14,
+  "low_min": 7,
+  "high_min": 35
+ },
+ {
+  "item_id": "portfolio-optimization",
+  "kind": "Writing a C extension for Python with numeric matching to a baseline",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Read skeleton and baseline",
+    "min": 10
+   },
+   {
+    "stage": "Write C quadratic form and return",
+    "min": 20
+   },
+   {
+    "stage": "Python wrapper and build setup",
+    "min": 15
+   },
+   {
+    "stage": "Debug, test accuracy and speed",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Build issues or too little speedup versus numpy baseline need tuning (about 30 percent).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "kind": "Building a small React demo with a form, state and a personalized component in a CMS",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Study demo project and p13n APIs",
+    "min": 60
+   },
+   {
+    "stage": "Create page and form in React",
+    "min": 60
+   },
+   {
+    "stage": "Store segment and pass in requests",
+    "min": 50
+   },
+   {
+    "stage": "Configure personalization in Magnolia, test",
+    "min": 70
+   },
+   {
+    "stage": "Review and fix",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 280,
+  "reconcile": "Stage sum is below the typical day or so for a demo task; Magnolia configuration is a hands-on cost, so I use the stage sum.",
+  "risks": "Personalization setup in the CMS may not work with headless requests as expected (about 35 percent).",
+  "estimate_min": 280,
+  "low_min": 120,
+  "high_min": 800
+ },
+ {
+  "item_id": "ZBX-24652",
+  "kind": "Zabbix PHP frontend filter bug across several list pages",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Reproduce",
+    "min": 15
+   },
+   {
+    "stage": "Find trimming in input handling",
+    "min": 25
+   },
+   {
+    "stage": "Fix across several pages",
+    "min": 30
+   },
+   {
+    "stage": "Test and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Trimming is in shared code with many affected pages and tests (about 30 percent).",
+  "estimate_min": 95,
+  "low_min": 40,
+  "high_min": 260
+ },
+ {
+  "item_id": "vals_43",
+  "kind": "Financial analyst lookup of a metric in a company's investor documents",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find Airbnb 10-K / shareholder letter",
+    "min": 8
+   },
+   {
+    "stage": "Find Asia Pacific nights and bookings",
+    "min": 8
+   },
+   {
+    "stage": "Calculate",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Regional metric may not be published and must be derived (about 30 percent).",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 55
+ },
+ {
+  "item_id": "install-windows-3.11",
+  "kind": "Command-line setup of QEMU with VNC, nginx and a monitor socket",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Read and check installed software",
+    "min": 8
+   },
+   {
+    "stage": "Start QEMU with snapshot, VNC and monitor",
+    "min": 15
+   },
+   {
+    "stage": "Configure nginx web interface",
+    "min": 15
+   },
+   {
+    "stage": "Verify desktop reached and keystrokes",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 53,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Boot problems or web interface needing noVNC setup (about 35 percent).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "MGNLUI-8708",
+  "kind": "Backend config and query limit change in a CMS UI",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Find footer query code",
+    "min": 20
+   },
+   {
+    "stage": "Add setLimit and config property",
+    "min": 30
+   },
+   {
+    "stage": "Default and docs",
+    "min": 15
+   },
+   {
+    "stage": "Tests and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Config plumbing across modules may be larger than expected (about 25 percent).",
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 260
+ },
+ {
+  "item_id": "torch-tensor-parallelism",
+  "kind": "Implementing parallel linear layers in PyTorch tested under multiple ranks",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Read requirements and recall Megatron approach",
+    "min": 10
+   },
+   {
+    "stage": "Write column and row classes",
+    "min": 25
+   },
+   {
+    "stage": "Handle autograd for gather and reduce",
+    "min": 20
+   },
+   {
+    "stage": "Test with world sizes 1, 2, 4",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Gradient semantics through all_gather/all_reduce need custom autograd functions (about 30 percent).",
+  "estimate_min": 75,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "vals_27",
+  "kind": "Financial analyst lookup of a table in a 10-K",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Find Netflix 10-K",
+    "min": 5
+   },
+   {
+    "stage": "Locate contractual obligations section",
+    "min": 6
+   },
+   {
+    "stage": "Sum or read totals",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Table may not give a single total and needs summing (about 25 percent).",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "STCOR-48",
+  "kind": "Build tooling feature merging translation JSON files across modules",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Understand module loading and config",
+    "min": 30
+   },
+   {
+    "stage": "Write merge script",
+    "min": 40
+   },
+   {
+    "stage": "Integrate with build and loading",
+    "min": 50
+   },
+   {
+    "stage": "Test and review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "Typical feature of this size takes 3-6 hours; I use the stage sum.",
+  "risks": "Integration with webpack/stripes build may be more involved (about 35 percent).",
+  "estimate_min": 170,
+  "low_min": 70,
+  "high_min": 480
+ },
+ {
+  "item_id": "django__django-12663",
+  "kind": "Regression fix in ORM lookup preparation with lazy objects",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Reproduce",
+    "min": 15
+   },
+   {
+    "stage": "Trace the cause in get_prep_value through subquery output field",
+    "min": 35
+   },
+   {
+    "stage": "Implement fix (resolve lazy value)",
+    "min": 25
+   },
+   {
+    "stage": "Tests and regression checks",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Root cause is in a recent commit and fix location is debated (about 30 percent).",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "CRUC-6315",
+  "kind": "Making config file writing atomic in a Java application",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Locate config write code",
+    "min": 20
+   },
+   {
+    "stage": "Implement write to temp file then rename",
+    "min": 30
+   },
+   {
+    "stage": "Handle errors and cleanup",
+    "min": 20
+   },
+   {
+    "stage": "Test disk-full scenarios and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Reproducing disk-full conditions and edge cases across file systems (about 30 percent).",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_37",
+  "kind": "Financial analyst comparison of results versus guidance",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Find Lyft Q3 guidance",
+    "min": 10
+   },
+   {
+    "stage": "Find Q4 actuals",
+    "min": 10
+   },
+   {
+    "stage": "Compute margin and bps",
+    "min": 8
+   },
+   {
+    "stage": "Verify",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 33,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Guidance may be given as a range requiring midpoint calculation and definition differences (about 25 percent).",
+  "estimate_min": 33,
+  "low_min": 15,
+  "high_min": 80
+ },
+ {
+  "item_id": "BAM-658",
+  "kind": "Small bug fix sorting a dropdown case-insensitively in a Java web app",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Find dropdown code",
+    "min": 15
+   },
+   {
+    "stage": "Add case-insensitive sort",
+    "min": 10
+   },
+   {
+    "stage": "Test and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Sorting may live in multiple places or templates (about 25 percent).",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 140
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "kind": "Intermittent front-end bug with a loading spinner in an Angular app",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Reproduce with multi-user steps",
+    "min": 35
+   },
+   {
+    "stage": "Find where the loading modal is not closed on error",
+    "min": 40
+   },
+   {
+    "stage": "Fix",
+    "min": 20
+   },
+   {
+    "stage": "Test and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "Typical for an intermittent UI bug is 2-3 hours; stage sum is a bit lower, so I use a middle value.",
+  "risks": "Intermittent reproduction may be hard to catch, taking much longer (about 35 percent).",
+  "estimate_min": 130,
+  "low_min": 55,
+  "high_min": 400
+ },
+ {
+  "item_id": "vals_47",
+  "kind": "Financial analyst comparison of annual results to prior guidance",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Find Lemonade FY24 results",
+    "min": 10
+   },
+   {
+    "stage": "Find prior guidance",
+    "min": 10
+   },
+   {
+    "stage": "Compare metrics",
+    "min": 10
+   },
+   {
+    "stage": "Write up",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Stage sum and typical figure are close, so I use the stage sum.",
+  "risks": "Several guided metrics to compare (about 25 percent).",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 80
+ }
+]

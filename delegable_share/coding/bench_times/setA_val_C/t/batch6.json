@@ -1,0 +1,1061 @@
+[
+ {
+  "item_id": "ZBX-24702",
+  "kind": "Scheduled-report regression in a monitoring service",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Read report and set up reproduction",
+    "min": 70
+   },
+   {
+    "stage": "Compare versions and trace timeout",
+    "min": 180
+   },
+   {
+    "stage": "Implement correction",
+    "min": 120
+   },
+   {
+    "stage": "Test report generation and regressions",
+    "min": 100
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 500,
+  "reconcile": "The estimate is close to typical because the version clue helps, but the timeout needs investigation.",
+  "risks": "Hard-to-reproduce dashboard or browser behavior (25%); external service interaction (15%).",
+  "estimate_min": 500,
+  "low_min": 180,
+  "high_min": 1200
+ },
+ {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "kind": "Locate and compare results in a local research paper",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Locate paper and results table",
+    "min": 5
+   },
+   {
+    "stage": "Compare model columns and task names",
+    "min": 7
+   },
+   {
+    "stage": "Verify and format answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "This is a direct table lookup, consistent with the typical time.",
+  "risks": "Difficult PDF extraction or ambiguous table layout (15%).",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 40
+ },
+ {
+  "item_id": "CRUC-6086",
+  "kind": "Repository-specific reviewer popup UI bug",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce and locate popup logic",
+    "min": 50
+   },
+   {
+    "stage": "Identify repository-type condition",
+    "min": 45
+   },
+   {
+    "stage": "Hide column and align layout",
+    "min": 50
+   },
+   {
+    "stage": "Test DVCS and other repositories",
+    "min": 70
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The specified UI change is bounded but needs testing across repository types.",
+  "risks": "Repository metadata unavailable in the popup (20%); shared table layout dependencies (15%).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 540
+ },
+ {
+  "item_id": "BAM-2293",
+  "kind": "Perforce build-directory cleanup bug in CI",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Set up and reproduce repository change",
+    "min": 100
+   },
+   {
+    "stage": "Trace old and new client-root handling",
+    "min": 150
+   },
+   {
+    "stage": "Implement safe cleanup",
+    "min": 120
+   },
+   {
+    "stage": "Test change and cleanup cases",
+    "min": 130
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 530,
+  "reconcile": "Slightly above typical because cleanup must use the old path without deleting unrelated data.",
+  "risks": "Perforce integration setup or inconsistent client state (25%); cleanup safety and migration edge cases (20%).",
+  "estimate_min": 530,
+  "low_min": 200,
+  "high_min": 1200
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-14053",
+  "kind": "Python decision-tree text export bug",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect exporter",
+    "min": 25
+   },
+   {
+    "stage": "Trace single-feature indexing",
+    "min": 25
+   },
+   {
+    "stage": "Fix and add regression tests",
+    "min": 40
+   },
+   {
+    "stage": "Run relevant tests and check patch",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "A concrete reproducer makes this a typical small library bug.",
+  "risks": "Feature-name validation or tree-shape edge cases require broader changes (20%).",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "CRUC-2174",
+  "kind": "Hibernate query failure editing uploaded review",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce and locate query",
+    "min": 55
+   },
+   {
+    "stage": "Inspect model mappings and query",
+    "min": 45
+   },
+   {
+    "stage": "Correct query and add regression test",
+    "min": 65
+   },
+   {
+    "stage": "Exercise review editing and other paths",
+    "min": 60
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 245,
+  "reconcile": "The exception identifies the failing query, keeping this near a typical targeted bug fix.",
+  "risks": "Connector-created upload state is difficult to reproduce (20%); query assumptions differ across review types (15%).",
+  "estimate_min": 245,
+  "low_min": 90,
+  "high_min": 570
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-9658",
+  "kind": "Autodoc mocked-inheritance rendering regression",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Create minimal mocked-class reproduction",
+    "min": 45
+   },
+   {
+    "stage": "Trace base-name and mock handling",
+    "min": 75
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 75
+   },
+   {
+    "stage": "Run autodoc tests and check output",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The regression is specific, but mocked Python class introspection takes investigation.",
+  "risks": "Interactions with nested mocks or name resolution (25%); reproduction depends on extension behavior (15%).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "kind": "CMS light-module lifecycle fix and backport",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Inspect original fix and 5.4 branch",
+    "min": 60
+   },
+   {
+    "stage": "Reproduce module removal and reinstall",
+    "min": 100
+   },
+   {
+    "stage": "Adapt fix and compatibility behavior",
+    "min": 140
+   },
+   {
+    "stage": "Test lifecycle and dependencies",
+    "min": 130
+   },
+   {
+    "stage": "Review backport and handoff",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 470,
+  "reconcile": "The backport may reuse an existing fix, but the unspecified cleanup policy still needs verification.",
+  "risks": "Original fix cannot be cleanly backported (25%); persistent configuration or dependency migration edge cases (20%).",
+  "estimate_min": 470,
+  "low_min": 150,
+  "high_min": 1100
+ },
+ {
+  "item_id": "MGNLUI-6693",
+  "kind": "CMS localization behavior across old and new UIs",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Configure and reproduce both app variants",
+    "min": 100
+   },
+   {
+    "stage": "Trace language selection and related issue",
+    "min": 120
+   },
+   {
+    "stage": "Implement consistent fallback behavior",
+    "min": 120
+   },
+   {
+    "stage": "Test apps, preferences and fallback cases",
+    "min": 130
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 500,
+  "reconcile": "Cross-version language selection requires broader validation than a local UI change.",
+  "risks": "Shared locale state differs between app frameworks (25%); site-specific fallback interactions (20%).",
+  "estimate_min": 500,
+  "low_min": 180,
+  "high_min": 1200
+ },
+ {
+  "item_id": "sympy__sympy-17630",
+  "kind": "Symbolic block-matrix multiplication bug",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect intermediate blocks",
+    "min": 30
+   },
+   {
+    "stage": "Trace zero canonicalization and matrix operations",
+    "min": 80
+   },
+   {
+    "stage": "Implement shape-preserving fix",
+    "min": 70
+   },
+   {
+    "stage": "Add regression cases and run tests",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The report narrows the failure, but symbolic zero semantics need careful testing.",
+  "risks": "A general arithmetic fix affects other symbolic simplifications (25%); nonuniform block shapes expose further cases (15%).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "sympy__sympy-15599",
+  "kind": "Symbolic modular arithmetic simplification",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect suggested patch and reproduce",
+    "min": 25
+   },
+   {
+    "stage": "Check assumptions and termination",
+    "min": 45
+   },
+   {
+    "stage": "Apply or adapt fix and expand tests",
+    "min": 40
+   },
+   {
+    "stage": "Run arithmetic tests and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Below typical because the issue supplies a concrete patch and test.",
+  "risks": "Suggested change introduces recursion or incorrect symbolic reductions (25%).",
+  "estimate_min": 140,
+  "low_min": 50,
+  "high_min": 400
+ },
+ {
+  "item_id": "CRUC-4710",
+  "kind": "Review-service rendering outside HTTP request",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Reproduce plugin or non-request invocation",
+    "min": 80
+   },
+   {
+    "stage": "Trace renderer and request context dependencies",
+    "min": 120
+   },
+   {
+    "stage": "Implement context-independent rendering",
+    "min": 140
+   },
+   {
+    "stage": "Test request and listener paths",
+    "min": 120
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 490,
+  "reconcile": "The stack trace localizes the problem, but removing request assumptions is an integration-level fix.",
+  "risks": "Renderer macros depend on other request context (25%); plugin integration testing is difficult (20%).",
+  "estimate_min": 490,
+  "low_min": 180,
+  "high_min": 1200
+ },
+ {
+  "item_id": "FOLIO-958",
+  "kind": "Packer and Vagrant Cloud publishing failure",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Inspect pipeline, credentials and reproduce",
+    "min": 80
+   },
+   {
+    "stage": "Diagnose upload and tool/service behavior",
+    "min": 120
+   },
+   {
+    "stage": "Change build or publishing configuration",
+    "min": 70
+   },
+   {
+    "stage": "Verify upload and document resolution",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "An EOF gives little root-cause information, so diagnosis dominates.",
+  "risks": "External service or network issue requires substantial investigation (30%); credentials or tool-version incompatibility (20%).",
+  "estimate_min": 360,
+  "low_min": 100,
+  "high_min": 1000
+ },
+ {
+  "item_id": "OLMIS-5242",
+  "kind": "Requisition approval workflow state bug",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce multirole rejection workflow",
+    "min": 80
+   },
+   {
+    "stage": "Trace rejection and supervisory-node state",
+    "min": 60
+   },
+   {
+    "stage": "Clear node and add tests",
+    "min": 70
+   },
+   {
+    "stage": "Verify regular and emergency workflows",
+    "min": 110
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 340,
+  "reconcile": "The requested state change is explicit, but the multistep workflow needs end-to-end validation.",
+  "risks": "Other rejection paths also retain stale state (20%); seeded roles or workflow setup complicates testing (20%).",
+  "estimate_min": 340,
+  "low_min": 130,
+  "high_min": 800
+ },
+ {
+  "item_id": "ZBX-25584",
+  "kind": "VMware collector utilization regression",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "Set up VMware monitoring and reproduce",
+    "min": 120
+   },
+   {
+    "stage": "Profile and compare versions",
+    "min": 210
+   },
+   {
+    "stage": "Implement correction",
+    "min": 120
+   },
+   {
+    "stage": "Test collection and utilization",
+    "min": 140
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 620,
+  "reconcile": "The version boundary helps, but realistic collector behavior and performance are costly to investigate.",
+  "risks": "Affected VMware environment is hard to reproduce (30%); issue is workload-specific or distributed (20%).",
+  "estimate_min": 620,
+  "low_min": 220,
+  "high_min": 1600
+ },
+ {
+  "item_id": "ZBX-26539",
+  "kind": "Service configuration tooltip rendering bug",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce and locate tooltip source",
+    "min": 45
+   },
+   {
+    "stage": "Trace escaping and rendering",
+    "min": 40
+   },
+   {
+    "stage": "Fix tooltip and add coverage",
+    "min": 50
+   },
+   {
+    "stage": "Check related UI and handoff",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "A focused rendering defect is slightly simpler than the typical UI bug.",
+  "risks": "Shared tooltip escaping affects other controls or security (20%).",
+  "estimate_min": 170,
+  "low_min": 60,
+  "high_min": 430
+ },
+ {
+  "item_id": "vals_32",
+  "kind": "Financial filing research and interest-rate sensitivity calculation",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Find 2024 debt and net income figures",
+    "min": 15
+   },
+   {
+    "stage": "Determine tax and debt assumptions",
+    "min": 10
+   },
+   {
+    "stage": "Calculate dollar and percentage impacts",
+    "min": 10
+   },
+   {
+    "stage": "Check figures and explain assumptions",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "This is a standard sensitivity calculation, with some judgment about tax treatment.",
+  "risks": "Tax benefit or debt definition is ambiguous (25%); multiple debt balances require reconciliation (15%).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 110
+ },
+ {
+  "item_id": "BAM-658",
+  "kind": "Case-insensitive ordering in project dropdown",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Locate and reproduce dropdown ordering",
+    "min": 35
+   },
+   {
+    "stage": "Implement case-insensitive sort",
+    "min": 30
+   },
+   {
+    "stage": "Add and run ordering tests",
+    "min": 45
+   },
+   {
+    "stage": "Check UI and handoff",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "The requested ordering is straightforward and slightly below a typical UI bug.",
+  "risks": "Ordering is shared with other consumers or paginated upstream (15%).",
+  "estimate_min": 135,
+  "low_min": 45,
+  "high_min": 330
+ },
+ {
+  "item_id": "vals_00",
+  "kind": "Company merger disclosures research and summary",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Locate relevant filings and merger updates",
+    "min": 20
+   },
+   {
+    "stage": "Extract operational impacts and company response",
+    "min": 15
+   },
+   {
+    "stage": "Cross-check and write concise answer",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "A little above typical because the question has no specified reporting date.",
+  "risks": "Merger developments across multiple periods require reconciliation (25%).",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "psf__requests-6028",
+  "kind": "Python HTTPS proxy authentication regression",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Set up proxy reproduction",
+    "min": 70
+   },
+   {
+    "stage": "Trace Python and urllib3 interaction",
+    "min": 120
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 100
+   },
+   {
+    "stage": "Test proxy variants and review",
+    "min": 70
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "The version clue helps, but a working authenticated proxy and dependency interactions require investigation.",
+  "risks": "Bug lies across Python or urllib3 version boundaries (30%); proxy reproduction is environment-specific (20%).",
+  "estimate_min": 360,
+  "low_min": 130,
+  "high_min": 900
+ },
+ {
+  "item_id": "django__django-15629",
+  "kind": "Database schema collation propagation bug",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Reproduce migration and inspect generated SQL",
+    "min": 90
+   },
+   {
+    "stage": "Trace foreign-key schema alterations",
+    "min": 120
+   },
+   {
+    "stage": "Implement collation propagation",
+    "min": 100
+   },
+   {
+    "stage": "Add migration and backend regression tests",
+    "min": 130
+   },
+   {
+    "stage": "Review compatibility",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 480,
+  "reconcile": "Cross-backend schema changes and migration coverage make this a substantial framework bug.",
+  "risks": "Backend-specific alteration or constraint handling differs (30%); related-field migration edge cases (20%).",
+  "estimate_min": 480,
+  "low_min": 180,
+  "high_min": 1200
+ },
+ {
+  "item_id": "vals_41",
+  "kind": "Peer dividend payout ratio research and ranking",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Choose and verify relevant competitors",
+    "min": 15
+   },
+   {
+    "stage": "Collect FY24 dividend and earnings data",
+    "min": 35
+   },
+   {
+    "stage": "Calculate and rank ratios",
+    "min": 15
+   },
+   {
+    "stage": "Check periods and present sources",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Multiple companies and an unspecified peer group make this somewhat longer than a single-company lookup.",
+  "risks": "Peer selection or negative earnings makes ranking ambiguous (25%); inconsistent fiscal periods or data definitions (20%).",
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 190
+ },
+ {
+  "item_id": "vals_44",
+  "kind": "Single financial disclosure lookup",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find 2024 filing or earnings reconciliation",
+    "min": 10
+   },
+   {
+    "stage": "Verify stock-based compensation adjustment",
+    "min": 7
+   },
+   {
+    "stage": "Report value and source",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "This is a direct lookup once the appropriate reconciliation is found.",
+  "risks": "Multiple stock-compensation measures or periods create ambiguity (20%).",
+  "estimate_min": 20,
+  "low_min": 7,
+  "high_min": 55
+ },
+ {
+  "item_id": "write-compressor",
+  "kind": "Reverse-engineer a decompressor and generate compressed data",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Inspect input and decompressor format",
+    "min": 80
+   },
+   {
+    "stage": "Design and implement encoder",
+    "min": 180
+   },
+   {
+    "stage": "Tune compression to size limit",
+    "min": 120
+   },
+   {
+    "stage": "Verify exact round trip and file size",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 440,
+  "reconcile": "The estimate is near typical; the size constraint makes a merely valid encoder insufficient.",
+  "risks": "Format uses nontrivial coding or requires optimization to meet 2500 bytes (35%); malformed-stream debugging (20%).",
+  "estimate_min": 440,
+  "low_min": 150,
+  "high_min": 1200
+ },
+ {
+  "item_id": "FE-3043",
+  "kind": "Browser-specific source-view rendering defect",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce on Chrome for Mac",
+    "min": 80
+   },
+   {
+    "stage": "Inspect layout and resize behavior",
+    "min": 100
+   },
+   {
+    "stage": "Implement rendering fix",
+    "min": 70
+   },
+   {
+    "stage": "Test browsers and source views",
+    "min": 90
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "Browser-specific initial layout failures typically require investigation and cross-browser checks.",
+  "risks": "Mac or browser version is difficult to reproduce (25%); timing-dependent layout behavior (25%).",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 900
+ },
+ {
+  "item_id": "django__django-9296",
+  "kind": "Paginator iteration API enhancement",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect paginator and existing tests",
+    "min": 20
+   },
+   {
+    "stage": "Implement iterator and tests",
+    "min": 30
+   },
+   {
+    "stage": "Update documentation and check edge cases",
+    "min": 30
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "The suggested implementation is explicit, so this is slightly below typical.",
+  "risks": "Subclass behavior or documentation conventions require extra compatibility work (15%).",
+  "estimate_min": 100,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_18",
+  "kind": "Operating lease maturity filing calculation",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Locate applicable lease maturity table",
+    "min": 12
+   },
+   {
+    "stage": "Sum next three years and identify denominator",
+    "min": 12
+   },
+   {
+    "stage": "Verify units and report percentage",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 32,
+  "reconcile": "The task is a focused table lookup and calculation.",
+  "risks": "Meaning of next three years or percentage denominator is ambiguous (25%).",
+  "estimate_min": 32,
+  "low_min": 12,
+  "high_min": 80
+ },
+ {
+  "item_id": "cobol-modernization",
+  "kind": "COBOL file-processing reimplementation in Python",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "Inspect COBOL, records and file semantics",
+    "min": 180
+   },
+   {
+    "stage": "Run reference program and characterize cases",
+    "min": 180
+   },
+   {
+    "stage": "Implement Python processing and serialization",
+    "min": 360
+   },
+   {
+    "stage": "Differential-test file outputs and fix discrepancies",
+    "min": 300
+   },
+   {
+    "stage": "Final verification and handoff",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 1080,
+  "reconcile": "The actual program length is unknown, so a substantial but not unusually large conversion is the median assumption.",
+  "risks": "Complex COBOL numeric, indexed-file or record semantics (35%); many unreported input branches (25%).",
+  "estimate_min": 1080,
+  "low_min": 360,
+  "high_min": 3000
+ },
+ {
+  "item_id": "PAGES-240",
+  "kind": "CMS migrated app configuration and UX cleanup",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect migration guidelines and existing app configuration",
+    "min": 45
+   },
+   {
+    "stage": "Set group, position and old-app visibility",
+    "min": 55
+   },
+   {
+    "stage": "Adjust column captions and sizing",
+    "min": 55
+   },
+   {
+    "stage": "Test migrated and old-app configurations",
+    "min": 65
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The requested changes are bounded but require testing multiple app states.",
+  "risks": "Conditional old-app hiding needs framework changes (20%); column layout varies by content or viewport (15%).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "compile-compcert",
+  "kind": "Build and verify a compiler from source on Linux",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect environment and source requirements",
+    "min": 25
+   },
+   {
+    "stage": "Install or configure dependencies",
+    "min": 55
+   },
+   {
+    "stage": "Configure and build CompCert",
+    "min": 45
+   },
+   {
+    "stage": "Compile and run verification examples",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "A straightforward supported build is somewhat quicker than typical compiler setup, excluding machine wait time.",
+  "risks": "Incompatible Coq or OCaml dependency versions (30%); unavailable packages or architecture-specific build errors (20%).",
+  "estimate_min": 160,
+  "low_min": 50,
+  "high_min": 480
+ },
+ {
+  "item_id": "OLMIS-4743",
+  "kind": "Jenkins multibranch UI build and release pipeline",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Inspect example and cce-ui build setup",
+    "min": 50
+   },
+   {
+    "stage": "Create Jenkinsfile and branch conditions",
+    "min": 100
+   },
+   {
+    "stage": "Configure multibranch job and credentials",
+    "min": 70
+   },
+   {
+    "stage": "Exercise pipeline stages and publishing conditions",
+    "min": 120
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "An existing example reduces authoring effort, but pipeline and branch behavior need verification.",
+  "risks": "Jenkins credentials or Sonar integration issues (25%); publish and downstream trigger sequencing needs rework (20%).",
+  "estimate_min": 360,
+  "low_min": 130,
+  "high_min": 900
+ },
+ {
+  "item_id": "ZBX-26410",
+  "kind": "High-availability split-brain failover bug",
+  "typical_min": 960,
+  "stages": [
+   {
+    "stage": "Set up two-node HA and reproduce pause",
+    "min": 120
+   },
+   {
+    "stage": "Trace promotion, leases and recovery races",
+    "min": 240
+   },
+   {
+    "stage": "Design and implement safe fencing or demotion",
+    "min": 240
+   },
+   {
+    "stage": "Test failover, recovery and race cases",
+    "min": 240
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 900,
+  "reconcile": "The reproducible sequence helps, but correctness across distributed failover races remains substantial.",
+  "risks": "A safe fix requires HA protocol redesign (30%); intermittent timing or database races complicate validation (30%).",
+  "estimate_min": 900,
+  "low_min": 300,
+  "high_min": 2400
+ },
+ {
+  "item_id": "django__django-14311",
+  "kind": "Development-server autoreloader module invocation bug",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce dotted-module invocation",
+    "min": 30
+   },
+   {
+    "stage": "Inspect autoreload argument reconstruction",
+    "min": 40
+   },
+   {
+    "stage": "Fix detection and add tests",
+    "min": 60
+   },
+   {
+    "stage": "Run relevant tests and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "The cited prior fix narrows the investigation below a typical framework regression.",
+  "risks": "Package, module and platform invocation cases interact unexpectedly (20%).",
+  "estimate_min": 160,
+  "low_min": 55,
+  "high_min": 400
+ },
+ {
+  "item_id": "django__django-16032",
+  "kind": "ORM subquery selection and alias bug",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Reproduce supplied test",
+    "min": 30
+   },
+   {
+    "stage": "Trace annotation masks and subquery selection",
+    "min": 90
+   },
+   {
+    "stage": "Implement correction and regression tests",
+    "min": 90
+   },
+   {
+    "stage": "Run related ORM tests and review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 270,
+  "reconcile": "The supplied test saves setup time, though query selection internals still require care.",
+  "risks": "Other alias and values combinations regress (25%); backend-specific SQL differences (15%).",
+  "estimate_min": 270,
+  "low_min": 100,
+  "high_min": 700
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "kind": "Debug a small ORM library against a test suite",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Run tests and inspect library",
+    "min": 40
+   },
+   {
+    "stage": "Diagnose failures and dependencies",
+    "min": 100
+   },
+   {
+    "stage": "Implement fixes across failing cases",
+    "min": 140
+   },
+   {
+    "stage": "Rerun tests and check regressions",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 340,
+  "reconcile": "The scope is unknown until tests run, so the estimate assumes several localized defects in a small library.",
+  "risks": "Failures have interacting root causes or require architectural changes (30%); hidden edge cases need repeated debugging (20%).",
+  "estimate_min": 340,
+  "low_min": 100,
+  "high_min": 1000
+ }
+]

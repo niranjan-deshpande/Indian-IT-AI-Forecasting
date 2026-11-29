@@ -1,0 +1,1037 @@
+[
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "kind": "Local paper lookup and table comparison",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "find paper and table",
+    "min": 4
+   },
+   {
+    "stage": "compare nine categories",
+    "min": 4
+   },
+   {
+    "stage": "count and answer",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 9,
+  "reconcile": "Consistent with typical lookup tasks.",
+  "risks": "Table is an image needing OCR (maybe 20 percent likely).",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "vals_40",
+  "kind": "Financial research lookup in company filings and releases",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find Q4 2024 earnings release",
+    "min": 5
+   },
+   {
+    "stage": "locate same-store sales figure",
+    "min": 6
+   },
+   {
+    "stage": "check definition and answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 14,
+  "reconcile": "Stage sum and typical figure are close; filing lookups of this type take about this long.",
+  "risks": "Figure is not stated directly and needs a calculation or a non-GAAP reconciliation table; moderately likely.",
+  "estimate_min": 14,
+  "low_min": 6,
+  "high_min": 35
+ },
+ {
+  "item_id": "django__django-16950",
+  "kind": "Django ORM/admin bug fix with tests in repo",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "set up repro with UUID default and inline",
+    "min": 25
+   },
+   {
+    "stage": "trace formset save and pk handling",
+    "min": 35
+   },
+   {
+    "stage": "implement fix",
+    "min": 15
+   },
+   {
+    "stage": "write regression test",
+    "min": 15
+   },
+   {
+    "stage": "run test suite and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Close agreement; this is a subtle formsets interaction.",
+  "risks": "Root cause deeper in inline formset or model field handling (about 35 percent).",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "portfolio-optimization",
+  "kind": "Writing C extension for numeric Python code",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "read baseline and skeleton",
+    "min": 10
+   },
+   {
+    "stage": "write C and Python wrapper",
+    "min": 25
+   },
+   {
+    "stage": "build and debug",
+    "min": 15
+   },
+   {
+    "stage": "match results exactly and benchmark",
+    "min": 15
+   },
+   {
+    "stage": "speed tuning for 1.2x",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Agree.",
+  "risks": "Setup or numeric tolerance mismatch, or speed target missed needing optimization (about 30 percent).",
+  "estimate_min": 70,
+  "low_min": 35,
+  "high_min": 180
+ },
+ {
+  "item_id": "BAM-658",
+  "kind": "Small UI sort change in Java web app",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find dropdown code",
+    "min": 20
+   },
+   {
+    "stage": "implement case-insensitive sort",
+    "min": 15
+   },
+   {
+    "stage": "test manually",
+    "min": 15
+   },
+   {
+    "stage": "tests, review, fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Stage sum near typical; Bamboo codebase navigation dominates.",
+  "risks": "Sort happens in an unexpected layer (about 25 percent).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "kind": "Implement statistical algorithm in R with tests",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read paper and plan",
+    "min": 30
+   },
+   {
+    "stage": "install R and write sampler",
+    "min": 55
+   },
+   {
+    "stage": "input validation and log-concavity checks",
+    "min": 20
+   },
+   {
+    "stage": "write tests and debug",
+    "min": 45
+   },
+   {
+    "stage": "samples file and clean up",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 165,
+  "reconcile": "Agree; algorithm is intricate.",
+  "risks": "Envelope or sampling bugs eat debugging time (about 40 percent).",
+  "estimate_min": 170,
+  "low_min": 80,
+  "high_min": 420
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "kind": "Small string bug fix in Java notification service",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "find template/escape source",
+    "min": 20
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "PR and review fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 65,
+  "reconcile": "Agree.",
+  "risks": "Escaping occurs in several places or needs a migration (about 20 percent).",
+  "estimate_min": 65,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "MGNLREST-108",
+  "kind": "New feature story in REST framework",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "design format and spec",
+    "min": 120
+   },
+   {
+    "stage": "implement expansion with levels",
+    "min": 240
+   },
+   {
+    "stage": "shaping and link resolution",
+    "min": 120
+   },
+   {
+    "stage": "tests",
+    "min": 120
+   },
+   {
+    "stage": "docs, review, fixes",
+    "min": 120
+   }
+  ],
+  "stage_sum_min": 720,
+  "reconcile": "Typical story takes around two days; stage sum fits.",
+  "risks": "Open format decision and review rounds (about 40 percent).",
+  "estimate_min": 720,
+  "low_min": 300,
+  "high_min": 1800
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "kind": "xarray internals bug fix",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "understand index refactor internals",
+    "min": 45
+   },
+   {
+    "stage": "fix DataVariables len/iter",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "run test suite and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "Agree.",
+  "risks": "Fix touches other index-related code (about 35 percent).",
+  "estimate_min": 130,
+  "low_min": 50,
+  "high_min": 320
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "kind": "xarray bug fix in unstacking",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "trace to_unstacked_dataset",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "suite and review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Agree.",
+  "risks": "Hidden second cause in merge (about 20 percent).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "vals_44",
+  "kind": "Financial research lookup in company filings and releases",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find 10-K or earnings release",
+    "min": 5
+   },
+   {
+    "stage": "find reconciliation table",
+    "min": 5
+   },
+   {
+    "stage": "read value",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 12,
+  "reconcile": "Stage sum and typical figure are close; filing lookups of this type take about this long.",
+  "risks": "Value is in a non-GAAP reconciliation that is hard to find; unlikely.",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "kind": "Local document lookup",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "find report",
+    "min": 3
+   },
+   {
+    "stage": "locate result",
+    "min": 5
+   },
+   {
+    "stage": "answer",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 9,
+  "reconcile": "Agree.",
+  "risks": "Report is long or scanned; about 20 percent.",
+  "estimate_min": 9,
+  "low_min": 4,
+  "high_min": 25
+ },
+ {
+  "item_id": "ZBX-24652",
+  "kind": "Zabbix PHP frontend bug fix across filters",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce in UI",
+    "min": 20
+   },
+   {
+    "stage": "find trim in filter handling",
+    "min": 25
+   },
+   {
+    "stage": "fix across several filter pages",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Agree.",
+  "risks": "Trimming sits in shared code with many affected pages (about 30 percent).",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "configure-git-webserver",
+  "kind": "Sysadmin setup at command line",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "install git and web server",
+    "min": 8
+   },
+   {
+    "stage": "bare repo and post-receive hook",
+    "min": 12
+   },
+   {
+    "stage": "configure server on 8080",
+    "min": 5
+   },
+   {
+    "stage": "test end-to-end",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 33,
+  "reconcile": "Agree.",
+  "risks": "Permissions or hook issues (about 30 percent).",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "vals_33",
+  "kind": "Financial research lookup in company filings and releases",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find 10-K",
+    "min": 4
+   },
+   {
+    "stage": "locate channel partner percent",
+    "min": 6
+   },
+   {
+    "stage": "verify",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 12,
+  "reconcile": "Stage sum and typical figure are close; filing lookups of this type take about this long.",
+  "risks": "Percent must be computed from disclosed figures; moderately likely.",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "CRUC-6086",
+  "kind": "Small UI bug fix in Crucible",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find popup code",
+    "min": 25
+   },
+   {
+    "stage": "conditional hide column for DVCS",
+    "min": 20
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Agree.",
+  "risks": "Needs backend knowledge of repository types (about 25 percent).",
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 220
+ },
+ {
+  "item_id": "pypi-server",
+  "kind": "Package build and local server setup",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "create package and build",
+    "min": 8
+   },
+   {
+    "stage": "set up pypi server",
+    "min": 10
+   },
+   {
+    "stage": "test pip install",
+    "min": 7
+   },
+   {
+    "stage": "fixes",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Agree.",
+  "risks": "Missing packages or network issues (about 25 percent).",
+  "estimate_min": 28,
+  "low_min": 15,
+  "high_min": 80
+ },
+ {
+  "item_id": "tune-mjcf",
+  "kind": "Tuning simulation model file for speed",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read model and eval script",
+    "min": 15
+   },
+   {
+    "stage": "experiment with options",
+    "min": 40
+   },
+   {
+    "stage": "check correctness",
+    "min": 20
+   },
+   {
+    "stage": "iterate",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Agree.",
+  "risks": "Hard to reach 60 percent without breaking state match (about 35 percent).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "STRIPES-92",
+  "kind": "Writing overview documentation",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "review existing docs",
+    "min": 45
+   },
+   {
+    "stage": "outline",
+    "min": 30
+   },
+   {
+    "stage": "write",
+    "min": 120
+   },
+   {
+    "stage": "review and revise",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 255,
+  "reconcile": "Agree.",
+  "risks": "Scope and review rounds (about 35 percent).",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 600
+ },
+ {
+  "item_id": "MAGNOLIA-7194",
+  "kind": "Bug fix in CMS decoration and endpoint registration",
+  "typical_min": 270,
+  "stages": [
+   {
+    "stage": "reproduce with light modules",
+    "min": 50
+   },
+   {
+    "stage": "trace event and observer flow",
+    "min": 70
+   },
+   {
+    "stage": "fix to skip invalid providers",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "review and fixes",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 260,
+  "reconcile": "Agree.",
+  "risks": "Related second issue and deep registry code (about 40 percent).",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 650
+ },
+ {
+  "item_id": "vals_26",
+  "kind": "Financial research lookup in company filings and releases",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find 10-K",
+    "min": 4
+   },
+   {
+    "stage": "locate debentures note",
+    "min": 6
+   },
+   {
+    "stage": "summarise terms",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 13,
+  "reconcile": "Stage sum and typical figure are close; filing lookups of this type take about this long.",
+  "risks": "Terms spread across multiple notes; moderately likely.",
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 30
+ },
+ {
+  "item_id": "pytorch-model-recovery",
+  "kind": "Small PyTorch fine-tuning task",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "inspect weights and infer architecture",
+    "min": 8
+   },
+   {
+    "stage": "write model and load",
+    "min": 8
+   },
+   {
+    "stage": "compute MSE and tune output layer",
+    "min": 8
+   },
+   {
+    "stage": "TorchScript save and checks",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 32,
+  "reconcile": "Agree.",
+  "risks": "TorchScript or key naming mismatch (about 25 percent).",
+  "estimate_min": 35,
+  "low_min": 18,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_03",
+  "kind": "Financial research lookup in company filings and releases",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find four earnings releases",
+    "min": 10
+   },
+   {
+    "stage": "read guidance ranges",
+    "min": 6
+   },
+   {
+    "stage": "compute range percent of midpoint",
+    "min": 5
+   },
+   {
+    "stage": "format",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 23,
+  "reconcile": "Stage sum and typical figure are close; filing lookups of this type take about this long.",
+  "risks": "Guidance for some quarters is in separate releases; likely.",
+  "estimate_min": 23,
+  "low_min": 12,
+  "high_min": 50
+ },
+ {
+  "item_id": "ZBX-25149",
+  "kind": "C build fix on AIX",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "analyse missing type under AIX ifdefs",
+    "min": 30
+   },
+   {
+    "stage": "fix header/guards",
+    "min": 20
+   },
+   {
+    "stage": "compile test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "Agree.",
+  "risks": "Cannot access AIX, extra build errors (about 40 percent).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "BAM-807",
+  "kind": "Fix URL parameter generation in Bamboo",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find diff URL building",
+    "min": 25
+   },
+   {
+    "stage": "remove bad param",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Agree.",
+  "risks": "Several repository types affected (about 25 percent).",
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "STRIPES-96",
+  "kind": "Small UI navigation change in React app",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find Okapi console routes",
+    "min": 25
+   },
+   {
+    "stage": "keep menu in layout",
+    "min": 25
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Agree.",
+  "risks": "Routing structure unfamiliar (about 25 percent).",
+  "estimate_min": 80,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "qemu-startup",
+  "kind": "Sysadmin qemu launch",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "check qemu and iso",
+    "min": 4
+   },
+   {
+    "stage": "launch with serial over telnet",
+    "min": 8
+   },
+   {
+    "stage": "wait for login",
+    "min": 5
+   },
+   {
+    "stage": "check",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Agree.",
+  "risks": "Serial/boot quirks (about 30 percent).",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-13109",
+  "kind": "Django field validation one-line fix with tests",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read issue and code",
+    "min": 12
+   },
+   {
+    "stage": "fix",
+    "min": 5
+   },
+   {
+    "stage": "write test",
+    "min": 15
+   },
+   {
+    "stage": "run tests",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 47,
+  "reconcile": "Agree.",
+  "risks": "Existing tests reveal conflict (about 15 percent).",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "sparql-university",
+  "kind": "Writing a SPARQL query on a knowledge graph",
+  "typical_min": 70,
+  "stages": [
+   {
+    "stage": "inspect ontology",
+    "min": 15
+   },
+   {
+    "stage": "write query",
+    "min": 25
+   },
+   {
+    "stage": "test and debug",
+    "min": 25
+   },
+   {
+    "stage": "EU list and edge cases",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Agree.",
+  "risks": "Data quirks and aggregations (about 30 percent).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "MGNLUI-6693",
+  "kind": "UI locale bug investigation in Magnolia",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 40
+   },
+   {
+    "stage": "find locale handling",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Agree.",
+  "risks": "Expected behaviour disputed (about 30 percent).",
+  "estimate_min": 210,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "django__django-12708",
+  "kind": "Django migrations schema editor bug fix",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 20
+   },
+   {
+    "stage": "analyse _delete_composed_index",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "suite and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Agree.",
+  "risks": "Tests on multiple backends (about 25 percent).",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 280
+ },
+ {
+  "item_id": "OLMIS-5242",
+  "kind": "Workflow bug fix in requisition service",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "reproduce workflow",
+    "min": 40
+   },
+   {
+    "stage": "find rejection code",
+    "min": 30
+   },
+   {
+    "stage": "set SN to null",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 45
+   },
+   {
+    "stage": "review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "Agree.",
+  "risks": "Further state interactions (about 30 percent).",
+  "estimate_min": 160,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_21",
+  "kind": "Financial research lookup in company filings and releases",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find three 10-Ks",
+    "min": 9
+   },
+   {
+    "stage": "find gross bookings and nights",
+    "min": 6
+   },
+   {
+    "stage": "compute per-night",
+    "min": 3
+   },
+   {
+    "stage": "format",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Stage sum and typical figure are close; filing lookups of this type take about this long.",
+  "risks": "Figures differ across filings; moderate.",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_08",
+  "kind": "Financial research lookup in company filings and releases",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find Q2 earnings guidance",
+    "min": 8
+   },
+   {
+    "stage": "find Q3 actual gross margin",
+    "min": 6
+   },
+   {
+    "stage": "compute basis points",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Stage sum and typical figure are close; filing lookups of this type take about this long.",
+  "risks": "Figure is not stated directly and needs a calculation or a non-GAAP reconciliation table; moderately likely.",
+  "estimate_min": 18,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "OLMIS-6317",
+  "kind": "Auth token expiry bug fix",
+  "typical_min": 270,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 40
+   },
+   {
+    "stage": "find token creation code",
+    "min": 50
+   },
+   {
+    "stage": "exempt service account",
+    "min": 50
+   },
+   {
+    "stage": "tests",
+    "min": 60
+   },
+   {
+    "stage": "review",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 250,
+  "reconcile": "Agree.",
+  "risks": "Auth service complexity (about 35 percent).",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 600
+ }
+]

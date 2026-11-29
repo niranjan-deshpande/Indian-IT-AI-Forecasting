@@ -1,6 +1,6 @@
 # Task data for the delegable-share measure
 
-Task lists for the pilot and BPO occupations (SPEC.md Section 5), with O\*NET ratings and Eloundou et al. exposure labels attached to each task statement.
+Task lists for every coded occupation set (SPEC.md Section 5), with O\*NET ratings and Eloundou et al. exposure labels attached to each task statement.
 
 ## Files
 
@@ -8,6 +8,9 @@ Task lists for the pilot and BPO occupations (SPEC.md Section 5), with O\*NET ra
 |---|---|
 | `pilot_tasks.csv` | 59 task statements: Computer User Support Specialists (15-1232.00), Customer Service Representatives (43-4051.00), Software QA Analysts and Testers (15-1253.00). |
 | `bpo_tasks.csv` | 269 task statements for the 13 BPO occupations. Includes the three pilot occupations; `in_pilot` marks them. |
+| `comparison_tasks.csv` | 313 rated statements for the 16 hand-picked comparison occupations. `control_group` marks positive controls, negative controls and other white-collar work. |
+| `more_tasks.csv` | 1,020 statements for the second wave of 50 occupations. `control_group` is `bpo_extra` (7 further IT/BPO occupations) or `general` (43 across the economy). |
+| `occupation_descriptions.csv` | O\*NET title and description per occupation, used for the hover text on the results page. |
 | `occupation_summary.csv` | One row per occupation per set: code check, task counts, ratings coverage, suppression flags, Eloundou match counts, notes. |
 | `eloundou_match_stats.json` | Match statistics over the whole O\*NET 31.0 task file, for context. |
 | `raw/` | Downloads (git-ignored). `raw/manifest.json` has the URL, download time, size and SHA-256 of every file. |

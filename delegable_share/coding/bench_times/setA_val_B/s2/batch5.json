@@ -1,0 +1,942 @@
+[
+ {
+  "item_id": "OLMIS-2292",
+  "stages": [
+   {
+    "stage": "read issue, find RAML files",
+    "min": 10
+   },
+   {
+    "stage": "write descriptions for 3 endpoints",
+    "min": 15
+   },
+   {
+    "stage": "define JSON schemas for request/response, reuse search schema",
+    "min": 30
+   },
+   {
+    "stage": "build and check Swagger rendering",
+    "min": 20
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 60,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_48",
+  "stages": [
+   {
+    "stage": "find FY23/FY24 earnings releases and guidance",
+    "min": 15
+   },
+   {
+    "stage": "compare actual vs guided adjusted EPS per year",
+    "min": 10
+   },
+   {
+    "stage": "find FY25 guidance",
+    "min": 8
+   },
+   {
+    "stage": "write answer",
+    "min": 4
+   }
+  ],
+  "estimate_min": 37,
+  "low_min": 25,
+  "high_min": 60
+ },
+ {
+  "item_id": "OKAPI-191",
+  "stages": [
+   {
+    "stage": "read issue, reproduce with empty LaunchDescriptor",
+    "min": 20
+   },
+   {
+    "stage": "trace discovery deploy code path",
+    "min": 20
+   },
+   {
+    "stage": "fix handling and error message",
+    "min": 20
+   },
+   {
+    "stage": "add test",
+    "min": 25
+   },
+   {
+    "stage": "run suite, review fixes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 60,
+  "high_min": 180
+ },
+ {
+  "item_id": "sam-cell-seg",
+  "stages": [
+   {
+    "stage": "read task, inspect demo files",
+    "min": 15
+   },
+   {
+    "stage": "set up MobileSAM on CPU, load weights",
+    "min": 25
+   },
+   {
+    "stage": "write box-prompted segmentation script",
+    "min": 40
+   },
+   {
+    "stage": "handle overlap and contiguity, polyline conversion",
+    "min": 40
+   },
+   {
+    "stage": "CSV output format, argparse",
+    "min": 15
+   },
+   {
+    "stage": "test and debug on demo",
+    "min": 30
+   }
+  ],
+  "estimate_min": 165,
+  "low_min": 110,
+  "high_min": 300
+ },
+ {
+  "item_id": "pytest-dev__pytest-10081",
+  "stages": [
+   {
+    "stage": "reproduce with example",
+    "min": 10
+   },
+   {
+    "stage": "find unittest.py pdb postpone logic",
+    "min": 20
+   },
+   {
+    "stage": "fix to check class skip",
+    "min": 15
+   },
+   {
+    "stage": "add test",
+    "min": 15
+   },
+   {
+    "stage": "run test suite, review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 45,
+  "high_min": 120
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "stages": [
+   {
+    "stage": "reproduce, read StratifiedKFold code",
+    "min": 20
+   },
+   {
+    "stage": "work out correct per-stratum shuffle",
+    "min": 40
+   },
+   {
+    "stage": "implement fix",
+    "min": 30
+   },
+   {
+    "stage": "update tests and docs, changelog",
+    "min": 35
+   },
+   {
+    "stage": "run tests, review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 100,
+  "high_min": 240
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "stages": [
+   {
+    "stage": "read issue, set up demo repo, run locally",
+    "min": 30
+   },
+   {
+    "stage": "add Personalization page in Magnolia content",
+    "min": 25
+   },
+   {
+    "stage": "build React form with age input and trait storage",
+    "min": 45
+   },
+   {
+    "stage": "pass trait with requests to Magnolia",
+    "min": 35
+   },
+   {
+    "stage": "personalized component and variants config",
+    "min": 35
+   },
+   {
+    "stage": "test and fix",
+    "min": 30
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 220,
+  "low_min": 160,
+  "high_min": 360
+ },
+ {
+  "item_id": "STCOR-48",
+  "stages": [
+   {
+    "stage": "read issue and platform build setup",
+    "min": 25
+   },
+   {
+    "stage": "design merge approach in webpack/build",
+    "min": 30
+   },
+   {
+    "stage": "implement merge plugin",
+    "min": 60
+   },
+   {
+    "stage": "load in stripes-core",
+    "min": 35
+   },
+   {
+    "stage": "test and review fixes",
+    "min": 35
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 150,
+  "high_min": 360
+ },
+ {
+  "item_id": "FE-3300",
+  "stages": [
+   {
+    "stage": "read issue, study git include/exclude handling",
+    "min": 45
+   },
+   {
+    "stage": "abstract shared path filtering",
+    "min": 50
+   },
+   {
+    "stage": "implement hg include/exclude in slurp",
+    "min": 60
+   },
+   {
+    "stage": "handle copies and moves in/out of watched space",
+    "min": 60
+   },
+   {
+    "stage": "write slurp tests",
+    "min": 60
+   },
+   {
+    "stage": "run tests, review fixes",
+    "min": 40
+   }
+  ],
+  "estimate_min": 315,
+  "low_min": 240,
+  "high_min": 600
+ },
+ {
+  "item_id": "OKAPI-264",
+  "stages": [
+   {
+    "stage": "read issue, locate tests with /s path",
+    "min": 20
+   },
+   {
+    "stage": "work out what each test should check",
+    "min": 30
+   },
+   {
+    "stage": "fix tests",
+    "min": 30
+   },
+   {
+    "stage": "run suite, review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 60,
+  "high_min": 180
+ },
+ {
+  "item_id": "OLMIS-7519",
+  "stages": [
+   {
+    "stage": "read issue, study View Orders UI and API",
+    "min": 40
+   },
+   {
+    "stage": "backend or API query for requisition-less orders",
+    "min": 45
+   },
+   {
+    "stage": "show in table, blank columns",
+    "min": 40
+   },
+   {
+    "stage": "edit action for Creating status and redirect to draft",
+    "min": 45
+   },
+   {
+    "stage": "unit tests",
+    "min": 35
+   },
+   {
+    "stage": "manual testing, review fixes",
+    "min": 40
+   }
+  ],
+  "estimate_min": 245,
+  "low_min": 240,
+  "high_min": 540
+ },
+ {
+  "item_id": "vals_02",
+  "stages": [
+   {
+    "stage": "find Q4 FY25 TJX release and guidance",
+    "min": 12
+   },
+   {
+    "stage": "compare actual pre-tax margin vs guidance range",
+    "min": 8
+   },
+   {
+    "stage": "compute bps difference, answer",
+    "min": 4
+   }
+  ],
+  "estimate_min": 24,
+  "low_min": 15,
+  "high_min": 40
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "stages": [
+   {
+    "stage": "read issue, find UiFrameworkModule injection",
+    "min": 15
+   },
+   {
+    "stage": "change to Provider injection",
+    "min": 15
+   },
+   {
+    "stage": "conditional YAML construct registration",
+    "min": 20
+   },
+   {
+    "stage": "build CE, run UI tests",
+    "min": 30
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 60,
+  "high_min": 150
+ },
+ {
+  "item_id": "ZBX-24779",
+  "stages": [
+   {
+    "stage": "set up perl script and external check, reproduce",
+    "min": 35
+   },
+   {
+    "stage": "analyze process exit and signal handling",
+    "min": 50
+   },
+   {
+    "stage": "find fix in script execution code",
+    "min": 40
+   },
+   {
+    "stage": "implement and test with timeout",
+    "min": 45
+   },
+   {
+    "stage": "review fixes",
+    "min": 25
+   }
+  ],
+  "estimate_min": 195,
+  "low_min": 150,
+  "high_min": 360
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "stages": [
+   {
+    "stage": "read issue, locate light module descriptor install",
+    "min": 25
+   },
+   {
+    "stage": "decide approach",
+    "min": 20
+   },
+   {
+    "stage": "implement removal or no-add",
+    "min": 45
+   },
+   {
+    "stage": "backport to 5.4.x branch",
+    "min": 30
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review fixes",
+    "min": 25
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 150,
+  "high_min": 330
+ },
+ {
+  "item_id": "distribution-search",
+  "stages": [
+   {
+    "stage": "understand KL formulas",
+    "min": 10
+   },
+   {
+    "stage": "analyze family of distributions",
+    "min": 25
+   },
+   {
+    "stage": "implement and solve numerically with log-space stability",
+    "min": 35
+   },
+   {
+    "stage": "verify tolerance and save",
+    "min": 15
+   },
+   {
+    "stage": "debug",
+    "min": 20
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 60,
+  "high_min": 180
+ },
+ {
+  "item_id": "fix-git",
+  "stages": [
+   {
+    "stage": "inspect repo state",
+    "min": 5
+   },
+   {
+    "stage": "find lost commit via reflog/branches",
+    "min": 8
+   },
+   {
+    "stage": "merge into master, resolve conflicts",
+    "min": 10
+   },
+   {
+    "stage": "verify",
+    "min": 4
+   }
+  ],
+  "estimate_min": 27,
+  "low_min": 15,
+  "high_min": 40
+ },
+ {
+  "item_id": "ZBX-24719",
+  "stages": [
+   {
+    "stage": "set up Windows agent 2 with PSK, reproduce",
+    "min": 60
+   },
+   {
+    "stage": "read logs, debug",
+    "min": 60
+   },
+   {
+    "stage": "trace agent system.run and global script handling",
+    "min": 60
+   },
+   {
+    "stage": "fix and test",
+    "min": 50
+   },
+   {
+    "stage": "review fixes",
+    "min": 25
+   }
+  ],
+  "estimate_min": 255,
+  "low_min": 180,
+  "high_min": 480
+ },
+ {
+  "item_id": "FOLIO-567",
+  "stages": [
+   {
+    "stage": "check site, ping, confirm down",
+    "min": 8
+   },
+   {
+    "stage": "find hosting instance, restart",
+    "min": 15
+   },
+   {
+    "stage": "verify site back",
+    "min": 7
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 20,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_10",
+  "stages": [
+   {
+    "stage": "find latest 10-K or 10-Q cover page",
+    "min": 8
+   },
+   {
+    "stage": "read shares outstanding by class",
+    "min": 5
+   },
+   {
+    "stage": "format answer",
+    "min": 2
+   }
+  ],
+  "estimate_min": 15,
+  "low_min": 8,
+  "high_min": 25
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "stages": [
+   {
+    "stage": "reproduce with sample",
+    "min": 15
+   },
+   {
+    "stage": "trace rst_prolog and heading detection",
+    "min": 40
+   },
+   {
+    "stage": "fix regex for domain role",
+    "min": 30
+   },
+   {
+    "stage": "add test",
+    "min": 20
+   },
+   {
+    "stage": "run tests, review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 90,
+  "high_min": 200
+ },
+ {
+  "item_id": "OLMIS-5159",
+  "stages": [
+   {
+    "stage": "read issue, set up requisition flow",
+    "min": 30
+   },
+   {
+    "stage": "trace order quantity in shipment view",
+    "min": 50
+   },
+   {
+    "stage": "fix",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "manual verification, review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 150,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-829",
+  "stages": [
+   {
+    "stage": "read issue, design model",
+    "min": 40
+   },
+   {
+    "stage": "data model and migration",
+    "min": 50
+   },
+   {
+    "stage": "API endpoints",
+    "min": 60
+   },
+   {
+    "stage": "persistence and validation",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "docs, review fixes",
+    "min": 40
+   }
+  ],
+  "estimate_min": 280,
+  "low_min": 240,
+  "high_min": 600
+ },
+ {
+  "item_id": "ZBX-24708",
+  "stages": [
+   {
+    "stage": "reproduce in graph widget",
+    "min": 25
+   },
+   {
+    "stage": "find hover rendering code",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 35
+   },
+   {
+    "stage": "test in browsers",
+    "min": 20
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 90,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_06",
+  "stages": [
+   {
+    "stage": "search for current CFO",
+    "min": 6
+   },
+   {
+    "stage": "verify date against filings",
+    "min": 4
+   }
+  ],
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 20
+ },
+ {
+  "item_id": "vals_39",
+  "stages": [
+   {
+    "stage": "open latest 10-K or release",
+    "min": 8
+   },
+   {
+    "stage": "read reconciliation",
+    "min": 5
+   },
+   {
+    "stage": "list adjustments",
+    "min": 5
+   }
+  ],
+  "estimate_min": 18,
+  "low_min": 12,
+  "high_min": 30
+ },
+ {
+  "item_id": "ZBX-25139",
+  "stages": [
+   {
+    "stage": "reproduce HTTP agent test with empty query",
+    "min": 25
+   },
+   {
+    "stage": "find frontend/server schema check",
+    "min": 30
+   },
+   {
+    "stage": "fix to drop empty fields",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 90,
+  "high_min": 240
+ },
+ {
+  "item_id": "pydata__xarray-6599",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "read polyval and _ensure_numeric",
+    "min": 30
+   },
+   {
+    "stage": "fix timedelta handling",
+    "min": 25
+   },
+   {
+    "stage": "add tests",
+    "min": 25
+   },
+   {
+    "stage": "run tests, review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 115,
+  "low_min": 80,
+  "high_min": 180
+ },
+ {
+  "item_id": "django__django-13807",
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "quote table names in check_constraints",
+    "min": 10
+   },
+   {
+    "stage": "add test with keyword table",
+    "min": 20
+   },
+   {
+    "stage": "run tests, review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 45,
+  "high_min": 100
+ },
+ {
+  "item_id": "FOLIO-1161",
+  "stages": [
+   {
+    "stage": "read Jenkins logs, find cause",
+    "min": 30
+   },
+   {
+    "stage": "check admin user load step",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "rerun and verify builds",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 90,
+  "high_min": 240
+ },
+ {
+  "item_id": "sympy__sympy-15599",
+  "stages": [
+   {
+    "stage": "read issue and diff",
+    "min": 10
+   },
+   {
+    "stage": "understand Mod.eval doit",
+    "min": 25
+   },
+   {
+    "stage": "apply fix and check",
+    "min": 15
+   },
+   {
+    "stage": "test suite",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 60,
+  "high_min": 150
+ },
+ {
+  "item_id": "ZBX-25868",
+  "stages": [
+   {
+    "stage": "reproduce with new db and user",
+    "min": 30
+   },
+   {
+    "stage": "compare SQL permissions",
+    "min": 35
+   },
+   {
+    "stage": "find cause in templates permission",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "test and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 155,
+  "low_min": 120,
+  "high_min": 300
+ },
+ {
+  "item_id": "UIU-195",
+  "stages": [
+   {
+    "stage": "reproduce create user",
+    "min": 15
+   },
+   {
+    "stage": "find cause of alert",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "test and review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 45,
+  "high_min": 120
+ },
+ {
+  "item_id": "UIU-67",
+  "stages": [
+   {
+    "stage": "reproduce sequence",
+    "min": 15
+   },
+   {
+    "stage": "trace record count logic",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "test and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 60,
+  "high_min": 150
+ },
+ {
+  "item_id": "UIIN-4",
+  "stages": [
+   {
+    "stage": "read story, set up",
+    "min": 25
+   },
+   {
+    "stage": "build view pane layout",
+    "min": 50
+   },
+   {
+    "stage": "display metadata elements",
+    "min": 60
+   },
+   {
+    "stage": "tests and i18n",
+    "min": 40
+   },
+   {
+    "stage": "review fixes",
+    "min": 30
+   }
+  ],
+  "estimate_min": 205,
+  "low_min": 180,
+  "high_min": 420
+ }
+]

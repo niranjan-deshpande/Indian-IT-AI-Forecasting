@@ -1,0 +1,74 @@
+{
+  "0": [
+    [
+      60,
+      360,
+      1440
+    ],
+    [
+      20,
+      90,
+      360
+    ],
+    "computer_use",
+    "high",
+    "apex_accounting",
+    "partial",
+    "finch",
+    "Both involve financial data validation and reconciliation; neither specifically covers a full payroll review."
+  ],
+  "1": [
+    [
+      15,
+      45,
+      150
+    ],
+    [
+      6,
+      15,
+      45
+    ],
+    "computer_use",
+    "medium",
+    "apex_accounting",
+    "partial",
+    "starshell",
+    "Both involve accounting records and transactions; the benchmark examples do not specifically cover invoice-to-purchase-and-receipt matching through approval."
+  ],
+  "2": [
+    [
+      6,
+      15,
+      35
+    ],
+    [
+      8,
+      20,
+      45
+    ],
+    "computer_use",
+    "medium",
+    "eva_bench",
+    "good",
+    "tau_voice",
+    "eva_bench includes live enterprise IT service-desk calls; tau_voice also uses live calls but focuses on other service domains."
+  ],
+  "3": [
+    [
+      30,
+      120,
+      480
+    ],
+    [
+      15,
+      45,
+      150
+    ],
+    "computer_use",
+    "medium",
+    "sweeper_bench",
+    "partial",
+    "swt_bench",
+    "Both involve investigating software problems, but sweeper_bench includes fixing them and swt_bench requires automated tests."
+  ]
+}

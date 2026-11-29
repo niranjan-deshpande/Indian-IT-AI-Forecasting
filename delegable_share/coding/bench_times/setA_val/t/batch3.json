@@ -1,0 +1,226 @@
+[
+ {
+  "item_id": "CRUC-3922",
+  "reasoning": "Locate and remove faux-header calls across affected tables, adjust native header styling, and check the resulting pages.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_24",
+  "reasoning": "Find Paylocity's FY 2024 10-K, review the regulatory risk disclosures, and summarize the relevant risks accurately.",
+  "estimate_min": 35,
+  "low_min": 20,
+  "high_min": 65
+ },
+ {
+  "item_id": "OLMIS-5159",
+  "reasoning": "Trace quantity calculation and shipment display, implement the zero-quantity exclusion, and test both zero and one requested quantities.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "reasoning": "Create a minimal Flask server, start it in the background, and verify the endpoint with a local request.",
+  "estimate_min": 5,
+  "low_min": 3,
+  "high_min": 12
+ },
+ {
+  "item_id": "OLMIS-7519",
+  "reasoning": "Extend the order listing and actions to support requisition-less drafts, connect editing to the saved draft, and test standard and draft orders.",
+  "estimate_min": 480,
+  "low_min": 240,
+  "high_min": 960
+ },
+ {
+  "item_id": "OKAPI-264",
+  "reasoning": "Inspect the affected authentication tests, correct paths or fixtures so they exercise the intended behavior, and run the tests.",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 210
+ },
+ {
+  "item_id": "vals_40",
+  "reasoning": "Find Floor & Decor's Q4 2024 earnings release and verify the comparable-store sales growth figure.",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 20
+ },
+ {
+  "item_id": "MGNLREST-108",
+  "reasoning": "Choose an expansion representation, implement depth-controlled reference resolution with existing shaping options, and test nested references and edge cases.",
+  "estimate_min": 900,
+  "low_min": 420,
+  "high_min": 1800
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "reasoning": "Locate the digest notification formatting, correct the escaped newline, and verify the rendered notification.",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_39",
+  "reasoning": "Find Airbnb's adjusted EBITDA definition or reconciliation and enumerate its adjustments to net income.",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_18",
+  "reasoning": "Find MSCI's applicable lease maturity schedule, sum the next three years, and calculate the share of the relevant total.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 50
+ },
+ {
+  "item_id": "vals_33",
+  "reasoning": "Locate Cloudflare's FY 2024 filing disclosure on channel partners and check the reported revenue percentage.",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 30
+ },
+ {
+  "item_id": "vals_11",
+  "reasoning": "Gather monthly revenue releases and Q1 guidance, calculate historical March growth and a projected quarter, and reconcile currencies and comparison assumptions.",
+  "estimate_min": 65,
+  "low_min": 35,
+  "high_min": 120
+ },
+ {
+  "item_id": "ZBX-24779",
+  "reasoning": "Reproduce the timeout with a forked script, investigate process and signal handling, and implement and test a robust fix for server and proxy execution.",
+  "estimate_min": 600,
+  "low_min": 240,
+  "high_min": 1200
+ },
+ {
+  "item_id": "ZBX-26313",
+  "reasoning": "Trace SNMP walk preprocessing to isolate malformed values without breaking unrelated OIDs, then add representative regression tests.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "OKAPI-191",
+  "reasoning": "Trace descriptor validation and deployment error handling, improve the response for an empty launch descriptor, and add tests.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "ZBX-25824",
+  "reasoning": "Investigate scheduling and unreachable-poller behavior under flapping availability, reproduce the regression, and test the fix against related polling scenarios.",
+  "estimate_min": 900,
+  "low_min": 360,
+  "high_min": 1800
+ },
+ {
+  "item_id": "MGNLFE-100",
+  "reasoning": "Trace editable component lifecycle and editor refresh behavior, implement refresh when an area or component appears, and add regression coverage.",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 480
+ },
+ {
+  "item_id": "UIU-206",
+  "reasoning": "Replace the ad hoc suffix with ICU plural formatting, update relevant translations and callers, and test singular and plural results.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_16",
+  "reasoning": "Find annual revenue and gross booking value for the three years, calculate each ratio, and describe the trend.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 45
+ },
+ {
+  "item_id": "MGNLDAM-759",
+  "reasoning": "Investigate the missing CKEditor plugin and packaging or configuration, restore correct loading, and verify the rich-text dialog.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_04",
+  "reasoning": "Find BBSI's 2024 proxy statement and extract and verify the board nominees.",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 30
+ },
+ {
+  "item_id": "UIIN-49",
+  "reasoning": "Locate the instance detail accordion, add the requested headline using the design reference, and check the layout.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 180
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "Run the test suite, investigate and repair the ORM failures without altering tests, and rerun the suite. The number and complexity of defects are unspecified.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "CRUC-4710",
+  "reasoning": "Trace the renderer's dependency on request context, make comment rendering safe outside HTTP requests, and test both request and listener paths.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_20",
+  "reasoning": "Find Shift4's year-end filing disclosure on vendor concentration and summarize the exposure and relevant figures.",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_02",
+  "reasoning": "Find TJX's Q4 FY 2025 pre-tax margin guidance and actual result, compare on a consistent basis, and convert the difference to basis points.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 50
+ },
+ {
+  "item_id": "MGNLUI-6175",
+  "reasoning": "Remove the CSS capitalization transformations, review affected labels and translations, and check German and other locales for regressions.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "OLMIS-6317",
+  "reasoning": "Trace service-account token creation and validation, separate its lifetime from ordinary tokens while preserving deletion, and test both token types.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 720
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "Change the content-type registry injection to be optional, conditionally register the YAML construct, and verify builds or tests with and without the module.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_23",
+  "reasoning": "Find Salesforce's relevant debt schedule and sustainability note face values, then calculate the remaining face value.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 50
+ },
+ {
+  "item_id": "MGNLUI-4721",
+  "reasoning": "Implement and check default, hover, and pressed styling across several button types against the supplied design, excluding focus and action-bar icons.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 720
+ }
+]

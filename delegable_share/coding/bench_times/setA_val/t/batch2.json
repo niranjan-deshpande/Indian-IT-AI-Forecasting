@@ -1,0 +1,233 @@
+[
+ {
+  "item_id": "ZBX-24652",
+  "reasoning": "Trace where filter input is trimmed, correct the affected name filters, and test whitespace-only and ordinary searches across the listed screens.",
+  "estimate_min": 210,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_17",
+  "reasoning": "Search Workday\u2019s filings and investor disclosures for retention metrics, then verify the definition or support a negative answer.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 55
+ },
+ {
+  "item_id": "vals_22",
+  "reasoning": "Locate a company announcement or filing about the McCalla facility and verify its expected production start date.",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "vals_44",
+  "reasoning": "Find Airbnb\u2019s 2024 earnings reconciliation or annual filing and extract the stock-based compensation adjustment.",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "Inspect the datasets, load GPT-2 medium, extract suitable representations, train and validate a sentiment classifier, and generate the submission file. Active time depends on the environment and data format.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "reasoning": "Investigate the intermittent unauthorized-page loading flow, fix spinner cleanup on error, and add or run regression tests.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 540
+ },
+ {
+  "item_id": "vals_03",
+  "reasoning": "Find four quarterly guidance announcements, calculate each range relative to its midpoint, and check the requested formatting.",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_15",
+  "reasoning": "Locate the offering announcement and preferred-stock terms in the relevant filings, then synthesize the requested economic and voting provisions.",
+  "estimate_min": 45,
+  "low_min": 25,
+  "high_min": 90
+ },
+ {
+  "item_id": "UIU-67",
+  "reasoning": "Reproduce the filter sequence, trace the mismatch between the results and count, and fix and test the filtering or count logic.",
+  "estimate_min": 210,
+  "low_min": 90,
+  "high_min": 450
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "reasoning": "Trace the pick-pack report\u2019s row generation and adjust the no-lot case, then verify output for items both with and without lots.",
+  "estimate_min": 210,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "reasoning": "Choose discriminating black-box inputs and compare the results against the candidate functions. The candidate list is unavailable in the item text, so its size and complexity make the estimate particularly uncertain.",
+  "estimate_min": 45,
+  "low_min": 10,
+  "high_min": 180
+ },
+ {
+  "item_id": "MGNLUI-6693",
+  "reasoning": "Investigate how the two UI generations select content language, align the fallback behavior, and test across relevant app types and locales.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 660
+ },
+ {
+  "item_id": "CRUC-2967",
+  "reasoning": "Find all review-content add and remove paths, emit an appropriate event, and test event delivery and compatibility.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "BAM-2293",
+  "reasoning": "Investigate Perforce repository-change and cleanup state, correct which directory is cleared, and test against old and new workspace layouts.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 660
+ },
+ {
+  "item_id": "FE-931",
+  "reasoning": "Examine the Log4j configurator API change, adapt the substitution hook, and verify property substitution with representative configurations.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "OKAPI-269",
+  "reasoning": "Redesign the module descriptor and routing handling for provided and system interfaces while preserving global filters, then update validation, documentation, and tests.",
+  "estimate_min": 720,
+  "low_min": 360,
+  "high_min": 1440
+ },
+ {
+  "item_id": "OLMIS-2615",
+  "reasoning": "Implement the catalog model, persistence, validation, unique identification and non-delete CRUD endpoints, then update RAML and test the layers.",
+  "estimate_min": 720,
+  "low_min": 360,
+  "high_min": 1320
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "Infer enough language syntax and control flow from examples and experiments to implement and test Fibonacci without inspecting the interpreter.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_26",
+  "reasoning": "Find Allstate\u2019s FY2024 debt disclosures and summarize the outstanding junior subordinated debentures\u2019 principal terms, checking for multiple series.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 75
+ },
+ {
+  "item_id": "ZBX-25139",
+  "reasoning": "Trace the empty query-field handling in item testing and saved configuration, assess the mentioned patch if available, and add regression coverage.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-4743",
+  "reasoning": "Adapt the example Jenkinsfile to cce-ui, configure the multibranch job, and verify stages and branch-gated image publishing.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_29",
+  "reasoning": "Find Snap\u2019s outstanding convertible note series and conversion terms, calculate the maximum shares across the series, and check the treatment of conversion features.",
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 90
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "reasoning": "Reproduce the authorization flow and trace the conflicting success and error notifications, then fix and test the underlying response handling.",
+  "estimate_min": 270,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "ZBX-24708",
+  "reasoning": "Reproduce the duplicate-name graph hover case, fix tooltip layout or labeling, and verify the visualization with multiple series.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-1975",
+  "reasoning": "Identify why the Font Awesome assets are unavailable offline, correct their packaging or caching, and test in an offline browser session.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "FOLIO-451",
+  "reasoning": "Inspect the module deployment and undeployment scripts, fix instance-ID handling and Okapi readiness, and test service lifecycle behavior.",
+  "estimate_min": 270,
+  "low_min": 120,
+  "high_min": 540
+ },
+ {
+  "item_id": "BAM-5783",
+  "reasoning": "Use the stack trace to identify the null condition and its source, implement a safe correction, and test the affected build-finish path; reproduction may require investigation.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_46",
+  "reasoning": "Find the Q1-provided Q3 volume guidance and reported Q3 volume, then calculate the percentage difference from the midpoint.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "reasoning": "The stated decision narrows this to a CSS case transformation; locate the result-group styling and verify representative labels.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "BAM-5140",
+  "reasoning": "Trace the retained upgrade-task state during import without restart, correct task selection or state reset, and test initial-install and subsequent-import cases.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "metr_local_research__atari_epochs",
+  "reasoning": "Search the local PPO paper and related documents for the Atari training hyperparameters and verify the epoch count.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 35
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "Run the tests, inspect the converter\u2019s failures, implement fixes without changing tests, and rerun the suite. The number and nature of failures are unknown.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_08",
+  "reasoning": "Find Micron\u2019s Q3 2024 GAAP gross margin guidance and actual result, then convert the difference to basis points.",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 30
+ }
+]

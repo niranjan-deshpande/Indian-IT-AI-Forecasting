@@ -1,0 +1,1061 @@
+[
+ {
+  "item_id": "vals_07",
+  "kind": "Transaction consideration research in public filings",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Identify transaction and relevant filing",
+    "min": 12
+   },
+   {
+    "stage": "Locate and interpret consideration measurement",
+    "min": 10
+   },
+   {
+    "stage": "Verify and report amount",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 27,
+  "reconcile": "The transaction-specific measurement warrants slightly more than a routine lookup.",
+  "risks": "Multiple transactions or preliminary versus closing valuations could cause confusion; moderately likely.",
+  "estimate_min": 27,
+  "low_min": 12,
+  "high_min": 65
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "kind": "Sphinx parser regression fix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect generated document tree",
+    "min": 35
+   },
+   {
+    "stage": "Trace prolog insertion and heading parsing",
+    "min": 55
+   },
+   {
+    "stage": "Implement correction",
+    "min": 35
+   },
+   {
+    "stage": "Add regression tests for headings and prologs",
+    "min": 45
+   },
+   {
+    "stage": "Run relevant tests and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 195,
+  "reconcile": "The sum is close to a typical parser regression because the interaction must be traced and tested.",
+  "risks": "Docutils parsing edge cases or compatibility with other prolog forms could require a broader fix; moderately likely.",
+  "estimate_min": 195,
+  "low_min": 90,
+  "high_min": 450
+ },
+ {
+  "item_id": "MGNLUI-6175",
+  "kind": "CMS localization and styling improvement",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce affected German labels and inspect styling",
+    "min": 40
+   },
+   {
+    "stage": "Remove transformations and identify affected translations",
+    "min": 50
+   },
+   {
+    "stage": "Adjust labels to localization guidelines",
+    "min": 100
+   },
+   {
+    "stage": "Test German and other locales across controls",
+    "min": 75
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 280,
+  "reconcile": "The cross-language label audit makes this somewhat larger than a typical CSS change.",
+  "risks": "Many inconsistent translation files or shared controls may require extensive corrections; moderately likely.",
+  "estimate_min": 280,
+  "low_min": 100,
+  "high_min": 700
+ },
+ {
+  "item_id": "OLMIS-5159",
+  "kind": "Healthcare order fulfillment bug fix",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Set up and reproduce zero and one quantity cases",
+    "min": 60
+   },
+   {
+    "stage": "Trace order quantities and shipment filtering",
+    "min": 65
+   },
+   {
+    "stage": "Implement correct line-item filtering",
+    "min": 55
+   },
+   {
+    "stage": "Add automated tests for quantity cases",
+    "min": 60
+   },
+   {
+    "stage": "Verify workflows and review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 280,
+  "reconcile": "The sum is near typical for a multi-step fulfillment workflow bug.",
+  "risks": "Pack-size conversion or filtering across service boundaries may complicate the fix; moderately likely.",
+  "estimate_min": 280,
+  "low_min": 130,
+  "high_min": 660
+ },
+ {
+  "item_id": "portfolio-optimization",
+  "kind": "C extension implementation and performance validation",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect baseline, skeletons, and build interface",
+    "min": 35
+   },
+   {
+    "stage": "Implement C computation and Python wrapper",
+    "min": 75
+   },
+   {
+    "stage": "Build and resolve integration issues",
+    "min": 35
+   },
+   {
+    "stage": "Check numerical accuracy and edge cases",
+    "min": 40
+   },
+   {
+    "stage": "Benchmark large portfolios and optimize",
+    "min": 55
+   },
+   {
+    "stage": "Final verification",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 255,
+  "reconcile": "The sum is typical for a small extension with numerical and performance requirements.",
+  "risks": "Data conversion overhead or accumulation-order differences could require redesign; moderately likely.",
+  "estimate_min": 255,
+  "low_min": 110,
+  "high_min": 600
+ },
+ {
+  "item_id": "django__django-12663",
+  "kind": "Django ORM lazy-object regression fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce regression and inspect prior change",
+    "min": 40
+   },
+   {
+    "stage": "Trace lookup preparation and lazy model handling",
+    "min": 65
+   },
+   {
+    "stage": "Implement fix",
+    "min": 40
+   },
+   {
+    "stage": "Add nested subquery and related lookup tests",
+    "min": 55
+   },
+   {
+    "stage": "Run tests and review compatibility",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 235,
+  "reconcile": "The estimate is typical for an ORM regression involving expression and value preparation.",
+  "risks": "The fix may affect other lookup types or lazy evaluation semantics; moderately likely.",
+  "estimate_min": 235,
+  "low_min": 100,
+  "high_min": 570
+ },
+ {
+  "item_id": "vals_31",
+  "kind": "Origination mix research in company filings",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Find latest nine-month reporting period and source",
+    "min": 10
+   },
+   {
+    "stage": "Extract purchase and refinancing figures",
+    "min": 10
+   },
+   {
+    "stage": "Check definitions and report breakdown",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 27,
+  "reconcile": "The sum is close to typical for a filing-based mix question.",
+  "risks": "The filing may give quarterly rather than nine-month figures or use different mix measures; moderately likely.",
+  "estimate_min": 27,
+  "low_min": 12,
+  "high_min": 65
+ },
+ {
+  "item_id": "ZBX-24528",
+  "kind": "Unauthenticated login error disclosure fix",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Set up affected MySQL configuration and reproduce",
+    "min": 65
+   },
+   {
+    "stage": "Trace database error handling on login",
+    "min": 55
+   },
+   {
+    "stage": "Implement safe error handling",
+    "min": 50
+   },
+   {
+    "stage": "Add tests for failed login and database error cases",
+    "min": 65
+   },
+   {
+    "stage": "Verify user-facing message and logging",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 275,
+  "reconcile": "The sum is slightly below typical because the failure and expected message are well specified.",
+  "risks": "Shared database error handling or difficulty reproducing the character-set configuration could expand work; moderately likely.",
+  "estimate_min": 275,
+  "low_min": 120,
+  "high_min": 660
+ },
+ {
+  "item_id": "ZBX-22770",
+  "kind": "SMART monitoring template and trigger bug fix",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Investigate SMART status codes and current template",
+    "min": 60
+   },
+   {
+    "stage": "Reproduce or construct running-test data",
+    "min": 50
+   },
+   {
+    "stage": "Update monitoring or trigger logic",
+    "min": 60
+   },
+   {
+    "stage": "Test running, passed, and failed cases",
+    "min": 75
+   },
+   {
+    "stage": "Review template changes and document",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 270,
+  "reconcile": "The sum is slightly below typical if existing SMART data exposes test-in-progress status.",
+  "risks": "Different disk vendors or missing status data may require plugin changes and additional fixtures; moderately likely.",
+  "estimate_min": 270,
+  "low_min": 115,
+  "high_min": 660
+ },
+ {
+  "item_id": "CWD-1589",
+  "kind": "User picker search improvement",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Trace picker and user browser search behavior",
+    "min": 45
+   },
+   {
+    "stage": "Implement full-name matching",
+    "min": 55
+   },
+   {
+    "stage": "Add tests for partial name and existing searches",
+    "min": 55
+   },
+   {
+    "stage": "Verify UI and directory behavior",
+    "min": 45
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 215,
+  "reconcile": "The existing user browser provides a useful reference, reducing expected investigation.",
+  "risks": "Directory-specific search semantics or pagination could require backend changes; moderately likely.",
+  "estimate_min": 215,
+  "low_min": 90,
+  "high_min": 510
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8638",
+  "kind": "Sphinx autodoc cross-reference bug fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect rendered references",
+    "min": 45
+   },
+   {
+    "stage": "Trace variable documentation and reference resolution",
+    "min": 75
+   },
+   {
+    "stage": "Implement targeted fix",
+    "min": 50
+   },
+   {
+    "stage": "Add tests for same-name variables and legitimate links",
+    "min": 65
+   },
+   {
+    "stage": "Run relevant suite and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 265,
+  "reconcile": "The ambiguous cross-reference behavior makes this somewhat harder than a routine Sphinx fix.",
+  "risks": "Implicit linking may arise from a shared heuristic, making a targeted change difficult; moderately likely.",
+  "estimate_min": 265,
+  "low_min": 110,
+  "high_min": 660
+ },
+ {
+  "item_id": "pytest-dev__pytest-6197",
+  "kind": "Pytest collection regression fix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect recent collection change",
+    "min": 30
+   },
+   {
+    "stage": "Trace package collection behavior",
+    "min": 45
+   },
+   {
+    "stage": "Implement fix",
+    "min": 30
+   },
+   {
+    "stage": "Add tests for packages and explicit collection",
+    "min": 45
+   },
+   {
+    "stage": "Run suite and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 175,
+  "reconcile": "The concrete regression and minimal reproduction keep the estimate near typical.",
+  "risks": "Package collection semantics or plugin compatibility may require a broader solution; moderately likely.",
+  "estimate_min": 175,
+  "low_min": 75,
+  "high_min": 420
+ },
+ {
+  "item_id": "pylint-dev__pylint-7277",
+  "kind": "Pylint command-entry path handling fix",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Reproduce runpy behavior and inspect entry point",
+    "min": 25
+   },
+   {
+    "stage": "Implement conditional path handling",
+    "min": 20
+   },
+   {
+    "stage": "Add tests for entry-point and path variants",
+    "min": 40
+   },
+   {
+    "stage": "Run relevant tests and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "The proposed location and correction make this faster than a typical regression fix.",
+  "risks": "Invocation modes may have subtle import-path differences; moderately likely.",
+  "estimate_min": 105,
+  "low_min": 45,
+  "high_min": 255
+ },
+ {
+  "item_id": "OLMIS-4473",
+  "kind": "Legacy order API null-handling bug fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce with legacy order data",
+    "min": 45
+   },
+   {
+    "stage": "Trace missing update details and expected response",
+    "min": 45
+   },
+   {
+    "stage": "Implement backward-compatible handling",
+    "min": 35
+   },
+   {
+    "stage": "Add API and legacy-data tests",
+    "min": 60
+   },
+   {
+    "stage": "Verify print workflow and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "The stack trace narrows the investigation, though legacy behavior needs verification.",
+  "risks": "Legacy records may have several incompatible data shapes or require migration; moderately likely.",
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 520
+ },
+ {
+  "item_id": "vals_33",
+  "kind": "Channel revenue research in annual filings",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Locate fiscal 2024 filing and channel disclosure",
+    "min": 10
+   },
+   {
+    "stage": "Verify percentage and fiscal year",
+    "min": 5
+   },
+   {
+    "stage": "Report answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "This is a straightforward disclosure lookup if the percentage is stated directly.",
+  "risks": "The disclosure may be indirect or describe a different channel metric; low to moderate likelihood.",
+  "estimate_min": 18,
+  "low_min": 7,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_22",
+  "kind": "Facility opening-date research",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find company or local announcement",
+    "min": 12
+   },
+   {
+    "stage": "Verify facility and expected production date",
+    "min": 7
+   },
+   {
+    "stage": "Report answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 22,
+  "reconcile": "The sum is typical for a targeted web research question.",
+  "risks": "Distribution and production facilities may be conflated or dates revised; moderately likely.",
+  "estimate_min": 22,
+  "low_min": 8,
+  "high_min": 55
+ },
+ {
+  "item_id": "ZBX-24500",
+  "kind": "Proxy and agent PSK configuration security fix",
+  "typical_min": 420,
+  "stages": [
+   {
+    "stage": "Reproduce shared-identity configuration failure",
+    "min": 75
+   },
+   {
+    "stage": "Trace PSK identity validation and permission boundaries",
+    "min": 100
+   },
+   {
+    "stage": "Implement consistency and authorization safeguards",
+    "min": 90
+   },
+   {
+    "stage": "Add tests for proxy and agent configuration changes",
+    "min": 90
+   },
+   {
+    "stage": "Verify connections and review security impact",
+    "min": 55
+   }
+  ],
+  "stage_sum_min": 410,
+  "reconcile": "The estimate is typical for a cross-component configuration security issue.",
+  "risks": "Shared identity semantics or synchronization across proxy and server may require architectural changes; moderately likely.",
+  "estimate_min": 410,
+  "low_min": 180,
+  "high_min": 1000
+ },
+ {
+  "item_id": "pydata__xarray-6599",
+  "kind": "Xarray numerical regression fix",
+  "typical_min": 210,
+  "stages": [
+   {
+    "stage": "Reproduce and compare prior behavior",
+    "min": 35
+   },
+   {
+    "stage": "Trace coordinate versus data handling",
+    "min": 50
+   },
+   {
+    "stage": "Implement correction",
+    "min": 35
+   },
+   {
+    "stage": "Add datetime and timedelta regression tests",
+    "min": 50
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 195,
+  "reconcile": "The reproducible numerical example and identified regression reduce investigation somewhat.",
+  "risks": "Preserving dimension ordering and datetime conversion semantics may require broader changes; moderately likely.",
+  "estimate_min": 195,
+  "low_min": 85,
+  "high_min": 470
+ },
+ {
+  "item_id": "BAM-5140",
+  "kind": "Import and upgrade lifecycle bug fix",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce initial-install then import sequence",
+    "min": 75
+   },
+   {
+    "stage": "Trace upgrade task collection lifecycle",
+    "min": 70
+   },
+   {
+    "stage": "Correct task selection or state reset",
+    "min": 60
+   },
+   {
+    "stage": "Add tests for import and upgrade paths",
+    "min": 80
+   },
+   {
+    "stage": "Verify normal startup and review",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 330,
+  "reconcile": "The report identifies the likely stale state, making the work somewhat faster than a typical lifecycle defect.",
+  "risks": "Import lifecycle state or upgrade ordering may have hidden dependencies; moderately likely.",
+  "estimate_min": 330,
+  "low_min": 140,
+  "high_min": 780
+ },
+ {
+  "item_id": "ZBX-25149",
+  "kind": "AIX-specific C build failure fix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect type definitions and platform guards",
+    "min": 35
+   },
+   {
+    "stage": "Reproduce AIX compilation failure",
+    "min": 35
+   },
+   {
+    "stage": "Correct include or conditional compilation",
+    "min": 30
+   },
+   {
+    "stage": "Build and check other platform guards",
+    "min": 45
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "The exact compiler error points to a narrower fix than a typical platform build issue.",
+  "risks": "AIX-specific build access or multiple related platform assumptions may complicate verification; moderately likely.",
+  "estimate_min": 160,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "CRUC-2967",
+  "kind": "Review-content event emission improvement",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Identify content change paths and event conventions",
+    "min": 70
+   },
+   {
+    "stage": "Choose event semantics and implement emissions",
+    "min": 80
+   },
+   {
+    "stage": "Add tests for additions and removals",
+    "min": 75
+   },
+   {
+    "stage": "Verify consumers and duplicate-event behavior",
+    "min": 55
+   },
+   {
+    "stage": "Document and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 305,
+  "reconcile": "Reusing an existing event could make this somewhat faster than a typical cross-cutting event change.",
+  "risks": "Multiple content mutation paths or public event compatibility may require more extensive work; moderately likely.",
+  "estimate_min": 305,
+  "low_min": 130,
+  "high_min": 750
+ },
+ {
+  "item_id": "OLMIS-7519",
+  "kind": "Order-list UI and draft workflow feature",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "Inspect order listing, APIs, and draft edit flow",
+    "min": 90
+   },
+   {
+    "stage": "Implement requisition-less order listing and columns",
+    "min": 120
+   },
+   {
+    "stage": "Implement status-specific edit action and routing",
+    "min": 100
+   },
+   {
+    "stage": "Add unit and integration tests",
+    "min": 120
+   },
+   {
+    "stage": "Verify draft and standard order workflows",
+    "min": 75
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 530,
+  "reconcile": "The sum assumes existing APIs and draft loading can be reused; otherwise the feature will be larger.",
+  "risks": "Listing APIs may omit drafts or the create page may not support loading saved orders; moderately likely.",
+  "estimate_min": 530,
+  "low_min": 240,
+  "high_min": 1300
+ },
+ {
+  "item_id": "mteb-leaderboard",
+  "kind": "Leaderboard research and command-line submission",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Find Scandinavian leaderboard and historical snapshot",
+    "min": 20
+   },
+   {
+    "stage": "Determine top model by requested metric",
+    "min": 15
+   },
+   {
+    "stage": "Write and verify result file",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "The historical cutoff makes this slightly harder than a current leaderboard lookup.",
+  "risks": "A dated snapshot may be difficult to locate or leaderboard results may have changed; moderately likely.",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 120
+ },
+ {
+  "item_id": "OLMIS-2292",
+  "kind": "REST API documentation and schema task",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect endpoints and existing search documentation",
+    "min": 45
+   },
+   {
+    "stage": "Define and reconcile request and response schemas",
+    "min": 75
+   },
+   {
+    "stage": "Write endpoint descriptions and RAML changes",
+    "min": 55
+   },
+   {
+    "stage": "Validate generated Swagger and review",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "The existing search endpoint provides a useful template for the three changes.",
+  "risks": "Actual payload variants or RAML schema reuse may require additional investigation; moderately likely.",
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 520
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "kind": "Black-box hypothesis identification at a Linux command line",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Inspect task and attempt to locate candidate hypotheses",
+    "min": 20
+   },
+   {
+    "stage": "Design and run distinguishing queries if candidates are available",
+    "min": 30
+   },
+   {
+    "stage": "Verify and submit letter",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "The estimate assumes the externally stored candidate list can be accessed; without it the requested letter cannot be reliably identified.",
+  "risks": "The candidate list is explicitly unavailable, making the task potentially impossible to complete; likelihood of a major overrun is high.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_36",
+  "kind": "Merger restructuring cost research in annual filings",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Find merger restructuring disclosure",
+    "min": 12
+   },
+   {
+    "stage": "Identify cumulative cost through year end",
+    "min": 10
+   },
+   {
+    "stage": "Verify and report amount",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 27,
+  "reconcile": "The distinction between cumulative costs and annual charges requires modest extra checking.",
+  "risks": "Multiple restructuring programs or categories could require reconciliation; moderately likely.",
+  "estimate_min": 27,
+  "low_min": 12,
+  "high_min": 65
+ },
+ {
+  "item_id": "vals_37",
+  "kind": "Quarterly guidance versus actual financial analysis",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find Q3 guidance and Q4 reported margin",
+    "min": 15
+   },
+   {
+    "stage": "Calculate guidance midpoint and basis-point difference",
+    "min": 8
+   },
+   {
+    "stage": "Verify units and report beat or miss",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 28,
+  "reconcile": "The sum is typical for comparing two earnings releases and calculating a spread.",
+  "risks": "Guidance or actual metrics may need to be derived from other disclosed figures; moderately likely.",
+  "estimate_min": 28,
+  "low_min": 12,
+  "high_min": 65
+ },
+ {
+  "item_id": "OLMIS-4398",
+  "kind": "Fulfillment page routing configuration fix",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Reproduce pagination and inspect state configuration",
+    "min": 25
+   },
+   {
+    "stage": "Update URL parameters",
+    "min": 15
+   },
+   {
+    "stage": "Add or adjust routing tests",
+    "min": 35
+   },
+   {
+    "stage": "Verify page and size navigation",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "The suggested one-line fix makes this quicker than a typical UI bug.",
+  "risks": "Pagination state may also depend on controller or backend behavior; moderately likely.",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 260
+ },
+ {
+  "item_id": "sympy__sympy-13878",
+  "kind": "Symbolic statistics distribution implementation",
+  "typical_min": 720,
+  "stages": [
+   {
+    "stage": "Inspect distribution conventions and research formulas",
+    "min": 120
+   },
+   {
+    "stage": "Implement CDFs for listed distributions",
+    "min": 240
+   },
+   {
+    "stage": "Handle supports, special functions, and piecewise cases",
+    "min": 150
+   },
+   {
+    "stage": "Add symbolic and numerical regression tests",
+    "min": 180
+   },
+   {
+    "stage": "Run suite, correct failures, and review",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 780,
+  "reconcile": "The twelve distributions and support-boundary checks justify more than a typical library bug fix.",
+  "risks": "Symbolic simplification, support boundaries, or parameter conventions may require substantial extra work; moderately likely.",
+  "estimate_min": 780,
+  "low_min": 360,
+  "high_min": 1800
+ },
+ {
+  "item_id": "vals_34",
+  "kind": "EBITDA reconciliation research",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Find 2023 EBITDA reconciliation",
+    "min": 12
+   },
+   {
+    "stage": "Compare adjustment amounts and identify largest",
+    "min": 8
+   },
+   {
+    "stage": "Verify units and report",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "This is typical for a single-period reconciliation lookup.",
+  "risks": "Different EBITDA definitions or positive and negative adjustments could require clarification; moderately likely.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-16950",
+  "kind": "Django admin inline formset regression fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce with model and inline setup",
+    "min": 40
+   },
+   {
+    "stage": "Trace default and foreign-key formset handling",
+    "min": 65
+   },
+   {
+    "stage": "Implement fix",
+    "min": 40
+   },
+   {
+    "stage": "Add tests for generated and existing target values",
+    "min": 60
+   },
+   {
+    "stage": "Run related tests and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 235,
+  "reconcile": "The sum is typical for a formset bug involving model defaults and non-primary-key relations.",
+  "risks": "Fixing default handling may affect other inline and primary-key cases; moderately likely.",
+  "estimate_min": 235,
+  "low_min": 100,
+  "high_min": 570
+ },
+ {
+  "item_id": "vals_16",
+  "kind": "Multi-year financial ratio analysis",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find revenue and gross booking values for three years",
+    "min": 15
+   },
+   {
+    "stage": "Calculate and check annual take rates",
+    "min": 10
+   },
+   {
+    "stage": "Write trend comment",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "The sum is typical for a three-year ratio calculation using company disclosures.",
+  "risks": "Figures may be spread across releases or rounded differently; low to moderate likelihood.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 65
+ },
+ {
+  "item_id": "vals_49",
+  "kind": "Multi-quarter guidance and gross profit analysis",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Determine relevant four quarters and collect releases",
+    "min": 25
+   },
+   {
+    "stage": "Extract revenue guidance, margins, and actual results",
+    "min": 25
+   },
+   {
+    "stage": "Calculate quarterly beats and average percentage",
+    "min": 20
+   },
+   {
+    "stage": "Check arithmetic and format response",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Four guidance-to-actual comparisons make this substantially longer than a single filing lookup.",
+  "risks": "Quarter selection or unavailable directly reported non-GAAP gross profit may require additional reconciliation; moderately likely.",
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 180
+ },
+ {
+  "item_id": "django__django-11964",
+  "kind": "Django enumeration string representation fix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect choices enum implementation",
+    "min": 30
+   },
+   {
+    "stage": "Determine compatible string behavior",
+    "min": 40
+   },
+   {
+    "stage": "Implement change",
+    "min": 25
+   },
+   {
+    "stage": "Add tests for text and integer choices",
+    "min": 45
+   },
+   {
+    "stage": "Run tests and review compatibility",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "The example isolates the behavior, though enum compatibility needs careful testing.",
+  "risks": "Changing string conversion may affect serialization or existing enum behavior; moderately likely.",
+  "estimate_min": 170,
+  "low_min": 70,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_24",
+  "kind": "Annual-report regulatory risk summary",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Find FY2024 10-K risk disclosures",
+    "min": 10
+   },
+   {
+    "stage": "Identify and organize regulatory risks",
+    "min": 25
+   },
+   {
+    "stage": "Draft and check concise summary",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "A comprehensive risk summary takes longer than a single-number filing lookup.",
+  "risks": "Relevant risks may be scattered across several sections, increasing reading time; moderately likely.",
+  "estimate_min": 50,
+  "low_min": 22,
+  "high_min": 110
+ }
+]

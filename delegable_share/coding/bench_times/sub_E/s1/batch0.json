@@ -1,0 +1,247 @@
+[
+ {
+  "item_id": "vals_25",
+  "reasoning": "Find the employee-location split in Microsoft's FY2024 10-K and compute the non-US share, showing the numbers. The main risk is that the filing gives only a rounded US/international headcount, so the split needs extra checking.",
+  "estimate_min": 10,
+  "low_min": 4,
+  "high_min": 35
+ },
+ {
+  "item_id": "distribution-search",
+  "reasoning": "Need a 150,000-entry distribution where forward and backward KL from uniform both equal 10 within 0.001. A two-level or parametric family plus a root-finder in numpy/scipy works, but the two constraints interact and need tuning. The most likely cause of a long overrun is numerical precision problems with tiny probabilities.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 300
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "reasoning": "Fix DataVariables so that it no longer assumes every coord name is in _variables, probably by changing __len__ and iteration, then check that reset_index and repr work. It needs reading the index-refactor code and adding a test. A deeper change to reset_index semantics would take several times longer.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 300
+ },
+ {
+  "item_id": "FE-3300",
+  "reasoning": "Add include/exclude handling to the Mercurial slurper, reusing git's logic, with copy/move edge cases and new slurp tests. This is a multi-part feature in an unfamiliar SCM integration. The most likely cause of overrun is that the copy/move semantics are hard to get right.",
+  "estimate_min": 480,
+  "low_min": 120,
+  "high_min": 2400
+ },
+ {
+  "item_id": "OLMIS-5242",
+  "reasoning": "Set the supervisory node to null on rejection in the requisition service and add or update a test. The fix is described in the issue, so the work is locating the reject code and verifying the workflow. An overrun would most likely come from the knock-on effects on emergency requisitions.",
+  "estimate_min": 90,
+  "low_min": 25,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-26056",
+  "reasoning": "The server C code logs an error because a failed DB transaction is followed by further queries when relinking a template. This requires reproducing it with the large template and finding the failing statement. The most likely overrun is that the root cause lies in a DB error such as a duplicate or size limit.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_16",
+  "reasoning": "Pull Airbnb's revenue and gross booking value for 2022-2024 from the filings, compute three ratios, and write one sentence on the trend. The most likely overrun is that the GBV figures are hard to locate or need reconciling.",
+  "estimate_min": 15,
+  "low_min": 6,
+  "high_min": 45
+ },
+ {
+  "item_id": "qemu-startup",
+  "reasoning": "Launch qemu with an ISO, a telnet serial console on port 6665, running in the background, and wait until the login prompt appears. Getting the flags right (nographic, serial telnet, nowait) takes some trial and error. The most likely overrun is boot or serial-console problems with the image.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 180
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "reasoning": "The rst_prolog insertion in the docutils preprocessing step treats a domain-role heading as a field list, so the prolog breaks the title. The fix is in a small regex or logic change in rst.py, but it needs diagnosis and a test. An overrun would come from a fix that breaks other docinfo cases.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 400
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "reasoning": "Write a Flask app with one /hello route, run it in the background and test it with curl. This is a very short exercise. The most likely overrun is a port or background-process problem.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 30
+ },
+ {
+  "item_id": "merge-diff-arc-agi-task",
+  "reasoning": "Initialise a repo, fetch two bundles into named branches, merge with conflicts, and infer an ARC-style grid mapping from examples so algo.py generalises. The git part is routine, but the puzzle must be inferred and must generalise. The most likely overrun is a hard-to-spot transformation rule.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 300
+ },
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "reasoning": "Find the CrowS-Pairs table in the LLaMA paper and count the categories where LLaMA's bias score is higher than GPT-3's. The PDF text extraction of the table may be awkward, which is the most likely cause of overrun.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_07",
+  "reasoning": "Find in TKO's filings the total consideration paid for the Endeavor assets at close of the transaction. Needs to pick the right figure from the purchase accounting note. An overrun would come from several candidate totals in the filings.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 60
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "Run the tests of a small ORM and fix all failures. Several bugs are likely, each needing reading of the code and re-running. The most likely overrun is a subtle bug that hides behind others.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 150
+ },
+ {
+  "item_id": "ZBX-26410",
+  "reasoning": "HA manager logic in Zabbix server: a node that has recovered from a pause must detect it was taken over and go to standby. Needs understanding of the HA state machine, a reproduction that needs a paused VM, and care about timing. The most likely overrun is that the fix is tangled with the DB timestamp logic.",
+  "estimate_min": 300,
+  "low_min": 80,
+  "high_min": 1500
+ },
+ {
+  "item_id": "vals_38",
+  "reasoning": "List the financial metrics that Delta guides on in quarterly earnings releases, by reading a couple of recent releases. The most likely overrun is that the list varies between quarters.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 45
+ },
+ {
+  "item_id": "ZBX-26256",
+  "reasoning": "Scheduled reports with exact dates never trigger, so one needs to find the cause in the PHP front end or the report manager in C, reproduce it, and fix it; docs may need updating. The most likely overrun is that the bug is in the date calculation across components.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 1200
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "Search the locally saved paper and pages for the continuous control results table and find the environment where PPO is below the random baseline. The most likely overrun is that the data are in a figure or an ambiguous table.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_10",
+  "reasoning": "Look up the shares outstanding by class on the ABNB 10-K cover page and format them. This is a quick lookup. The risk is two share classes being confused.",
+  "estimate_min": 6,
+  "low_min": 3,
+  "high_min": 25
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "Debug a self-hosting compiler crash caused by a modified major-heap sweep with run-length compressed free space. Needs building the compiler, bisecting the change, and reasoning about GC invariants. The most likely overrun is a subtle memory-corruption bug that needs heavy debugging.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 900
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "Learn an unknown language from sample programs by experiment, without reverse-engineering the interpreter, then write an iterative Fibonacci. The language learning dominates. The most likely overrun is unusual semantics such as no loops.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 240
+ },
+ {
+  "item_id": "STCOR-48",
+  "reasoning": "Build a mechanism in the stripes build pipeline to merge translations from all active modules into per-language JSON and load them at start. It touches webpack config and module discovery and needs testing. The most likely overrun is an unexpected build-system constraint.",
+  "estimate_min": 480,
+  "low_min": 120,
+  "high_min": 2400
+ },
+ {
+  "item_id": "vals_09",
+  "reasoning": "Pull Palantir's 2022 and 2024 revenue and compute the two-year CAGR. This is a quick lookup and calculation.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 25
+ },
+ {
+  "item_id": "CRUC-6315",
+  "reasoning": "Make config.xml writes safe by writing to a temp file and renaming atomically, with a disk-full check. Straightforward in concept but needs finding the write path and testing the failure. The most likely overrun is that several writers exist.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_24",
+  "reasoning": "Read the regulatory risk section of Paylocity's FY2024 10-K and summarise it. The section is long, so a fair summary needs careful reading. The most likely overrun is that the risks are spread across several sections.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 75
+ },
+ {
+  "item_id": "vals_22",
+  "reasoning": "Find in Smucker's filings or releases when production is expected to start in the new McCalla distribution center. A quick search, with the risk that the date is in a specific filing.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 30
+ },
+ {
+  "item_id": "FOLIO-567",
+  "reasoning": "The demo site is unreachable, so one has to check the hosting, restart or redeploy instances and verify. Time depends entirely on what failed. The most likely overrun is a deeper infrastructure failure such as a lost instance.",
+  "estimate_min": 60,
+  "low_min": 10,
+  "high_min": 600
+ },
+ {
+  "item_id": "BAM-658",
+  "reasoning": "Change the project dropdown ordering to case-insensitive alphabetical in one place and test. The most likely overrun is finding that the sort happens in a different layer than expected.",
+  "estimate_min": 60,
+  "low_min": 15,
+  "high_min": 360
+ },
+ {
+  "item_id": "CWD-1589",
+  "reasoning": "Add full name to the user picker search matching in Crowd, in the same way as the User Browser screen. Needs finding the query and perhaps adding a test. The most likely overrun is that the picker uses a different query path that needs a larger change.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 600
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "reasoning": "Apply a CSS text-transform for the Find Bar group labels per the decision. A small front-end change. The most likely overrun is that the label styling is in a shared theme and has side effects.",
+  "estimate_min": 60,
+  "low_min": 15,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "reasoning": "An error appears after a successful authorise action, so one has to reproduce it in the UI, trace which call fails afterwards, and fix it. The most likely overrun is that the failing step is in a different microservice and hard to reproduce.",
+  "estimate_min": 150,
+  "low_min": 30,
+  "high_min": 900
+ },
+ {
+  "item_id": "UIIN-57",
+  "reasoning": "Add a location filter to inventory search in the UI, using shelving locations from settings, and the note says it needs discussion with developers. It needs a new filter component, data fetching and wiring to the search query. The most likely overrun is design uncertainty.",
+  "estimate_min": 300,
+  "low_min": 60,
+  "high_min": 1500
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "In to_unstacked_dataset the single-dimension case produces conflicting coordinate values, so the fix is to drop the stacked coordinate when selecting each variable and to add a test. The most likely overrun is other edge cases in the round trip.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 300
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "reasoning": "Learn an unknown language from the examples and write a Collatz step counter, which needs loops and conditionals, likely harder than Fibonacci in a strange language. The most likely overrun is missing a primitive such as modulo or division.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 300
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "StratifiedKFold shuffles fold order rather than samples within each stratum, so the fix is to shuffle within classes and adjust the allocation, plus update tests and docs. The most likely overrun is keeping other tests and existing behaviour consistent.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 360
+ }
+]

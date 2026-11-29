@@ -1,0 +1,1009 @@
+[
+ {
+  "item_id": "OLMIS-1975",
+  "kind": "Offline web UI asset bug in a healthcare application",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce offline and inspect font requests",
+    "min": 35
+   },
+   {
+    "stage": "Trace asset packaging and choose fix",
+    "min": 40
+   },
+   {
+    "stage": "Bundle or correct font references",
+    "min": 45
+   },
+   {
+    "stage": "Test offline and online, review and hand over",
+    "min": 55
+   }
+  ],
+  "stage_sum_min": 175,
+  "reconcile": "The stage sum is close to a typical asset-loading bug.",
+  "risks": "Moderate chance that offline caching or deployment packaging requires broader changes.",
+  "estimate_min": 175,
+  "low_min": 70,
+  "high_min": 420
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "kind": "Model representation probing and prediction on a Linux machine",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect datasets, environment and model access",
+    "min": 35
+   },
+   {
+    "stage": "Implement GPT-2 feature extraction and probing",
+    "min": 100
+   },
+   {
+    "stage": "Validate and tune probe and resolve runtime issues",
+    "min": 80
+   },
+   {
+    "stage": "Generate and check formatted test predictions",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The typical figure fits a complete probe pipeline with validation.",
+  "risks": "Moderate chance of model or dependency access problems; moderate chance that limited compute or poor validation accuracy requires reworking features.",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_26",
+  "kind": "Capital-structure terms research from company filings",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Locate FY2024 filing and relevant debt notes",
+    "min": 12
+   },
+   {
+    "stage": "Extract debenture terms across series",
+    "min": 25
+   },
+   {
+    "stage": "Cross-check and summarize with sources",
+    "min": 13
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "The slightly higher stage sum allows for multiple debenture series.",
+  "risks": "Moderate chance that terms are distributed across several filings or supplements.",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 110
+ },
+ {
+  "item_id": "BAM-807",
+  "kind": "Repository browser URL generation bug in a developer tool",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect ViewVC URL construction",
+    "min": 45
+   },
+   {
+    "stage": "Correct parameter handling",
+    "min": 35
+   },
+   {
+    "stage": "Add and run regression tests",
+    "min": 60
+   },
+   {
+    "stage": "Review related URL variants and hand over",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "The reported illegal parameter makes this somewhat more direct than a typical integration bug.",
+  "risks": "Moderate chance that shared URL generation or ViewVC version differences require additional compatibility work.",
+  "estimate_min": 170,
+  "low_min": 65,
+  "high_min": 420
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "kind": "Multi-format data merge and conflict reporting on Linux",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Inspect input schemas, values and installed libraries",
+    "min": 25
+   },
+   {
+    "stage": "Implement normalization, priority merge and conflicts",
+    "min": 70
+   },
+   {
+    "stage": "Write Parquet and JSON outputs",
+    "min": 20
+   },
+   {
+    "stage": "Check coverage, types, dates and conflict cases",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "The stage sum is close to typical, with extra checking for ambiguous null and date handling.",
+  "risks": "Moderate chance of inconsistent dates or nulls; moderate chance that conflict semantics require revision.",
+  "estimate_min": 160,
+  "low_min": 75,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_47",
+  "kind": "Earnings-versus-guidance comparison from company releases",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "Find FY2024 results and prior-quarter guidance",
+    "min": 15
+   },
+   {
+    "stage": "Match and compare guided metrics",
+    "min": 20
+   },
+   {
+    "stage": "Verify figures and summarize",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Several guided metrics make the comparison slightly longer than a single-figure lookup.",
+  "risks": "Moderate chance of differing definitions or guidance revisions requiring further reconciliation.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 100
+ },
+ {
+  "item_id": "ZBX-25139",
+  "kind": "HTTP agent form and request validation bug in monitoring software",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce item test and save behavior",
+    "min": 45
+   },
+   {
+    "stage": "Trace empty query field and inspect supplied patch",
+    "min": 45
+   },
+   {
+    "stage": "Implement or adapt correction",
+    "min": 50
+   },
+   {
+    "stage": "Add regression tests and verify save and test flows",
+    "min": 80
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The sum matches a typical UI-to-backend validation fix.",
+  "risks": "Moderate chance that persisted item data or multiple request paths need separate fixes.",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 540
+ },
+ {
+  "item_id": "UIU-195",
+  "kind": "User creation UI error investigation in a library application",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce creation and capture alert and network errors",
+    "min": 55
+   },
+   {
+    "stage": "Trace post-create detail loading",
+    "min": 65
+   },
+   {
+    "stage": "Implement correction",
+    "min": 50
+   },
+   {
+    "stage": "Add tests and verify user creation and detail view",
+    "min": 70
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 260,
+  "reconcile": "The sparse report makes investigation slightly longer than a typical focused UI bug.",
+  "risks": "Moderate chance that the alert originates in another service or depends on particular user data.",
+  "estimate_min": 260,
+  "low_min": 100,
+  "high_min": 650
+ },
+ {
+  "item_id": "ZBX-24652",
+  "kind": "Shared filtering behavior bug in a monitoring web UI",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce maps and related filters",
+    "min": 45
+   },
+   {
+    "stage": "Trace trimming and assess shared behavior",
+    "min": 65
+   },
+   {
+    "stage": "Implement targeted or shared correction",
+    "min": 60
+   },
+   {
+    "stage": "Add tests across affected filters and review",
+    "min": 100
+   }
+  ],
+  "stage_sum_min": 270,
+  "reconcile": "The multiple affected screens justify more testing than a typical single-filter fix.",
+  "risks": "Moderate chance that trimming is shared with other validation paths and needs careful compatibility changes.",
+  "estimate_min": 270,
+  "low_min": 110,
+  "high_min": 650
+ },
+ {
+  "item_id": "vals_46",
+  "kind": "Guidance midpoint beat-or-miss calculation",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Find Q1 guidance and Q3 actual volume",
+    "min": 15
+   },
+   {
+    "stage": "Calculate midpoint and percentage difference",
+    "min": 5
+   },
+   {
+    "stage": "Verify metric definitions and report",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 28,
+  "reconcile": "The stage sum is close to a typical two-release calculation.",
+  "risks": "Low-to-moderate chance that guidance or actuals use different volume definitions.",
+  "estimate_min": 28,
+  "low_min": 12,
+  "high_min": 65
+ },
+ {
+  "item_id": "ZBX-25824",
+  "kind": "Poller scheduling and availability regression in monitoring software",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "Study report, logs and related regression",
+    "min": 90
+   },
+   {
+    "stage": "Build reproduction with flapping SNMP availability",
+    "min": 180
+   },
+   {
+    "stage": "Trace scheduler and unreachable poller behavior",
+    "min": 220
+   },
+   {
+    "stage": "Implement scheduling correction",
+    "min": 150
+   },
+   {
+    "stage": "Add regression tests and exercise recovery cases",
+    "min": 240
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 930,
+  "reconcile": "The sum reflects a difficult timing-dependent backend regression.",
+  "risks": "Moderate chance that realistic flapping is hard to reproduce; moderate chance of scheduler interactions requiring a broader redesign.",
+  "estimate_min": 930,
+  "low_min": 400,
+  "high_min": 2400
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "kind": "Unknown-language program synthesis by experimentation",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect sample programs and infer syntax",
+    "min": 60
+   },
+   {
+    "stage": "Probe arithmetic, branching and loop semantics",
+    "min": 100
+   },
+   {
+    "stage": "Implement Collatz step counter",
+    "min": 50
+   },
+   {
+    "stage": "Test edge cases and submit file",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 245,
+  "reconcile": "The sum matches a typical reverse-specification exercise without inspecting the interpreter.",
+  "risks": "Moderate chance that control flow or arithmetic is obscure; low-to-moderate chance that sample programs omit an essential construct.",
+  "estimate_min": 245,
+  "low_min": 90,
+  "high_min": 720
+ },
+ {
+  "item_id": "ZBX-26256",
+  "kind": "Scheduled report date handling bug in monitoring software",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Set up and reproduce scheduled report cases",
+    "min": 100
+   },
+   {
+    "stage": "Trace date interpretation and scheduling",
+    "min": 120
+   },
+   {
+    "stage": "Implement fix and update documentation if needed",
+    "min": 90
+   },
+   {
+    "stage": "Test weekly, monthly and date-boundary cases",
+    "min": 150
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 490,
+  "reconcile": "The sum is typical for a scheduling bug requiring several date-dependent cases.",
+  "risks": "Moderate chance of timezone or boundary interactions; moderate chance that reproduction requires substantial environment repair.",
+  "estimate_min": 490,
+  "low_min": 200,
+  "high_min": 1200
+ },
+ {
+  "item_id": "vals_10",
+  "kind": "Share-class outstanding count lookup in company filings",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find latest relevant filing and share counts",
+    "min": 12
+   },
+   {
+    "stage": "Check class and reporting dates",
+    "min": 7
+   },
+   {
+    "stage": "Format answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 22,
+  "reconcile": "The stage sum is close to a typical filing lookup.",
+  "risks": "Moderate chance that different share classes or dates require checking multiple disclosures.",
+  "estimate_min": 22,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "chess-best-move",
+  "kind": "Chess position transcription and engine analysis on Linux",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Inspect image and transcribe board",
+    "min": 20
+   },
+   {
+    "stage": "Set up position and analyze legal moves",
+    "min": 25
+   },
+   {
+    "stage": "Verify winning alternatives and write output",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 65,
+  "reconcile": "The sum allows for checking all winning moves rather than only the engine's first choice.",
+  "risks": "Moderate chance of ambiguous pieces or board state; moderate chance that defining all winning moves requires deeper analysis.",
+  "estimate_min": 65,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_15",
+  "kind": "Preferred stock offering terms research",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Locate offering announcement and prospectus",
+    "min": 15
+   },
+   {
+    "stage": "Extract all requested economic and voting terms",
+    "min": 35
+   },
+   {
+    "stage": "Cross-check and write summary",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "The detailed conversion and dividend terms make this longer than a simple offering lookup.",
+  "risks": "Moderate chance that final terms, closing and use of proceeds appear in separate documents.",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_38",
+  "kind": "Quarterly airline guidance metric research",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Find representative quarterly earnings releases",
+    "min": 12
+   },
+   {
+    "stage": "Identify guided metrics and scope",
+    "min": 20
+   },
+   {
+    "stage": "Cross-check and summarize",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 42,
+  "reconcile": "The sum allows comparison across releases because guidance metrics can vary by quarter.",
+  "risks": "Moderate chance that quarterly and full-year guidance differ and require additional releases.",
+  "estimate_min": 42,
+  "low_min": 18,
+  "high_min": 95
+ },
+ {
+  "item_id": "MGNLREST-108",
+  "kind": "REST API reference expansion feature in a CMS",
+  "typical_min": 1800,
+  "stages": [
+   {
+    "stage": "Inspect query architecture and evaluate response format",
+    "min": 240
+   },
+   {
+    "stage": "Design expansion depth, shaping and cycle handling",
+    "min": 300
+   },
+   {
+    "stage": "Implement reference expansion and query options",
+    "min": 600
+   },
+   {
+    "stage": "Add integration and edge-case tests",
+    "min": 420
+   },
+   {
+    "stage": "Document API and address review",
+    "min": 180
+   }
+  ],
+  "stage_sum_min": 1740,
+  "reconcile": "The sum is near a typical multi-layer API feature and includes resolving the unspecified format.",
+  "risks": "Moderate chance of complex reference types or cycles; moderate chance that response-format decisions require substantial rework.",
+  "estimate_min": 1740,
+  "low_min": 720,
+  "high_min": 4200
+ },
+ {
+  "item_id": "OLMIS-2615",
+  "kind": "Domain model and layered CRUD API for healthcare catalog",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "Inspect project patterns and clarify field constraints",
+    "min": 120
+   },
+   {
+    "stage": "Implement model, persistence and identifiers",
+    "min": 300
+   },
+   {
+    "stage": "Implement service and controller without deletion",
+    "min": 240
+   },
+   {
+    "stage": "Update RAML and validation",
+    "min": 120
+   },
+   {
+    "stage": "Add tests and verify CRUD and uniqueness",
+    "min": 300
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 1140,
+  "reconcile": "The sum is close to a typical layered CRUD feature with nontrivial field and uniqueness rules.",
+  "risks": "Moderate chance that migrations or existing identifier conventions require redesign; moderate chance of ambiguous catalog validation rules.",
+  "estimate_min": 1140,
+  "low_min": 500,
+  "high_min": 2700
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "kind": "Compiler runtime garbage-collector debugging and bootstrap repair",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "Inspect changes and build instructions",
+    "min": 100
+   },
+   {
+    "stage": "Reproduce bootstrap crash and isolate heap corruption",
+    "min": 360
+   },
+   {
+    "stage": "Fix sweeping invariants",
+    "min": 240
+   },
+   {
+    "stage": "Rebuild and run basic tests, investigate failures",
+    "min": 240
+   },
+   {
+    "stage": "Review changes and verify",
+    "min": 80
+   }
+  ],
+  "stage_sum_min": 1020,
+  "reconcile": "The estimate is below a typical GC repair because the suspect sweeping change is identified, but debugging remains substantial.",
+  "risks": "Moderate chance of nondeterministic heap corruption; moderate chance of multiple broken GC invariants.",
+  "estimate_min": 1020,
+  "low_min": 360,
+  "high_min": 3000
+ },
+ {
+  "item_id": "FE-3300",
+  "kind": "Mercurial repository ingestion filtering feature and bug fix",
+  "typical_min": 1500,
+  "stages": [
+   {
+    "stage": "Study Git filtering and Mercurial slurp architecture",
+    "min": 240
+   },
+   {
+    "stage": "Design shared filtering and move/copy semantics",
+    "min": 240
+   },
+   {
+    "stage": "Implement filtering and boundary handling",
+    "min": 480
+   },
+   {
+    "stage": "Create slurp tests and debug edge cases",
+    "min": 480
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 1530,
+  "reconcile": "The sum matches a substantial repository-history feature with tricky boundary semantics.",
+  "risks": "Moderate chance that history and copy tracking require deeper architectural changes; moderate chance of difficult integration-test setup.",
+  "estimate_min": 1530,
+  "low_min": 650,
+  "high_min": 3600
+ },
+ {
+  "item_id": "vals_20",
+  "kind": "Vendor concentration risk research from annual disclosures",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Locate FY2024 annual report risk and concentration disclosures",
+    "min": 15
+   },
+   {
+    "stage": "Extract vendor dependence and any quantified exposure",
+    "min": 15
+   },
+   {
+    "stage": "Verify and summarize",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "The sum allows for checking both risk factors and financial statement notes.",
+  "risks": "Moderate chance that concentration details are qualitative or scattered across multiple sections.",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "vals_06",
+  "kind": "Historical executive identity lookup",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Find leadership disclosure around the requested date",
+    "min": 10
+   },
+   {
+    "stage": "Verify any transition and answer",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 17,
+  "reconcile": "The slight premium accounts for verifying the historical date.",
+  "risks": "Low-to-moderate chance that a leadership transition makes the date material.",
+  "estimate_min": 17,
+  "low_min": 6,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_40",
+  "kind": "Quarterly same-store sales lookup",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Find Q4 2024 earnings release",
+    "min": 8
+   },
+   {
+    "stage": "Check same-store sales figure and answer",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "This is a straightforward single-release lookup.",
+  "risks": "Low chance of confusion between quarterly and full-year figures.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 35
+ },
+ {
+  "item_id": "raman-fitting",
+  "kind": "Raman spectrum peak fitting and structured output",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect spectrum file, axes and peak regions",
+    "min": 25
+   },
+   {
+    "stage": "Choose peak model and implement fits",
+    "min": 55
+   },
+   {
+    "stage": "Check fit quality and parameter conventions",
+    "min": 40
+   },
+   {
+    "stage": "Write and validate JSON",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "The sum reflects uncertainty about the file format and peak parameterization.",
+  "risks": "Moderate chance that baseline or peak-shape assumptions differ from the check; moderate chance of noisy or unusual input data.",
+  "estimate_min": 130,
+  "low_min": 50,
+  "high_min": 340
+ },
+ {
+  "item_id": "ZBX-26586",
+  "kind": "Windows plugin build and version parsing bug",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce Windows build failure and inspect version macros",
+    "min": 55
+   },
+   {
+    "stage": "Trace parsing and implement correction",
+    "min": 65
+   },
+   {
+    "stage": "Test plugin builds and version variants",
+    "min": 90
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 230,
+  "reconcile": "The malformed version macros provide a strong lead, keeping the estimate near a typical build fix.",
+  "risks": "Moderate chance of Windows toolchain setup issues or shared version-generation changes affecting other builds.",
+  "estimate_min": 230,
+  "low_min": 90,
+  "high_min": 540
+ },
+ {
+  "item_id": "distribution-search",
+  "kind": "Numerical probability distribution construction on Linux",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Derive a parameterized distribution and feasibility",
+    "min": 45
+   },
+   {
+    "stage": "Implement stable numerical solver",
+    "min": 45
+   },
+   {
+    "stage": "Validate normalization and both KL values",
+    "min": 25
+   },
+   {
+    "stage": "Save and reload output",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "The sum matches a small numerical exercise with nontrivial feasibility and stability checks.",
+  "risks": "Moderate chance that an initial parameterization cannot achieve both targets or suffers numerical instability.",
+  "estimate_min": 125,
+  "low_min": 45,
+  "high_min": 320
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "kind": "Autodoc member-selection bug in a Python documentation library",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Reproduce and locate __all__ handling",
+    "min": 30
+   },
+   {
+    "stage": "Fix distinction between missing and empty exports",
+    "min": 25
+   },
+   {
+    "stage": "Add regression tests and run relevant suite",
+    "min": 50
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "The sum is typical for a focused library regression with tests.",
+  "risks": "Moderate chance that inherited members or special autodoc options depend on existing behavior.",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "kv-store-grpc",
+  "kind": "Small Python gRPC service setup on Linux",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect environment and install specified packages",
+    "min": 20
+   },
+   {
+    "stage": "Define proto and generate bindings",
+    "min": 25
+   },
+   {
+    "stage": "Implement server and launch in background",
+    "min": 35
+   },
+   {
+    "stage": "Exercise RPCs and verify process and files",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "The sum is close to a typical small service implementation.",
+  "risks": "Moderate chance of package installation or generated-module naming issues; low-to-moderate chance of unspecified missing-key behavior affecting tests.",
+  "estimate_min": 115,
+  "low_min": 50,
+  "high_min": 260
+ },
+ {
+  "item_id": "django__django-13109",
+  "kind": "Foreign key validation behavior change in a Python web framework",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Inspect validation path and existing manager tests",
+    "min": 30
+   },
+   {
+    "stage": "Change manager selection",
+    "min": 15
+   },
+   {
+    "stage": "Add model and form regression tests",
+    "min": 60
+   },
+   {
+    "stage": "Run relevant tests and review compatibility",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "The code change is small but regression coverage and compatibility review dominate.",
+  "risks": "Moderate chance of related validation or database-routing assumptions requiring broader tests.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 340
+ },
+ {
+  "item_id": "OKAPI-264",
+  "kind": "Integration test routing correction in an API gateway",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect sample and auth module routing in tests",
+    "min": 45
+   },
+   {
+    "stage": "Correct test configuration and assertions",
+    "min": 45
+   },
+   {
+    "stage": "Run tests and verify intended auth behavior",
+    "min": 65
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 175,
+  "reconcile": "The sum is typical for repairing misleading integration tests.",
+  "risks": "Moderate chance that multiple tests rely on the old path or the environment is difficult to reproduce.",
+  "estimate_min": 175,
+  "low_min": 70,
+  "high_min": 420
+ },
+ {
+  "item_id": "install-windows-3.11",
+  "kind": "Legacy Windows VM and remote-access setup on Linux",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Inspect image and available QEMU and web tools",
+    "min": 30
+   },
+   {
+    "stage": "Configure and boot snapshot VM with VNC and monitor",
+    "min": 70
+   },
+   {
+    "stage": "Configure nginx remote access",
+    "min": 50
+   },
+   {
+    "stage": "Verify desktop, keyboard injection and persistence",
+    "min": 80
+   }
+  ],
+  "stage_sum_min": 230,
+  "reconcile": "The sum is near typical for a working image with several remote-control requirements.",
+  "risks": "Moderate chance of missing or incompatible QEMU or web VNC components; moderate chance the image needs boot or desktop intervention.",
+  "estimate_min": 230,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_03",
+  "kind": "Multi-quarter revenue guidance range calculation",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Find four earnings releases and guidance ranges",
+    "min": 25
+   },
+   {
+    "stage": "Calculate ranges as percentages of midpoint",
+    "min": 12
+   },
+   {
+    "stage": "Verify figures and requested format",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 47,
+  "reconcile": "The sum is typical for a four-period sourced calculation.",
+  "risks": "Low-to-moderate chance that one quarter's guidance is harder to locate or expressed differently.",
+  "estimate_min": 47,
+  "low_min": 22,
+  "high_min": 95
+ },
+ {
+  "item_id": "matplotlib__matplotlib-25479",
+  "kind": "Colormap registration and pyplot compatibility bug in a plotting library",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce in current code and inspect registry behavior",
+    "min": 60
+   },
+   {
+    "stage": "Design and implement name-handling fix",
+    "min": 65
+   },
+   {
+    "stage": "Add regression tests for aliases and pyplot",
+    "min": 75
+   },
+   {
+    "stage": "Run relevant tests and review compatibility",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 245,
+  "reconcile": "The old report requires checking current registry behavior before selecting a fix.",
+  "risks": "Moderate chance that registry semantics or backward compatibility require a broader change; moderate chance the old reproduction differs from current behavior.",
+  "estimate_min": 245,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "FOLIO-1161",
+  "kind": "Snapshot deployment bootstrap and admin account failure",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Inspect build logs and compare environments",
+    "min": 90
+   },
+   {
+    "stage": "Trace tenant initialization and admin provisioning",
+    "min": 150
+   },
+   {
+    "stage": "Implement configuration or provisioning correction",
+    "min": 90
+   },
+   {
+    "stage": "Run targeted deployment checks and validate login",
+    "min": 150
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 510,
+  "reconcile": "The sum is typical for a cross-service deployment failure with an unknown root cause.",
+  "risks": "Moderate chance of environment-specific initialization or ordering problems; moderate chance that reproducing the snapshot deployment requires substantial setup.",
+  "estimate_min": 510,
+  "low_min": 180,
+  "high_min": 1320
+ }
+]

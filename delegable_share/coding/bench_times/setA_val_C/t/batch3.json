@@ -1,0 +1,1005 @@
+[
+ {
+  "item_id": "UIU-206",
+  "kind": "Internationalization change in a library-management UI",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Find message usages and locale conventions",
+    "min": 25
+   },
+   {
+    "stage": "Implement ICU plural messages and update call sites",
+    "min": 55
+   },
+   {
+    "stage": "Test counts and locales, including regressions",
+    "min": 55
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "Slightly below typical because the affected message and call site are identified.",
+  "risks": "Multiple locales or translation workflows needing adjustment are moderately likely to increase the time substantially.",
+  "estimate_min": 150,
+  "low_min": 65,
+  "high_min": 360
+ },
+ {
+  "item_id": "overfull-hbox",
+  "kind": "Constrained LaTeX troubleshooting on Linux",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect files and compile to locate warnings",
+    "min": 20
+   },
+   {
+    "stage": "Find allowed synonym substitutions and iterate",
+    "min": 75
+   },
+   {
+    "stage": "Verify clean compilation and permitted edits",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "The typical figure fits an iterative layout problem with unknown document size.",
+  "risks": "Many interacting overfull lines or sparse synonym choices could require extensive search; likelihood is uncertain without the files.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_42",
+  "kind": "Revenue-growth decomposition using company filings",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "Find revenue and volume disclosures for both years",
+    "min": 30
+   },
+   {
+    "stage": "Define and calculate take-rate and volume contributions",
+    "min": 30
+   },
+   {
+    "stage": "Check figures and explain attribution",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Close to typical; the decomposition requires consistent definitions and a stated attribution method.",
+  "risks": "Inconsistent segment metrics or ambiguity in allocating the interaction effect are moderately likely to complicate the analysis.",
+  "estimate_min": 80,
+  "low_min": 35,
+  "high_min": 180
+ },
+ {
+  "item_id": "MGNLUI-2614",
+  "kind": "Action-bar button styling bug in a CMS",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect button layout",
+    "min": 35
+   },
+   {
+    "stage": "Implement long-label styling",
+    "min": 45
+   },
+   {
+    "stage": "Test lengths, layouts, and other button states",
+    "min": 65
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "Somewhat below typical because the reported failure points directly to the action-bar styling.",
+  "risks": "Fixed-height or responsive-layout constraints may require broader component changes; this is moderately likely.",
+  "estimate_min": 160,
+  "low_min": 70,
+  "high_min": 360
+ },
+ {
+  "item_id": "django__django-15103",
+  "kind": "Python library API and template-filter enhancement",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Inspect implementation and existing tests",
+    "min": 25
+   },
+   {
+    "stage": "Make ID optional in utility and template filter",
+    "min": 35
+   },
+   {
+    "stage": "Add tests and documentation",
+    "min": 55
+   },
+   {
+    "stage": "Run checks and review compatibility",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Close to typical for a small public API change with tests and documentation.",
+  "risks": "Different template-filter and utility behavior or escaping edge cases may require extra work; likelihood is moderate.",
+  "estimate_min": 140,
+  "low_min": 65,
+  "high_min": 300
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11510",
+  "kind": "Documentation parser and event-handling bug",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce and trace include reading and events",
+    "min": 90
+   },
+   {
+    "stage": "Design and implement include-source handling",
+    "min": 120
+   },
+   {
+    "stage": "Add regression tests for includes and event behavior",
+    "min": 100
+   },
+   {
+    "stage": "Run checks, document semantics, and review",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "The typical figure fits because included sources and document-level events have nontrivial semantics.",
+  "risks": "Docutils include internals or compatibility with existing event listeners could force a redesign; moderately likely.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_14",
+  "kind": "Inventory-turnover calculation from annual filings",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find cost of sales and beginning and ending inventory",
+    "min": 15
+   },
+   {
+    "stage": "Calculate turnover using average inventory",
+    "min": 5
+   },
+   {
+    "stage": "Verify and present result",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Slightly below typical because this is a standard calculation from a single annual report.",
+  "risks": "Unclear cost-of-sales or inventory definitions may require additional reconciliation; relatively unlikely.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 55
+ },
+ {
+  "item_id": "pypi-server",
+  "kind": "Python packaging and local package-index setup",
+  "typical_min": 100,
+  "stages": [
+   {
+    "stage": "Inspect environment and choose server setup",
+    "min": 15
+   },
+   {
+    "stage": "Implement and build the package",
+    "min": 25
+   },
+   {
+    "stage": "Configure and start package server",
+    "min": 30
+   },
+   {
+    "stage": "Test clean pip install and function",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "Close to typical for a small package plus a working local service.",
+  "risks": "Missing build or server dependencies and service persistence issues are moderately likely to extend setup.",
+  "estimate_min": 95,
+  "low_min": 45,
+  "high_min": 220
+ },
+ {
+  "item_id": "cancel-async-tasks",
+  "kind": "Async Python concurrency and cancellation implementation",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Clarify and design concurrency and cancellation behavior",
+    "min": 25
+   },
+   {
+    "stage": "Implement task scheduling and cleanup",
+    "min": 35
+   },
+   {
+    "stage": "Test concurrency, exceptions, and cancellation",
+    "min": 50
+   },
+   {
+    "stage": "Review and deliver file",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "The typical figure fits because cancellation and cleanup need deliberate testing beyond the basic semaphore.",
+  "risks": "Keyboard-interrupt handling or exception propagation may expose subtle cleanup races; moderately likely.",
+  "estimate_min": 120,
+  "low_min": 55,
+  "high_min": 270
+ },
+ {
+  "item_id": "django__django-12708",
+  "kind": "Database schema migration bug in Django",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce and trace constraint introspection",
+    "min": 75
+   },
+   {
+    "stage": "Implement safe constraint selection",
+    "min": 90
+   },
+   {
+    "stage": "Add migration and backend regression tests",
+    "min": 110
+   },
+   {
+    "stage": "Investigate index-declaration transition and review",
+    "min": 60
+   },
+   {
+    "stage": "Run checks and document outcome",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "Typical is appropriate because overlapping constraints and index transitions affect backend-specific schema behavior.",
+  "risks": "Backend-specific introspection or preserving indexes during declaration changes could require substantial redesign; moderately likely.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "MGNLUI-4721",
+  "kind": "CMS design-system button state implementation",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Inspect mockups and inventory button variants",
+    "min": 55
+   },
+   {
+    "stage": "Implement default, hover, and pressed styles",
+    "min": 125
+   },
+   {
+    "stage": "Check variants and exclude action-bar and focus changes",
+    "min": 110
+   },
+   {
+    "stage": "Fix visual regressions and hand over",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 330,
+  "reconcile": "Near typical for a multi-component visual change with explicit exclusions.",
+  "risks": "Shared styling or inaccessible design details may cause extensive visual regression work; moderately likely.",
+  "estimate_min": 330,
+  "low_min": 150,
+  "high_min": 720
+ },
+ {
+  "item_id": "django__django-15503",
+  "kind": "Cross-database JSON lookup bug in Django",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce and trace JSON path compilation",
+    "min": 65
+   },
+   {
+    "stage": "Fix numeric object-key path handling",
+    "min": 90
+   },
+   {
+    "stage": "Add tests for lookup variants and nested paths",
+    "min": 100
+   },
+   {
+    "stage": "Check backend compatibility and review",
+    "min": 55
+   }
+  ],
+  "stage_sum_min": 310,
+  "reconcile": "Slightly below typical because the affected lookups and database behavior are well specified.",
+  "risks": "Backend-specific JSON path syntax or unavailable database test environments may substantially extend verification; moderately likely.",
+  "estimate_min": 310,
+  "low_min": 135,
+  "high_min": 750
+ },
+ {
+  "item_id": "video-processing",
+  "kind": "Computer-vision jump-event detection script",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "Inspect example video and establish frame references",
+    "min": 120
+   },
+   {
+    "stage": "Develop background subtraction and athlete tracking",
+    "min": 240
+   },
+   {
+    "stage": "Develop and tune takeoff and landing detection",
+    "min": 300
+   },
+   {
+    "stage": "Test robustness and TOML output, then revise",
+    "min": 240
+   }
+  ],
+  "stage_sum_min": 900,
+  "reconcile": "Typical is appropriate for an underspecified vision problem requiring empirical tuning.",
+  "risks": "Occlusion, motion blur, or variation among hidden videos may make reliable event detection much harder; likelihood is substantial but unknown from the text.",
+  "estimate_min": 900,
+  "low_min": 360,
+  "high_min": 2400
+ },
+ {
+  "item_id": "sympy__sympy-18199",
+  "kind": "Number-theory function bug in a Python library",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Inspect root algorithm and reproduce cases",
+    "min": 30
+   },
+   {
+    "stage": "Implement zero-residue handling safely",
+    "min": 35
+   },
+   {
+    "stage": "Add prime and composite modulus regression tests",
+    "min": 55
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Slightly below typical because the failing case is precise, although modulus edge cases need care.",
+  "risks": "Composite-modulus behavior or return conventions may complicate a seemingly simple special case; moderately likely.",
+  "estimate_min": 140,
+  "low_min": 55,
+  "high_min": 330
+ },
+ {
+  "item_id": "django__django-15957",
+  "kind": "ORM prefetch feature with per-parent queryset slices",
+  "typical_min": 720,
+  "stages": [
+   {
+    "stage": "Trace prefetch implementations and backend capabilities",
+    "min": 120
+   },
+   {
+    "stage": "Design and implement per-parent window filtering",
+    "min": 240
+   },
+   {
+    "stage": "Test relation types, ordering, and backend limitations",
+    "min": 240
+   },
+   {
+    "stage": "Document behavior and review regressions",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 690,
+  "reconcile": "Close to typical for an ORM feature spanning relationship types and database capabilities.",
+  "risks": "Many-to-many joins or databases without window functions may require significant design changes; moderately likely.",
+  "estimate_min": 690,
+  "low_min": 300,
+  "high_min": 1500
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "kind": "Intermittent authorization/loading-state bug in a web app",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Set up users and reproduce intermittent failure",
+    "min": 85
+   },
+   {
+    "stage": "Trace authorization errors and loading lifecycle",
+    "min": 75
+   },
+   {
+    "stage": "Fix spinner cleanup",
+    "min": 55
+   },
+   {
+    "stage": "Test repeated failures and normal loading",
+    "min": 70
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "Typical fits because the bug is intermittent and requires a multi-user workflow.",
+  "risks": "Rare timing races or shared loading-state interactions are moderately likely to make reproduction and verification much longer.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 750
+ },
+ {
+  "item_id": "django__django-15252",
+  "kind": "Multi-database migration-recorder behavior change",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Trace router, recorder, and migration lifecycle",
+    "min": 100
+   },
+   {
+    "stage": "Design and implement router-aware behavior",
+    "min": 140
+   },
+   {
+    "stage": "Test migration operations and multi-database edge cases",
+    "min": 160
+   },
+   {
+    "stage": "Review compatibility and documentation",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 460,
+  "reconcile": "Close to typical because recorder behavior affects migration state across databases.",
+  "risks": "Existing-table handling and migration-state consistency may conflict with router semantics; moderately likely to require redesign.",
+  "estimate_min": 460,
+  "low_min": 200,
+  "high_min": 1050
+ },
+ {
+  "item_id": "metr_local_research__atari_epochs",
+  "kind": "Locate a numerical parameter in local research documents",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find the original PPO paper and relevant section",
+    "min": 10
+   },
+   {
+    "stage": "Verify Atari-specific epoch count and answer",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Typical fits a focused source lookup with a short answer.",
+  "risks": "Scattered supplementary material or ambiguous terminology could extend the search; relatively unlikely.",
+  "estimate_min": 20,
+  "low_min": 7,
+  "high_min": 50
+ },
+ {
+  "item_id": "pytorch-model-cli",
+  "kind": "MNIST inference executable and model artifact creation",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "Inspect available assets and toolchain",
+    "min": 70
+   },
+   {
+    "stage": "Obtain or train a suitable model and export weights",
+    "min": 240
+   },
+   {
+    "stage": "Implement binary image preprocessing and inference",
+    "min": 300
+   },
+   {
+    "stage": "Build, test predictions, and prepare artifacts",
+    "min": 200
+   }
+  ],
+  "stage_sum_min": 810,
+  "reconcile": "Below typical if suitable model assets exist, but the prompt leaves their availability and expected accuracy unspecified.",
+  "risks": "Missing trained weights or image/model format expectations may require substantial model development and debugging; likelihood is uncertain.",
+  "estimate_min": 810,
+  "low_min": 300,
+  "high_min": 2100
+ },
+ {
+  "item_id": "vals_27",
+  "kind": "Financial filing lookup and cash-requirements calculation",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find the relevant contractual cash requirements table",
+    "min": 15
+   },
+   {
+    "stage": "Identify and calculate the 2025 total",
+    "min": 10
+   },
+   {
+    "stage": "Verify and report the figure",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Typical fits a focused filing lookup with a possible aggregation.",
+  "risks": "The relevant reporting period or table definition may be ambiguous; moderately unlikely.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 65
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "kind": "CMS token-field component feature and action refactor",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Inspect component, existing actions, and usage",
+    "min": 80
+   },
+   {
+    "stage": "Implement clear-all component behavior",
+    "min": 140
+   },
+   {
+    "stage": "Refactor generic content-tag action",
+    "min": 100
+   },
+   {
+    "stage": "Test component and integrations",
+    "min": 120
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 470,
+  "reconcile": "Close to typical for a component change spanning existing action integrations.",
+  "risks": "Differences between tag implementations or component API compatibility could substantially expand the refactor; moderately likely.",
+  "estimate_min": 470,
+  "low_min": 200,
+  "high_min": 1050
+ },
+ {
+  "item_id": "MGNLDAM-759",
+  "kind": "CMS rich-text editor plugin packaging bug",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Reproduce and trace missing plugin resource",
+    "min": 70
+   },
+   {
+    "stage": "Restore or correctly package plugin and configuration",
+    "min": 100
+   },
+   {
+    "stage": "Build and test rich-text dialog and file browser",
+    "min": 100
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 290,
+  "reconcile": "Close to typical for a resource-packaging bug with an end-to-end UI check.",
+  "risks": "Plugin removal, widgetset build complexity, or version incompatibility could require a broader restoration; moderately likely.",
+  "estimate_min": 290,
+  "low_min": 120,
+  "high_min": 700
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "kind": "Test-report serialization bug in a Python testing library",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce chained exception behavior and trace serialization",
+    "min": 85
+   },
+   {
+    "stage": "Implement serialization and deserialization of chains",
+    "min": 110
+   },
+   {
+    "stage": "Test causes, contexts, and report compatibility",
+    "min": 110
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 340,
+  "reconcile": "Near typical because the displayed failure involves both report representation and distributed execution.",
+  "risks": "Serialization compatibility or chain edge cases across pytest and xdist may require a broader solution; moderately likely.",
+  "estimate_min": 340,
+  "low_min": 140,
+  "high_min": 800
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "kind": "Debug a small Markdown converter against local tests",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Run tests and inspect converter",
+    "min": 25
+   },
+   {
+    "stage": "Diagnose and fix failures",
+    "min": 60
+   },
+   {
+    "stage": "Rerun tests and check regressions",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Slightly below typical for a small library, though the number of failures is unknown.",
+  "risks": "Several unrelated parser defects or difficult nesting cases could multiply the work; likelihood is uncertain without test results.",
+  "estimate_min": 110,
+  "low_min": 35,
+  "high_min": 330
+ },
+ {
+  "item_id": "sam-cell-seg",
+  "kind": "MobileSAM cell-mask refinement pipeline",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "Inspect data and MobileSAM inference interface",
+    "min": 120
+   },
+   {
+    "stage": "Implement per-cell inference and CSV conversion",
+    "min": 240
+   },
+   {
+    "stage": "Implement overlap resolution and contiguous polygons",
+    "min": 300
+   },
+   {
+    "stage": "Test CPU execution and refine on demo data",
+    "min": 300
+   },
+   {
+    "stage": "Check output contract and robustness",
+    "min": 120
+   }
+  ],
+  "stage_sum_min": 1080,
+  "reconcile": "Slightly below typical if the model and weights work readily; mask conflict resolution remains substantial.",
+  "risks": "Adjacent-cell overlaps and SAM mask quality may require extensive tuning; CPU and dependency issues add a moderate risk.",
+  "estimate_min": 1080,
+  "low_min": 480,
+  "high_min": 2700
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "kind": "RAML and JSON-schema reference maintenance",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect schemas and current repository conventions",
+    "min": 35
+   },
+   {
+    "stage": "Update references and move raml-util",
+    "min": 50
+   },
+   {
+    "stage": "Run schema and build validation, fix paths",
+    "min": 65
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 165,
+  "reconcile": "Slightly below typical because this is a prescribed repository-convention update.",
+  "risks": "Many references or build scripts depending on old symlinks could increase the scope; moderately likely.",
+  "estimate_min": 165,
+  "low_min": 65,
+  "high_min": 390
+ },
+ {
+  "item_id": "ZBX-24708",
+  "kind": "Graph tooltip visualization bug in a monitoring UI",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce with duplicate item labels and inspect tooltip",
+    "min": 55
+   },
+   {
+    "stage": "Fix tooltip layout or data rendering",
+    "min": 65
+   },
+   {
+    "stage": "Test graph hover cases and visual regressions",
+    "min": 75
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 210,
+  "reconcile": "Somewhat below typical because reproduction steps isolate the problematic graph state.",
+  "risks": "Tooltip canvas sizing or duplicate-series handling may require deeper rendering changes; moderately likely.",
+  "estimate_min": 210,
+  "low_min": 90,
+  "high_min": 510
+ },
+ {
+  "item_id": "OLMIS-844",
+  "kind": "Integration-test database isolation repair",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce order-dependent failures and inspect fixtures",
+    "min": 90
+   },
+   {
+    "stage": "Implement reliable database cleanup",
+    "min": 100
+   },
+   {
+    "stage": "Run varied test orders and fix cleanup issues",
+    "min": 130
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 345,
+  "reconcile": "Close to typical because identifying shared state and verifying test-order independence takes iteration.",
+  "risks": "Foreign-key dependencies or tests relying on persistent fixtures could make cleanup changes much broader; moderately likely.",
+  "estimate_min": 345,
+  "low_min": 140,
+  "high_min": 840
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-7590",
+  "kind": "C++ parser enhancement in a documentation generator",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Inspect grammar and reproduce literal parsing failure",
+    "min": 80
+   },
+   {
+    "stage": "Implement user-defined literal parsing and representation",
+    "min": 160
+   },
+   {
+    "stage": "Add tests for literal forms and rendering",
+    "min": 150
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 440,
+  "reconcile": "Slightly below typical if the existing expression parser supports a localized extension.",
+  "risks": "C++ literal grammar and AST rendering or cross-reference compatibility may require broader parser work; moderately likely.",
+  "estimate_min": 440,
+  "low_min": 180,
+  "high_min": 1000
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "kind": "Notification formatting bug in a healthcare application",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Trace digest template and escaping",
+    "min": 35
+   },
+   {
+    "stage": "Correct newline formatting",
+    "min": 25
+   },
+   {
+    "stage": "Test rendered notification and regressions",
+    "min": 50
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Below typical because the likely escaping error and expected output are identified.",
+  "risks": "Multiple serialization or delivery layers may each escape newlines; moderately likely to extend investigation.",
+  "estimate_min": 125,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "CRUC-5494",
+  "kind": "Search-result handling bug during index upgrade",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Trace missing lastModified handling and reproduce",
+    "min": 35
+   },
+   {
+    "stage": "Handle absent value without displaying a date",
+    "min": 30
+   },
+   {
+    "stage": "Add and run regression tests",
+    "min": 55
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Slightly below typical because the failure and desired fallback are specific.",
+  "risks": "Index upgrade timing or shared date parsing paths may complicate reproduction and testing; moderately unlikely.",
+  "estimate_min": 135,
+  "low_min": 55,
+  "high_min": 300
+ },
+ {
+  "item_id": "path-tracing",
+  "kind": "Reverse-engineer a rendered image into a compact C generator",
+  "typical_min": 1500,
+  "stages": [
+   {
+    "stage": "Inspect image geometry, colors, and pixel statistics",
+    "min": 180
+   },
+   {
+    "stage": "Infer scene and implement a compact renderer",
+    "min": 480
+   },
+   {
+    "stage": "Iteratively fit parameters against similarity metric",
+    "min": 600
+   },
+   {
+    "stage": "Verify static build, output, and compressed size",
+    "min": 90
+   }
+  ],
+  "stage_sum_min": 1350,
+  "reconcile": "Slightly below typical if the scene is simple, but the image is unseen and the 0.99 threshold is demanding.",
+  "risks": "Complex lighting, stochastic rendering, or unidentifiable scene geometry could make the target vastly harder or unattainable; likelihood is unknown without the image.",
+  "estimate_min": 1350,
+  "low_min": 480,
+  "high_min": 4200
+ },
+ {
+  "item_id": "PAGES-533",
+  "kind": "External SPA preview navigation integration bug",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Reproduce and trace navigation and postMessage flow",
+    "min": 80
+   },
+   {
+    "stage": "Implement navigation event wiring and remove workaround",
+    "min": 110
+   },
+   {
+    "stage": "Test external preview and existing selection flows",
+    "min": 120
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 335,
+  "reconcile": "Near typical because the likely integration point is identified but crosses application boundaries.",
+  "risks": "Message protocol compatibility or cross-origin behavior may require broader changes; moderately likely.",
+  "estimate_min": 335,
+  "low_min": 140,
+  "high_min": 780
+ },
+ {
+  "item_id": "vals_11",
+  "kind": "Historical revenue forecast and guidance comparison",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Find monthly revenue releases and Q1 guidance",
+    "min": 35
+   },
+   {
+    "stage": "Calculate historical growth and March projection",
+    "min": 25
+   },
+   {
+    "stage": "Convert units, compare guidance, and explain work",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Close to typical for a multi-source calculation with currency and period checks.",
+  "risks": "Ambiguity in growth-rate definition or guidance currency conversion may require further sourcing; moderately likely.",
+  "estimate_min": 85,
+  "low_min": 40,
+  "high_min": 180
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "kind": "Authorization workflow error-message bug",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect reported error and network calls",
+    "min": 70
+   },
+   {
+    "stage": "Trace successful authorization and erroneous failure path",
+    "min": 80
+   },
+   {
+    "stage": "Implement correction",
+    "min": 55
+   },
+   {
+    "stage": "Test success and genuine failure cases",
+    "min": 75
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "Typical fits an incompletely specified workflow bug requiring investigation of both UI and server responses.",
+  "risks": "Unavailable reproduction details or an error in a downstream side effect may substantially broaden the investigation; moderately likely.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 750
+ }
+]

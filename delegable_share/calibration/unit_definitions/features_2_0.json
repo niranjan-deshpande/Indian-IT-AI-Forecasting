@@ -1,0 +1,74 @@
+{
+  "0": [
+    [
+      20,
+      60,
+      200
+    ],
+    [
+      10,
+      25,
+      70
+    ],
+    "computer_use",
+    "medium",
+    "gdpval",
+    "partial",
+    "swt_bench",
+    "gdpval covers realistic occupational requests but is not specific to QA referrals. swt_bench uses a bug report and tests, but requires automated code tests rather than investigation findings."
+  ],
+  "1": [
+    [
+      15,
+      40,
+      120
+    ],
+    [
+      8,
+      20,
+      55
+    ],
+    "computer_use",
+    "medium",
+    "apex_accounting",
+    "partial",
+    "gdpval",
+    "apex_accounting includes reconciliation and transaction posting, but not necessarily payment release. gdpval includes accounting work but is not specific to invoice payment."
+  ],
+  "2": [
+    [
+      10,
+      35,
+      120
+    ],
+    [
+      5,
+      15,
+      40
+    ],
+    "computer_use",
+    "medium",
+    "workarena_pp",
+    "good",
+    "eva_bench",
+    "workarena_pp covers multi-step IT service-desk tickets. eva_bench also includes IT support, but uses live calls rather than an asynchronous queue."
+  ],
+  "3": [
+    [
+      20,
+      60,
+      180
+    ],
+    [
+      10,
+      25,
+      65
+    ],
+    "computer_use",
+    "medium",
+    "gdpval",
+    "partial",
+    "apex_accounting",
+    "gdpval covers realistic occupational requests but is not specific to payroll reconciliation. apex_accounting includes reconciliation and corrections, but focuses on accounting close rather than payroll."
+  ]
+}

@@ -1,0 +1,1033 @@
+[
+ {
+  "item_id": "vals_21",
+  "kind": "Financial filing research and ratio calculation",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find annual filing and booking metrics",
+    "min": 10
+   },
+   {
+    "stage": "Calculate three annual ratios",
+    "min": 5
+   },
+   {
+    "stage": "Check units, rounding and format",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "The typical time fits a three-year calculation from reported operating metrics.",
+  "risks": "Metrics may be spread across filings or require reconciliation of units; moderately likely.",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 45
+ },
+ {
+  "item_id": "configure-git-webserver",
+  "kind": "Linux Git deployment and web-server configuration",
+  "typical_min": 100,
+  "stages": [
+   {
+    "stage": "Inspect environment and available services",
+    "min": 15
+   },
+   {
+    "stage": "Configure repository, deployment hook and web server",
+    "min": 40
+   },
+   {
+    "stage": "Test clone, commit, push and HTTP delivery",
+    "min": 25
+   },
+   {
+    "stage": "Fix permissions or service configuration and verify",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "This is a typical small deployment setup with an end-to-end verification.",
+  "risks": "Missing services or conflicting repository permissions can require substantial troubleshooting; moderately likely.",
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "kind": "Local research-paper lookup",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "Locate the AR report",
+    "min": 5
+   },
+   {
+    "stage": "Find and interpret the agent results",
+    "min": 10
+   },
+   {
+    "stage": "Verify and format the number",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "The estimate is slightly above a simple lookup because the relevant results may be in a table or figure.",
+  "risks": "The report or result may require OCR or interpretation of a graph; moderately likely.",
+  "estimate_min": 18,
+  "low_min": 5,
+  "high_min": 50
+ },
+ {
+  "item_id": "query-optimize",
+  "kind": "SQLite query investigation and optimization",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Inspect query, schema and indexes",
+    "min": 25
+   },
+   {
+    "stage": "Profile original and identify bottlenecks",
+    "min": 25
+   },
+   {
+    "stage": "Develop and benchmark query rewrites",
+    "min": 55
+   },
+   {
+    "stage": "Verify equivalent results and save solution",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "The estimate is near typical, allowing for iterative tuning and equivalence checks.",
+  "risks": "Complex joins or duplicate/null semantics may make fast rewrites difficult to validate; moderately likely.",
+  "estimate_min": 130,
+  "low_min": 45,
+  "high_min": 330
+ },
+ {
+  "item_id": "STCOR-48",
+  "kind": "Module translation aggregation feature in a web application",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Investigate module discovery and localization architecture",
+    "min": 90
+   },
+   {
+    "stage": "Design aggregation and conflict handling",
+    "min": 60
+   },
+   {
+    "stage": "Implement build or startup integration",
+    "min": 160
+   },
+   {
+    "stage": "Add tests and exercise multiple modules and languages",
+    "min": 120
+   },
+   {
+    "stage": "Document and address review issues",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 480,
+  "reconcile": "A cross-module integration feature is likely to require about a working day of hands-on development.",
+  "risks": "Module discovery or build/runtime boundaries may require architectural changes; moderately likely. Translation key collisions may need a policy; moderately likely.",
+  "estimate_min": 480,
+  "low_min": 210,
+  "high_min": 1100
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "kind": "Python library roundtrip bug fix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce and trace stack/unstack behavior",
+    "min": 45
+   },
+   {
+    "stage": "Develop fix for single-dimension variables",
+    "min": 55
+   },
+   {
+    "stage": "Add regression and related edge-case tests",
+    "min": 50
+   },
+   {
+    "stage": "Run tests and review compatibility",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 180,
+  "reconcile": "The typical library bug-fix time fits the need to preserve other coordinate behaviors.",
+  "risks": "Coordinate and MultiIndex edge cases may expose broader compatibility problems; moderately likely.",
+  "estimate_min": 180,
+  "low_min": 70,
+  "high_min": 450
+ },
+ {
+  "item_id": "OKAPI-191",
+  "kind": "Module deployment error-handling bug fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce descriptor and discovery failure",
+    "min": 50
+   },
+   {
+    "stage": "Trace validation and deployment error handling",
+    "min": 55
+   },
+   {
+    "stage": "Implement appropriate validation or error response",
+    "min": 55
+   },
+   {
+    "stage": "Add integration tests and verify behavior",
+    "min": 60
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The estimate reflects a service bug needing both diagnosis and a tested error response.",
+  "risks": "Ambiguity about whether to reject or accept empty launch descriptors may require wider changes; moderately likely.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "bn-fit-modify",
+  "kind": "Causal structure learning and Bayesian-network simulation",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Inspect data and available statistical tools",
+    "min": 30
+   },
+   {
+    "stage": "Infer and validate six-edge DAG and orientations",
+    "min": 100
+   },
+   {
+    "stage": "Fit conditional models and implement intervention",
+    "min": 75
+   },
+   {
+    "stage": "Generate files and validate structure and samples",
+    "min": 65
+   },
+   {
+    "stage": "Resolve numerical or package issues",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "The estimate reflects both causal discovery and the intervention/export workflow.",
+  "risks": "Weak conditional-independence signals or unsuitable installed packages can make recovery much harder; moderately likely.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 750
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "kind": "Optional dependency injection bug fix in a Java UI",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Inspect module wiring and reproduce missing dependency",
+    "min": 35
+   },
+   {
+    "stage": "Implement conditional provider-based registration",
+    "min": 35
+   },
+   {
+    "stage": "Add tests with and without the module",
+    "min": 55
+   },
+   {
+    "stage": "Run relevant checks and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "The suggested fix narrows the work, but optional-module testing remains necessary.",
+  "risks": "Dependency injection behavior or CE test setup may be harder to reproduce; moderately likely.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "openssl-selfsigned-cert",
+  "kind": "TLS certificate generation and verification scripting",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Inspect environment and create key and certificate",
+    "min": 15
+   },
+   {
+    "stage": "Create PEM and verification output",
+    "min": 10
+   },
+   {
+    "stage": "Write certificate-checking Python script",
+    "min": 20
+   },
+   {
+    "stage": "Check details, permissions and script output",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "The estimate fits a small OpenSSL setup plus a tested script.",
+  "risks": "Python certificate parsing dependencies or output-format expectations may require adjustments; moderately likely.",
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 130
+ },
+ {
+  "item_id": "MGNLUI-5956",
+  "kind": "Dialog sizing feature in a Java web UI",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Trace dialog definition and rendering",
+    "min": 55
+   },
+   {
+    "stage": "Implement wide property and responsive sizing",
+    "min": 90
+   },
+   {
+    "stage": "Add configuration and UI regression tests",
+    "min": 85
+   },
+   {
+    "stage": "Check spacing and height behavior and review",
+    "min": 70
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "The estimate allows for configuration, styling and verification of unchanged height behavior.",
+  "risks": "Framework sizing constraints or responsive-layout regressions may require deeper changes; moderately likely.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 700
+ },
+ {
+  "item_id": "OLMIS-829",
+  "kind": "Facility-level transfer configuration feature",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "Investigate existing facility and order transfer architecture",
+    "min": 180
+   },
+   {
+    "stage": "Design storage, validation and secure credential handling",
+    "min": 180
+   },
+   {
+    "stage": "Implement configuration and facility association",
+    "min": 360
+   },
+   {
+    "stage": "Integrate transfer selection and routing",
+    "min": 180
+   },
+   {
+    "stage": "Add tests, documentation and review fixes",
+    "min": 300
+   }
+  ],
+  "stage_sum_min": 1200,
+  "reconcile": "The estimate reflects a multi-layer configuration feature, rather than just adding fields.",
+  "risks": "Existing transfer architecture or credential security requirements may require broader changes; moderately likely. Interface and migration requirements are underspecified; moderately likely.",
+  "estimate_min": 1200,
+  "low_min": 480,
+  "high_min": 3000
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "kind": "Black-box programming-language discovery and implementation",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect samples and form syntax hypotheses",
+    "min": 35
+   },
+   {
+    "stage": "Probe interpreter behavior with small programs",
+    "min": 60
+   },
+   {
+    "stage": "Implement Fibonacci program",
+    "min": 45
+   },
+   {
+    "stage": "Test edge cases and submit file",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 180,
+  "reconcile": "The estimate allows substantial experimentation because the language is unknown.",
+  "risks": "Loop, state or output semantics may be difficult to infer from samples; moderately likely. Some edge cases may expose an incorrect hypothesis; moderately likely.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 540
+ },
+ {
+  "item_id": "UIIN-57",
+  "kind": "Inventory search filter feature",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Investigate location settings and existing search filters",
+    "min": 70
+   },
+   {
+    "stage": "Determine filter data and query integration",
+    "min": 60
+   },
+   {
+    "stage": "Implement location filter UI and search behavior",
+    "min": 110
+   },
+   {
+    "stage": "Add tests and verify end-to-end behavior",
+    "min": 90
+   },
+   {
+    "stage": "Document and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "The estimate assumes a conventional filter using existing location data despite sparse requirements.",
+  "risks": "Unspecified behavior or missing location-search API support may expand the work; moderately likely.",
+  "estimate_min": 360,
+  "low_min": 140,
+  "high_min": 900
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "kind": "Local research-source comparison",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find relevant local papers or webpages",
+    "min": 7
+   },
+   {
+    "stage": "Locate PPO versus random baseline comparison",
+    "min": 12
+   },
+   {
+    "stage": "Verify environment name and answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 24,
+  "reconcile": "The estimate is slightly above a simple lookup because the comparison may be embedded in a figure.",
+  "risks": "Relevant sources may be numerous or plots may require manual inspection; moderately likely.",
+  "estimate_min": 24,
+  "low_min": 8,
+  "high_min": 65
+ },
+ {
+  "item_id": "STRIPES-92",
+  "kind": "Project onboarding and architecture documentation",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Review existing documentation and project structure",
+    "min": 120
+   },
+   {
+    "stage": "Plan entry point and document organization",
+    "min": 60
+   },
+   {
+    "stage": "Draft overview and reading paths",
+    "min": 150
+   },
+   {
+    "stage": "Check accuracy, links and consistency",
+    "min": 90
+   },
+   {
+    "stage": "Revise after review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 480,
+  "reconcile": "A comprehensive entry document requires synthesizing several existing sources, not just editing a README.",
+  "risks": "Outdated or contradictory source documents and unclear scope may require extra investigation; moderately likely.",
+  "estimate_min": 480,
+  "low_min": 180,
+  "high_min": 1100
+ },
+ {
+  "item_id": "BAM-5783",
+  "kind": "Build-completion null-pointer bug investigation",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Inspect stack trace and relevant code paths",
+    "min": 60
+   },
+   {
+    "stage": "Reproduce or isolate null source",
+    "min": 120
+   },
+   {
+    "stage": "Implement safe fix",
+    "min": 60
+   },
+   {
+    "stage": "Add regression tests and verify build outcomes",
+    "min": 90
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "The sparse report makes diagnosis the main uncertainty, even if the eventual code change is small.",
+  "risks": "The triggering build state may be rare or depend on external data; moderately likely.",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 1000
+ },
+ {
+  "item_id": "ZBX-25264",
+  "kind": "Widget configuration save bug fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce widget failure and inspect server logs",
+    "min": 50
+   },
+   {
+    "stage": "Trace configuration validation and persistence",
+    "min": 55
+   },
+   {
+    "stage": "Implement fix",
+    "min": 45
+   },
+   {
+    "stage": "Add regression tests and exercise widget display",
+    "min": 70
+   },
+   {
+    "stage": "Review changes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "The estimate covers a reproducible UI/server bug with regression testing.",
+  "risks": "The failure may involve multiple validation or serialization layers; moderately likely.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_29",
+  "kind": "Convertible-note dilution research and calculation",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "Find year-end filing and outstanding note terms",
+    "min": 15
+   },
+   {
+    "stage": "Determine conversion shares for each note",
+    "min": 20
+   },
+   {
+    "stage": "Check maximum dilution and units",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "The estimate is slightly above typical because multiple outstanding note series may need separate calculations.",
+  "risks": "Conversion adjustments, capped calls or net settlement terms may complicate the definition of maximum dilution; moderately likely.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 110
+ },
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "kind": "Local paper table or figure comparison",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Locate paper and bias comparison",
+    "min": 7
+   },
+   {
+    "stage": "Read or extract category results and count",
+    "min": 12
+   },
+   {
+    "stage": "Verify count and answer format",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 24,
+  "reconcile": "The estimate allows for counting categories rather than retrieving a single stated number.",
+  "risks": "Values may be in a figure requiring OCR or careful visual comparison; moderately likely.",
+  "estimate_min": 24,
+  "low_min": 8,
+  "high_min": 65
+ },
+ {
+  "item_id": "django__django-14238",
+  "kind": "Python framework subclass-check bug fix",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Reproduce and inspect metaclass subclass logic",
+    "min": 25
+   },
+   {
+    "stage": "Implement and review subclass handling",
+    "min": 25
+   },
+   {
+    "stage": "Add regression tests for both field types",
+    "min": 40
+   },
+   {
+    "stage": "Run related tests and check compatibility",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "The report suggests the fix, leaving most effort in regression coverage and compatibility.",
+  "risks": "Metaclass inheritance semantics may expose additional cases; moderately likely.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-1992",
+  "kind": "Pagination component behavior and documentation improvement",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "Inspect component, styleguide and existing tests",
+    "min": 60
+   },
+   {
+    "stage": "Implement empty and invalid-page display behavior",
+    "min": 110
+   },
+   {
+    "stage": "Add component tests for edge cases",
+    "min": 90
+   },
+   {
+    "stage": "Write styleguide documentation",
+    "min": 60
+   },
+   {
+    "stage": "Review visual behavior and revise",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "The estimate covers two edge cases and the requested styleguide documentation.",
+  "risks": "Pagination state assumptions or inaccessible screenshot details may complicate expected behavior; moderately likely.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 800
+ },
+ {
+  "item_id": "pytorch-model-recovery",
+  "kind": "PyTorch model reconstruction and constrained tuning",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Inspect state dictionary and dataset structure",
+    "min": 40
+   },
+   {
+    "stage": "Reconstruct architecture and validate original loading",
+    "min": 90
+   },
+   {
+    "stage": "Freeze layers and tune output weights",
+    "min": 65
+   },
+   {
+    "stage": "Export TorchScript and verify losses and state differences",
+    "min": 75
+   },
+   {
+    "stage": "Resolve compatibility issues",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "The estimate accounts for architecture inference as well as strict export and state-dictionary checks.",
+  "risks": "Activations or forward topology may not be uniquely inferable from weights; moderately likely. TorchScript compatibility may require iterations; moderately likely.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 780
+ },
+ {
+  "item_id": "vals_35",
+  "kind": "Acquisition consideration research",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Locate acquisition announcement and transaction details",
+    "min": 12
+   },
+   {
+    "stage": "Determine share price, equity and enterprise values",
+    "min": 10
+   },
+   {
+    "stage": "Cross-check transaction date and figures",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 27,
+  "reconcile": "This is close to a typical acquisition-fact lookup, with a check of value definitions.",
+  "risks": "Multiple announcements or changes in consideration may make the relevant transaction values ambiguous; moderately likely.",
+  "estimate_min": 27,
+  "low_min": 10,
+  "high_min": 65
+ },
+ {
+  "item_id": "vals_30",
+  "kind": "Financial filing research and projection calculation",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find 2024 revenue and gross profit or margin",
+    "min": 10
+   },
+   {
+    "stage": "Calculate 2026 revenue and compressed margin",
+    "min": 5
+   },
+   {
+    "stage": "Check arithmetic and rounding",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "The requested projection is a straightforward two-year calculation once the baseline is found.",
+  "risks": "Reported gross margin definitions may differ or require calculation from income statement figures; moderately likely.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "kind": "Find Bar CSS capitalization adjustment",
+  "typical_min": 100,
+  "stages": [
+   {
+    "stage": "Find group label styles and clarify scope",
+    "min": 25
+   },
+   {
+    "stage": "Implement CSS transformation",
+    "min": 20
+   },
+   {
+    "stage": "Check multiple group labels and UI regressions",
+    "min": 35
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "The explicit decision to do CSS only makes this smaller than a full localization feature.",
+  "risks": "Existing capitalization rules or component-specific styling may complicate the change; moderately likely.",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 240
+ },
+ {
+  "item_id": "OLMIS-6609",
+  "kind": "Backend endpoint performance investigation and optimization",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "Reproduce and profile endpoint on representative data",
+    "min": 100
+   },
+   {
+    "stage": "Identify database or application bottlenecks",
+    "min": 100
+   },
+   {
+    "stage": "Implement optimization",
+    "min": 120
+   },
+   {
+    "stage": "Test correctness and benchmark against target",
+    "min": 120
+   },
+   {
+    "stage": "Review and document findings",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 480,
+  "reconcile": "The concrete performance target requires profiling and measurement in addition to code changes.",
+  "risks": "Representative Malawi data may be difficult to configure, or the bottleneck may need a broader data-access redesign; moderately likely.",
+  "estimate_min": 480,
+  "low_min": 180,
+  "high_min": 1200
+ },
+ {
+  "item_id": "vals_05",
+  "kind": "Company capital-expenditure guidance comparison",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Find 2025 capex guidance for three companies",
+    "min": 18
+   },
+   {
+    "stage": "Compare guidance on consistent terms and dates",
+    "min": 8
+   },
+   {
+    "stage": "Verify and answer",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "The estimate reflects checking three separate company statements.",
+  "risks": "Guidance may have changed during the year or include differently defined spending; moderately likely.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 70
+ },
+ {
+  "item_id": "django__django-15569",
+  "kind": "Python framework cache-invalidation bug fix",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Inspect registration, unregistration and existing test",
+    "min": 20
+   },
+   {
+    "stage": "Implement cache clearing and adjust test",
+    "min": 25
+   },
+   {
+    "stage": "Add or verify regression coverage",
+    "min": 25
+   },
+   {
+    "stage": "Run related tests and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "The report identifies both the fix location and affected test, making this relatively contained.",
+  "risks": "Inherited lookup caches or test isolation may need broader coverage; moderately likely.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 210
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "kind": "Black-box hypothesis identification",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Inspect candidate hypotheses and choose distinguishing inputs",
+    "min": null
+   },
+   {
+    "stage": "Query black box and identify letter",
+    "min": null
+   },
+   {
+    "stage": "Verify and submit",
+    "min": null
+   }
+  ],
+  "stage_sum_min": null,
+  "reconcile": "No finite accepted-work estimate is defensible because the letter-labelled candidate hypotheses are explicitly unavailable.",
+  "risks": "Without the candidate-to-letter mapping, even discovering the function cannot establish the required answer; this is a certain blocker unless the missing material is supplied.",
+  "estimate_min": null,
+  "low_min": null,
+  "high_min": null
+ },
+ {
+  "item_id": "vals_23",
+  "kind": "Debt-note filing research and face-value calculation",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Locate relevant filing and debt note table",
+    "min": 15
+   },
+   {
+    "stage": "Identify and sum non-sustainability principal amounts",
+    "min": 15
+   },
+   {
+    "stage": "Check date, exclusions and units",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "The estimate fits a debt-table lookup with an exclusion and arithmetic check.",
+  "risks": "Subsequent issuances, repayments or differences between carrying and face value may require reconciliation; moderately likely.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 85
+ },
+ {
+  "item_id": "django__django-13449",
+  "kind": "SQLite window-expression SQL generation bug fix",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Reproduce and trace expression compilation",
+    "min": 60
+   },
+   {
+    "stage": "Design and implement correct cast placement",
+    "min": 65
+   },
+   {
+    "stage": "Add decimal window-function regression tests",
+    "min": 65
+   },
+   {
+    "stage": "Run related backend tests and review",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Although the SQL problem is described, a safe fix needs attention to expression compilation and backend compatibility.",
+  "risks": "Shared expression logic may affect other window functions or database backends; moderately likely.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "kind": "Statistical sampling algorithm implementation and testing in R",
+  "typical_min": 900,
+  "stages": [
+   {
+    "stage": "Review algorithm and set up R environment",
+    "min": 100
+   },
+   {
+    "stage": "Design hull construction, sampling and validation",
+    "min": 130
+   },
+   {
+    "stage": "Implement modular sampler and error handling",
+    "min": 300
+   },
+   {
+    "stage": "Develop statistical and unit tests",
+    "min": 180
+   },
+   {
+    "stage": "Debug numerical and edge-case failures",
+    "min": 140
+   },
+   {
+    "stage": "Generate sample file and final verification",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 900,
+  "reconcile": "The estimate reflects a numerically delicate algorithm and formal stochastic testing, not just a sampling script.",
+  "risks": "Numerical stability in tails or hull intersections may require extensive redesign; moderately likely. Detecting non-log-concavity reliably during sampling is also difficult; moderately likely.",
+  "estimate_min": 900,
+  "low_min": 400,
+  "high_min": 2100
+ },
+ {
+  "item_id": "train-fasttext",
+  "kind": "Text classification model training and evaluation",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Inspect data and prepare training and validation splits",
+    "min": 40
+   },
+   {
+    "stage": "Set up fastText and train baseline",
+    "min": 35
+   },
+   {
+    "stage": "Evaluate and tune model size and accuracy",
+    "min": 70
+   },
+   {
+    "stage": "Save model and verify artifact",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 180,
+  "reconcile": "The estimate counts active experimentation but excludes waiting for training runs.",
+  "risks": "Data format or available fastText tooling may require setup work; moderately likely. Achieving the private-set threshold under the size cap may need several experiments; moderately likely.",
+  "estimate_min": 180,
+  "low_min": 65,
+  "high_min": 450
+ },
+ {
+  "item_id": "OKAPI-269",
+  "kind": "Module descriptor and interface-routing architecture feature",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "Investigate descriptor model and routing consumers",
+    "min": 180
+   },
+   {
+    "stage": "Design interface grouping and compatibility",
+    "min": 180
+   },
+   {
+    "stage": "Implement descriptor, routing and system-interface changes",
+    "min": 360
+   },
+   {
+    "stage": "Update fixtures and integration tests",
+    "min": 300
+   },
+   {
+    "stage": "Document migration and resolve review issues",
+    "min": 180
+   }
+  ],
+  "stage_sum_min": 1200,
+  "reconcile": "The feature changes a central descriptor contract and routing behavior, so it is substantially larger than a local model edit.",
+  "risks": "Existing module descriptors and routing clients may require migration or compatibility support; likely. System-interface lifecycle semantics may need broader integration changes; moderately likely.",
+  "estimate_min": 1200,
+  "low_min": 480,
+  "high_min": 3000
+ }
+]

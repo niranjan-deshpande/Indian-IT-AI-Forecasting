@@ -1,0 +1,930 @@
+[
+ {
+  "item_id": "build-pov-ray",
+  "stages": [
+   {
+    "stage": "find and download 2.2 source archives",
+    "min": 15
+   },
+   {
+    "stage": "extract and read build docs",
+    "min": 10
+   },
+   {
+    "stage": "fix old-C compile errors on modern gcc",
+    "min": 35
+   },
+   {
+    "stage": "install and run sanity render",
+    "min": 10
+   },
+   {
+    "stage": "compare render, cleanup",
+    "min": 5
+   }
+  ],
+  "estimate_min": 75,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_24",
+  "stages": [
+   {
+    "stage": "locate FY2024 10-K risk factors",
+    "min": 5
+   },
+   {
+    "stage": "read regulatory risk sections",
+    "min": 15
+   },
+   {
+    "stage": "write summary",
+    "min": 12
+   },
+   {
+    "stage": "check against filing",
+    "min": 5
+   }
+  ],
+  "estimate_min": 37,
+  "low_min": 25,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_05",
+  "stages": [
+   {
+    "stage": "find 2025 capex guidance for AMZN, META, GOOG",
+    "min": 12
+   },
+   {
+    "stage": "compare and verify figures",
+    "min": 8
+   },
+   {
+    "stage": "write answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 12,
+  "high_min": 40
+ },
+ {
+  "item_id": "torch-tensor-parallelism",
+  "stages": [
+   {
+    "stage": "read spec, plan sharding",
+    "min": 8
+   },
+   {
+    "stage": "implement column parallel with autograd all_gather",
+    "min": 20
+   },
+   {
+    "stage": "implement row parallel with all_reduce",
+    "min": 15
+   },
+   {
+    "stage": "write multi-rank test harness (1,2,4)",
+    "min": 20
+   },
+   {
+    "stage": "debug gradients and init",
+    "min": 20
+   },
+   {
+    "stage": "final check",
+    "min": 7
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 60,
+  "high_min": 160
+ },
+ {
+  "item_id": "OLMIS-1992",
+  "stages": [
+   {
+    "stage": "set up UI repo and find pagination component",
+    "min": 20
+   },
+   {
+    "stage": "reproduce no-results and bad-page cases",
+    "min": 15
+   },
+   {
+    "stage": "fix showing string and page list logic",
+    "min": 35
+   },
+   {
+    "stage": "write styleguide docs",
+    "min": 25
+   },
+   {
+    "stage": "tests and PR review fixes",
+    "min": 35
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 90,
+  "high_min": 260
+ },
+ {
+  "item_id": "vals_45",
+  "stages": [
+   {
+    "stage": "find Zillow filings and press on acquisitions 2023-2024",
+    "min": 20
+   },
+   {
+    "stage": "collect revenue mix by segment",
+    "min": 15
+   },
+   {
+    "stage": "analyse alignment",
+    "min": 15
+   },
+   {
+    "stage": "write answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 40,
+  "high_min": 90
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "stages": [
+   {
+    "stage": "set up repo, reproduce with xdist",
+    "min": 20
+   },
+   {
+    "stage": "read report serialization code",
+    "min": 20
+   },
+   {
+    "stage": "implement chain serialize/deserialize",
+    "min": 40
+   },
+   {
+    "stage": "tests and edge cases",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 75,
+  "high_min": 200
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "stages": [
+   {
+    "stage": "read HACKING, build compiler",
+    "min": 25
+   },
+   {
+    "stage": "reproduce bootstrap crash",
+    "min": 15
+   },
+   {
+    "stage": "inspect run-length free-space sweep code",
+    "min": 40
+   },
+   {
+    "stage": "debug and find bug",
+    "min": 60
+   },
+   {
+    "stage": "fix, rebuild, run basic testsuite",
+    "min": 25
+   }
+  ],
+  "estimate_min": 165,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-4398",
+  "stages": [
+   {
+    "stage": "set up UI repo and find state config",
+    "min": 15
+   },
+   {
+    "stage": "reproduce on screen",
+    "min": 10
+   },
+   {
+    "stage": "edit url config",
+    "min": 5
+   },
+   {
+    "stage": "test paging and page size",
+    "min": 10
+   },
+   {
+    "stage": "PR and review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 75
+ },
+ {
+  "item_id": "FE-931",
+  "stages": [
+   {
+    "stage": "set up and reproduce with log4j 1.2.15",
+    "min": 35
+   },
+   {
+    "stage": "inspect log4j DOMConfigurator change",
+    "min": 30
+   },
+   {
+    "stage": "update overriding method",
+    "min": 25
+   },
+   {
+    "stage": "test and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 115,
+  "low_min": 60,
+  "high_min": 180
+ },
+ {
+  "item_id": "path-tracing",
+  "stages": [
+   {
+    "stage": "analyse image visually and numerically",
+    "min": 30
+   },
+   {
+    "stage": "infer scene model (shapes, lighting)",
+    "min": 60
+   },
+   {
+    "stage": "write compact C renderer under 2k gzip",
+    "min": 60
+   },
+   {
+    "stage": "iterate to reach 0.99 similarity",
+    "min": 90
+   },
+   {
+    "stage": "verify compile and size",
+    "min": 10
+   }
+  ],
+  "estimate_min": 250,
+  "low_min": 150,
+  "high_min": 420
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "stages": [
+   {
+    "stage": "write Flask app",
+    "min": 5
+   },
+   {
+    "stage": "run in background and test",
+    "min": 5
+   }
+  ],
+  "estimate_min": 10,
+  "low_min": 7,
+  "high_min": 20
+ },
+ {
+  "item_id": "vals_43",
+  "stages": [
+   {
+    "stage": "find ABNB 2024 10-K or earnings data",
+    "min": 8
+   },
+   {
+    "stage": "locate Asia Pacific nights and bookings",
+    "min": 8
+   },
+   {
+    "stage": "compute and check",
+    "min": 4
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 12,
+  "high_min": 35
+ },
+ {
+  "item_id": "FE-3976",
+  "stages": [
+   {
+    "stage": "find SystemResourceMonitor code",
+    "min": 10
+   },
+   {
+    "stage": "understand cast to UnixOperatingSystemMXBean",
+    "min": 10
+   },
+   {
+    "stage": "fix with instanceof or reflection",
+    "min": 15
+   },
+   {
+    "stage": "test on Windows JVM",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 40,
+  "high_min": 110
+ },
+ {
+  "item_id": "vals_49",
+  "stages": [
+   {
+    "stage": "find AMD guidance and results for 4 quarters",
+    "min": 30
+   },
+   {
+    "stage": "compute implied non-GAAP gross profit guide",
+    "min": 20
+   },
+   {
+    "stage": "compute beat or miss and average",
+    "min": 15
+   },
+   {
+    "stage": "format and check",
+    "min": 8
+   }
+  ],
+  "estimate_min": 73,
+  "low_min": 55,
+  "high_min": 120
+ },
+ {
+  "item_id": "OKAPI-269",
+  "stages": [
+   {
+    "stage": "understand ModuleDescriptor and routing code",
+    "min": 40
+   },
+   {
+    "stage": "design new schema under interfaces",
+    "min": 40
+   },
+   {
+    "stage": "implement Java changes and JSON schema",
+    "min": 90
+   },
+   {
+    "stage": "update tests and docs",
+    "min": 60
+   },
+   {
+    "stage": "review fixes",
+    "min": 30
+   }
+  ],
+  "estimate_min": 260,
+  "low_min": 180,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_00",
+  "stages": [
+   {
+    "stage": "search news and filings on US Steel merger",
+    "min": 20
+   },
+   {
+    "stage": "read 10-K and 8-K disclosures",
+    "min": 20
+   },
+   {
+    "stage": "synthesise answer",
+    "min": 20
+   },
+   {
+    "stage": "check",
+    "min": 5
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 45,
+  "high_min": 100
+ },
+ {
+  "item_id": "ZBX-25584",
+  "stages": [
+   {
+    "stage": "set up 7.0.6 and VMware monitoring env",
+    "min": 60
+   },
+   {
+    "stage": "profile collectors",
+    "min": 60
+   },
+   {
+    "stage": "find regression in code",
+    "min": 90
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test and review",
+    "min": 50
+   }
+  ],
+  "estimate_min": 290,
+  "low_min": 180,
+  "high_min": 500
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "stages": [
+   {
+    "stage": "study sample programs and infer language",
+    "min": 40
+   },
+   {
+    "stage": "experiment to learn semantics",
+    "min": 40
+   },
+   {
+    "stage": "write fibonacci program",
+    "min": 25
+   },
+   {
+    "stage": "test edge cases",
+    "min": 15
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 90,
+  "high_min": 240
+ },
+ {
+  "item_id": "ZBX-24702",
+  "stages": [
+   {
+    "stage": "set up web service and reports",
+    "min": 45
+   },
+   {
+    "stage": "reproduce timeout",
+    "min": 25
+   },
+   {
+    "stage": "find regression cause in 7.0 web service",
+    "min": 70
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test, review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 205,
+  "low_min": 140,
+  "high_min": 400
+ },
+ {
+  "item_id": "CRUC-3922",
+  "stages": [
+   {
+    "stage": "find faux thead calls",
+    "min": 15
+   },
+   {
+    "stage": "remove calls",
+    "min": 15
+   },
+   {
+    "stage": "adjust CSS",
+    "min": 25
+   },
+   {
+    "stage": "browser test across pages",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 60,
+  "high_min": 160
+ },
+ {
+  "item_id": "FOLIO-451",
+  "stages": [
+   {
+    "stage": "read existing service files",
+    "min": 15
+   },
+   {
+    "stage": "design instance id handling",
+    "min": 25
+   },
+   {
+    "stage": "write undeploy and wait-for-okapi logic",
+    "min": 40
+   },
+   {
+    "stage": "test with Okapi",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 90,
+  "high_min": 240
+ },
+ {
+  "item_id": "django__django-13449",
+  "stages": [
+   {
+    "stage": "set up and reproduce on sqlite",
+    "min": 15
+   },
+   {
+    "stage": "find SQLiteNumericMixin cast",
+    "min": 15
+   },
+   {
+    "stage": "implement fix in Window or Lag",
+    "min": 20
+   },
+   {
+    "stage": "add tests",
+    "min": 15
+   },
+   {
+    "stage": "run suite and review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 45,
+  "high_min": 120
+ },
+ {
+  "item_id": "django__django-15252",
+  "stages": [
+   {
+    "stage": "read recorder and router docs",
+    "min": 15
+   },
+   {
+    "stage": "reproduce with multi-db router",
+    "min": 20
+   },
+   {
+    "stage": "implement allow_migrate checks",
+    "min": 25
+   },
+   {
+    "stage": "add tests",
+    "min": 25
+   },
+   {
+    "stage": "run suite and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 60,
+  "high_min": 170
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-14053",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 8
+   },
+   {
+    "stage": "find bug in export_text",
+    "min": 12
+   },
+   {
+    "stage": "fix and test",
+    "min": 15
+   },
+   {
+    "stage": "run tests",
+    "min": 8
+   },
+   {
+    "stage": "review",
+    "min": 5
+   }
+  ],
+  "estimate_min": 48,
+  "low_min": 25,
+  "high_min": 70
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8638",
+  "stages": [
+   {
+    "stage": "set up and reproduce",
+    "min": 25
+   },
+   {
+    "stage": "investigate python domain resolution",
+    "min": 45
+   },
+   {
+    "stage": "implement fix",
+    "min": 30
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 90,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "stages": [
+   {
+    "stage": "read library and tests",
+    "min": 15
+   },
+   {
+    "stage": "run and triage failures",
+    "min": 10
+   },
+   {
+    "stage": "fix multiple bugs",
+    "min": 35
+   },
+   {
+    "stage": "rerun and verify",
+    "min": 10
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 40,
+  "high_min": 110
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "find ModuleDocumenter get_object_members",
+    "min": 15
+   },
+   {
+    "stage": "fix empty all check",
+    "min": 10
+   },
+   {
+    "stage": "add test",
+    "min": 10
+   },
+   {
+    "stage": "run tests",
+    "min": 10
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 35,
+  "high_min": 90
+ },
+ {
+  "item_id": "ZBX-26256",
+  "stages": [
+   {
+    "stage": "set up reports with web service",
+    "min": 45
+   },
+   {
+    "stage": "reproduce exact date schedule",
+    "min": 30
+   },
+   {
+    "stage": "read scheduler code in PHP and Go",
+    "min": 45
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test and docs",
+    "min": 35
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 120,
+  "high_min": 360
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "stages": [
+   {
+    "stage": "read TokenField and actions",
+    "min": 30
+   },
+   {
+    "stage": "add remove-all button",
+    "min": 45
+   },
+   {
+    "stage": "refactor actions to generic",
+    "min": 35
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 160,
+  "low_min": 110,
+  "high_min": 300
+ },
+ {
+  "item_id": "pytest-dev__pytest-6197",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "find regression in collection",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 50,
+  "high_min": 140
+ },
+ {
+  "item_id": "CRUC-2967",
+  "stages": [
+   {
+    "stage": "read event system and review content code",
+    "min": 40
+   },
+   {
+    "stage": "add ReviewContentUpdatedEvent class",
+    "min": 30
+   },
+   {
+    "stage": "emit at add or remove points",
+    "min": 50
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 120,
+  "high_min": 320
+ },
+ {
+  "item_id": "OLMIS-844",
+  "stages": [
+   {
+    "stage": "run integration tests, reproduce order failures",
+    "min": 30
+   },
+   {
+    "stage": "find dirty data sources",
+    "min": 40
+   },
+   {
+    "stage": "add cleanup per test",
+    "min": 40
+   },
+   {
+    "stage": "rerun in various orders",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 90,
+  "high_min": 240
+ },
+ {
+  "item_id": "ZBX-25264",
+  "stages": [
+   {
+    "stage": "set up env and reproduce",
+    "min": 25
+   },
+   {
+    "stage": "read 500 error in log",
+    "min": 10
+   },
+   {
+    "stage": "find bug in widget code",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "test and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 50,
+  "high_min": 150
+ },
+ {
+  "item_id": "OLMIS-2615",
+  "stages": [
+   {
+    "stage": "design domain model and enums",
+    "min": 40
+   },
+   {
+    "stage": "entity, repository, service, controller",
+    "min": 90
+   },
+   {
+    "stage": "migration and RAML",
+    "min": 45
+   },
+   {
+    "stage": "unit and integration tests",
+    "min": 70
+   },
+   {
+    "stage": "review fixes",
+    "min": 35
+   }
+  ],
+  "estimate_min": 280,
+  "low_min": 220,
+  "high_min": 520
+ }
+]

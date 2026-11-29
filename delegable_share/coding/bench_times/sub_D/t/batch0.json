@@ -1,0 +1,247 @@
+[
+ {
+  "item_id": "OLMIS-5242",
+  "reasoning": "The likely fix is identified, but the developer must locate the rejection transition and test both routine and emergency requisition workflows.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "UIU-175",
+  "reasoning": "This requires changing the loans table and potentially its data fetching, then checking the display against the design and updating tests.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "The developer must diagnose fold assignment, implement independent within-class shuffling, and test stratification, reproducibility, and unchanged non-shuffled behavior.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "metr_local_research__atari_epochs",
+  "reasoning": "This is a short document lookup, including locating the original paper and checking its Atari hyperparameters.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 35
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "reasoning": "The decision narrows the work to a CSS case transformation; the developer still needs to locate the relevant styles and check affected group labels.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "The roundtrip failure needs investigation in stacking and coordinate handling, followed by a targeted fix and regression tests for related dimensional cases.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_38",
+  "reasoning": "The analyst needs to examine Delta earnings releases and compile the financial guidance metrics, checking terminology and coverage across reports.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "reasoning": "Finding the right report and extracting the best agent's task count should be a short lookup, though a figure or scanned table could require extra work.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 45
+ },
+ {
+  "item_id": "merge-diff-arc-agi-task",
+  "reasoning": "The Git setup and merge are straightforward, but identifying and implementing the unknown grid transformation can require substantial experimentation and testing.",
+  "estimate_min": 150,
+  "low_min": 45,
+  "high_min": 420
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "The work involves moving remove-all behavior into the reusable token component, adapting existing actions, and testing the affected integrations.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 540
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "Diagnosing a compiler bootstrap crash in modified garbage-collector internals requires specialized debugging, a careful fix, and rebuilding and running the basic tests.",
+  "estimate_min": 600,
+  "low_min": 180,
+  "high_min": 1500
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "reasoning": "The reproduction and suspected invariant are provided, but the developer must trace the index-reset state and test the fix against related dataset operations.",
+  "estimate_min": 150,
+  "low_min": 45,
+  "high_min": 360
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "reasoning": "The worker must infer the unknown language from examples, implement arithmetic and looping, and test the program on several inputs.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 360
+ },
+ {
+  "item_id": "ZBX-26056",
+  "reasoning": "Reproducing the autoregistration and template-linking failure and tracing the failed transaction and missing error message may involve several server and database paths.",
+  "estimate_min": 300,
+  "low_min": 90,
+  "high_min": 780
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "reasoning": "The developer must integrate a personalized React demo with Magnolia's request and content configuration, then verify the age-based variants end to end.",
+  "estimate_min": 480,
+  "low_min": 180,
+  "high_min": 960
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The answer requires finding and comparing PPO and random-baseline results in local papers or webpages, possibly including a plot.",
+  "estimate_min": 20,
+  "low_min": 7,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_09",
+  "reasoning": "The analyst can retrieve Palantir's 2022 and 2024 revenue figures and calculate and verify the two-year CAGR.",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "pytorch-model-recovery",
+  "reasoning": "The worker must infer the architecture from tensor shapes, reconstruct the forward pass, tune only the output layer, and validate the exported TorchScript model.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 480
+ },
+ {
+  "item_id": "FE-4220",
+  "reasoning": "The developer needs to trace case normalization through synchronization and group association, then test mixed-case users across the integration.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 600
+ },
+ {
+  "item_id": "mailman",
+  "reasoning": "Configuring Postfix and Mailman routing, confirmation flows, mailbox delivery, and policies requires integration testing with the provided evaluator.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 600
+ },
+ {
+  "item_id": "STCOR-48",
+  "reasoning": "This requires determining active modules, merging translation files per language into a loadable artifact, and testing build and startup integration.",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 780
+ },
+ {
+  "item_id": "FE-3300",
+  "reasoning": "Mercurial filtering must be integrated with existing slurping and handle move and copy boundaries, with dedicated repository-level tests.",
+  "estimate_min": 600,
+  "low_min": 240,
+  "high_min": 1200
+ },
+ {
+  "item_id": "OLMIS-829",
+  "reasoning": "Per-facility FTP and local-folder configuration likely spans persistence, validation, administration, and integration with order routing, with security and tests to consider.",
+  "estimate_min": 720,
+  "low_min": 240,
+  "high_min": 1500
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "The worker must run the test suite, diagnose multiple failures in the small ORM, fix their causes, and rerun the tests.",
+  "estimate_min": 100,
+  "low_min": 30,
+  "high_min": 300
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "reasoning": "A minimal Flask endpoint can be written, started in the background, and checked with a local request.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 20
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "reasoning": "Implementing numerically reliable adaptive rejection sampling in R requires substantial algorithm design, validation, distributional testing, and output generation.",
+  "estimate_min": 600,
+  "low_min": 240,
+  "high_min": 1200
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "reasoning": "The worker must inspect the input schemas, normalize fields and dates, resolve and report conflicts, write Parquet, and verify the outputs.",
+  "estimate_min": 150,
+  "low_min": 50,
+  "high_min": 360
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "reasoning": "The intermittent authorization failure needs reproduction and investigation of asynchronous loading and error handling, followed by a regression check.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 600
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "The worker must infer the language from examples and implement and test a loop with state updates and the correct indexing convention.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 360
+ },
+ {
+  "item_id": "distribution-search",
+  "reasoning": "The worker needs to construct and numerically solve for a valid distribution meeting both KL targets, then verify tolerances and save the array.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "reasoning": "Distinguishing candidate functions requires choosing informative black-box probes. The candidate list is not present in the supplied text, so the time is especially uncertain.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 150
+ },
+ {
+  "item_id": "overfull-hbox",
+  "reasoning": "The worker must identify problematic lines from the LaTeX log, find permitted synonym substitutions, and recompile until no warnings remain.",
+  "estimate_min": 75,
+  "low_min": 20,
+  "high_min": 240
+ },
+ {
+  "item_id": "BAM-658",
+  "reasoning": "This is a targeted dropdown sorting change, including locating the data source and checking case-insensitive ordering.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 210
+ },
+ {
+  "item_id": "CRUC-2174",
+  "reasoning": "The exception points to a malformed Hibernate query, but the developer must trace its context and verify editing reviews with uploaded items.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "django__django-16032",
+  "reasoning": "The developer must trace selected fields and annotation masks in subqueries, implement a fix without breaking related query behavior, and add regression tests.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 600
+ }
+]

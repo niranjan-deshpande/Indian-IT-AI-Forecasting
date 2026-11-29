@@ -1,0 +1,810 @@
+[
+ {
+  "item_id": "vals_21",
+  "stages": [
+   {
+    "stage": "Locate annual filings and booking metrics",
+    "min": 12
+   },
+   {
+    "stage": "Calculate and check three ratios",
+    "min": 6
+   },
+   {
+    "stage": "Format answer",
+    "min": 2
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 35
+ },
+ {
+  "item_id": "configure-git-webserver",
+  "stages": [
+   {
+    "stage": "Inspect environment and available server tools",
+    "min": 10
+   },
+   {
+    "stage": "Configure bare repository, deployment hook and webserver",
+    "min": 35
+   },
+   {
+    "stage": "Test clone, push and HTTP retrieval; fix issues",
+    "min": 25
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 35,
+  "high_min": 130
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "stages": [
+   {
+    "stage": "Find report and relevant results",
+    "min": 10
+   },
+   {
+    "stage": "Verify agent and task count",
+    "min": 8
+   },
+   {
+    "stage": "Format answer",
+    "min": 1
+   }
+  ],
+  "estimate_min": 19,
+  "low_min": 5,
+  "high_min": 45
+ },
+ {
+  "item_id": "query-optimize",
+  "stages": [
+   {
+    "stage": "Inspect query, schema, indexes and execution plan",
+    "min": 30
+   },
+   {
+    "stage": "Develop and benchmark alternative queries",
+    "min": 90
+   },
+   {
+    "stage": "Compare complete outputs and refine solution",
+    "min": 45
+   },
+   {
+    "stage": "Save and validate SQL file",
+    "min": 5
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "STCOR-48",
+  "stages": [
+   {
+    "stage": "Inspect module activation, build and translation loading",
+    "min": 45
+   },
+   {
+    "stage": "Design and implement per-language merge and integration",
+    "min": 120
+   },
+   {
+    "stage": "Add tests for modules, languages and conflicts",
+    "min": 60
+   },
+   {
+    "stage": "Run checks, document and refine",
+    "min": 35
+   }
+  ],
+  "estimate_min": 260,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "stages": [
+   {
+    "stage": "Reproduce and trace stacking and coordinate handling",
+    "min": 35
+   },
+   {
+    "stage": "Implement fix",
+    "min": 40
+   },
+   {
+    "stage": "Add roundtrip and edge-case regression tests",
+    "min": 40
+   },
+   {
+    "stage": "Run relevant tests and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 135,
+  "low_min": 60,
+  "high_min": 260
+ },
+ {
+  "item_id": "OKAPI-191",
+  "stages": [
+   {
+    "stage": "Reproduce descriptor and discovery error",
+    "min": 35
+   },
+   {
+    "stage": "Trace deployment and error handling",
+    "min": 45
+   },
+   {
+    "stage": "Fix validation or error reporting",
+    "min": 45
+   },
+   {
+    "stage": "Add regression tests and run checks",
+    "min": 45
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 75,
+  "high_min": 330
+ },
+ {
+  "item_id": "bn-fit-modify",
+  "stages": [
+   {
+    "stage": "Inspect data, distributions and available libraries",
+    "min": 25
+   },
+   {
+    "stage": "Infer and check six-edge DAG",
+    "min": 90
+   },
+   {
+    "stage": "Fit network and implement intervention and sampling",
+    "min": 75
+   },
+   {
+    "stage": "Validate graph files and sample distribution",
+    "min": 30
+   }
+  ],
+  "estimate_min": 220,
+  "low_min": 100,
+  "high_min": 450
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "stages": [
+   {
+    "stage": "Inspect dependency injection and reproduce optional-module failure",
+    "min": 25
+   },
+   {
+    "stage": "Implement conditional provider-based registration",
+    "min": 30
+   },
+   {
+    "stage": "Add tests with and without module",
+    "min": 35
+   },
+   {
+    "stage": "Run relevant build and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 210
+ },
+ {
+  "item_id": "openssl-selfsigned-cert",
+  "stages": [
+   {
+    "stage": "Generate key, certificate and combined PEM",
+    "min": 15
+   },
+   {
+    "stage": "Create verification output and check permissions",
+    "min": 10
+   },
+   {
+    "stage": "Write certificate checking script",
+    "min": 20
+   },
+   {
+    "stage": "Run script and verify all outputs",
+    "min": 15
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 110
+ },
+ {
+  "item_id": "MGNLUI-5956",
+  "stages": [
+   {
+    "stage": "Inspect dialog definitions, rendering and styles",
+    "min": 35
+   },
+   {
+    "stage": "Implement wide property and layout behavior",
+    "min": 60
+   },
+   {
+    "stage": "Add tests and check sizing and height behavior",
+    "min": 60
+   },
+   {
+    "stage": "Review and document property",
+    "min": 20
+   }
+  ],
+  "estimate_min": 175,
+  "low_min": 80,
+  "high_min": 320
+ },
+ {
+  "item_id": "OLMIS-829",
+  "stages": [
+   {
+    "stage": "Investigate facility configuration, security and existing transfer flow",
+    "min": 75
+   },
+   {
+    "stage": "Design and implement storage, API and facility association",
+    "min": 150
+   },
+   {
+    "stage": "Implement configuration interface and validation",
+    "min": 150
+   },
+   {
+    "stage": "Add integration tests and check FTP and local configurations",
+    "min": 120
+   },
+   {
+    "stage": "Document and address review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 540,
+  "low_min": 240,
+  "high_min": 1100
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "stages": [
+   {
+    "stage": "Inspect sample programs and probe language behavior",
+    "min": 90
+   },
+   {
+    "stage": "Design and implement Fibonacci program",
+    "min": 60
+   },
+   {
+    "stage": "Test edge cases and output; revise",
+    "min": 45
+   }
+  ],
+  "estimate_min": 195,
+  "low_min": 60,
+  "high_min": 480
+ },
+ {
+  "item_id": "UIIN-57",
+  "stages": [
+   {
+    "stage": "Investigate location settings, search API and existing filters",
+    "min": 45
+   },
+   {
+    "stage": "Implement location filter and search integration",
+    "min": 100
+   },
+   {
+    "stage": "Add tests and verify location choices and filtering",
+    "min": 70
+   },
+   {
+    "stage": "Review and refine",
+    "min": 25
+   }
+  ],
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 480
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "stages": [
+   {
+    "stage": "Find relevant local paper or page",
+    "min": 10
+   },
+   {
+    "stage": "Inspect comparison and verify environment",
+    "min": 10
+   },
+   {
+    "stage": "Return answer",
+    "min": 1
+   }
+  ],
+  "estimate_min": 21,
+  "low_min": 5,
+  "high_min": 50
+ },
+ {
+  "item_id": "STRIPES-92",
+  "stages": [
+   {
+    "stage": "Survey existing documentation and architecture",
+    "min": 75
+   },
+   {
+    "stage": "Plan onboarding structure and document links",
+    "min": 35
+   },
+   {
+    "stage": "Draft and reorganize overview documentation",
+    "min": 120
+   },
+   {
+    "stage": "Check accuracy, links and review feedback",
+    "min": 45
+   }
+  ],
+  "estimate_min": 275,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "BAM-5783",
+  "stages": [
+   {
+    "stage": "Inspect stack trace, affected code and available context",
+    "min": 40
+   },
+   {
+    "stage": "Investigate cause and reproduce null condition",
+    "min": 90
+   },
+   {
+    "stage": "Implement robust fix",
+    "min": 45
+   },
+   {
+    "stage": "Add regression tests and run checks",
+    "min": 60
+   }
+  ],
+  "estimate_min": 235,
+  "low_min": 100,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-25264",
+  "stages": [
+   {
+    "stage": "Reproduce widget failure and inspect server logs",
+    "min": 40
+   },
+   {
+    "stage": "Trace configuration, validation and rendering",
+    "min": 50
+   },
+   {
+    "stage": "Implement fix",
+    "min": 45
+   },
+   {
+    "stage": "Add regression tests and verify widget behavior",
+    "min": 55
+   }
+  ],
+  "estimate_min": 190,
+  "low_min": 80,
+  "high_min": 380
+ },
+ {
+  "item_id": "vals_29",
+  "stages": [
+   {
+    "stage": "Find convertible note disclosures and terms",
+    "min": 15
+   },
+   {
+    "stage": "Calculate maximum shares and check assumptions",
+    "min": 15
+   },
+   {
+    "stage": "Verify and format answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 70
+ },
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "stages": [
+   {
+    "stage": "Locate paper and CrowS-Pairs results",
+    "min": 8
+   },
+   {
+    "stage": "Compare category values and count",
+    "min": 8
+   },
+   {
+    "stage": "Check and format answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 19,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "django__django-14238",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect subclass checking",
+    "min": 20
+   },
+   {
+    "stage": "Implement fix",
+    "min": 20
+   },
+   {
+    "stage": "Add tests for auto-field subclasses and other cases",
+    "min": 30
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 40,
+  "high_min": 160
+ },
+ {
+  "item_id": "OLMIS-1992",
+  "stages": [
+   {
+    "stage": "Inspect pagination component and styleguide",
+    "min": 30
+   },
+   {
+    "stage": "Implement empty and invalid-page behavior",
+    "min": 70
+   },
+   {
+    "stage": "Add component tests and documentation",
+    "min": 60
+   },
+   {
+    "stage": "Verify UI and refine",
+    "min": 30
+   }
+  ],
+  "estimate_min": 190,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "pytorch-model-recovery",
+  "stages": [
+   {
+    "stage": "Inspect state dictionary and dataset",
+    "min": 25
+   },
+   {
+    "stage": "Infer architecture and implement model",
+    "min": 70
+   },
+   {
+    "stage": "Fit output layer and measure losses",
+    "min": 45
+   },
+   {
+    "stage": "Export TorchScript and validate state dictionaries and predictions",
+    "min": 35
+   }
+  ],
+  "estimate_min": 175,
+  "low_min": 75,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_35",
+  "stages": [
+   {
+    "stage": "Find acquisition announcement and transaction terms",
+    "min": 12
+   },
+   {
+    "stage": "Verify per-share, equity and enterprise values",
+    "min": 8
+   },
+   {
+    "stage": "Format answer",
+    "min": 2
+   }
+  ],
+  "estimate_min": 22,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_30",
+  "stages": [
+   {
+    "stage": "Find FY 2024 revenue and gross profit",
+    "min": 10
+   },
+   {
+    "stage": "Calculate projected revenue, margin and gross profit",
+    "min": 7
+   },
+   {
+    "stage": "Check units, rounding and answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 40
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "stages": [
+   {
+    "stage": "Inspect find bar styles and current labels",
+    "min": 20
+   },
+   {
+    "stage": "Implement CSS case transformation",
+    "min": 20
+   },
+   {
+    "stage": "Check rendering and relevant tests",
+    "min": 25
+   },
+   {
+    "stage": "Review change",
+    "min": 10
+   }
+  ],
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 150
+ },
+ {
+  "item_id": "OLMIS-6609",
+  "stages": [
+   {
+    "stage": "Set up dataset and reproduce baseline",
+    "min": 60
+   },
+   {
+    "stage": "Profile endpoint and identify bottlenecks",
+    "min": 90
+   },
+   {
+    "stage": "Implement and tune optimization",
+    "min": 120
+   },
+   {
+    "stage": "Test correctness and benchmark under target",
+    "min": 90
+   },
+   {
+    "stage": "Review and document results",
+    "min": 20
+   }
+  ],
+  "estimate_min": 380,
+  "low_min": 180,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_05",
+  "stages": [
+   {
+    "stage": "Find 2025 capex guidance for each company",
+    "min": 15
+   },
+   {
+    "stage": "Compare guidance and verify timing",
+    "min": 7
+   },
+   {
+    "stage": "State answer",
+    "min": 2
+   }
+  ],
+  "estimate_min": 24,
+  "low_min": 10,
+  "high_min": 45
+ },
+ {
+  "item_id": "django__django-15569",
+  "stages": [
+   {
+    "stage": "Inspect lookup cache and existing tests",
+    "min": 15
+   },
+   {
+    "stage": "Fix unregister behavior and adjust tests",
+    "min": 25
+   },
+   {
+    "stage": "Run targeted tests and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "stages": [
+   {
+    "stage": "Attempt to locate candidate hypotheses",
+    "min": 15
+   },
+   {
+    "stage": "Probe black box and compare candidates if available",
+    "min": 45
+   },
+   {
+    "stage": "Verify and submit letter if identifiable",
+    "min": 10
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_23",
+  "stages": [
+   {
+    "stage": "Locate Salesforce debt disclosures at relevant date",
+    "min": 15
+   },
+   {
+    "stage": "Identify sustainability notes and sum remaining face values",
+    "min": 12
+   },
+   {
+    "stage": "Check calculation and answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-13449",
+  "stages": [
+   {
+    "stage": "Reproduce SQLite window expression failure",
+    "min": 25
+   },
+   {
+    "stage": "Trace SQL compilation and decimal casting",
+    "min": 45
+   },
+   {
+    "stage": "Implement fix",
+    "min": 45
+   },
+   {
+    "stage": "Add regression tests for window expressions and decimals",
+    "min": 50
+   },
+   {
+    "stage": "Run relevant tests and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 80,
+  "high_min": 350
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "stages": [
+   {
+    "stage": "Review algorithm, requirements and R environment",
+    "min": 60
+   },
+   {
+    "stage": "Design and implement modular sampler and validation",
+    "min": 210
+   },
+   {
+    "stage": "Implement statistical and component tests",
+    "min": 120
+   },
+   {
+    "stage": "Debug numerical and distribution edge cases",
+    "min": 120
+   },
+   {
+    "stage": "Generate samples and verify deliverables",
+    "min": 30
+   }
+  ],
+  "estimate_min": 540,
+  "low_min": 270,
+  "high_min": 1050
+ },
+ {
+  "item_id": "train-fasttext",
+  "stages": [
+   {
+    "stage": "Inspect data format and available training tools",
+    "min": 20
+   },
+   {
+    "stage": "Prepare training and validation splits",
+    "min": 25
+   },
+   {
+    "stage": "Train and tune model for accuracy and size",
+    "min": 60
+   },
+   {
+    "stage": "Validate model and save artifact",
+    "min": 20
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 50,
+  "high_min": 260
+ },
+ {
+  "item_id": "OKAPI-269",
+  "stages": [
+   {
+    "stage": "Inspect descriptor schema, routing and system interfaces",
+    "min": 90
+   },
+   {
+    "stage": "Design descriptor changes and compatibility",
+    "min": 75
+   },
+   {
+    "stage": "Implement grouped routing and system interface handling",
+    "min": 210
+   },
+   {
+    "stage": "Update fixtures, integration tests and documentation",
+    "min": 150
+   },
+   {
+    "stage": "Run checks and resolve review issues",
+    "min": 60
+   }
+  ],
+  "estimate_min": 585,
+  "low_min": 270,
+  "high_min": 1100
+ }
+]

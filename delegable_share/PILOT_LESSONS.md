@@ -2,8 +2,8 @@
 
 Pilot: 3 occupations (15-1232 User Support, 43-4051 Customer Service, 15-1253 Software QA), 56
 statements → 79 work items, 67 coded. Full decision log with dates and numbers: `DECISIONS.md`.
-This file is the condensed version: the pipeline as it should now run, what we learned, and
-what's still missing.
+This file is the condensed version: the pipeline as it runs and what we learned. For current
+status see `README.md`.
 
 ## 1. Pipeline as it should run at scale
 
@@ -103,12 +103,10 @@ LIVE_SERVICE rule π(1−κ)h > q(a+bh) + (1−π)λh with q, λ still to source
   ~1.25×; Terra barely moves the medians.
 - With failures costing only review, cheap review makes D large even at low π; report S alongside.
 
-## 4. Still missing before results
+## 4. After the pilot
 
-1. **Check the levers above with the user:** date alignment rule, ρ, λ, and whether D or S is the
-   headline.
-2. **BPO run done (2026-11-10)** — see DECISIONS. Comparison against the economy still needs the
-   comparison sample (item 4).
-3. **Parameters to source:** q, λ (QA sampling share, failure penalty) for live service.
-4. **Comparison sample not drawn** (30–50 occupations, employment-weighted).
-5. **Nothing is committed** (including the repo reorganisation).
+The items once listed here as missing are done or moved: the BPO, comparison and second-wave runs
+(79 occupations) are in `DECISIONS.md`, and everything through 10 Nov is committed. Current status
+and open items are in `README.md` and the "Open" section of `DECISIONS.md`. The later finding that
+changes a lesson above: the coders' time estimates are less compressed than the slope of estimate
+on truth suggested (see `calibration/README.md`, finding 5).

@@ -2,6 +2,21 @@
 
 Niranjan Deshpande · November 2026 · Working draft (v2)
 
+> **Status (29 Nov 2026).** This is the plan as written on 9 Nov. The model that runs differs in
+> these places; `DECISIONS.md` has the reasons.
+> - Reviewer strictness is a cut in the acceptance chance (ρ, baseline 1, sensitivity 0.5 for
+>   benchmarks graded by tests or system state), not the horizon divisor $k_b$.
+> - The steepness β is fixed at 0.84 for every benchmark, not fitted per benchmark.
+> - Review time per hour ($b$) is fitted per item from the coders' three review times. Stakes is
+>   coded but unused.
+> - Each horizon's scale comes from our coders' time estimates for the benchmark's items.
+> - Live service has its own rule, with a sampled-review share and a failure cost.
+> - The headline measure is the net saving S, with D alongside.
+> - Stages 2 and 3 are coded in one pass; Stage 1 is coded by Sonnet and GPT-6.1 Terra with Opus
+>   settling disputes.
+>
+> For the current goal and status see `README.md`.
+
 ## 1. What we're measuring and why
 
 Existing exposure measures ask whether AI *could* help with a task. The best known, Eloundou et al. ("GPTs are GPTs"), labels each O\*NET task by whether an LLM could cut the time it takes by at least half. That label ignores reliability. A task where the AI succeeds 60% of the time and one where it succeeds 99% of the time can get the same label, but a firm would treat them very differently.

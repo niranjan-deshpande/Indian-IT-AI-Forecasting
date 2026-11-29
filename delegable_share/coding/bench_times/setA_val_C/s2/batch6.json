@@ -1,0 +1,981 @@
+[
+ {
+  "item_id": "build-pov-ray",
+  "kind": "Legacy C source build and install on Linux from the command line",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "find and download archives",
+    "min": 10
+   },
+   {
+    "stage": "extract and read build notes",
+    "min": 5
+   },
+   {
+    "stage": "fix compile errors on modern gcc",
+    "min": 25
+   },
+   {
+    "stage": "install and render test",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Old 1990s code usually needs portability fixes, so the stage sum matches typical.",
+  "risks": "Compile errors on modern compilers or hard-to-find archives could triple the time; moderately likely.",
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_24",
+  "kind": "Reading a 10-K risk section and summarizing regulatory risks",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "find 10-K and the regulation section",
+    "min": 8
+   },
+   {
+    "stage": "read the risk factors",
+    "min": 15
+   },
+   {
+    "stage": "write the summary",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 33,
+  "reconcile": "Stage sum fits a typical short filing summary.",
+  "risks": "Expert expects a long exhaustive list, which would double the time.",
+  "estimate_min": 33,
+  "low_min": 18,
+  "high_min": 70
+ },
+ {
+  "item_id": "vals_05",
+  "kind": "Quick lookup of capex guidance from three companies",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find each company's 2025 capex guidance",
+    "min": 12
+   },
+   {
+    "stage": "compare and answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Short lookup; guidance is easy to find.",
+  "risks": "Conflicting or updated figures across sources could double it.",
+  "estimate_min": 15,
+  "low_min": 8,
+  "high_min": 35
+ },
+ {
+  "item_id": "torch-tensor-parallelism",
+  "kind": "Writing a small PyTorch module with distributed semantics",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "understand spec and design sharding",
+    "min": 10
+   },
+   {
+    "stage": "implement both classes",
+    "min": 20
+   },
+   {
+    "stage": "build multiprocess test harness",
+    "min": 15
+   },
+   {
+    "stage": "debug gradients and bias handling",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Sum agrees with typical for a developer who knows tensor parallelism.",
+  "risks": "Gradient handling across ranks (autograd through all_gather/all_reduce) could cause long debugging.",
+  "estimate_min": 55,
+  "low_min": 30,
+  "high_min": 150
+ },
+ {
+  "item_id": "OLMIS-1992",
+  "kind": "Front-end UI bug with several acceptance criteria plus docs in an Angular project",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "understand component and reproduce states",
+    "min": 30
+   },
+   {
+    "stage": "fix empty and out-of-range page states",
+    "min": 60
+   },
+   {
+    "stage": "write styleguide documentation",
+    "min": 40
+   },
+   {
+    "stage": "tests, review rework",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 190,
+  "reconcile": "Multiple criteria and docs justify a few hours.",
+  "risks": "Review rework and the unclear page-out-of-range behavior could double it.",
+  "estimate_min": 210,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_45",
+  "kind": "Reading filings and news to write a strategy summary",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "find acquisitions over two years",
+    "min": 20
+   },
+   {
+    "stage": "find revenue mix from filings",
+    "min": 15
+   },
+   {
+    "stage": "write the synthesis",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Matches typical research-memo effort.",
+  "risks": "Need to read multiple filings and releases could expand time.",
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 110
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "kind": "Library bug fix needing serialization of chained exceptions in xdist reports",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read reports code and reproduce",
+    "min": 30
+   },
+   {
+    "stage": "design serialize/deserialize for chains",
+    "min": 45
+   },
+   {
+    "stage": "implement and handle cycles/edge cases",
+    "min": 40
+   },
+   {
+    "stage": "tests and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "Typical of a medium pytest fix; consistent.",
+  "risks": "Report serialization format subtleties and test failures could multiply time.",
+  "estimate_min": 150,
+  "low_min": 70,
+  "high_min": 360
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "kind": "Debugging a runtime GC bug in a custom compiler change",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read HACKING and build compiler",
+    "min": 25
+   },
+   {
+    "stage": "reproduce the crash",
+    "min": 15
+   },
+   {
+    "stage": "investigate run-length free space logic",
+    "min": 90
+   },
+   {
+    "stage": "fix and run basic tests",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "GC memory bugs are slow to debug; stage sum agrees with typical.",
+  "risks": "A subtle memory corruption bug could take many hours; fairly likely.",
+  "estimate_min": 160,
+  "low_min": 70,
+  "high_min": 480
+ },
+ {
+  "item_id": "OLMIS-4398",
+  "kind": "Small config fix in an Angular UI state URL",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "locate state config",
+    "min": 8
+   },
+   {
+    "stage": "add url params and test in UI",
+    "min": 15
+   },
+   {
+    "stage": "commit and review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 33,
+  "reconcile": "The issue gives the fix directly.",
+  "risks": "Page-size handling might need extra code.",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "FE-931",
+  "kind": "Java library upgrade regression in a custom XML configurator",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "set up and reproduce",
+    "min": 30
+   },
+   {
+    "stage": "find the changed log4j hook",
+    "min": 35
+   },
+   {
+    "stage": "implement fix",
+    "min": 25
+   },
+   {
+    "stage": "test and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Typical for a library compat bug.",
+  "risks": "log4j internals changed in a non-obvious way, could double.",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "path-tracing",
+  "kind": "Reverse-engineering a rendered image into a compact C program",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "inspect image and guess scene",
+    "min": 30
+   },
+   {
+    "stage": "write C renderer",
+    "min": 45
+   },
+   {
+    "stage": "tune to reach 0.99 similarity",
+    "min": 50
+   },
+   {
+    "stage": "meet size limit",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Iterative matching is open-ended; sum close to typical.",
+  "risks": "Reaching 0.99 similarity may require many iterations, quite likely.",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "kind": "Trivial Flask endpoint on localhost",
+  "typical_min": 8,
+  "stages": [
+   {
+    "stage": "write and start app",
+    "min": 4
+   },
+   {
+    "stage": "test with curl",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 6,
+  "reconcile": "Very simple task.",
+  "risks": "Server background process issues could add a few minutes.",
+  "estimate_min": 6,
+  "low_min": 3,
+  "high_min": 20
+ },
+ {
+  "item_id": "vals_43",
+  "kind": "Looking up a single metric from Airbnb filings",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find the shareholder letter or 10-K",
+    "min": 5
+   },
+   {
+    "stage": "locate APAC nights per booking",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 13,
+  "reconcile": "Metric might need calculation from nights and bookings.",
+  "risks": "Metric may not be directly reported, needing derivation.",
+  "estimate_min": 15,
+  "low_min": 6,
+  "high_min": 45
+ },
+ {
+  "item_id": "FE-3976",
+  "kind": "Java platform-specific class cast bug with a clear stack trace",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "find code at line 18",
+    "min": 10
+   },
+   {
+    "stage": "fix using safe interface check",
+    "min": 15
+   },
+   {
+    "stage": "test on Windows-like path",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Clear cause from trace.",
+  "risks": "Unable to test on Windows could add time.",
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_49",
+  "kind": "Financial calculation from four quarters of earnings releases",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "find guidance and actual figures for four quarters",
+    "min": 30
+   },
+   {
+    "stage": "compute implied guide midpoints",
+    "min": 15
+   },
+   {
+    "stage": "compute beat/miss and average, format",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 55,
+  "reconcile": "Gathering eight data points dominates.",
+  "risks": "Finding guidance texts or ambiguity in definitions could add time.",
+  "estimate_min": 55,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "OKAPI-269",
+  "kind": "Design-heavy feature change to a module descriptor schema in a Java project",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "understand descriptor and routing code",
+    "min": 60
+   },
+   {
+    "stage": "design schema change",
+    "min": 60
+   },
+   {
+    "stage": "implement and refactor matching code",
+    "min": 180
+   },
+   {
+    "stage": "update tests and docs",
+    "min": 90
+   },
+   {
+    "stage": "review rework",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 450,
+  "reconcile": "Schema change cascades through code and tests.",
+  "risks": "Design discussion and compatibility concerns could double.",
+  "estimate_min": 450,
+  "low_min": 200,
+  "high_min": 1200
+ },
+ {
+  "item_id": "vals_00",
+  "kind": "Collecting news and filings summary on a merger",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "search for merger developments",
+    "min": 20
+   },
+   {
+    "stage": "read key filings and releases",
+    "min": 20
+   },
+   {
+    "stage": "write summary",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 55,
+  "reconcile": "Standard research summary.",
+  "risks": "Many developments to cover, could double.",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 120
+ },
+ {
+  "item_id": "ZBX-25584",
+  "kind": "Performance regression in a C monitoring server collector",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "reproduce with VMware environment",
+    "min": 90
+   },
+   {
+    "stage": "diff 7.0.5 to 7.0.6 code",
+    "min": 60
+   },
+   {
+    "stage": "fix busy loop",
+    "min": 60
+   },
+   {
+    "stage": "test and review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 270,
+  "reconcile": "Hard to reproduce VMware setup; regressions need bisecting.",
+  "risks": "Needing a VMware environment may add hours.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 900
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "kind": "Learn an unknown language by examples and write a program",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "study sample programs",
+    "min": 15
+   },
+   {
+    "stage": "experiment to learn semantics",
+    "min": 15
+   },
+   {
+    "stage": "write and test Fibonacci",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Matches typical for these puzzles.",
+  "risks": "Language semantics may be obscure, could double or triple.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "ZBX-24702",
+  "kind": "Performance regression in a web service for scheduled reports",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "set up web service and reproduce",
+    "min": 90
+   },
+   {
+    "stage": "profile or diff versions",
+    "min": 90
+   },
+   {
+    "stage": "fix",
+    "min": 60
+   },
+   {
+    "stage": "test and review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "Regression investigation across versions.",
+  "risks": "Cause could be in the headless browser integration, hard to find.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 900
+ },
+ {
+  "item_id": "CRUC-3922",
+  "kind": "Front-end cleanup removing script calls and adding CSS",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find faux head calls",
+    "min": 20
+   },
+   {
+    "stage": "remove and adjust styles",
+    "min": 30
+   },
+   {
+    "stage": "check pages for consistency",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Small but needs visual checks on many pages.",
+  "risks": "Many pages with inconsistent tables could expand it.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ {
+  "item_id": "FOLIO-451",
+  "kind": "Editing systemd unit files and scripts for module deployment",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "understand current service files",
+    "min": 25
+   },
+   {
+    "stage": "write instance id handling and wait for Okapi",
+    "min": 45
+   },
+   {
+    "stage": "test deploy/undeploy",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Shell scripting with testing.",
+  "risks": "Testing against a running Okapi could cost more.",
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "django__django-13449",
+  "kind": "Django ORM bug in a SQL compiler with SQLite window function casting",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "find where CAST is added",
+    "min": 25
+   },
+   {
+    "stage": "implement fix in Window or Lag",
+    "min": 20
+   },
+   {
+    "stage": "tests and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Known area of the codebase.",
+  "risks": "Subtle SQL generation might require several attempts.",
+  "estimate_min": 85,
+  "low_min": 40,
+  "high_min": 200
+ },
+ {
+  "item_id": "django__django-15252",
+  "kind": "Django migrations recorder with router checks",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read recorder and router code",
+    "min": 25
+   },
+   {
+    "stage": "implement allow_migrate checks",
+    "min": 30
+   },
+   {
+    "stage": "write tests in multi-db setup",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Mid-complexity change.",
+  "risks": "Design questions among methods and review could double.",
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-14053",
+  "kind": "Small bug fix in tree export code",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 8
+   },
+   {
+    "stage": "find indexing bug",
+    "min": 10
+   },
+   {
+    "stage": "fix and test",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "Simple off-by-one on single feature.",
+  "risks": "Review nitpicks could add time.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8638",
+  "kind": "Sphinx cross-reference resolution bug with unclear cause",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "reproduce with example repo",
+    "min": 30
+   },
+   {
+    "stage": "investigate python domain resolution",
+    "min": 60
+   },
+   {
+    "stage": "implement fix",
+    "min": 40
+   },
+   {
+    "stage": "tests and review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "Domain code is intricate.",
+  "risks": "Fix may break other lookups and need redesign.",
+  "estimate_min": 170,
+  "low_min": 80,
+  "high_min": 480
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "kind": "Fixing multiple seeded bugs in a small ORM library",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "run tests and read output",
+    "min": 10
+   },
+   {
+    "stage": "diagnose and fix each failure",
+    "min": 30
+   },
+   {
+    "stage": "rerun and confirm",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Several bugs with tests guiding.",
+  "risks": "More bugs than expected could double.",
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 100
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "kind": "Small autodoc fix for empty __all__",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "find __all__ check",
+    "min": 10
+   },
+   {
+    "stage": "fix and tests",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Clear small fix.",
+  "risks": "Tests for existing behavior could fail.",
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 100
+ },
+ {
+  "item_id": "ZBX-26256",
+  "kind": "Scheduled report date handling bug in Zabbix with partial detail",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "set up and reproduce",
+    "min": 60
+   },
+   {
+    "stage": "find scheduling logic",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 50
+   },
+   {
+    "stage": "test and docs",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Setup of report service is heavy.",
+  "risks": "Unclear cause and cross-component issue could double.",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 720
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "kind": "Adding a UI component feature and refactoring actions in a Java CMS UI",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "understand TokenField and actions",
+    "min": 50
+   },
+   {
+    "stage": "implement remove-all button",
+    "min": 80
+   },
+   {
+    "stage": "refactor actions",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 280,
+  "reconcile": "Feature work with refactor.",
+  "risks": "Vaadin quirks and review iterations.",
+  "estimate_min": 280,
+  "low_min": 120,
+  "high_min": 720
+ },
+ {
+  "item_id": "pytest-dev__pytest-6197",
+  "kind": "Regression in test collection in pytest",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "find collection change",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "tests and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Clear regression with known cause region.",
+  "risks": "Fix may affect other collection behavior.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ {
+  "item_id": "CRUC-2967",
+  "kind": "Adding new event type in a Java code review tool",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "understand event system",
+    "min": 40
+   },
+   {
+    "stage": "implement event class",
+    "min": 40
+   },
+   {
+    "stage": "emit at all content changes",
+    "min": 70
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 230,
+  "reconcile": "Many places for content change.",
+  "risks": "Many code paths could multiply time.",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 600
+ },
+ {
+  "item_id": "OLMIS-844",
+  "kind": "Test isolation cleanup for Spring integration tests",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "run tests and find failures",
+    "min": 40
+   },
+   {
+    "stage": "identify leaking data",
+    "min": 50
+   },
+   {
+    "stage": "add cleanup",
+    "min": 40
+   },
+   {
+    "stage": "verify stability",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "Order-dependent failures are slow to chase.",
+  "risks": "Flaky ordering and many tests could double.",
+  "estimate_min": 180,
+  "low_min": 80,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-25264",
+  "kind": "PHP frontend bug with 500 error for a widget option",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 25
+   },
+   {
+    "stage": "find server error",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Likely validation or schema bug.",
+  "risks": "Cause might be deeper in form handling.",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-2615",
+  "kind": "New domain model with CRUD in Java Spring layered architecture",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "design entity and enums",
+    "min": 60
+   },
+   {
+    "stage": "implement repository, service, controller",
+    "min": 150
+   },
+   {
+    "stage": "migrations and RAML",
+    "min": 80
+   },
+   {
+    "stage": "tests",
+    "min": 150
+   },
+   {
+    "stage": "review rework",
+    "min": 80
+   }
+  ],
+  "stage_sum_min": 520,
+  "reconcile": "Many fields and layers with tests.",
+  "risks": "Review rework and integration details could add hours.",
+  "estimate_min": 540,
+  "low_min": 300,
+  "high_min": 1200
+ }
+]

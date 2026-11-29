@@ -1,12 +1,65 @@
 # Decisions log
 
-Changes to `SPEC.md` (v2) agreed since it was written. Newest first.
+Changes to `SPEC.md` (v2) agreed since it was written, and the record of what was run. Newest first.
 
 ## Open
 
-- **Pilot coverage.** No pilot occupation has a good match in Tier A. QA, user support and
-  customer service depend on Tier B steps (SWT-bench time join; WorkArena times from authors or
-  a timing study; τ-bench action counts or a timed pilot). See `benchmarks/ACQUISITION.md`.
+- **Tracker issues in Set A.** Rebuild as many projects with a few issues each, in validation and
+  test (changes the test set; waiting for the user's go-ahead).
+- **Time prompt.** No version adopted. Version E (records table plus percentile range) is the
+  candidate; the published results still use v1 and will be re-run once a version is final.
+- **Benchmark match.** Drives large swings for single tasks and has no ground truth yet.
+- **Live-service parameters** q and λ are still placeholders.
+- **Page build.** `build_page.py` needs all four run names (`pilot_v4c bpo_v1 comp_v1 more_v1`);
+  with fewer it stops on unknown tokens in `page_text.md`.
+
+## 2026-11-29 — Goal restated; earlier stages archived
+
+After the latest meeting with Andrei, the goal is to forecast the delegable share accurately over
+time, argued in four steps: the model is right; the LLM-estimated inputs are reliable against
+ground truth; predictions; empirical validation (for example against the Anthropic Economic
+Index). Part of the framing is LLMs predicting measured quantities in advance, as in forecasts of
+trial results (Vivalt 2026, "Can Artificial Intelligence Forecast Treatment Effects in
+Economics?"; reference in `../README.md`). See `../README.md`.
+
+The four earlier stages and their shared `data/` and `scripts/` moved to `../archive/` (user
+asked). `build_page.py` now reads its template and helpers from there. `.gitignore` updated so the
+downloaded sources, including PLFS microdata, stay untracked at the new path.
+
+## 2026-11-23 — Small pilots: pairwise elicitation and unit definitions
+
+GPT coder only, a few cents each (`calibration/`).
+- Pairwise comparison against reference items was no better than direct estimates, on 50 finance
+  questions and on the 13 METR tasks.
+- Re-defining the unit for four duties moved the predicted saving by up to 34 points; most of the
+  largest gap came from the benchmark the raters matched to, not from the unit's length or review
+  time. Details and proposed changes in `calibration/unit_definitions/RESULTS.md`.
+
+## 2026-11-17 — Economic Index comparison, first pass (exploratory)
+
+`calibration/aei/NOTE.md`. D predicts which tasks appear in the Index about as well as the
+in-scope flag alone (0.30 against 0.29) and less well than Eloundou's score (0.36). Nothing
+predicts the automation share. Not read as a test of the model, whose distinctive claim is about
+timing; the dated-release test is still to run.
+
+## 2026-11-16 — Calibration of time estimates: validation and test sets (Set A)
+
+Plan (user's idea): have the coders predict times where ground truth exists, with a validation
+set for iteration and a test set used once. Split is by source. Security benchmark items excluded.
+Success measures were fixed before the new prompt versions ran and are judged by source, not
+pooled: level (estimate ÷ truth near 1 and similar across sources), typical error, no source
+clearly worse, range coverage near 80%.
+
+- Validation: 245 items (100 tracker issues from five Jira sites, 13 METR tasks, 34 Terminal-Bench,
+  48 SWE-bench, 50 finance questions). Test: 100 office-document jobs and 100 tracker issues from
+  two other sites. **The test set has not been shown to any coder** (user: not until we are ready).
+- Versions B (full definition, stage sum) and C (plus typical time and percentile range) on all
+  245 items, then D (table of recorded times) and E (D plus percentile range) on a 70-item
+  sub-sample with one Sonnet coder and the GPT coder. None adopted.
+- Findings and files: `calibration/README.md`. In short: ranking is at human level, the level
+  differs by kind of work by about a factor of 2, wording does not fix that, ranges can be widened.
+- The "decompressed" scenario (stretch by 1/0.37) over-corrects: the slope of truth on estimate is
+  1.44 pooled. Not yet removed from `delegable.py`.
 
 
 ## 2026-11-10 — Second wave (more_v1): 50 more occupations

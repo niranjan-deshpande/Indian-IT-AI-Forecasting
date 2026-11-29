@@ -1,0 +1,15 @@
+For each occupational duty, describe two ordinary ways different workplaces
+can assign that SAME duty to someone in the stated occupation. If only one is defensible, give one.
+Keep the incoming job comparable: vary responsibility, actual handoff, or organisation of work.
+A merely harder case is not another workplace definition. Describe what the worker actually
+does without AI. Do not estimate which workplaces are more common or give times.
+For each version give a short setting and a list of components. For each component state its
+type, deliverable, start, end, and who checks or relies on it. Use one component for one handoff
+unless genuinely different modes coexist. Types: DISCRETE, LIVE_SERVICE (while customer waits),
+INTERPERSONAL (interaction itself), PHYSICAL (hands-on), NO_DELIVERABLE. If work genuinely mixes
+types, give their rough shares of the workflow's worker HOURS, which must sum to one; one component
+has share 1. Each setting covers the role's responsibility for that duty in that workplace.
+Return JSON mapping task ID to a list of {"setting":"...", "parts":[{"type":"...", "share":1,
+"work":"...", "start":"...", "end":"...", "checker":"..."}]}. Be concrete and concise.
+Tasks as [id, occupation, duty]:
+[["2518", "Payroll and Timekeeping Clerks", "Review time sheets, work charts, wage computation, and other information to detect and reconcile payroll discrepancies."], ["1282", "Computer User Support Specialists", "Answer user inquiries regarding computer software or hardware operation to resolve problems."], ["14651", "Software Quality Assurance Analysts and Testers", "Investigate customer problems referred by technical support."], ["21533", "Accountants and Auditors", "Process invoices for payment."]]

@@ -1,0 +1,874 @@
+[
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "stages": [
+   {
+    "stage": "find paper and bias table",
+    "min": 4
+   },
+   {
+    "stage": "compare categories",
+    "min": 4
+   },
+   {
+    "stage": "count and check",
+    "min": 2
+   }
+  ],
+  "estimate_min": 10,
+  "low_min": 6,
+  "high_min": 15
+ },
+ {
+  "item_id": "vals_40",
+  "stages": [
+   {
+    "stage": "find Q4 2024 release/10-K",
+    "min": 5
+   },
+   {
+    "stage": "locate same-store sales figure",
+    "min": 5
+   },
+   {
+    "stage": "verify",
+    "min": 2
+   }
+  ],
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 25
+ },
+ {
+  "item_id": "django__django-16950",
+  "stages": [
+   {
+    "stage": "read issue, set up repro project",
+    "min": 20
+   },
+   {
+    "stage": "trace formset/inline pk handling",
+    "min": 35
+   },
+   {
+    "stage": "write fix",
+    "min": 20
+   },
+   {
+    "stage": "test and add regression test",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 10
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "portfolio-optimization",
+  "stages": [
+   {
+    "stage": "read baseline and skeletons",
+    "min": 10
+   },
+   {
+    "stage": "write C extension",
+    "min": 30
+   },
+   {
+    "stage": "setup.py build and debug",
+    "min": 15
+   },
+   {
+    "stage": "exactness check and perf tuning",
+    "min": 25
+   },
+   {
+    "stage": "test 8000 assets",
+    "min": 10
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "BAM-658",
+  "stages": [
+   {
+    "stage": "find dropdown code",
+    "min": 15
+   },
+   {
+    "stage": "implement case-insensitive sort",
+    "min": 10
+   },
+   {
+    "stage": "test and review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 90
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "stages": [
+   {
+    "stage": "read paper algorithm",
+    "min": 20
+   },
+   {
+    "stage": "install R",
+    "min": 10
+   },
+   {
+    "stage": "implement ars core with envelope",
+    "min": 60
+   },
+   {
+    "stage": "input and log-concavity checks",
+    "min": 20
+   },
+   {
+    "stage": "write tests and output",
+    "min": 30
+   },
+   {
+    "stage": "debug and sample files",
+    "min": 30
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 100,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "stages": [
+   {
+    "stage": "find notification template",
+    "min": 15
+   },
+   {
+    "stage": "fix escaping",
+    "min": 10
+   },
+   {
+    "stage": "test and update tests",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 90
+ },
+ {
+  "item_id": "MGNLREST-108",
+  "stages": [
+   {
+    "stage": "understand framework and spec design",
+    "min": 60
+   },
+   {
+    "stage": "implement expand with depth",
+    "min": 120
+   },
+   {
+    "stage": "shaping of expanded items",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 60
+   },
+   {
+    "stage": "docs and review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 340,
+  "low_min": 240,
+  "high_min": 700
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "trace index refactor code paths",
+    "min": 45
+   },
+   {
+    "stage": "fix DataVariables and reset_index",
+    "min": 35
+   },
+   {
+    "stage": "run test suite, add test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 135,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "trace to_unstacked_dataset",
+    "min": 25
+   },
+   {
+    "stage": "write fix",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_44",
+  "stages": [
+   {
+    "stage": "find 10-K or release",
+    "min": 5
+   },
+   {
+    "stage": "locate non-GAAP reconciliation",
+    "min": 5
+   },
+   {
+    "stage": "verify",
+    "min": 2
+   }
+  ],
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 25
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "stages": [
+   {
+    "stage": "find the report",
+    "min": 4
+   },
+   {
+    "stage": "locate result",
+    "min": 5
+   },
+   {
+    "stage": "verify",
+    "min": 2
+   }
+  ],
+  "estimate_min": 11,
+  "low_min": 6,
+  "high_min": 20
+ },
+ {
+  "item_id": "ZBX-24652",
+  "stages": [
+   {
+    "stage": "reproduce in frontend",
+    "min": 15
+   },
+   {
+    "stage": "find filter trim code",
+    "min": 20
+   },
+   {
+    "stage": "fix across several pages",
+    "min": 25
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 150
+ },
+ {
+  "item_id": "configure-git-webserver",
+  "stages": [
+   {
+    "stage": "install git and web server",
+    "min": 10
+   },
+   {
+    "stage": "bare repo and post-receive hook",
+    "min": 15
+   },
+   {
+    "stage": "configure web server port 8080",
+    "min": 10
+   },
+   {
+    "stage": "test push and curl",
+    "min": 15
+   },
+   {
+    "stage": "debug permissions",
+    "min": 10
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_33",
+  "stages": [
+   {
+    "stage": "find 10-K",
+    "min": 5
+   },
+   {
+    "stage": "locate channel partner percent",
+    "min": 8
+   },
+   {
+    "stage": "verify",
+    "min": 2
+   }
+  ],
+  "estimate_min": 15,
+  "low_min": 8,
+  "high_min": 30
+ },
+ {
+  "item_id": "CRUC-6086",
+  "stages": [
+   {
+    "stage": "find suggest reviewers popup code",
+    "min": 20
+   },
+   {
+    "stage": "hide column for DVCS",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "pypi-server",
+  "stages": [
+   {
+    "stage": "create package",
+    "min": 10
+   },
+   {
+    "stage": "build",
+    "min": 5
+   },
+   {
+    "stage": "run pypi server on 8080",
+    "min": 15
+   },
+   {
+    "stage": "test pip install",
+    "min": 15
+   },
+   {
+    "stage": "debug",
+    "min": 10
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 90
+ },
+ {
+  "item_id": "tune-mjcf",
+  "stages": [
+   {
+    "stage": "study model and eval script",
+    "min": 15
+   },
+   {
+    "stage": "explore options",
+    "min": 30
+   },
+   {
+    "stage": "benchmark iterations",
+    "min": 40
+   },
+   {
+    "stage": "verify correctness",
+    "min": 15
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 200
+ },
+ {
+  "item_id": "STRIPES-92",
+  "stages": [
+   {
+    "stage": "read existing docs",
+    "min": 40
+   },
+   {
+    "stage": "plan structure",
+    "min": 20
+   },
+   {
+    "stage": "write overview",
+    "min": 90
+   },
+   {
+    "stage": "review and revise",
+    "min": 40
+   }
+  ],
+  "estimate_min": 190,
+  "low_min": 120,
+  "high_min": 400
+ },
+ {
+  "item_id": "MAGNOLIA-7194",
+  "stages": [
+   {
+    "stage": "reproduce with light modules",
+    "min": 30
+   },
+   {
+    "stage": "trace provider event code",
+    "min": 60
+   },
+   {
+    "stage": "fix validity handling",
+    "min": 45
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 195,
+  "low_min": 120,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_26",
+  "stages": [
+   {
+    "stage": "find 10-K",
+    "min": 5
+   },
+   {
+    "stage": "locate debentures note",
+    "min": 10
+   },
+   {
+    "stage": "summarize terms",
+    "min": 5
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 35
+ },
+ {
+  "item_id": "pytorch-model-recovery",
+  "stages": [
+   {
+    "stage": "inspect weights to infer architecture",
+    "min": 15
+   },
+   {
+    "stage": "define model and baseline MSE",
+    "min": 15
+   },
+   {
+    "stage": "train output layer",
+    "min": 15
+   },
+   {
+    "stage": "save TorchScript and verify",
+    "min": 15
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 35,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_03",
+  "stages": [
+   {
+    "stage": "find earnings releases",
+    "min": 10
+   },
+   {
+    "stage": "extract guidance",
+    "min": 8
+   },
+   {
+    "stage": "compute ranges",
+    "min": 8
+   },
+   {
+    "stage": "format",
+    "min": 3
+   }
+  ],
+  "estimate_min": 29,
+  "low_min": 20,
+  "high_min": 50
+ },
+ {
+  "item_id": "ZBX-25149",
+  "stages": [
+   {
+    "stage": "read build log",
+    "min": 10
+   },
+   {
+    "stage": "find ZBX_VMSTAT_DATA definition and includes",
+    "min": 25
+   },
+   {
+    "stage": "fix header for AIX",
+    "min": 15
+   },
+   {
+    "stage": "verify build",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 40,
+  "high_min": 180
+ },
+ {
+  "item_id": "BAM-807",
+  "stages": [
+   {
+    "stage": "find diff URL generation",
+    "min": 20
+   },
+   {
+    "stage": "remove parameter",
+    "min": 10
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "STRIPES-96",
+  "stages": [
+   {
+    "stage": "find Okapi console component",
+    "min": 20
+   },
+   {
+    "stage": "restructure menu",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 40,
+  "high_min": 140
+ },
+ {
+  "item_id": "qemu-startup",
+  "stages": [
+   {
+    "stage": "check qemu and iso",
+    "min": 5
+   },
+   {
+    "stage": "craft command with serial telnet",
+    "min": 10
+   },
+   {
+    "stage": "test boot and login prompt",
+    "min": 10
+   },
+   {
+    "stage": "block until ready script",
+    "min": 8
+   }
+  ],
+  "estimate_min": 33,
+  "low_min": 15,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-13109",
+  "stages": [
+   {
+    "stage": "read issue, locate validate",
+    "min": 10
+   },
+   {
+    "stage": "switch to base manager",
+    "min": 5
+   },
+   {
+    "stage": "test and regression test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 80
+ },
+ {
+  "item_id": "sparql-university",
+  "stages": [
+   {
+    "stage": "study ontology and data",
+    "min": 20
+   },
+   {
+    "stage": "write query",
+    "min": 30
+   },
+   {
+    "stage": "tune EU filter and counting",
+    "min": 20
+   },
+   {
+    "stage": "test and verify",
+    "min": 15
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 40,
+  "high_min": 140
+ },
+ {
+  "item_id": "MGNLUI-6693",
+  "stages": [
+   {
+    "stage": "reproduce UI5 vs UI6",
+    "min": 30
+   },
+   {
+    "stage": "trace locale logic",
+    "min": 45
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "django__django-12708",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "read schema editor",
+    "min": 20
+   },
+   {
+    "stage": "fix constraint lookup",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 45,
+  "high_min": 180
+ },
+ {
+  "item_id": "OLMIS-5242",
+  "stages": [
+   {
+    "stage": "reproduce via workflow",
+    "min": 25
+   },
+   {
+    "stage": "find reject logic",
+    "min": 15
+   },
+   {
+    "stage": "set node to null",
+    "min": 10
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_21",
+  "stages": [
+   {
+    "stage": "find 10-Ks 2022 to 2024",
+    "min": 8
+   },
+   {
+    "stage": "extract gross booking value and nights",
+    "min": 8
+   },
+   {
+    "stage": "compute",
+    "min": 4
+   },
+   {
+    "stage": "format",
+    "min": 2
+   }
+  ],
+  "estimate_min": 22,
+  "low_min": 15,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_08",
+  "stages": [
+   {
+    "stage": "find guidance and result",
+    "min": 8
+   },
+   {
+    "stage": "compute bps",
+    "min": 4
+   },
+   {
+    "stage": "verify",
+    "min": 3
+   }
+  ],
+  "estimate_min": 15,
+  "low_min": 10,
+  "high_min": 35
+ },
+ {
+  "item_id": "OLMIS-6317",
+  "stages": [
+   {
+    "stage": "reproduce token expiry",
+    "min": 20
+   },
+   {
+    "stage": "find auth config",
+    "min": 25
+   },
+   {
+    "stage": "implement non-expiring service tokens",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 70,
+  "high_min": 240
+ }
+]

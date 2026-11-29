@@ -1,0 +1,1021 @@
+[
+ {
+  "item_id": "merge-diff-arc-agi-task",
+  "kind": "Git bundle fetch/merge at CLI plus inferring a grid-transform function from examples",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read task, init repo, fetch bundles",
+    "min": 8
+   },
+   {
+    "stage": "inspect refs, handle HEAD ambiguity",
+    "min": 6
+   },
+   {
+    "stage": "merge and resolve conflicts",
+    "min": 10
+   },
+   {
+    "stage": "study examples.json, infer rule",
+    "min": 25
+   },
+   {
+    "stage": "write map and verify on examples, generalization check",
+    "min": 12
+   }
+  ],
+  "stage_sum_min": 61,
+  "reconcile": "Stage sum and typical agree; the rule inference dominates.",
+  "risks": "The inferred rule may be non-obvious (ARC-style) and take several attempts; maybe 25% chance of 2-3x.",
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 150
+ },
+ {
+  "item_id": "raman-fitting",
+  "kind": "Scientific data fitting of two Raman peaks, Python script",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "inspect data file format",
+    "min": 8
+   },
+   {
+    "stage": "pick fit window/model, Lorentzian",
+    "min": 8
+   },
+   {
+    "stage": "fit G and 2D with initial guesses",
+    "min": 15
+   },
+   {
+    "stage": "check fits visually and sanity values",
+    "min": 8
+   },
+   {
+    "stage": "write results.json",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 42,
+  "reconcile": "Consistent.",
+  "risks": "Ambiguous unit/format of the file or poor convergence of the fit; about 25% chance of doubling.",
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_29",
+  "kind": "Financial filing lookup: convertible notes dilution in 10-K",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "find Snap 10-K 2024 and notes section",
+    "min": 8
+   },
+   {
+    "stage": "read convertible notes terms, conversion rates",
+    "min": 10
+   },
+   {
+    "stage": "sum max shares incl. make-whole, check",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 26,
+  "reconcile": "Consistent.",
+  "risks": "Multiple note series and conversion caps make the 'maximum' ambiguous; moderate chance of 2x.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "OLMIS-6609",
+  "kind": "Backend Java performance fix on a service endpoint, with profiling",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "set up service with large dataset",
+    "min": 40
+   },
+   {
+    "stage": "profile and find the slow path",
+    "min": 60
+   },
+   {
+    "stage": "implement optimization (queries/caching)",
+    "min": 90
+   },
+   {
+    "stage": "tests and measure",
+    "min": 40
+   },
+   {
+    "stage": "review and rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 270,
+  "reconcile": "Stage sum 270 min lower than typical for perf tasks, which often involve iterations; pick between.",
+  "risks": "Root cause may sit in several layers requiring multiple rounds; about 30% chance of 2-3x.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 900
+ },
+ {
+  "item_id": "BAM-5140",
+  "kind": "Backend Java fix in Bamboo upgrade manager",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "understand UpgradeManagerImpl and import flow",
+    "min": 50
+   },
+   {
+    "stage": "reproduce after install",
+    "min": 40
+   },
+   {
+    "stage": "implement fix",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 190,
+  "reconcile": "Consistent.",
+  "risks": "Reproduction is heavy in a large app; 25% chance of 2x.",
+  "estimate_min": 190,
+  "low_min": 80,
+  "high_min": 500
+ },
+ {
+  "item_id": "vals_34",
+  "kind": "Financial filing lookup: Uber 2023 EBITDA reconciliation",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "locate Adjusted EBITDA reconciliation in 10-K or release",
+    "min": 8
+   },
+   {
+    "stage": "identify largest adjustment, amount",
+    "min": 5
+   },
+   {
+    "stage": "state in billions",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Consistent.",
+  "risks": "Ambiguity on what counts as adjustment (D&A vs stock comp); low chance of 2x.",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_20",
+  "kind": "Financial filing lookup: Shift4 vendor concentration risk",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find 10-K 2024 concentration disclosure",
+    "min": 8
+   },
+   {
+    "stage": "read vendor concentration paragraph or risk factor",
+    "min": 8
+   },
+   {
+    "stage": "write answer",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Consistent.",
+  "risks": "Question is vague about which metric; moderate chance of 2x.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "django__django-15103",
+  "kind": "Small Django feature change, json_script optional id, with tests and docs",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "read code and docs",
+    "min": 10
+   },
+   {
+    "stage": "change function and filter",
+    "min": 10
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "docs and release notes",
+    "min": 10
+   },
+   {
+    "stage": "review rework",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Consistent.",
+  "risks": "Template filter plumbing or review requests; 20% chance of 2x.",
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_13",
+  "kind": "Financial analysis: Zillow FCF margin trend from filings",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "pull CFO, capex, revenue for 3 years",
+    "min": 15
+   },
+   {
+    "stage": "compute FCF and margins",
+    "min": 5
+   },
+   {
+    "stage": "write trend",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 24,
+  "reconcile": "Consistent.",
+  "risks": "Capex definition ambiguity (capitalized software); low chance of 2x.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 55
+ },
+ {
+  "item_id": "django__django-15957",
+  "kind": "Django ORM feature: prefetch with sliced querysets",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "understand prefetch internals",
+    "min": 50
+   },
+   {
+    "stage": "design with window functions",
+    "min": 50
+   },
+   {
+    "stage": "implement",
+    "min": 60
+   },
+   {
+    "stage": "tests across backends",
+    "min": 50
+   },
+   {
+    "stage": "docs and review rework",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 270,
+  "reconcile": "Matches typical for ORM features of this scope.",
+  "risks": "Design rework via review and backend differences; 35% chance of 2-3x.",
+  "estimate_min": 270,
+  "low_min": 120,
+  "high_min": 800
+ },
+ {
+  "item_id": "cancel-async-tasks",
+  "kind": "Python asyncio concurrency with cancellation cleanup, plus testing",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "read and design",
+    "min": 8
+   },
+   {
+    "stage": "implement semaphore/task group",
+    "min": 12
+   },
+   {
+    "stage": "handle KeyboardInterrupt cleanup",
+    "min": 15
+   },
+   {
+    "stage": "write tests and iterate",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Consistent.",
+  "risks": "Subtle cancellation semantics under hidden tests; 30% chance of 2x.",
+  "estimate_min": 45,
+  "low_min": 22,
+  "high_min": 120
+ },
+ {
+  "item_id": "overfull-hbox",
+  "kind": "LaTeX tuning by synonym substitution at CLI",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "read files and compile",
+    "min": 5
+   },
+   {
+    "stage": "find overfull lines",
+    "min": 5
+   },
+   {
+    "stage": "pick synonyms and iterate",
+    "min": 20
+   },
+   {
+    "stage": "final check",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 33,
+  "reconcile": "Consistent.",
+  "risks": "Iterations of trial and error can multiply; 25% chance of 3x.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 90
+ },
+ {
+  "item_id": "MGNLUI-8708",
+  "kind": "Java/Vaadin UI query capping with config option",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "find query code",
+    "min": 30
+   },
+   {
+    "stage": "implement setLimit and config",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Consistent.",
+  "risks": "Config plumbing and unfamiliar module; 20% chance of 2x.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "ZBX-26313",
+  "kind": "C backend bug in Zabbix SNMP walk preprocessing",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "reproduce with sample data",
+    "min": 60
+   },
+   {
+    "stage": "locate parsing code",
+    "min": 50
+   },
+   {
+    "stage": "fix",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "review and rework",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 250,
+  "reconcile": "Consistent.",
+  "risks": "Reproducing SNMP setup and upstream review; 30% chance of 2x.",
+  "estimate_min": 250,
+  "low_min": 100,
+  "high_min": 700
+ },
+ {
+  "item_id": "BAM-2293",
+  "kind": "Java bug in Perforce repository change handling, vague",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "reproduce with Perforce setup",
+    "min": 70
+   },
+   {
+    "stage": "investigate logic",
+    "min": 70
+   },
+   {
+    "stage": "implement fix",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 50
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 260,
+  "reconcile": "Consistent; vague issue adds uncertainty.",
+  "risks": "Perforce environment setup and unclear logic; 35% chance of 2-3x.",
+  "estimate_min": 260,
+  "low_min": 100,
+  "high_min": 800
+ },
+ {
+  "item_id": "vals_31",
+  "kind": "Financial filing lookup: loanDepot origination split purchase vs refi",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find 10-Q Q3 2024",
+    "min": 6
+   },
+   {
+    "stage": "find nine months origination volume table",
+    "min": 8
+   },
+   {
+    "stage": "compute split",
+    "min": 6
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Consistent.",
+  "risks": "Units, dollar versus count ambiguity; low chance.",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "psf__requests-6028",
+  "kind": "Python library bug on proxy auth with Python 3.8.12",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read issue, understand cause",
+    "min": 40
+   },
+   {
+    "stage": "reproduce proxy auth setup",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "Consistent.",
+  "risks": "Needs environment version quirks; 25% chance of 2x.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "vals_16",
+  "kind": "Financial analysis: Airbnb take rate trend",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find revenue and GBV 3 years",
+    "min": 12
+   },
+   {
+    "stage": "compute rates",
+    "min": 4
+   },
+   {
+    "stage": "comment",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 19,
+  "reconcile": "Consistent.",
+  "risks": "Low variance.",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_07",
+  "kind": "Financial filing lookup: TKO consideration for Endeavor assets",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "find 10-K/8-K and purchase accounting note",
+    "min": 15
+   },
+   {
+    "stage": "identify total consideration",
+    "min": 7
+   },
+   {
+    "stage": "answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Consistent.",
+  "risks": "Several figures (cash, equity, fair value) can confuse; 25% chance of 2x.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "kind": "Bug in Java/Angular UI flow where error shows after success",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "reproduce in environment",
+    "min": 60
+   },
+   {
+    "stage": "trace the error source",
+    "min": 70
+   },
+   {
+    "stage": "fix",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 50
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 250,
+  "reconcile": "Consistent.",
+  "risks": "Vague report, async error source; 35% chance of 2-3x.",
+  "estimate_min": 250,
+  "low_min": 100,
+  "high_min": 750
+ },
+ {
+  "item_id": "train-fasttext",
+  "kind": "ML training at CLI with accuracy and size constraints",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "inspect data",
+    "min": 8
+   },
+   {
+    "stage": "preprocess",
+    "min": 10
+   },
+   {
+    "stage": "train baseline and check accuracy",
+    "min": 15
+   },
+   {
+    "stage": "tune and quantize for size",
+    "min": 20
+   },
+   {
+    "stage": "verify",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Consistent.",
+  "risks": "Failing to hit 0.62 under 150MB needs multiple tuning rounds; 30% chance of 2x.",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "CRUC-5494",
+  "kind": "Small Java null-handling bug fix",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "locate code",
+    "min": 20
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Consistent.",
+  "risks": "Low risk.",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "pytorch-model-cli",
+  "kind": "Build C/C++ CLI to run MNIST inference, convert weights, test",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read task, inspect model",
+    "min": 15
+   },
+   {
+    "stage": "export weights to JSON",
+    "min": 15
+   },
+   {
+    "stage": "write C code with image loading",
+    "min": 50
+   },
+   {
+    "stage": "compile and test",
+    "min": 25
+   },
+   {
+    "stage": "produce prediction.txt",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Consistent.",
+  "risks": "Image decoding without libraries and numerical mismatch; 30% chance of 2x.",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "PAGES-533",
+  "kind": "Frontend JS/Java UI bug involving postMessage in external SPA",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "set up and reproduce",
+    "min": 60
+   },
+   {
+    "stage": "understand messaging",
+    "min": 60
+   },
+   {
+    "stage": "implement onNavigation",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 250,
+  "reconcile": "Consistent.",
+  "risks": "Cross-module changes; 30% chance of 2x.",
+  "estimate_min": 250,
+  "low_min": 100,
+  "high_min": 700
+ },
+ {
+  "item_id": "astropy__astropy-7166",
+  "kind": "Small Python metaclass fix",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "read code",
+    "min": 8
+   },
+   {
+    "stage": "fix with isdatadescriptor",
+    "min": 8
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 41,
+  "reconcile": "Consistent.",
+  "risks": "Low.",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 120
+ },
+ {
+  "item_id": "django__django-16263",
+  "kind": "Django ORM query optimization: strip unused annotations from count",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "understand count and annotations",
+    "min": 40
+   },
+   {
+    "stage": "design reference analysis",
+    "min": 50
+   },
+   {
+    "stage": "implement",
+    "min": 50
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "review rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 230,
+  "reconcile": "Consistent.",
+  "risks": "Edge cases with aggregates and filters; 35% chance of 2x.",
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 650
+ },
+ {
+  "item_id": "UIIN-49",
+  "kind": "Frontend React UI change for headline per mockup",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "understand component",
+    "min": 30
+   },
+   {
+    "stage": "implement",
+    "min": 40
+   },
+   {
+    "stage": "tests/styling",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Consistent.",
+  "risks": "Design clarification needed; 25% chance of 2x.",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 350
+ },
+ {
+  "item_id": "vals_36",
+  "kind": "Financial filing lookup: WBD merger restructuring total",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "find 10-K note on restructuring",
+    "min": 12
+   },
+   {
+    "stage": "sum cumulative costs",
+    "min": 8
+   },
+   {
+    "stage": "answer",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 24,
+  "reconcile": "Consistent.",
+  "risks": "Multiple categories; 25% chance of 2x.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-13821",
+  "kind": "Django maintenance: drop SQLite below 3.9 with docs and cleanup",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "find version check and conditionals",
+    "min": 25
+   },
+   {
+    "stage": "update checks",
+    "min": 20
+   },
+   {
+    "stage": "remove workarounds, docs, release notes",
+    "min": 35
+   },
+   {
+    "stage": "run tests",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Consistent.",
+  "risks": "Many scattered code paths; 25% chance of 2x.",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "CWD-1589",
+  "kind": "Java webapp search matching change",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "find user picker code",
+    "min": 30
+   },
+   {
+    "stage": "add name match",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 40
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Consistent.",
+  "risks": "Low to moderate.",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 350
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "kind": "Reading local PPO paper to answer question",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "search local documents",
+    "min": 8
+   },
+   {
+    "stage": "find result and verify",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Consistent.",
+  "risks": "Info may be in a table or buried; 20% chance of 2x.",
+  "estimate_min": 18,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "OKAPI-252",
+  "kind": "Java backend small behavior change",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "find disable-module code",
+    "min": 25
+   },
+   {
+    "stage": "remove tenant DELETE call",
+    "min": 15
+   },
+   {
+    "stage": "update tests",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Consistent.",
+  "risks": "Tests may be coupled; 20% chance of 2x.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "metr_local_research__atari_epochs",
+  "kind": "Reading local PPO paper to find a number",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "search paper",
+    "min": 6
+   },
+   {
+    "stage": "verify",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 10,
+  "reconcile": "Consistent.",
+  "risks": "Ambiguity of epochs vs timesteps; low.",
+  "estimate_min": 10,
+  "low_min": 4,
+  "high_min": 35
+ },
+ {
+  "item_id": "vals_25",
+  "kind": "Financial filing lookup: MSFT employees outside US",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find 10-K FY2024 human capital",
+    "min": 7
+   },
+   {
+    "stage": "compute percentage",
+    "min": 4
+   },
+   {
+    "stage": "write",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 13,
+  "reconcile": "Consistent.",
+  "risks": "Low.",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "mteb-leaderboard",
+  "kind": "Looking up a leaderboard result offline, CLI",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "find the leaderboard data",
+    "min": 12
+   },
+   {
+    "stage": "pick top mean",
+    "min": 8
+   },
+   {
+    "stage": "write result",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 23,
+  "reconcile": "Consistent.",
+  "risks": "May have to browse or reconstruct data; 25% chance of 2x.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 80
+ }
+]

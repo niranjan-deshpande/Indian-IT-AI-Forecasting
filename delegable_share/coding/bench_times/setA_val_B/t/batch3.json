@@ -1,0 +1,830 @@
+[
+ {
+  "item_id": "UIU-206",
+  "stages": [
+   {
+    "stage": "Inspect translation usage and supported locales",
+    "min": 20
+   },
+   {
+    "stage": "Implement ICU plural messages and update call sites",
+    "min": 35
+   },
+   {
+    "stage": "Test plural cases and review translations",
+    "min": 30
+   },
+   {
+    "stage": "Run checks and prepare handoff",
+    "min": 15
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 50,
+  "high_min": 190
+ },
+ {
+  "item_id": "overfull-hbox",
+  "stages": [
+   {
+    "stage": "Inspect files, synonym rules and initial compilation warnings",
+    "min": 20
+   },
+   {
+    "stage": "Identify valid substitutions and edit input",
+    "min": 70
+   },
+   {
+    "stage": "Recompile, resolve remaining warnings and verify allowed edits",
+    "min": 40
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 35,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_42",
+  "stages": [
+   {
+    "stage": "Find Uber annual filings and operating metrics",
+    "min": 15
+   },
+   {
+    "stage": "Calculate volume and take-rate contributions",
+    "min": 25
+   },
+   {
+    "stage": "Check assumptions and present results",
+    "min": 15
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 30,
+  "high_min": 100
+ },
+ {
+  "item_id": "MGNLUI-2614",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect action-bar styling",
+    "min": 30
+   },
+   {
+    "stage": "Implement long-label styling",
+    "min": 35
+   },
+   {
+    "stage": "Test varied labels, layouts and regressions",
+    "min": 40
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 15
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "django__django-15103",
+  "stages": [
+   {
+    "stage": "Inspect function, template filter and existing tests",
+    "min": 20
+   },
+   {
+    "stage": "Implement optional ID and update documentation",
+    "min": 25
+   },
+   {
+    "stage": "Add regression tests and run relevant checks",
+    "min": 30
+   },
+   {
+    "stage": "Review changes",
+    "min": 10
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11510",
+  "stages": [
+   {
+    "stage": "Reproduce and trace included-source parsing and events",
+    "min": 80
+   },
+   {
+    "stage": "Design and implement compatible include handling",
+    "min": 120
+   },
+   {
+    "stage": "Add tests for includes, event behavior and edge cases",
+    "min": 100
+   },
+   {
+    "stage": "Run checks, update documentation and review",
+    "min": 50
+   }
+  ],
+  "estimate_min": 350,
+  "low_min": 180,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_14",
+  "stages": [
+   {
+    "stage": "Locate FY2024 cost of sales and inventory balances",
+    "min": 15
+   },
+   {
+    "stage": "Calculate turnover using average inventory",
+    "min": 10
+   },
+   {
+    "stage": "Verify figures and provide sourced answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 20,
+  "high_min": 65
+ },
+ {
+  "item_id": "pypi-server",
+  "stages": [
+   {
+    "stage": "Inspect environment and select server setup",
+    "min": 15
+   },
+   {
+    "stage": "Create and build package",
+    "min": 25
+   },
+   {
+    "stage": "Configure and start local package server",
+    "min": 30
+   },
+   {
+    "stage": "Test clean pip installation and function",
+    "min": 20
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 45,
+  "high_min": 180
+ },
+ {
+  "item_id": "cancel-async-tasks",
+  "stages": [
+   {
+    "stage": "Clarify cancellation and concurrency behavior",
+    "min": 15
+   },
+   {
+    "stage": "Implement task scheduling and cancellation cleanup",
+    "min": 35
+   },
+   {
+    "stage": "Test concurrency, errors and keyboard cancellation",
+    "min": 40
+   },
+   {
+    "stage": "Review and finalize file",
+    "min": 10
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 50,
+  "high_min": 190
+ },
+ {
+  "item_id": "django__django-12708",
+  "stages": [
+   {
+    "stage": "Reproduce migration failure and inspect constraint handling",
+    "min": 60
+   },
+   {
+    "stage": "Design and implement backend-compatible fix",
+    "min": 90
+   },
+   {
+    "stage": "Add migration and schema regression tests",
+    "min": 80
+   },
+   {
+    "stage": "Run relevant tests and review behavior",
+    "min": 40
+   }
+  ],
+  "estimate_min": 270,
+  "low_min": 140,
+  "high_min": 540
+ },
+ {
+  "item_id": "MGNLUI-4721",
+  "stages": [
+   {
+    "stage": "Inspect mockups, button variants and existing styles",
+    "min": 40
+   },
+   {
+    "stage": "Implement default, hover and pressed states",
+    "min": 90
+   },
+   {
+    "stage": "Check variants and exclusions visually",
+    "min": 75
+   },
+   {
+    "stage": "Run checks and address review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 230,
+  "low_min": 120,
+  "high_min": 420
+ },
+ {
+  "item_id": "django__django-15503",
+  "stages": [
+   {
+    "stage": "Reproduce and trace JSON path compilation across backends",
+    "min": 60
+   },
+   {
+    "stage": "Implement numeric-key handling",
+    "min": 60
+   },
+   {
+    "stage": "Add tests for lookups, nested paths and backends",
+    "min": 75
+   },
+   {
+    "stage": "Run available tests and review SQL behavior",
+    "min": 40
+   }
+  ],
+  "estimate_min": 235,
+  "low_min": 120,
+  "high_min": 450
+ },
+ {
+  "item_id": "video-processing",
+  "stages": [
+   {
+    "stage": "Inspect example video and establish frame ground truth",
+    "min": 90
+   },
+   {
+    "stage": "Develop background subtraction and jump-event detection",
+    "min": 240
+   },
+   {
+    "stage": "Test and tune on available frames and variations",
+    "min": 180
+   },
+   {
+    "stage": "Implement CLI and TOML output, validate constraints",
+    "min": 60
+   }
+  ],
+  "estimate_min": 570,
+  "low_min": 240,
+  "high_min": 1200
+ },
+ {
+  "item_id": "sympy__sympy-18199",
+  "stages": [
+   {
+    "stage": "Inspect implementation and reproduce missing root",
+    "min": 20
+   },
+   {
+    "stage": "Implement zero-residue handling",
+    "min": 20
+   },
+   {
+    "stage": "Add tests for return modes and related cases",
+    "min": 30
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 45,
+  "high_min": 160
+ },
+ {
+  "item_id": "django__django-15957",
+  "stages": [
+   {
+    "stage": "Reproduce and investigate prefetch and queryset slicing",
+    "min": 90
+   },
+   {
+    "stage": "Design and implement per-parent sliced prefetch",
+    "min": 180
+   },
+   {
+    "stage": "Test relations, ordering, offsets and backend support",
+    "min": 150
+   },
+   {
+    "stage": "Update documentation, run checks and review",
+    "min": 60
+   }
+  ],
+  "estimate_min": 480,
+  "low_min": 240,
+  "high_min": 900
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "stages": [
+   {
+    "stage": "Set up and reproduce intermittent authorization failure",
+    "min": 75
+   },
+   {
+    "stage": "Trace loading and error handling race",
+    "min": 90
+   },
+   {
+    "stage": "Implement fix",
+    "min": 45
+   },
+   {
+    "stage": "Test repeated unauthorized and normal navigation",
+    "min": 60
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 20
+   }
+  ],
+  "estimate_min": 290,
+  "low_min": 140,
+  "high_min": 600
+ },
+ {
+  "item_id": "django__django-15252",
+  "stages": [
+   {
+    "stage": "Investigate migration recorder and router semantics",
+    "min": 75
+   },
+   {
+    "stage": "Implement and integrate routing behavior",
+    "min": 90
+   },
+   {
+    "stage": "Add multi-database migration tests",
+    "min": 90
+   },
+   {
+    "stage": "Run tests, update documentation and review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 300,
+  "low_min": 150,
+  "high_min": 600
+ },
+ {
+  "item_id": "metr_local_research__atari_epochs",
+  "stages": [
+   {
+    "stage": "Locate and inspect PPO paper",
+    "min": 10
+   },
+   {
+    "stage": "Find and verify Atari epoch setting",
+    "min": 10
+   },
+   {
+    "stage": "Return required answer",
+    "min": 1
+   }
+  ],
+  "estimate_min": 21,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "pytorch-model-cli",
+  "stages": [
+   {
+    "stage": "Inspect available environment, model and input assets",
+    "min": 45
+   },
+   {
+    "stage": "Establish model weights and inference pipeline",
+    "min": 150
+   },
+   {
+    "stage": "Build executable and package required files",
+    "min": 90
+   },
+   {
+    "stage": "Test predictions, output format and invocation",
+    "min": 60
+   }
+  ],
+  "estimate_min": 345,
+  "low_min": 120,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_27",
+  "stages": [
+   {
+    "stage": "Find relevant Netflix filing and cash requirements table",
+    "min": 15
+   },
+   {
+    "stage": "Identify and calculate 2025 total",
+    "min": 10
+   },
+   {
+    "stage": "Verify period and report figure",
+    "min": 10
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 65
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "stages": [
+   {
+    "stage": "Inspect token field and existing remove-all actions",
+    "min": 45
+   },
+   {
+    "stage": "Implement component control and generic action behavior",
+    "min": 100
+   },
+   {
+    "stage": "Add tests and verify token state and UI",
+    "min": 75
+   },
+   {
+    "stage": "Review integration and hand off",
+    "min": 30
+   }
+  ],
+  "estimate_min": 250,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "MGNLDAM-759",
+  "stages": [
+   {
+    "stage": "Reproduce and trace missing plugin packaging",
+    "min": 60
+   },
+   {
+    "stage": "Restore or correct plugin integration and resources",
+    "min": 75
+   },
+   {
+    "stage": "Build and test configured editor and file browser",
+    "min": 60
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 20
+   }
+  ],
+  "estimate_min": 215,
+  "low_min": 100,
+  "high_min": 420
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "stages": [
+   {
+    "stage": "Reproduce and trace report serialization",
+    "min": 60
+   },
+   {
+    "stage": "Implement chained exception serialization and reconstruction",
+    "min": 100
+   },
+   {
+    "stage": "Add tests for explicit and implicit chains",
+    "min": 75
+   },
+   {
+    "stage": "Run checks and review compatibility",
+    "min": 35
+   }
+  ],
+  "estimate_min": 270,
+  "low_min": 140,
+  "high_min": 510
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "stages": [
+   {
+    "stage": "Run tests and inspect converter",
+    "min": 20
+   },
+   {
+    "stage": "Diagnose and fix failing behavior",
+    "min": 60
+   },
+   {
+    "stage": "Rerun tests and review changes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "sam-cell-seg",
+  "stages": [
+   {
+    "stage": "Inspect data, environment and MobileSAM interface",
+    "min": 60
+   },
+   {
+    "stage": "Implement inference and CSV conversion",
+    "min": 150
+   },
+   {
+    "stage": "Resolve overlaps and ensure contiguous polygon masks",
+    "min": 150
+   },
+   {
+    "stage": "Test on demo, CPU execution and edge cases",
+    "min": 120
+   },
+   {
+    "stage": "Review output and finalize script",
+    "min": 30
+   }
+  ],
+  "estimate_min": 510,
+  "low_min": 240,
+  "high_min": 1020
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "stages": [
+   {
+    "stage": "Inspect RAML schemas and referenced conventions",
+    "min": 30
+   },
+   {
+    "stage": "Update references and move raml-util",
+    "min": 45
+   },
+   {
+    "stage": "Run schema and build checks",
+    "min": 35
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 10
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "ZBX-24708",
+  "stages": [
+   {
+    "stage": "Reproduce graph tooltip issue and inspect rendering",
+    "min": 45
+   },
+   {
+    "stage": "Fix tooltip layout or styling",
+    "min": 50
+   },
+   {
+    "stage": "Test duplicate item names and graph variations",
+    "min": 45
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 15
+   }
+  ],
+  "estimate_min": 155,
+  "low_min": 75,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-844",
+  "stages": [
+   {
+    "stage": "Reproduce order-dependent failures and inspect test setup",
+    "min": 75
+   },
+   {
+    "stage": "Implement reliable database cleanup",
+    "min": 90
+   },
+   {
+    "stage": "Run integration tests in varied orders and fix regressions",
+    "min": 90
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 20
+   }
+  ],
+  "estimate_min": 275,
+  "low_min": 130,
+  "high_min": 540
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-7590",
+  "stages": [
+   {
+    "stage": "Investigate C++ literal grammar and parser",
+    "min": 60
+   },
+   {
+    "stage": "Implement user-defined literal parsing",
+    "min": 120
+   },
+   {
+    "stage": "Add tests for numeric, string and other literal forms",
+    "min": 90
+   },
+   {
+    "stage": "Run parser tests, document and review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 315,
+  "low_min": 160,
+  "high_min": 600
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "stages": [
+   {
+    "stage": "Trace digest notification formatting and reproduce",
+    "min": 35
+   },
+   {
+    "stage": "Correct newline handling",
+    "min": 20
+   },
+   {
+    "stage": "Add and run notification formatting tests",
+    "min": 35
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 10
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 50,
+  "high_min": 190
+ },
+ {
+  "item_id": "CRUC-5494",
+  "stages": [
+   {
+    "stage": "Trace search result parsing and reproduce missing field",
+    "min": 35
+   },
+   {
+    "stage": "Handle absent last-modified value",
+    "min": 25
+   },
+   {
+    "stage": "Test missing and present dates and search display",
+    "min": 35
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 10
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 50,
+  "high_min": 200
+ },
+ {
+  "item_id": "path-tracing",
+  "stages": [
+   {
+    "stage": "Inspect image and analyze underlying rendering",
+    "min": 120
+   },
+   {
+    "stage": "Develop algorithmic reconstruction",
+    "min": 420
+   },
+   {
+    "stage": "Compare similarity and iteratively tune output",
+    "min": 300
+   },
+   {
+    "stage": "Verify static build, file constraints and final output",
+    "min": 45
+   }
+  ],
+  "estimate_min": 885,
+  "low_min": 300,
+  "high_min": 2100
+ },
+ {
+  "item_id": "PAGES-533",
+  "stages": [
+   {
+    "stage": "Reproduce external SPA preview and trace navigation messages",
+    "min": 60
+   },
+   {
+    "stage": "Implement navigation event wiring and remove workaround",
+    "min": 90
+   },
+   {
+    "stage": "Test preview and navigation across editor modes",
+    "min": 75
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 25
+   }
+  ],
+  "estimate_min": 250,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_11",
+  "stages": [
+   {
+    "stage": "Find monthly revenue releases and Q1 guidance",
+    "min": 30
+   },
+   {
+    "stage": "Calculate historical March growth and projection",
+    "min": 25
+   },
+   {
+    "stage": "Compare projected revenue with guidance and check currency assumptions",
+    "min": 20
+   },
+   {
+    "stage": "Present and verify calculations",
+    "min": 15
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 50,
+  "high_min": 160
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "stages": [
+   {
+    "stage": "Reproduce authorization flow and inspect error",
+    "min": 60
+   },
+   {
+    "stage": "Trace successful action and erroneous notification",
+    "min": 75
+   },
+   {
+    "stage": "Implement fix",
+    "min": 45
+   },
+   {
+    "stage": "Test success, failure and regression cases",
+    "min": 60
+   },
+   {
+    "stage": "Review and hand off",
+    "min": 20
+   }
+  ],
+  "estimate_min": 260,
+  "low_min": 120,
+  "high_min": 510
+ }
+]

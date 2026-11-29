@@ -1,0 +1,818 @@
+[
+ {
+  "item_id": "MGNLREST-160",
+  "stages": [
+   {
+    "stage": "Read discussion, DEV-649 context, find NodeWriter/expander code",
+    "min": 40
+   },
+   {
+    "stage": "Design decorator/wrapper expander for canonical id",
+    "min": 45
+   },
+   {
+    "stage": "Implement expander and NodeWriter resolution",
+    "min": 90
+   },
+   {
+    "stage": "Register ComponentProvider in dispatch servlet, inject via @Context",
+    "min": 45
+   },
+   {
+    "stage": "Unit/integration tests, fix existing tests",
+    "min": 75
+   },
+   {
+    "stage": "Review feedback and cleanup",
+    "min": 40
+   }
+  ],
+  "estimate_min": 335,
+  "low_min": 200,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_49",
+  "stages": [
+   {
+    "stage": "Find last 4 quarters' AMD earnings releases and prior-quarter guidance",
+    "min": 25
+   },
+   {
+    "stage": "Extract revenue/GM guide midpoints and actual non-GAAP GP",
+    "min": 20
+   },
+   {
+    "stage": "Compute beat/miss dollars and percent, average",
+    "min": 10
+   },
+   {
+    "stage": "Format and check",
+    "min": 5
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 45,
+  "high_min": 90
+ },
+ {
+  "item_id": "cobol-modernization",
+  "stages": [
+   {
+    "stage": "Read COBOL program and data layouts",
+    "min": 30
+   },
+   {
+    "stage": "Write Python port with fixed-width file handling",
+    "min": 50
+   },
+   {
+    "stage": "Build GnuCOBOL run, compare outputs, debug differences",
+    "min": 35
+   },
+   {
+    "stage": "Edge cases and final check",
+    "min": 15
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 120,
+  "high_min": 240
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "stages": [
+   {
+    "stage": "Reproduce and locate to_unstacked_dataset",
+    "min": 15
+   },
+   {
+    "stage": "Diagnose cause of conflicting coordinate for single-dim variables",
+    "min": 20
+   },
+   {
+    "stage": "Implement fix (drop coord on select)",
+    "min": 10
+   },
+   {
+    "stage": "Add regression test and run test suite",
+    "min": 15
+   },
+   {
+    "stage": "Changelog/PR cleanup",
+    "min": 5
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 65,
+  "high_min": 120
+ },
+ {
+  "item_id": "configure-git-webserver",
+  "stages": [
+   {
+    "stage": "Install git, nginx/httpd, create user and bare repo",
+    "min": 15
+   },
+   {
+    "stage": "Write post-receive hook deploying to web root",
+    "min": 10
+   },
+   {
+    "stage": "Configure web server on 8080",
+    "min": 8
+   },
+   {
+    "stage": "Test clone, push, curl, fix permissions",
+    "min": 17
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 50,
+  "high_min": 100
+ },
+ {
+  "item_id": "BAM-5783",
+  "stages": [
+   {
+    "stage": "Read stack trace, open updateBuildSummaryFromBuildResults line 133",
+    "min": 15
+   },
+   {
+    "stage": "Work out which value is null and how it arises",
+    "min": 40
+   },
+   {
+    "stage": "Add null handling / fix root cause",
+    "min": 20
+   },
+   {
+    "stage": "Test and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 240
+ },
+ {
+  "item_id": "chess-best-move",
+  "stages": [
+   {
+    "stage": "View board image and transcribe position",
+    "min": 8
+   },
+   {
+    "stage": "Find winning move(s) with engine or analysis",
+    "min": 10
+   },
+   {
+    "stage": "Write move file and verify",
+    "min": 4
+   }
+  ],
+  "estimate_min": 22,
+  "low_min": 22,
+  "high_min": 45
+ },
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "stages": [
+   {
+    "stage": "Open LLaMA paper and find CrowS-Pairs table",
+    "min": 8
+   },
+   {
+    "stage": "Compare per-category scores LLaMA vs GPT3",
+    "min": 6
+   },
+   {
+    "stage": "Count and answer",
+    "min": 2
+   }
+  ],
+  "estimate_min": 16,
+  "low_min": 16,
+  "high_min": 30
+ },
+ {
+  "item_id": "django__django-15569",
+  "stages": [
+   {
+    "stage": "Locate _unregister_lookup and register_lookup",
+    "min": 5
+   },
+   {
+    "stage": "Add cache clear",
+    "min": 3
+   },
+   {
+    "stage": "Update schema test and run related tests",
+    "min": 12
+   },
+   {
+    "stage": "Release note/PR checks",
+    "min": 5
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 25,
+  "high_min": 50
+ },
+ {
+  "item_id": "ZBX-25584",
+  "stages": [
+   {
+    "stage": "Review 7.0.6 changes to VMware collector",
+    "min": 45
+   },
+   {
+    "stage": "Reproduce with VMware env and profile collector",
+    "min": 90
+   },
+   {
+    "stage": "Find cause of busy loop and fix",
+    "min": 75
+   },
+   {
+    "stage": "Test and review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 255,
+  "low_min": 240,
+  "high_min": 540
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "stages": [
+   {
+    "stage": "Inspect three sources, schemas, edge cases",
+    "min": 20
+   },
+   {
+    "stage": "Write loader and field mapping",
+    "min": 25
+   },
+   {
+    "stage": "Merge with priority, conflict detection",
+    "min": 30
+   },
+   {
+    "stage": "Write parquet and report, validate formats",
+    "min": 20
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 95,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_18",
+  "stages": [
+   {
+    "stage": "Locate MSCI 10-K lease maturity table",
+    "min": 12
+   },
+   {
+    "stage": "Sum first three years and compute percentage of total",
+    "min": 8
+   },
+   {
+    "stage": "Check",
+    "min": 3
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 23,
+  "high_min": 45
+ },
+ {
+  "item_id": "OKAPI-191",
+  "stages": [
+   {
+    "stage": "Reproduce empty LaunchDescriptor discovery post",
+    "min": 20
+   },
+   {
+    "stage": "Find code path and why exception message is 0",
+    "min": 20
+   },
+   {
+    "stage": "Fix validation/error handling",
+    "min": 25
+   },
+   {
+    "stage": "Add test and review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 95,
+  "high_min": 200
+ },
+ {
+  "item_id": "ZBX-26313",
+  "stages": [
+   {
+    "stage": "Reproduce with SNMP walk preprocessing",
+    "min": 30
+   },
+   {
+    "stage": "Find parsing code in C source for walk value extraction",
+    "min": 45
+   },
+   {
+    "stage": "Fix handling of Wrong Type lines",
+    "min": 40
+   },
+   {
+    "stage": "Test cases, review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 155,
+  "low_min": 155,
+  "high_min": 330
+ },
+ {
+  "item_id": "vals_44",
+  "stages": [
+   {
+    "stage": "Find Airbnb 2024 10-K or earnings reconciliation",
+    "min": 8
+   },
+   {
+    "stage": "Read SBC adjustment line",
+    "min": 4
+   }
+  ],
+  "estimate_min": 12,
+  "low_min": 12,
+  "high_min": 25
+ },
+ {
+  "item_id": "PAGES-533",
+  "stages": [
+   {
+    "stage": "Understand external SPA page editor and navigation context",
+    "min": 45
+   },
+   {
+    "stage": "Implement onNavigation via postMessage",
+    "min": 75
+   },
+   {
+    "stage": "Remove workaround in onElementSelect",
+    "min": 25
+   },
+   {
+    "stage": "Test with external SPA, review",
+    "min": 60
+   }
+  ],
+  "estimate_min": 205,
+  "low_min": 205,
+  "high_min": 420
+ },
+ {
+  "item_id": "OLMIS-4236",
+  "stages": [
+   {
+    "stage": "Reproduce migration failure on 3.2 DB",
+    "min": 30
+   },
+   {
+    "stage": "Design fix (add column nullable, fill, set not null)",
+    "min": 20
+   },
+   {
+    "stage": "Write migration and test on existing DB data",
+    "min": 40
+   },
+   {
+    "stage": "Review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 110,
+  "high_min": 220
+ },
+ {
+  "item_id": "PAGES-240",
+  "stages": [
+   {
+    "stage": "Read migration guidelines",
+    "min": 15
+   },
+   {
+    "stage": "Set app group and position",
+    "min": 15
+   },
+   {
+    "stage": "Hide old app, fix column captions and widths",
+    "min": 35
+   },
+   {
+    "stage": "Run and verify, review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 90,
+  "high_min": 170
+ },
+ {
+  "item_id": "ZBX-26539",
+  "stages": [
+   {
+    "stage": "Reproduce in frontend",
+    "min": 15
+   },
+   {
+    "stage": "Find tooltip rendering code",
+    "min": 20
+   },
+   {
+    "stage": "Fix escaping/html handling",
+    "min": 15
+   },
+   {
+    "stage": "Test and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 70,
+  "high_min": 150
+ },
+ {
+  "item_id": "django__django-14376",
+  "stages": [
+   {
+    "stage": "Locate kwargs in mysql base",
+    "min": 5
+   },
+   {
+    "stage": "Replace db/passwd with database/password",
+    "min": 5
+   },
+   {
+    "stage": "Update tests, release notes, run tests",
+    "min": 15
+   },
+   {
+    "stage": "Check supported versions of mysqlclient",
+    "min": 5
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 30,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_41",
+  "stages": [
+   {
+    "stage": "Identify KO competitors",
+    "min": 8
+   },
+   {
+    "stage": "Get FY24 dividends and net income for each",
+    "min": 35
+   },
+   {
+    "stage": "Compute ratios and rank",
+    "min": 10
+   },
+   {
+    "stage": "Check",
+    "min": 7
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 60,
+  "high_min": 110
+ },
+ {
+  "item_id": "vals_22",
+  "stages": [
+   {
+    "stage": "Search SJM announcement or filings for McCalla",
+    "min": 8
+   },
+   {
+    "stage": "Confirm date",
+    "min": 4
+   }
+  ],
+  "estimate_min": 12,
+  "low_min": 12,
+  "high_min": 25
+ },
+ {
+  "item_id": "django__django-11163",
+  "stages": [
+   {
+    "stage": "Locate model_to_dict",
+    "min": 4
+   },
+   {
+    "stage": "Change condition to is not None",
+    "min": 2
+   },
+   {
+    "stage": "Add test and run",
+    "min": 10
+   },
+   {
+    "stage": "Check other callers",
+    "min": 4
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 20,
+  "high_min": 40
+ },
+ {
+  "item_id": "overfull-hbox",
+  "stages": [
+   {
+    "stage": "Inspect files, compile and read warnings",
+    "min": 10
+   },
+   {
+    "stage": "Pick synonyms for offending lines",
+    "min": 20
+   },
+   {
+    "stage": "Recompile iterate until clean",
+    "min": 25
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 55,
+  "high_min": 110
+ },
+ {
+  "item_id": "django__django-15629",
+  "stages": [
+   {
+    "stage": "Understand collation handling in schema editor",
+    "min": 30
+   },
+   {
+    "stage": "Reproduce on MySQL-like test",
+    "min": 20
+   },
+   {
+    "stage": "Propagate collation to related fk columns in alter",
+    "min": 45
+   },
+   {
+    "stage": "Tests across backends, run suite",
+    "min": 30
+   },
+   {
+    "stage": "Review cleanup",
+    "min": 15
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 140,
+  "high_min": 300
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "stages": [
+   {
+    "stage": "Read TokenField and RemoveAllTags actions",
+    "min": 30
+   },
+   {
+    "stage": "Design button and generic approach",
+    "min": 20
+   },
+   {
+    "stage": "Implement button in component",
+    "min": 60
+   },
+   {
+    "stage": "Adjust actions and i18n",
+    "min": 30
+   },
+   {
+    "stage": "Test and review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 185,
+  "high_min": 380
+ },
+ {
+  "item_id": "vals_40",
+  "stages": [
+   {
+    "stage": "Find FND Q4 2024 earnings release",
+    "min": 6
+   },
+   {
+    "stage": "Read same-store sales growth",
+    "min": 3
+   }
+  ],
+  "estimate_min": 9,
+  "low_min": 9,
+  "high_min": 20
+ },
+ {
+  "item_id": "CRUC-2967",
+  "stages": [
+   {
+    "stage": "Study event system and review content code",
+    "min": 45
+   },
+   {
+    "stage": "Add ReviewContentUpdatedEvent class",
+    "min": 20
+   },
+   {
+    "stage": "Emit at all content add/remove points",
+    "min": 60
+   },
+   {
+    "stage": "Tests and review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 170,
+  "high_min": 360
+ },
+ {
+  "item_id": "ZBX-24719",
+  "stages": [
+   {
+    "stage": "Reproduce on Windows with PSK and AllowKey",
+    "min": 50
+   },
+   {
+    "stage": "Read logs, trace agent2 script execution path",
+    "min": 60
+   },
+   {
+    "stage": "Find cause of crash/stop and fix in Go code",
+    "min": 60
+   },
+   {
+    "stage": "Test and review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 210,
+  "low_min": 210,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-26410",
+  "stages": [
+   {
+    "stage": "Study HA manager code and reproduce",
+    "min": 60
+   },
+   {
+    "stage": "Design check on node status change after lockup",
+    "min": 40
+   },
+   {
+    "stage": "Implement fix",
+    "min": 60
+   },
+   {
+    "stage": "Test failover scenarios, review",
+    "min": 60
+   }
+  ],
+  "estimate_min": 220,
+  "low_min": 220,
+  "high_min": 480
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "stages": [
+   {
+    "stage": "Reproduce and read StratifiedKFold code",
+    "min": 20
+   },
+   {
+    "stage": "Decide fix to shuffle within strata",
+    "min": 20
+   },
+   {
+    "stage": "Implement fix",
+    "min": 25
+   },
+   {
+    "stage": "Update tests and docs, run test suite",
+    "min": 30
+   },
+   {
+    "stage": "Review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 105,
+  "high_min": 220
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "stages": [
+   {
+    "stage": "Reproduce pick pack list",
+    "min": 25
+   },
+   {
+    "stage": "Find report template/code",
+    "min": 25
+   },
+   {
+    "stage": "Change to single line when no lot",
+    "min": 30
+   },
+   {
+    "stage": "Test and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 105,
+  "high_min": 220
+ },
+ {
+  "item_id": "FE-3043",
+  "stages": [
+   {
+    "stage": "Reproduce in Chrome Mac",
+    "min": 25
+   },
+   {
+    "stage": "Find CSS/JS layout cause",
+    "min": 45
+   },
+   {
+    "stage": "Fix and cross-browser test",
+    "min": 35
+   },
+   {
+    "stage": "Review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 120,
+  "high_min": 280
+ },
+ {
+  "item_id": "vals_02",
+  "stages": [
+   {
+    "stage": "Find TJX Q4 FY25 guidance and actual pretax margin",
+    "min": 10
+   },
+   {
+    "stage": "Compute bps difference",
+    "min": 4
+   }
+  ],
+  "estimate_min": 14,
+  "low_min": 14,
+  "high_min": 30
+ },
+ {
+  "item_id": "OLMIS-1992",
+  "stages": [
+   {
+    "stage": "Read acceptance criteria and pagination component",
+    "min": 25
+   },
+   {
+    "stage": "Write styleguide documentation",
+    "min": 30
+   },
+   {
+    "stage": "Fix no-results display and bad-page display",
+    "min": 50
+   },
+   {
+    "stage": "Test and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 140,
+  "high_min": 300
+ }
+]

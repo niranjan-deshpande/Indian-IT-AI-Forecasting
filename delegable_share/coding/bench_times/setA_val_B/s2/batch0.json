@@ -1,0 +1,886 @@
+[
+ {
+  "item_id": "ZBX-26410",
+  "stages": [
+   {
+    "stage": "read issue, set up 2-node HA test env",
+    "min": 40
+   },
+   {
+    "stage": "reproduce split-brain with paused node",
+    "min": 30
+   },
+   {
+    "stage": "investigate HA manager code and heartbeat logic",
+    "min": 60
+   },
+   {
+    "stage": "implement fix (detect lost lock, go standby)",
+    "min": 50
+   },
+   {
+    "stage": "test pause/unpause scenarios",
+    "min": 40
+   },
+   {
+    "stage": "review and fixes, write-up",
+    "min": 30
+   }
+  ],
+  "estimate_min": 250,
+  "low_min": 190,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_32",
+  "stages": [
+   {
+    "stage": "find Boeing 2024 debt and interest in 10-K",
+    "min": 12
+   },
+   {
+    "stage": "compute 3% increment, tax effect",
+    "min": 10
+   },
+   {
+    "stage": "write answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 15,
+  "high_min": 45
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "stages": [
+   {
+    "stage": "inspect three sources and schemas",
+    "min": 12
+   },
+   {
+    "stage": "write parsing and field mapping",
+    "min": 15
+   },
+   {
+    "stage": "merge, priority, conflict report",
+    "min": 15
+   },
+   {
+    "stage": "write outputs and verify format",
+    "min": 10
+   }
+  ],
+  "estimate_min": 52,
+  "low_min": 35,
+  "high_min": 90
+ },
+ {
+  "item_id": "pylint-dev__pylint-7277",
+  "stages": [
+   {
+    "stage": "read issue, set up repo, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "locate code and design check",
+    "min": 10
+   },
+   {
+    "stage": "implement check",
+    "min": 8
+   },
+   {
+    "stage": "add test, run suite",
+    "min": 15
+   },
+   {
+    "stage": "review feedback",
+    "min": 7
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 40,
+  "high_min": 110
+ },
+ {
+  "item_id": "MGNLUI-6175",
+  "stages": [
+   {
+    "stage": "reproduce in admincentral",
+    "min": 20
+   },
+   {
+    "stage": "investigate CSS and i18n labels",
+    "min": 30
+   },
+   {
+    "stage": "remove CSS lowercasing and fix labels",
+    "min": 40
+   },
+   {
+    "stage": "check across apps for regressions",
+    "min": 30
+   },
+   {
+    "stage": "review and fixes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 100,
+  "high_min": 260
+ },
+ {
+  "item_id": "UIU-206",
+  "stages": [
+   {
+    "stage": "read issue, find usages of resultCount",
+    "min": 15
+   },
+   {
+    "stage": "learn ICU plural format for react-intl",
+    "min": 20
+   },
+   {
+    "stage": "update translation strings for locales",
+    "min": 20
+   },
+   {
+    "stage": "update call sites, tests",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 60,
+  "high_min": 160
+ },
+ {
+  "item_id": "ZBX-22770",
+  "stages": [
+   {
+    "stage": "read issue, set up smartctl monitoring",
+    "min": 30
+   },
+   {
+    "stage": "reproduce with running self-test",
+    "min": 25
+   },
+   {
+    "stage": "investigate plugin and template",
+    "min": 30
+   },
+   {
+    "stage": "implement running-state handling, trigger change",
+    "min": 50
+   },
+   {
+    "stage": "test and review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 175,
+  "low_min": 130,
+  "high_min": 300
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "stages": [
+   {
+    "stage": "find ramls and schemas, read RMB docs",
+    "min": 20
+   },
+   {
+    "stage": "convert $ref to filenames, move raml-util",
+    "min": 30
+   },
+   {
+    "stage": "build and run tests",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 10
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 60,
+  "high_min": 150
+ },
+ {
+  "item_id": "django__django-14311",
+  "stages": [
+   {
+    "stage": "read issue and ticket, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "inspect autoreload get_child_arguments",
+    "min": 10
+   },
+   {
+    "stage": "implement fix",
+    "min": 10
+   },
+   {
+    "stage": "add tests, run suite",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 50,
+  "high_min": 120
+ },
+ {
+  "item_id": "ZBX-24528",
+  "stages": [
+   {
+    "stage": "set up MySQL without utf8mb4, reproduce",
+    "min": 35
+   },
+   {
+    "stage": "trace error path in login",
+    "min": 25
+   },
+   {
+    "stage": "implement error handling",
+    "min": 25
+   },
+   {
+    "stage": "test on both DBs",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 95,
+  "high_min": 220
+ },
+ {
+  "item_id": "django__django-9296",
+  "stages": [
+   {
+    "stage": "read ticket",
+    "min": 3
+   },
+   {
+    "stage": "implement __iter__",
+    "min": 5
+   },
+   {
+    "stage": "add test and docs",
+    "min": 12
+   },
+   {
+    "stage": "run suite, review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 30,
+  "high_min": 75
+ },
+ {
+  "item_id": "vals_19",
+  "stages": [
+   {
+    "stage": "find ORCL FY24 and FY23 10-K tax data",
+    "min": 12
+   },
+   {
+    "stage": "compute effective rates and bps delta",
+    "min": 8
+   },
+   {
+    "stage": "write answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 23,
+  "high_min": 55
+ },
+ {
+  "item_id": "django__django-12663",
+  "stages": [
+   {
+    "stage": "read ticket and set up repro",
+    "min": 20
+   },
+   {
+    "stage": "debug through query build_lookup path",
+    "min": 40
+   },
+   {
+    "stage": "work out fix in resolve_expression/lookups",
+    "min": 30
+   },
+   {
+    "stage": "add test, run suite",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 125,
+  "high_min": 270
+ },
+ {
+  "item_id": "mailman",
+  "stages": [
+   {
+    "stage": "read task and inspect eval.py",
+    "min": 10
+   },
+   {
+    "stage": "configure postfix for mailman LMTP",
+    "min": 40
+   },
+   {
+    "stage": "configure mailman.cfg, create list, policies",
+    "min": 40
+   },
+   {
+    "stage": "debug mail delivery and confirmations",
+    "min": 50
+   },
+   {
+    "stage": "run eval and iterate",
+    "min": 20
+   }
+  ],
+  "estimate_min": 160,
+  "low_min": 160,
+  "high_min": 360
+ },
+ {
+  "item_id": "CRUC-4710",
+  "stages": [
+   {
+    "stage": "read stack trace, find code path",
+    "min": 30
+   },
+   {
+    "stage": "set up plugin commit-listener scenario",
+    "min": 40
+   },
+   {
+    "stage": "design fix for context outside request",
+    "min": 40
+   },
+   {
+    "stage": "implement and test",
+    "min": 50
+   },
+   {
+    "stage": "review and fixes",
+    "min": 25
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 185,
+  "high_min": 400
+ },
+ {
+  "item_id": "vals_11",
+  "stages": [
+   {
+    "stage": "find TSM Q1 2025 guidance",
+    "min": 10
+   },
+   {
+    "stage": "gather monthly revenue Mar 2022-2024 and Feb 2025",
+    "min": 20
+   },
+   {
+    "stage": "compute growth rates and projection",
+    "min": 12
+   },
+   {
+    "stage": "write up",
+    "min": 8
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 50,
+  "high_min": 100
+ },
+ {
+  "item_id": "UIU-175",
+  "stages": [
+   {
+    "stage": "read story, locate Loans page code",
+    "min": 20
+   },
+   {
+    "stage": "add item status column and translations",
+    "min": 30
+   },
+   {
+    "stage": "remove loan status column",
+    "min": 10
+   },
+   {
+    "stage": "update tests",
+    "min": 25
+   },
+   {
+    "stage": "review and fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 220
+ },
+ {
+  "item_id": "query-optimize",
+  "stages": [
+   {
+    "stage": "inspect schema and original query",
+    "min": 15
+   },
+   {
+    "stage": "analyze plan and rewrite",
+    "min": 35
+   },
+   {
+    "stage": "verify identical output, timing",
+    "min": 20
+   },
+   {
+    "stage": "iterate",
+    "min": 15
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 85,
+  "high_min": 200
+ },
+ {
+  "item_id": "install-windows-3.11",
+  "stages": [
+   {
+    "stage": "read task, inspect image",
+    "min": 10
+   },
+   {
+    "stage": "install and configure qemu, vnc, nginx",
+    "min": 30
+   },
+   {
+    "stage": "keyboard input socket config",
+    "min": 15
+   },
+   {
+    "stage": "boot and debug to desktop",
+    "min": 35
+   },
+   {
+    "stage": "verify",
+    "min": 10
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 220
+ },
+ {
+  "item_id": "vals_42",
+  "stages": [
+   {
+    "stage": "find Uber 2024 gross bookings and revenue",
+    "min": 15
+   },
+   {
+    "stage": "define take rate, compute decomposition",
+    "min": 20
+   },
+   {
+    "stage": "write up",
+    "min": 5
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 40,
+  "high_min": 90
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "stages": [
+   {
+    "stage": "set up OpenLMIS, reproduce with test data",
+    "min": 40
+   },
+   {
+    "stage": "find pick pack list report template",
+    "min": 30
+   },
+   {
+    "stage": "implement single-line display",
+    "min": 35
+   },
+   {
+    "stage": "test with and without lots",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 140,
+  "high_min": 280
+ },
+ {
+  "item_id": "vals_22",
+  "stages": [
+   {
+    "stage": "search for Smucker McCalla facility news",
+    "min": 7
+   },
+   {
+    "stage": "confirm date",
+    "min": 3
+   }
+  ],
+  "estimate_min": 10,
+  "low_min": 10,
+  "high_min": 25
+ },
+ {
+  "item_id": "openssl-selfsigned-cert",
+  "stages": [
+   {
+    "stage": "read requirements",
+    "min": 3
+   },
+   {
+    "stage": "openssl commands for key, cert, pem",
+    "min": 8
+   },
+   {
+    "stage": "verification file",
+    "min": 5
+   },
+   {
+    "stage": "python check script",
+    "min": 10
+   },
+   {
+    "stage": "verify",
+    "min": 5
+   }
+  ],
+  "estimate_min": 31,
+  "low_min": 31,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-14376",
+  "stages": [
+   {
+    "stage": "read ticket, find usages",
+    "min": 8
+   },
+   {
+    "stage": "replace kwargs",
+    "min": 6
+   },
+   {
+    "stage": "update tests and docs",
+    "min": 12
+   },
+   {
+    "stage": "run suite, review",
+    "min": 12
+   }
+  ],
+  "estimate_min": 38,
+  "low_min": 38,
+  "high_min": 90
+ },
+ {
+  "item_id": "matplotlib__matplotlib-25479",
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "investigate cmap name handling",
+    "min": 25
+   },
+   {
+    "stage": "design and implement fix",
+    "min": 25
+   },
+   {
+    "stage": "add tests, run suite",
+    "min": 20
+   },
+   {
+    "stage": "review and fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "stages": [
+   {
+    "stage": "locate paper, find table",
+    "min": 5
+   },
+   {
+    "stage": "compare 33B vs 65B values",
+    "min": 5
+   },
+   {
+    "stage": "answer",
+    "min": 1
+   }
+  ],
+  "estimate_min": 11,
+  "low_min": 11,
+  "high_min": 25
+ },
+ {
+  "item_id": "OLMIS-1975",
+  "stages": [
+   {
+    "stage": "reproduce offline",
+    "min": 20
+   },
+   {
+    "stage": "investigate font loading and caching",
+    "min": 30
+   },
+   {
+    "stage": "bundle fonts locally and fix",
+    "min": 30
+   },
+   {
+    "stage": "test offline",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 105,
+  "high_min": 240
+ },
+ {
+  "item_id": "MGNLREST-160",
+  "stages": [
+   {
+    "stage": "read design, understand reference resolver code",
+    "min": 40
+   },
+   {
+    "stage": "implement expander/decorator",
+    "min": 50
+   },
+   {
+    "stage": "register provider, inject in NodeWriter",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review and fixes",
+    "min": 30
+   }
+  ],
+  "estimate_min": 200,
+  "low_min": 200,
+  "high_min": 420
+ },
+ {
+  "item_id": "CRUC-2174",
+  "stages": [
+   {
+    "stage": "reproduce with upload review",
+    "min": 30
+   },
+   {
+    "stage": "find HQL query",
+    "min": 20
+   },
+   {
+    "stage": "fix query",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 95,
+  "high_min": 200
+ },
+ {
+  "item_id": "django__django-11138",
+  "stages": [
+   {
+    "stage": "read ticket, set up multi-db tz test",
+    "min": 30
+   },
+   {
+    "stage": "investigate operations for mysql/sqlite/oracle",
+    "min": 45
+   },
+   {
+    "stage": "implement fix across backends",
+    "min": 50
+   },
+   {
+    "stage": "tests and docs",
+    "min": 35
+   },
+   {
+    "stage": "review and fixes",
+    "min": 25
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 185,
+  "high_min": 400
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-9658",
+  "stages": [
+   {
+    "stage": "read issue, reproduce with mocked base",
+    "min": 25
+   },
+   {
+    "stage": "investigate mock and autodoc bases",
+    "min": 35
+   },
+   {
+    "stage": "implement fix",
+    "min": 25
+   },
+   {
+    "stage": "add test, run suite",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 115,
+  "low_min": 115,
+  "high_min": 260
+ },
+ {
+  "item_id": "vals_18",
+  "stages": [
+   {
+    "stage": "find MSCI 10-K lease maturity table",
+    "min": 15
+   },
+   {
+    "stage": "sum three years, compute percentage",
+    "min": 8
+   },
+   {
+    "stage": "write",
+    "min": 3
+   }
+  ],
+  "estimate_min": 26,
+  "low_min": 26,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_14",
+  "stages": [
+   {
+    "stage": "find US Steel FY2024 COGS and inventory",
+    "min": 12
+   },
+   {
+    "stage": "compute turnover",
+    "min": 6
+   },
+   {
+    "stage": "write",
+    "min": 2
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 20,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_12",
+  "stages": [
+   {
+    "stage": "find 3D Systems proxy director compensation",
+    "min": 15
+   },
+   {
+    "stage": "sum totals",
+    "min": 6
+   },
+   {
+    "stage": "write",
+    "min": 2
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 23,
+  "high_min": 50
+ },
+ {
+  "item_id": "vals_15",
+  "stages": [
+   {
+    "stage": "find KKR Series D mandatory convertible filings",
+    "min": 20
+   },
+   {
+    "stage": "extract terms",
+    "min": 20
+   },
+   {
+    "stage": "write summary",
+    "min": 12
+   }
+  ],
+  "estimate_min": 52,
+  "low_min": 52,
+  "high_min": 100
+ }
+]

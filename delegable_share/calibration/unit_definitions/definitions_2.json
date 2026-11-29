@@ -1,0 +1,114 @@
+{
+  "2518": [
+    {
+      "setting": "A payroll clerk maintains both time records and payroll calculations for a small employer.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Compare time sheets, schedules and wage calculations; resolve discrepancies with supervisors; and correct the payroll records.",
+          "start": "Time records and preliminary payroll calculations are available.",
+          "end": "Corrected records reconcile with the supporting information.",
+          "checker": "The payroll manager checks the records before payroll is finalized."
+        }
+      ]
+    },
+    {
+      "setting": "A payroll clerk reconciles source records, while a separate payroll specialist prepares the pay run.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Compare reported hours and wage information, investigate discrepancies with supervisors, and prepare reconciled corrections with supporting evidence.",
+          "start": "Time sheets, work charts and discrepancy reports arrive.",
+          "end": "The reconciled corrections are sent to the payroll specialist.",
+          "checker": "The payroll specialist relies on them to update and finalize payroll."
+        }
+      ]
+    }
+  ],
+  "1282": [
+    {
+      "setting": "A help-desk specialist resolves users' hardware and software questions during calls.",
+      "parts": [
+        {
+          "type": "LIVE_SERVICE",
+          "share": 1,
+          "work": "Question the user, diagnose the problem, guide troubleshooting and verify the solution during the call.",
+          "start": "A user connects with a computer-operation question.",
+          "end": "The problem is resolved or the call is referred for further help.",
+          "checker": "The user tests the instructions and confirms whether they worked."
+        }
+      ]
+    },
+    {
+      "setting": "A support specialist handles user questions through an asynchronous ticket queue.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Review the inquiry, investigate the hardware or software issue, and send tailored instructions, following up as needed.",
+          "start": "A user submits a support ticket.",
+          "end": "A resolution is documented and sent, or the ticket is escalated.",
+          "checker": "The user tries the instructions; the support team relies on the ticket record."
+        }
+      ]
+    }
+  ],
+  "14651": [
+    {
+      "setting": "A QA analyst investigates support referrals and hands reproducible defects to development.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Examine the customer's evidence, reproduce the problem, isolate conditions and write a defect report.",
+          "start": "Technical support refers a customer problem.",
+          "end": "A defect report or finding that the issue cannot be reproduced is sent to the relevant team.",
+          "checker": "Developers use the report to investigate and fix reproducible defects."
+        }
+      ]
+    },
+    {
+      "setting": "A QA analyst investigates support referrals and provides support with a tested workaround when possible.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Recreate the customer's conditions, investigate the cause, test a workaround and document the findings for support.",
+          "start": "Technical support sends the problem and customer details.",
+          "end": "The findings and any verified workaround are returned to support.",
+          "checker": "Technical support relies on the findings to respond to the customer."
+        }
+      ]
+    }
+  ],
+  "21533": [
+    {
+      "setting": "An accountant prepares invoices for payment; accounts payable releases the payments.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Match invoices to purchase and receipt records, resolve exceptions, assign account codes and submit approved invoices for payment.",
+          "start": "Supplier invoices and supporting records arrive.",
+          "end": "Approved, coded invoices are handed to accounts payable.",
+          "checker": "Accounts payable checks the payment details and relies on the approved invoices."
+        }
+      ]
+    },
+    {
+      "setting": "An accountant processes invoices and releases payments under delegated authority.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Verify and code invoices, resolve discrepancies, record the liabilities and release authorized payments.",
+          "start": "Supplier invoices and supporting records arrive.",
+          "end": "Payments are submitted and recorded.",
+          "checker": "The controller reviews the payment records; suppliers rely on the payments."
+        }
+      ]
+    }
+  ]
+}

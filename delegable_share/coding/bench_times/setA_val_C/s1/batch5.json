@@ -1,0 +1,1009 @@
+[
+ {
+  "item_id": "fix-git",
+  "kind": "Git recovery at the command line (find dangling commit via reflog, merge into master)",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "read task, inspect repo/branches",
+    "min": 3
+   },
+   {
+    "stage": "find lost commit via reflog/branches",
+    "min": 4
+   },
+   {
+    "stage": "merge, resolve conflicts",
+    "min": 5
+   },
+   {
+    "stage": "verify log and files",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 14,
+  "reconcile": "Stage sum near typical; conflicts are the main uncertainty.",
+  "risks": "Merge conflicts in site files (moderate chance) or detached HEAD confusion.",
+  "estimate_min": 14,
+  "low_min": 6,
+  "high_min": 40
+ },
+ {
+  "item_id": "compile-compcert",
+  "kind": "Building a large OCaml/Coq project from source on Linux",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read task, check OS/arch, find install steps",
+    "min": 8
+   },
+   {
+    "stage": "install opam, OCaml, Coq, Menhir at pinned versions",
+    "min": 25
+   },
+   {
+    "stage": "configure and make (Coq compile)",
+    "min": 25
+   },
+   {
+    "stage": "verify ccomp works, fix issues",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 68,
+  "reconcile": "Hands-on time excludes waiting for machines, but version pinning with opam usually costs retries; I trust the stage sum slightly more.",
+  "risks": "Coq/Menhir version mismatch or opam setup failures (likely 30%) could double the time.",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 160
+ },
+ {
+  "item_id": "OLMIS-4743",
+  "kind": "Add a Jenkinsfile for a UI repo by copying a sibling's pipeline, plus a Jenkins job",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "study example Jenkinsfile and cce-ui build",
+    "min": 20
+   },
+   {
+    "stage": "write and adapt Jenkinsfile",
+    "min": 30
+   },
+   {
+    "stage": "create multibranch job, credentials, sonar config",
+    "min": 30
+   },
+   {
+    "stage": "run pipeline, debug failures on builds",
+    "min": 50
+   },
+   {
+    "stage": "branch-conditional push and reference-ui trigger checks",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "Debugging Jenkins runs is slow in practice, stage sum agrees with typical.",
+  "risks": "Pipeline fails on environment issues (Sonar, Docker, triggers), likely half the time, doubling the time.",
+  "estimate_min": 150,
+  "low_min": 70,
+  "high_min": 420
+ },
+ {
+  "item_id": "FOLIO-1161",
+  "kind": "DevOps debugging of CI/Ansible provisioning in the FOLIO release pipeline",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read logs, understand where admin user is created",
+    "min": 25
+   },
+   {
+    "stage": "investigate module changes / load-reference-data order",
+    "min": 50
+   },
+   {
+    "stage": "identify cause and fix",
+    "min": 40
+   },
+   {
+    "stage": "test via rebuild, review/merge",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 150,
+  "reconcile": "Stage sum matches; such build-breakage issues are often traced to an upstream module change.",
+  "risks": "Root cause in another repo or a race condition (about 35%) could triple the time.",
+  "estimate_min": 150,
+  "low_min": 50,
+  "high_min": 480
+ },
+ {
+  "item_id": "BAM-4212",
+  "kind": "Java/OSGi classpath bug in test environment for a legacy product",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "reproduce in functional test environment",
+    "min": 40
+   },
+   {
+    "stage": "trace dependency (xerces/JAXB) on classpath",
+    "min": 50
+   },
+   {
+    "stage": "fix pom or exclusions",
+    "min": 30
+   },
+   {
+    "stage": "run functional tests, review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "Dependency/classpath bugs in legacy Atlassian plugin builds are slow; stage sum a bit lower, I split the difference.",
+  "risks": "Fix touches shared parent poms or needs long test cycles (about 30%).",
+  "estimate_min": 160,
+  "low_min": 60,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_30",
+  "kind": "Financial analyst quick calculation from a 10-K",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find BROS 2024 revenue and gross margin",
+    "min": 6
+   },
+   {
+    "stage": "compute 2026 revenue and margin",
+    "min": 3
+   },
+   {
+    "stage": "sanity check and write",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 11,
+  "reconcile": "Consistent; ambiguity in whether margin is gross margin 2024 minus 500bps is small.",
+  "risks": "Ambiguity about revenue definition or margin source (likely 25%).",
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 30
+ },
+ {
+  "item_id": "django__django-14311",
+  "kind": "Small bug fix in Django autoreloader with tests",
+  "typical_min": 70,
+  "stages": [
+   {
+    "stage": "understand get_child_arguments and prior fix",
+    "min": 15
+   },
+   {
+    "stage": "write fix for dotted module names",
+    "min": 15
+   },
+   {
+    "stage": "add tests",
+    "min": 20
+   },
+   {
+    "stage": "run test suite, review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 65,
+  "reconcile": "Stage sum fits typical for small Django tickets with review.",
+  "risks": "Subtle behavior of __spec__ and edge cases, reviewer iterations (30%).",
+  "estimate_min": 65,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "kind": "Bug in OpenLMIS UI requisition authorize flow, no stack trace",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce locally with the stack",
+    "min": 30
+   },
+   {
+    "stage": "find why error shows after success",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Stage sum under typical because reproduction in a microservice stack often drags.",
+  "risks": "Hard to reproduce, error originates in backend response or timeout (40%).",
+  "estimate_min": 110,
+  "low_min": 40,
+  "high_min": 360
+ },
+ {
+  "item_id": "sam-cell-seg",
+  "kind": "Writing a Python ML script with MobileSAM and CPU constraints",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read task, inspect data and MobileSAM API",
+    "min": 20
+   },
+   {
+    "stage": "write conversion script with prompts per box",
+    "min": 40
+   },
+   {
+    "stage": "handle overlaps and single contiguous mask per cell",
+    "min": 40
+   },
+   {
+    "stage": "test and debug on demo data",
+    "min": 35
+   },
+   {
+    "stage": "polish",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 145,
+  "reconcile": "Stage sum consistent with typical for a small CV task with several constraints.",
+  "risks": "Install/weights issues and overlap resolution edge cases (30%).",
+  "estimate_min": 150,
+  "low_min": 70,
+  "high_min": 360
+ },
+ {
+  "item_id": "sympy__sympy-13878",
+  "kind": "Implementing many precomputed CDFs in sympy.stats with tests",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "read stats module structure",
+    "min": 20
+   },
+   {
+    "stage": "derive and write ~12 _cdf methods",
+    "min": 120
+   },
+   {
+    "stage": "test each by differentiating to PDF",
+    "min": 60
+   },
+   {
+    "stage": "fix hangs, edge cases, float issues",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Twelve distributions at roughly 15 minutes each plus testing, matching typical.",
+  "risks": "Special function simplification not working for some distributions (50%).",
+  "estimate_min": 260,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "pydata__xarray-6599",
+  "kind": "Bug fix in xarray polyval with timedelta coordinate",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "reproduce and read polyval/_ensure_numeric",
+    "min": 20
+   },
+   {
+    "stage": "work out datetime vs timedelta handling",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "add tests, run suite",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Stage sum a little under typical, accounts for reviewer rounds.",
+  "risks": "Interaction with dask or datetime branch of the conversion, 25%.",
+  "estimate_min": 75,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "MGNLUI-6175",
+  "kind": "Improvement: change CSS/i18n labels for German in a large Vaadin UI",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "find CSS and affected labels",
+    "min": 30
+   },
+   {
+    "stage": "remove text-transform and review i18n files",
+    "min": 50
+   },
+   {
+    "stage": "check UI in German and English",
+    "min": 30
+   },
+   {
+    "stage": "review and fixes",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Stage sum near typical; touches many labels potentially.",
+  "risks": "Many i18n files across modules need audit (35%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "UIU-67",
+  "kind": "React UI bug in record-count display in FOLIO search",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "reproduce locally",
+    "min": 20
+   },
+   {
+    "stage": "trace count logic across filters",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "test/review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Matches typical for small UI bugs.",
+  "risks": "Root cause in stripes-connect or the backend query (30%).",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_29",
+  "kind": "Financial analyst lookup from a 10-K note",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find Snap convertible notes note in 10-K",
+    "min": 8
+   },
+   {
+    "stage": "collect conversion rates and share counts",
+    "min": 8
+   },
+   {
+    "stage": "sum maximum shares and check",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Consistent; multiple notes and capped call details add some time.",
+  "risks": "Multiple note series with different conversion rate maxima (30%).",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "django__django-15252",
+  "kind": "Django core fix across recorder methods with router checks and tests",
+  "typical_min": 100,
+  "stages": [
+   {
+    "stage": "understand recorder/executor flow",
+    "min": 20
+   },
+   {
+    "stage": "implement allow_migrate checks",
+    "min": 25
+   },
+   {
+    "stage": "write tests with router",
+    "min": 25
+   },
+   {
+    "stage": "run migrations test suite, review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "Stage sum consistent; Django core code review is thorough.",
+  "risks": "Design debate on behavior or test-suite breakage (35%).",
+  "estimate_min": 95,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "STRIPES-92",
+  "kind": "Writing onboarding documentation for a framework",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "review existing docs and code",
+    "min": 60
+   },
+   {
+    "stage": "outline start-here doc",
+    "min": 30
+   },
+   {
+    "stage": "write the doc",
+    "min": 90
+   },
+   {
+    "stage": "review and revise",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Stage sum fits typical for conceptual docs; vague scope.",
+  "risks": "Scope growth or multiple review rounds (40%).",
+  "estimate_min": 220,
+  "low_min": 100,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_32",
+  "kind": "Financial analyst scenario calculation from a 10-K",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find Boeing debt balances and interest expense",
+    "min": 8
+   },
+   {
+    "stage": "compute 3% increase and tax effect",
+    "min": 6
+   },
+   {
+    "stage": "compute net income impact and percent",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Consistent; tax treatment assumptions add ambiguity.",
+  "risks": "Debt definition and tax treatment choice differ from expected answer (35%).",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "django__django-14238",
+  "kind": "Small Django core fix to AutoFieldMeta subclass check",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "read AutoFieldMeta and options code",
+    "min": 8
+   },
+   {
+    "stage": "change __subclasscheck__",
+    "min": 8
+   },
+   {
+    "stage": "add tests",
+    "min": 12
+   },
+   {
+    "stage": "run tests, review",
+    "min": 12
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "Small and well specified; matches typical.",
+  "risks": "Reviewer asks for broader changes (15%).",
+  "estimate_min": 40,
+  "low_min": 18,
+  "high_min": 100
+ },
+ {
+  "item_id": "MGNLDAM-759",
+  "kind": "Magnolia 5.7 frontend plugin missing in CKEditor, packaging fix",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce in demoauthor",
+    "min": 30
+   },
+   {
+    "stage": "find where plugin went in build",
+    "min": 45
+   },
+   {
+    "stage": "restore plugin in module packaging",
+    "min": 30
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Build/resource packaging across modules (35%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "vals_19",
+  "kind": "Financial analyst lookup from a 10-K",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find ORCL tax rate FY24 and FY23 in 10-K",
+    "min": 8
+   },
+   {
+    "stage": "compute delta bps",
+    "min": 2
+   },
+   {
+    "stage": "format",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 11,
+  "reconcile": "Consistent.",
+  "risks": "Rate stated differently across tables (15%).",
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 30
+ },
+ {
+  "item_id": "MAGNOLIA-7194",
+  "kind": "Bug in config decoration event handling in Magnolia core",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "reproduce with provided modules",
+    "min": 40
+   },
+   {
+    "stage": "trace provider and decoration event flow",
+    "min": 70
+   },
+   {
+    "stage": "fix to ignore invalid providers",
+    "min": 50
+   },
+   {
+    "stage": "tests and review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Stage sum matches typical for core config bugs.",
+  "risks": "Related second issue requires separate fix (40%).",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_08",
+  "kind": "Financial analyst lookup from earnings release",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find Micron Q3 FY24 guidance and actual GAAP gross margin",
+    "min": 8
+   },
+   {
+    "stage": "compute difference in bps",
+    "min": 2
+   },
+   {
+    "stage": "write",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 11,
+  "reconcile": "Consistent; need to decide fiscal quarter naming.",
+  "risks": "Guidance range midpoint ambiguity (25%).",
+  "estimate_min": 12,
+  "low_min": 6,
+  "high_min": 30
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "kind": "Refactor RAML/JSON schema refs in a Java RMB module",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read RMB docs and example modules",
+    "min": 25
+   },
+   {
+    "stage": "convert schemas and move raml-util",
+    "min": 35
+   },
+   {
+    "stage": "build and test generation",
+    "min": 30
+   },
+   {
+    "stage": "fix and review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "Stage sum near typical.",
+  "risks": "Build breaks from RMB generator quirks (35%).",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "FOLIO-567",
+  "kind": "Ops incident: restoring a down AWS demo site",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "check ping and AWS instance",
+    "min": 15
+   },
+   {
+    "stage": "diagnose and restart instance",
+    "min": 25
+   },
+   {
+    "stage": "redeploy and verify",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Stage sum below typical because root cause is unknown, so I take the middle.",
+  "risks": "Instance lost or IP changed, needs rebuild (35%).",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_03",
+  "kind": "Financial analyst multi-period lookup from earnings releases",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "find guidance for four quarters",
+    "min": 15
+   },
+   {
+    "stage": "compute ranges and percentages",
+    "min": 6
+   },
+   {
+    "stage": "format",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 24,
+  "reconcile": "Consistent.",
+  "risks": "Missing or differently stated guidance in some releases (25%).",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "UIIN-57",
+  "kind": "Add a location filter to inventory search in a React UI",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "clarify spec with team",
+    "min": 40
+   },
+   {
+    "stage": "implement filter and data fetch",
+    "min": 90
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review and fix",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Stage sum a bit under typical; spec needs discussion.",
+  "risks": "Backend query support missing (35%).",
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 720
+ },
+ {
+  "item_id": "OLMIS-1497",
+  "kind": "Refactor PoC permission pattern across multiple services",
+  "typical_min": 420,
+  "stages": [
+   {
+    "stage": "study PoC code",
+    "min": 40
+   },
+   {
+    "stage": "refactor facility permission check",
+    "min": 90
+   },
+   {
+    "stage": "add to requisition service",
+    "min": 90
+   },
+   {
+    "stage": "add rights endpoint checks",
+    "min": 60
+   },
+   {
+    "stage": "tests and review",
+    "min": 70
+   }
+  ],
+  "stage_sum_min": 350,
+  "reconcile": "Stage sum near typical for multi-service refactor.",
+  "risks": "Cross-service dependency and test failures (40%).",
+  "estimate_min": 350,
+  "low_min": 150,
+  "high_min": 900
+ },
+ {
+  "item_id": "ZBX-25139",
+  "kind": "PHP frontend bug in Zabbix HTTP agent item form",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce with test item",
+    "min": 30
+   },
+   {
+    "stage": "find schema validation code",
+    "min": 40
+   },
+   {
+    "stage": "fix empty query field handling",
+    "min": 25
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Matches typical; patch attached reduces effort.",
+  "risks": "Frontend/API validation split (25%).",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "MGNLFE-100",
+  "kind": "React frontend helper bug in editable area refresh",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "set up React sample and reproduce",
+    "min": 35
+   },
+   {
+    "stage": "trace update propagation",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "test and review",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Complex editor context lifecycle (35%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "FOLIO-958",
+  "kind": "DevOps issue: Packer upload failing to Vagrant Cloud",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read logs, retry",
+    "min": 30
+   },
+   {
+    "stage": "investigate size/API/token limits",
+    "min": 60
+   },
+   {
+    "stage": "fix or workaround",
+    "min": 50
+   },
+   {
+    "stage": "rerun build to verify",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 180,
+  "reconcile": "Stage sum below typical because slow builds count partly as waiting.",
+  "risks": "External service flakiness (40%).",
+  "estimate_min": 150,
+  "low_min": 50,
+  "high_min": 480
+ },
+ {
+  "item_id": "pytorch-model-recovery",
+  "kind": "ML scripting: reconstruct model from state dict and finetune last layer",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "inspect state dict and dataset",
+    "min": 6
+   },
+   {
+    "stage": "write RecoveredModel and load",
+    "min": 7
+   },
+   {
+    "stage": "fine-tune output layer",
+    "min": 6
+   },
+   {
+    "stage": "save TorchScript and verify",
+    "min": 6
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Consistent.",
+  "risks": "Odd architecture or TorchScript issues (20%).",
+  "estimate_min": 28,
+  "low_min": 14,
+  "high_min": 80
+ },
+ {
+  "item_id": "MGNLUI-4457",
+  "kind": "CSS styling for disabled fields in a Vaadin theme",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find field CSS",
+    "min": 20
+   },
+   {
+    "stage": "apply opacity styling to all field types",
+    "min": 25
+   },
+   {
+    "stage": "visual check",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Matches typical.",
+  "risks": "Many field types with inconsistent styles (30%).",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "CRUC-2174",
+  "kind": "Java/Hibernate HQL query bug in Crucible",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce edit review with uploads",
+    "min": 30
+   },
+   {
+    "stage": "locate query",
+    "min": 20
+   },
+   {
+    "stage": "fix HQL path",
+    "min": 15
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "Stage sum a bit under typical for closed-source stack reproduction.",
+  "risks": "Hard to reproduce an upload review (35%).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "UIU-195",
+  "kind": "React UI bug: alert after creating a user",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 20
+   },
+   {
+    "stage": "trace response handling",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "test and review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Matches typical.",
+  "risks": "Backend returns unexpected response (30%).",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 260
+ },
+ {
+  "item_id": "OLMIS-2615",
+  "kind": "Spring Boot CRUD for a new domain model with RAML",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "design entity and enums",
+    "min": 60
+   },
+   {
+    "stage": "migrations and repository",
+    "min": 60
+   },
+   {
+    "stage": "service and controller",
+    "min": 90
+   },
+   {
+    "stage": "RAML",
+    "min": 45
+   },
+   {
+    "stage": "tests and coverage",
+    "min": 150
+   },
+   {
+    "stage": "review and fixes",
+    "min": 75
+   }
+  ],
+  "stage_sum_min": 480,
+  "reconcile": "Stage sum near typical for a new domain with layered CRUD and tests.",
+  "risks": "Review rounds and design choices for identifier (35%).",
+  "estimate_min": 480,
+  "low_min": 240,
+  "high_min": 1100
+ }
+]

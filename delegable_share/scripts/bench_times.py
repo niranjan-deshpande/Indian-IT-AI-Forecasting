@@ -36,7 +36,10 @@ file. Then reply "done <n> items".
 
 def prompt_and_descr():
     md = PROMPT.read_text()
-    block = md.split("## Prompt")[1].split("```")[1].strip("\n")
+    # BT_PROMPT=<file in prompts/> swaps the instruction block (e.g. benchmark_times_vB.md);
+    # the source descriptions always come from benchmark_times.md.
+    alt = __import__('os').environ.get('BT_PROMPT')
+    block = ((PROMPT.parent / alt).read_text() if alt else md).split("## Prompt")[1].split("```")[1].strip("\n")
     descr, key = {}, None
     for line in md.split("## Benchmark descriptions shown to coders")[1].split("##")[0].splitlines():
         if line.startswith("- `"):

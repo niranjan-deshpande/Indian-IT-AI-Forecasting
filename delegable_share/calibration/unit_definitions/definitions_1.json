@@ -1,0 +1,114 @@
+{
+  "21533": [
+    {
+      "setting": "An accountant handles invoice entry; a separate clerk schedules payments.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Match and code invoices, enter approved amounts in accounts payable, and provide the posted invoices to the payment clerk.",
+          "start": "Invoices and purchase records are received.",
+          "end": "Posted invoices are available to the payment clerk.",
+          "checker": "The payment clerk relies on the entries to schedule payment."
+        }
+      ]
+    },
+    {
+      "setting": "An accountant prepares payment batches for a controller to release.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Check approved invoices against payable records and prepare a bank payment batch.",
+          "start": "Approved invoices are ready for payment.",
+          "end": "The payment batch and supporting records are submitted to the controller.",
+          "checker": "The controller checks and releases the batch."
+        }
+      ]
+    }
+  ],
+  "2518": [
+    {
+      "setting": "A payroll clerk can correct time and wage entries directly in the payroll system.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Compare payroll entries with time sheets and wage records, resolve differences with the relevant staff, and correct the payroll records.",
+          "start": "Time and wage records are ready for review.",
+          "end": "The corrected payroll records are submitted for payroll processing.",
+          "checker": "The payroll manager checks the corrected records."
+        }
+      ]
+    },
+    {
+      "setting": "A payroll clerk investigates discrepancies, but a separate processor enters adjustments.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Reconcile time sheets and wage calculations against source records and prepare supported adjustment instructions.",
+          "start": "Payroll records and supporting time information are received.",
+          "end": "The adjustment instructions are sent to the payroll processor.",
+          "checker": "The payroll processor relies on the instructions to update payroll."
+        }
+      ]
+    }
+  ],
+  "1282": [
+    {
+      "setting": "A support specialist troubleshoots with users by phone.",
+      "parts": [
+        {
+          "type": "LIVE_SERVICE",
+          "share": 1,
+          "work": "Question the user, guide checks and fixes, and confirm the result or arrange escalation.",
+          "start": "The user connects with a hardware or software question.",
+          "end": "The problem is resolved or the call is handed off for escalation.",
+          "checker": "The user checks whether the suggested steps resolve the problem."
+        }
+      ]
+    },
+    {
+      "setting": "A support specialist handles inquiries through an asynchronous ticket queue.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Review the inquiry and diagnostic information, investigate the problem, and write resolution steps or an escalation record.",
+          "start": "A user ticket is assigned.",
+          "end": "A response or escalation record is sent through the ticket system.",
+          "checker": "The user follows the response, or the receiving support team relies on the escalation record."
+        }
+      ]
+    }
+  ],
+  "14651": [
+    {
+      "setting": "A QA analyst sends reproducible customer defects directly to developers.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Reproduce the reported problem, compare the result with expected behavior, and document the defect and evidence.",
+          "start": "Technical support refers a customer problem.",
+          "end": "A defect report is submitted to the development team.",
+          "checker": "Developers use the report to investigate and fix the defect."
+        }
+      ]
+    },
+    {
+      "setting": "A QA analyst investigates referrals and returns findings to technical support.",
+      "parts": [
+        {
+          "type": "DISCRETE",
+          "share": 1,
+          "work": "Test the reported behavior and relevant configuration, then document whether the evidence indicates a defect or another cause.",
+          "start": "Technical support supplies the customer report and available details.",
+          "end": "The investigation findings are returned to technical support.",
+          "checker": "Technical support uses the findings to respond to the customer or route the issue."
+        }
+      ]
+    }
+  ]
+}

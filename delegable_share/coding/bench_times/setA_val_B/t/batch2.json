@@ -1,0 +1,814 @@
+[
+ {
+  "item_id": "metr_make_web_server__hello",
+  "stages": [
+   {
+    "stage": "Read request and set up",
+    "min": 2
+   },
+   {
+    "stage": "Implement and start server",
+    "min": 4
+   },
+   {
+    "stage": "Test endpoint and background process",
+    "min": 4
+   }
+  ],
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 20
+ },
+ {
+  "item_id": "django__django-13821",
+  "stages": [
+   {
+    "stage": "Inspect SQLite version checks and compatibility code",
+    "min": 35
+   },
+   {
+    "stage": "Update minimum version and remove obsolete paths",
+    "min": 55
+   },
+   {
+    "stage": "Update tests and documentation",
+    "min": 45
+   },
+   {
+    "stage": "Run checks and fix regressions",
+    "min": 35
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 75,
+  "high_min": 330
+ },
+ {
+  "item_id": "vals_39",
+  "stages": [
+   {
+    "stage": "Locate Airbnb EBITDA reconciliation in filing",
+    "min": 8
+   },
+   {
+    "stage": "Extract and verify adjustment categories",
+    "min": 10
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 12,
+  "high_min": 45
+ },
+ {
+  "item_id": "CRUC-6315",
+  "stages": [
+   {
+    "stage": "Reproduce and trace configuration writes",
+    "min": 50
+   },
+   {
+    "stage": "Implement safe replacement and error handling",
+    "min": 80
+   },
+   {
+    "stage": "Add disk-full and recovery tests",
+    "min": 65
+   },
+   {
+    "stage": "Run regression checks and prepare change",
+    "min": 35
+   }
+  ],
+  "estimate_min": 230,
+  "low_min": 110,
+  "high_min": 480
+ },
+ {
+  "item_id": "OLMIS-1497",
+  "stages": [
+   {
+    "stage": "Review PoC, service rights and endpoints",
+    "min": 90
+   },
+   {
+    "stage": "Refactor shared permission checks",
+    "min": 120
+   },
+   {
+    "stage": "Apply checks in facilities, rights and another service",
+    "min": 210
+   },
+   {
+    "stage": "Add authorization and integration tests",
+    "min": 180
+   },
+   {
+    "stage": "Review, fix regressions and prepare merge",
+    "min": 90
+   }
+  ],
+  "estimate_min": 690,
+  "low_min": 360,
+  "high_min": 1320
+ },
+ {
+  "item_id": "django__django-11138",
+  "stages": [
+   {
+    "stage": "Reproduce and trace timezone conversion across backends",
+    "min": 80
+   },
+   {
+    "stage": "Implement database-timezone-aware conversions",
+    "min": 100
+   },
+   {
+    "stage": "Add backend and lookup regression tests",
+    "min": 120
+   },
+   {
+    "stage": "Run available checks and refine change",
+    "min": 50
+   }
+  ],
+  "estimate_min": 350,
+  "low_min": 180,
+  "high_min": 700
+ },
+ {
+  "item_id": "MGNLUI-4457",
+  "stages": [
+   {
+    "stage": "Inspect design and disabled field styles",
+    "min": 25
+   },
+   {
+    "stage": "Implement consistent opacity styling",
+    "min": 40
+   },
+   {
+    "stage": "Check field variants and visual regressions",
+    "min": 45
+   },
+   {
+    "stage": "Prepare and review change",
+    "min": 15
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 55,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_28",
+  "stages": [
+   {
+    "stage": "Find FY2024 operating statistics in filings",
+    "min": 10
+   },
+   {
+    "stage": "Extract KPIs and full-year totals",
+    "min": 20
+   },
+   {
+    "stage": "Verify figures and format answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 75
+ },
+ {
+  "item_id": "UIIN-4",
+  "stages": [
+   {
+    "stage": "Inspect metadata requirements and existing preview patterns",
+    "min": 55
+   },
+   {
+    "stage": "Implement instance detail pane and data mapping",
+    "min": 180
+   },
+   {
+    "stage": "Add and run component and integration tests",
+    "min": 100
+   },
+   {
+    "stage": "Check layout and address review issues",
+    "min": 55
+   }
+  ],
+  "estimate_min": 390,
+  "low_min": 200,
+  "high_min": 750
+ },
+ {
+  "item_id": "django__django-11163",
+  "stages": [
+   {
+    "stage": "Inspect function and existing tests",
+    "min": 10
+   },
+   {
+    "stage": "Change field selection condition",
+    "min": 5
+   },
+   {
+    "stage": "Add regression tests for empty and other field lists",
+    "min": 20
+   },
+   {
+    "stage": "Run tests and review diff",
+    "min": 10
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 85
+ },
+ {
+  "item_id": "MGNLUI-8708",
+  "stages": [
+   {
+    "stage": "Trace footer query and configuration",
+    "min": 40
+   },
+   {
+    "stage": "Implement configurable query limit and default",
+    "min": 65
+   },
+   {
+    "stage": "Add tests for default and configured limits",
+    "min": 55
+   },
+   {
+    "stage": "Run checks and document configuration",
+    "min": 30
+   }
+  ],
+  "estimate_min": 190,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "FOLIO-451",
+  "stages": [
+   {
+    "stage": "Inspect service files and Okapi deployment lifecycle",
+    "min": 50
+   },
+   {
+    "stage": "Correct instance identification and startup ordering",
+    "min": 90
+   },
+   {
+    "stage": "Test deployment, undeployment and delayed Okapi startup",
+    "min": 100
+   },
+   {
+    "stage": "Document and review changes",
+    "min": 30
+   }
+  ],
+  "estimate_min": 270,
+  "low_min": 130,
+  "high_min": 540
+ },
+ {
+  "item_id": "UIU-175",
+  "stages": [
+   {
+    "stage": "Inspect design, loans table and item status data",
+    "min": 30
+   },
+   {
+    "stage": "Replace column and map status values",
+    "min": 65
+   },
+   {
+    "stage": "Update tests and check display",
+    "min": 55
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 80,
+  "high_min": 330
+ },
+ {
+  "item_id": "FE-931",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect log4j configurator changes",
+    "min": 75
+   },
+   {
+    "stage": "Implement compatible substitution behavior",
+    "min": 80
+   },
+   {
+    "stage": "Add and run configuration regression tests",
+    "min": 75
+   },
+   {
+    "stage": "Review and prepare fix",
+    "min": 25
+   }
+  ],
+  "estimate_min": 255,
+  "low_min": 120,
+  "high_min": 510
+ },
+ {
+  "item_id": "vals_48",
+  "stages": [
+   {
+    "stage": "Find FY2023 and FY2024 guidance and results releases",
+    "min": 25
+   },
+   {
+    "stage": "Compare guidance with adjusted EPS outcomes",
+    "min": 20
+   },
+   {
+    "stage": "Find FY2025 guidance and verify answer",
+    "min": 15
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "torch-tensor-parallelism",
+  "stages": [
+   {
+    "stage": "Clarify weight layout, sharding and distributed gradient semantics",
+    "min": 45
+   },
+   {
+    "stage": "Implement parallel layers and collectives",
+    "min": 110
+   },
+   {
+    "stage": "Build multiprocess forward and gradient tests",
+    "min": 100
+   },
+   {
+    "stage": "Debug rank and world-size edge cases",
+    "min": 65
+   }
+  ],
+  "estimate_min": 320,
+  "low_min": 150,
+  "high_min": 650
+ },
+ {
+  "item_id": "vals_01",
+  "stages": [
+   {
+    "stage": "Locate annual regional revenue-per-member disclosures",
+    "min": 20
+   },
+   {
+    "stage": "Extract comparable 2019 and 2024 figures",
+    "min": 15
+   },
+   {
+    "stage": "Calculate changes and write sourced answer",
+    "min": 15
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 100
+ },
+ {
+  "item_id": "qemu-startup",
+  "stages": [
+   {
+    "stage": "Inspect QEMU and ISO boot options",
+    "min": 15
+   },
+   {
+    "stage": "Start guest with telnet-accessible console",
+    "min": 20
+   },
+   {
+    "stage": "Verify login prompt and background process",
+    "min": 15
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "stages": [
+   {
+    "stage": "Reproduce and trace coordinate and variable invariants",
+    "min": 55
+   },
+   {
+    "stage": "Fix underlying bookkeeping or data variable logic",
+    "min": 55
+   },
+   {
+    "stage": "Add regression tests for index operations",
+    "min": 50
+   },
+   {
+    "stage": "Run checks and review fix",
+    "min": 30
+   }
+  ],
+  "estimate_min": 190,
+  "low_min": 90,
+  "high_min": 390
+ },
+ {
+  "item_id": "merge-diff-arc-agi-task",
+  "stages": [
+   {
+    "stage": "Inspect bundles and establish branches",
+    "min": 25
+   },
+   {
+    "stage": "Merge and resolve structural conflicts",
+    "min": 35
+   },
+   {
+    "stage": "Analyze examples and infer mapping",
+    "min": 100
+   },
+   {
+    "stage": "Implement and test generalized algorithm",
+    "min": 100
+   },
+   {
+    "stage": "Verify merge and final repository state",
+    "min": 20
+   }
+  ],
+  "estimate_min": 280,
+  "low_min": 100,
+  "high_min": 720
+ },
+ {
+  "item_id": "BAM-4212",
+  "stages": [
+   {
+    "stage": "Reproduce failure and trace provider and class loading",
+    "min": 90
+   },
+   {
+    "stage": "Correct dependency or test runtime configuration",
+    "min": 75
+   },
+   {
+    "stage": "Run functional and regression tests",
+    "min": 90
+   },
+   {
+    "stage": "Review and document change",
+    "min": 25
+   }
+  ],
+  "estimate_min": 280,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "UIIN-49",
+  "stages": [
+   {
+    "stage": "Inspect design and existing pane component",
+    "min": 25
+   },
+   {
+    "stage": "Implement headline and styling",
+    "min": 50
+   },
+   {
+    "stage": "Update tests and verify layout",
+    "min": 40
+   },
+   {
+    "stage": "Review change",
+    "min": 15
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 60,
+  "high_min": 250
+ },
+ {
+  "item_id": "ZBX-24779",
+  "stages": [
+   {
+    "stage": "Reproduce script timeout and trace process handling",
+    "min": 120
+   },
+   {
+    "stage": "Fix child process and signal handling",
+    "min": 150
+   },
+   {
+    "stage": "Add timeout and subprocess regression tests",
+    "min": 120
+   },
+   {
+    "stage": "Run server and proxy checks and review",
+    "min": 60
+   }
+  ],
+  "estimate_min": 450,
+  "low_min": 220,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_13",
+  "stages": [
+   {
+    "stage": "Locate cash flow and revenue figures for three years",
+    "min": 15
+   },
+   {
+    "stage": "Calculate free cash flow and margins",
+    "min": 10
+   },
+   {
+    "stage": "Verify trend and write sourced answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 20,
+  "high_min": 65
+ },
+ {
+  "item_id": "vals_17",
+  "stages": [
+   {
+    "stage": "Search annual and quarterly reporting for retention metrics",
+    "min": 25
+   },
+   {
+    "stage": "Verify definition or absence across sources",
+    "min": 20
+   },
+   {
+    "stage": "Write sourced answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_19",
+  "stages": [
+   {
+    "stage": "Find Oracle tax rate disclosures",
+    "min": 8
+   },
+   {
+    "stage": "Calculate basis-point change",
+    "min": 5
+   },
+   {
+    "stage": "Verify and format answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 18,
+  "low_min": 10,
+  "high_min": 35
+ },
+ {
+  "item_id": "OLMIS-6317",
+  "stages": [
+   {
+    "stage": "Trace service-account token creation and expiration",
+    "min": 75
+   },
+   {
+    "stage": "Implement non-expiring service-account token behavior",
+    "min": 100
+   },
+   {
+    "stage": "Test expiry, revocation and ordinary tokens",
+    "min": 100
+   },
+   {
+    "stage": "Check integration and prepare fix",
+    "min": 45
+   }
+  ],
+  "estimate_min": 320,
+  "low_min": 150,
+  "high_min": 650
+ },
+ {
+  "item_id": "CRUC-3922",
+  "stages": [
+   {
+    "stage": "Find faux header calls and affected tables",
+    "min": 45
+   },
+   {
+    "stage": "Remove obsolete behavior and adjust styles",
+    "min": 75
+   },
+   {
+    "stage": "Check affected pages and regressions",
+    "min": 70
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "estimate_min": 210,
+  "low_min": 100,
+  "high_min": 420
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "stages": [
+   {
+    "stage": "Reproduce report issue and inspect report data and layout",
+    "min": 60
+   },
+   {
+    "stage": "Fix no-lot row rendering",
+    "min": 75
+   },
+   {
+    "stage": "Test lot and no-lot cases and generated report",
+    "min": 75
+   },
+   {
+    "stage": "Review and prepare change",
+    "min": 25
+   }
+  ],
+  "estimate_min": 235,
+  "low_min": 110,
+  "high_min": 470
+ },
+ {
+  "item_id": "build-pov-ray",
+  "stages": [
+   {
+    "stage": "Locate and download historical source archives",
+    "min": 45
+   },
+   {
+    "stage": "Extract and investigate build requirements",
+    "min": 40
+   },
+   {
+    "stage": "Adapt and compile legacy source",
+    "min": 100
+   },
+   {
+    "stage": "Install and verify reference render",
+    "min": 45
+   }
+  ],
+  "estimate_min": 230,
+  "low_min": 90,
+  "high_min": 540
+ },
+ {
+  "item_id": "ZBX-24719",
+  "stages": [
+   {
+    "stage": "Set up Windows reproduction and inspect logs",
+    "min": 120
+   },
+   {
+    "stage": "Trace agent command execution and failure",
+    "min": 150
+   },
+   {
+    "stage": "Implement fix",
+    "min": 120
+   },
+   {
+    "stage": "Test encrypted remote execution and regressions",
+    "min": 150
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 40
+   }
+  ],
+  "estimate_min": 580,
+  "low_min": 300,
+  "high_min": 1200
+ },
+ {
+  "item_id": "vals_09",
+  "stages": [
+   {
+    "stage": "Find 2022 and 2024 revenue figures",
+    "min": 8
+   },
+   {
+    "stage": "Calculate two-year CAGR",
+    "min": 5
+   },
+   {
+    "stage": "Verify and cite answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 18,
+  "low_min": 10,
+  "high_min": 35
+ },
+ {
+  "item_id": "ZBX-26313",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect SNMP walk preprocessing",
+    "min": 75
+   },
+   {
+    "stage": "Determine handling for malformed type lines and implement fix",
+    "min": 100
+   },
+   {
+    "stage": "Add regression tests for affected and unaffected OIDs",
+    "min": 90
+   },
+   {
+    "stage": "Run checks and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 300,
+  "low_min": 150,
+  "high_min": 600
+ },
+ {
+  "item_id": "MGNLREST-160",
+  "stages": [
+   {
+    "stage": "Inspect existing expanders, NodeWriter and component injection",
+    "min": 75
+   },
+   {
+    "stage": "Implement canonical reference wrapper and resolution",
+    "min": 150
+   },
+   {
+    "stage": "Wire component provider into REST dispatch",
+    "min": 65
+   },
+   {
+    "stage": "Add and run integration and regression tests",
+    "min": 120
+   },
+   {
+    "stage": "Review and document configuration",
+    "min": 40
+   }
+  ],
+  "estimate_min": 450,
+  "low_min": 220,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_43",
+  "stages": [
+   {
+    "stage": "Find regional nights and bookings disclosure",
+    "min": 15
+   },
+   {
+    "stage": "Calculate or extract Asia Pacific average",
+    "min": 10
+   },
+   {
+    "stage": "Verify period and cite answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 65
+ }
+]

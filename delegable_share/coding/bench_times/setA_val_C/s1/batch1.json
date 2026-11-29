@@ -1,0 +1,1053 @@
+[
+ {
+  "item_id": "ZBX-26256",
+  "kind": "Zabbix server/web bug: scheduled report with exact dates not triggering; in C server code plus docs",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "set up web service and reproduce",
+    "min": 60
+   },
+   {
+    "stage": "trace report scheduler date logic in source",
+    "min": 120
+   },
+   {
+    "stage": "fix and write test",
+    "min": 60
+   },
+   {
+    "stage": "manual verification of weekly/monthly cases",
+    "min": 45
+   },
+   {
+    "stage": "review round and docs update",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 330,
+  "reconcile": "Stage sum fits typical for a scheduler bug in a large C codebase.",
+  "risks": "Root cause in time-handling edge cases could take days; reproduction needs web-service setup.",
+  "estimate_min": 330,
+  "low_min": 120,
+  "high_min": 1200
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "kind": "Magnolia UI small front-end task: CSS text-transform for labels",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find label rendering and styles",
+    "min": 15
+   },
+   {
+    "stage": "apply CSS transform",
+    "min": 10
+   },
+   {
+    "stage": "check in browser",
+    "min": 10
+   },
+   {
+    "stage": "review and fix",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Decision already given (CSS), so near the low end.",
+  "risks": "Labels may be generated in several components, needing extra changes (moderate).",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "pytest-dev__pytest-10081",
+  "kind": "pytest unittest plugin bug: skip on class still runs tearDown under --pdb; small code fix plus test",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "read unittest plugin code",
+    "min": 15
+   },
+   {
+    "stage": "patch",
+    "min": 10
+   },
+   {
+    "stage": "add test and run suite",
+    "min": 15
+   },
+   {
+    "stage": "changelog and review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Small, well-specified fix by an experienced pytest dev.",
+  "risks": "Not finding that the check uses the function-level skip only; low likelihood.",
+  "estimate_min": 55,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "OLMIS-5159",
+  "kind": "OpenLMIS Java/Angular bug: blank order quantity on shipment view for requested qty 0 or 1",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "set up data and reproduce through the UI",
+    "min": 45
+   },
+   {
+    "stage": "trace across requisition and fulfillment services",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 45
+   },
+   {
+    "stage": "tests",
+    "min": 45
+   },
+   {
+    "stage": "QA/review",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Spans services and needs multi-user workflow reproduction.",
+  "risks": "Cause may lie in another service or rounding logic (likely moderate).",
+  "estimate_min": 220,
+  "low_min": 80,
+  "high_min": 700
+ },
+ {
+  "item_id": "vals_24",
+  "kind": "Analyst summary of regulatory risks from a 10-K",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "locate 10-K and risk factors",
+    "min": 8
+   },
+   {
+    "stage": "read regulatory risk sections",
+    "min": 15
+   },
+   {
+    "stage": "write summary",
+    "min": 12
+   },
+   {
+    "stage": "check",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "Typical for a careful summary.",
+  "risks": "Many scattered regulatory factors lengthen reading.",
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 90
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "kind": "pytest-xdist serialization: include chained exceptions in report serialization; moderate change in reports.py",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce with xdist",
+    "min": 15
+   },
+   {
+    "stage": "read report serialization code",
+    "min": 30
+   },
+   {
+    "stage": "implement chain serialization and deserialization",
+    "min": 50
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Moderate change touching serialization formats; matches typical.",
+  "risks": "Edge cases in reconstructing traceback objects could expand time (moderate).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "FE-3976",
+  "kind": "FishEye Java bug: ClassCastException on Windows for UnixOperatingSystemMXBean cast",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read stack trace and locate code",
+    "min": 10
+   },
+   {
+    "stage": "fix with instanceof check",
+    "min": 10
+   },
+   {
+    "stage": "test on Windows JVM",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Simple, localized bug with obvious fix.",
+  "risks": "Need to test on Windows environment (small chance of delays).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "BAM-2293",
+  "kind": "Bamboo Perforce bug: build directory clearing uses new client root on repository change",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "set up Perforce and reproduce",
+    "min": 60
+   },
+   {
+    "stage": "understand clearing logic",
+    "min": 45
+   },
+   {
+    "stage": "implement fix",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 45
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Setup of a Perforce environment dominates.",
+  "risks": "Design questions about where to store the old root (moderate).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 800
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "kind": "ML task: train sentiment probes on gpt2-medium and label test set",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "load model and data",
+    "min": 10
+   },
+   {
+    "stage": "extract features",
+    "min": 15
+   },
+   {
+    "stage": "train probe",
+    "min": 10
+   },
+   {
+    "stage": "evaluate and tune",
+    "min": 10
+   },
+   {
+    "stage": "write predictions",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Routine for an ML engineer; compute is machine wait.",
+  "risks": "Environment issues with transformers loading.",
+  "estimate_min": 45,
+  "low_min": 25,
+  "high_min": 120
+ },
+ {
+  "item_id": "pypi-server",
+  "kind": "Sysadmin: build Python package and host local PyPI server",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "write package",
+    "min": 5
+   },
+   {
+    "stage": "build",
+    "min": 3
+   },
+   {
+    "stage": "set up pypiserver and upload",
+    "min": 10
+   },
+   {
+    "stage": "test install",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Well-known tooling.",
+  "risks": "Package install issues or missing pypiserver offline.",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "django__django-14493",
+  "kind": "Django staticfiles bug: unbound local when max_post_process_passes=0; tiny fix",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "reproduce and read",
+    "min": 10
+   },
+   {
+    "stage": "fix",
+    "min": 5
+   },
+   {
+    "stage": "test",
+    "min": 10
+   },
+   {
+    "stage": "review",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Tiny fix with clear cause.",
+  "risks": "Ticket review discussion on semantics.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 90
+ },
+ {
+  "item_id": "query-optimize",
+  "kind": "SQL optimization on SQLite WordNet with equivalence requirement",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "read query and schema",
+    "min": 15
+   },
+   {
+    "stage": "profile/explain",
+    "min": 15
+   },
+   {
+    "stage": "rewrite iterations",
+    "min": 30
+   },
+   {
+    "stage": "verify identical output",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Unknown query complexity; moderate.",
+  "risks": "Equivalence subtleties and slow queries (moderate).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8638",
+  "kind": "Sphinx python domain bug: instance variables link to same-named variables; fix in xref resolution",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 20
+   },
+   {
+    "stage": "read python domain resolve code",
+    "min": 30
+   },
+   {
+    "stage": "implement fix",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Reference-resolution heuristics are subtle.",
+  "risks": "Matching semantics may break other tests (moderate).",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 480
+ },
+ {
+  "item_id": "FE-931",
+  "kind": "FishEye Java: log4j upgrade broke SubstitutingDOMConfigurator override; adapt to new API",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 20
+   },
+   {
+    "stage": "read log4j 1.2.15 source",
+    "min": 30
+   },
+   {
+    "stage": "fix override",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "Needs understanding of library change.",
+  "risks": "Hidden API changes in log4j.",
+  "estimate_min": 115,
+  "low_min": 45,
+  "high_min": 360
+ },
+ {
+  "item_id": "ZBX-25824",
+  "kind": "Zabbix server C: unreachable poller ignores update interval of discovery for flapping host",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "reproduce unreliable network",
+    "min": 90
+   },
+   {
+    "stage": "trace poller/queue logic",
+    "min": 120
+   },
+   {
+    "stage": "design fix",
+    "min": 90
+   },
+   {
+    "stage": "implement and test",
+    "min": 120
+   },
+   {
+    "stage": "review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 480,
+  "reconcile": "Hard timing-related bug in a big C server.",
+  "risks": "Reproduction conditions need SNMP device behaviours.",
+  "estimate_min": 480,
+  "low_min": 180,
+  "high_min": 1800
+ },
+ {
+  "item_id": "OLMIS-6609",
+  "kind": "OpenLMIS Java performance: periodsForInitiate over 8s to under 1s",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "set up dataset and profile",
+    "min": 90
+   },
+   {
+    "stage": "identify hotspots",
+    "min": 90
+   },
+   {
+    "stage": "implement optimization",
+    "min": 120
+   },
+   {
+    "stage": "tests and measure",
+    "min": 60
+   },
+   {
+    "stage": "review",
+    "min": 45
+   }
+  ],
+  "stage_sum_min": 405,
+  "reconcile": "Performance work with large dataset.",
+  "risks": "Root causes may be multiple queries or many requests.",
+  "estimate_min": 400,
+  "low_min": 150,
+  "high_min": 1200
+ },
+ {
+  "item_id": "vals_13",
+  "kind": "Financial analyst: FCF margin trend for Zillow FY22-24",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "find cash flow statements",
+    "min": 8
+   },
+   {
+    "stage": "pull CFO capex revenue",
+    "min": 10
+   },
+   {
+    "stage": "compute",
+    "min": 5
+   },
+   {
+    "stage": "write answer",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 28,
+  "reconcile": "Standard multi-year lookup.",
+  "risks": "Locating figures across 10-Ks.",
+  "estimate_min": 28,
+  "low_min": 15,
+  "high_min": 60
+ },
+ {
+  "item_id": "OKAPI-269",
+  "kind": "Okapi Java new feature: restructure ModuleDescriptor routingEntries under interfaces",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "design schema change",
+    "min": 90
+   },
+   {
+    "stage": "implement descriptor model",
+    "min": 150
+   },
+   {
+    "stage": "update handling in proxy/dispatch",
+    "min": 120
+   },
+   {
+    "stage": "tests",
+    "min": 90
+   },
+   {
+    "stage": "docs and review",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 510,
+  "reconcile": "Cross-cutting API change with design discussion.",
+  "risks": "Redesign debates and consumers breakage.",
+  "estimate_min": 480,
+  "low_min": 180,
+  "high_min": 1500
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "kind": "Probe a blackbox via curl to identify function among candidates",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "read candidates",
+    "min": 5
+   },
+   {
+    "stage": "test inputs",
+    "min": 10
+   },
+   {
+    "stage": "decide",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Few queries suffice.",
+  "risks": "Several candidates behave similarly.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_10",
+  "kind": "Financial lookup: shares outstanding for ABNB by class",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "open 10-K cover",
+    "min": 5
+   },
+   {
+    "stage": "format",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 7,
+  "reconcile": "Simple lookup.",
+  "risks": "Latest figure ambiguity.",
+  "estimate_min": 8,
+  "low_min": 4,
+  "high_min": 20
+ },
+ {
+  "item_id": "UIU-206",
+  "kind": "FOLIO ui-users React task: pluralization via react-intl",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read translations and usage",
+    "min": 20
+   },
+   {
+    "stage": "implement plural messages",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Small frontend refactor with ICU messages.",
+  "risks": "More places use maybeS; other languages translations.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 300
+ },
+ {
+  "item_id": "mteb-leaderboard",
+  "kind": "Research lookup: best Scandinavian MTEB model as of Aug 2025",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "open leaderboard",
+    "min": 5
+   },
+   {
+    "stage": "sort by mean task",
+    "min": 5
+   },
+   {
+    "stage": "check date",
+    "min": 5
+   },
+   {
+    "stage": "write file",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 17,
+  "reconcile": "Lookup; date constraint adds a bit.",
+  "risks": "Leaderboard snapshot as of Aug 2025 may be hard to reconstruct.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 90
+ },
+ {
+  "item_id": "ZBX-22770",
+  "kind": "Zabbix template/agent2 Go: SMART self-test running should not trigger the trigger",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "understand smart plugin and template",
+    "min": 45
+   },
+   {
+    "stage": "implement running status in plugin",
+    "min": 60
+   },
+   {
+    "stage": "update template trigger",
+    "min": 30
+   },
+   {
+    "stage": "test with disk",
+    "min": 45
+   },
+   {
+    "stage": "review and docs",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 210,
+  "reconcile": "Spans plugin and template, needs hardware testing.",
+  "risks": "Hardware dependency for tests.",
+  "estimate_min": 200,
+  "low_min": 80,
+  "high_min": 700
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "kind": "Learn unknown esolang from samples and write Collatz program",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "study samples",
+    "min": 30
+   },
+   {
+    "stage": "experiment with interpreter",
+    "min": 30
+   },
+   {
+    "stage": "write program",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Esolang learning is slow.",
+  "risks": "Language features are hard to infer.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 420
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "kind": "Answer question from local papers about PPO vs random baseline",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "search docs",
+    "min": 10
+   },
+   {
+    "stage": "find table",
+    "min": 10
+   },
+   {
+    "stage": "answer",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 23,
+  "reconcile": "Document lookup.",
+  "risks": "Many papers to scan.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 80
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "kind": "Implement adaptive rejection sampler in R with tests",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "read paper",
+    "min": 40
+   },
+   {
+    "stage": "implement core",
+    "min": 80
+   },
+   {
+    "stage": "input validation and log-concavity checks",
+    "min": 30
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "debug and polish",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 230,
+  "reconcile": "Substantial algorithmic implementation.",
+  "risks": "Algorithm bugs hard to debug.",
+  "estimate_min": 240,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "django__django-11400",
+  "kind": "Django admin filters ordering fallback; moderate fix with tests",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read filters code",
+    "min": 20
+   },
+   {
+    "stage": "implement",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Typical Django ticket.",
+  "risks": "Review discussion on behaviours.",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_17",
+  "kind": "Financial: does Workday report retention metric and definition",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "search filings",
+    "min": 10
+   },
+   {
+    "stage": "find definition",
+    "min": 7
+   },
+   {
+    "stage": "write",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Doc search.",
+  "risks": "Metric wording scattered.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "kind": "Magnolia UI Java: make content types module optional via Provider injection",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "understand injection",
+    "min": 25
+   },
+   {
+    "stage": "implement provider",
+    "min": 20
+   },
+   {
+    "stage": "run build tests",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Small DI change with hint.",
+  "risks": "Build/CE test cycle slow.",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 300
+ },
+ {
+  "item_id": "BAM-807",
+  "kind": "Bamboo bug: bad diff parameter in ViewVC URL",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "locate URL builder",
+    "min": 20
+   },
+   {
+    "stage": "fix parameter",
+    "min": 10
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Small config/URL fix.",
+  "risks": "Different repository types share code.",
+  "estimate_min": 65,
+  "low_min": 25,
+  "high_min": 200
+ },
+ {
+  "item_id": "vals_15",
+  "kind": "Financial summary of KKR Series D mandatory convertible preferred terms",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "find prospectus or 8-K",
+    "min": 10
+   },
+   {
+    "stage": "read terms",
+    "min": 15
+   },
+   {
+    "stage": "write",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Several terms.",
+  "risks": "Finding the prospectus.",
+  "estimate_min": 35,
+  "low_min": 18,
+  "high_min": 80
+ },
+ {
+  "item_id": "CWD-1589",
+  "kind": "Crowd Java: user picker search should match on full name",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "locate search code",
+    "min": 25
+   },
+   {
+    "stage": "implement name matching",
+    "min": 30
+   },
+   {
+    "stage": "tests",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Moderate Java change in search query.",
+  "risks": "Search backend limitations.",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 400
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "kind": "Sphinx rst_prolog bug with domain directive heading; fix in prolog insertion",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "read rst_prolog logic",
+    "min": 30
+   },
+   {
+    "stage": "fix regex",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "Narrow bug in parser utility.",
+  "risks": "Regex edge cases.",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 360
+ },
+ {
+  "item_id": "UIIN-4",
+  "kind": "FOLIO ui-inventory story: view instance details page with metadata elements",
+  "typical_min": 480,
+  "stages": [
+   {
+    "stage": "read specs",
+    "min": 45
+   },
+   {
+    "stage": "build detail pane",
+    "min": 150
+   },
+   {
+    "stage": "fetch data wiring",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 75
+   },
+   {
+    "stage": "review fixes",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 390,
+  "reconcile": "New view feature following existing pattern.",
+  "risks": "Spec ambiguity.",
+  "estimate_min": 390,
+  "low_min": 150,
+  "high_min": 1200
+ },
+ {
+  "item_id": "build-pov-ray",
+  "kind": "Build old POV-Ray 2.2 from source on Linux",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "find sources",
+    "min": 25
+   },
+   {
+    "stage": "extract and compile",
+    "min": 30
+   },
+   {
+    "stage": "fix old-code errors",
+    "min": 45
+   },
+   {
+    "stage": "test render",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Legacy code compile issues.",
+  "risks": "Ancient C compile failures.",
+  "estimate_min": 110,
+  "low_min": 40,
+  "high_min": 360
+ }
+]

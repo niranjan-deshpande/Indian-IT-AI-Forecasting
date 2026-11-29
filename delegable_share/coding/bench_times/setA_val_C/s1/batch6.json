@@ -1,0 +1,1109 @@
+[
+ {
+  "item_id": "MGNLREST-160",
+  "kind": "Design-agreed refactor in a Java REST module (move reference resolution into NodeWriter with a canonical id expander and injected provider)",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Read issue and DEV-649, find current resolver code",
+    "min": 40
+   },
+   {
+    "stage": "Write decorator/expander to canonical format",
+    "min": 70
+   },
+   {
+    "stage": "Register ComponentProvider in dispatch servlet, inject into NodeWriter",
+    "min": 50
+   },
+   {
+    "stage": "Update resolution logic and existing tests, add new tests",
+    "min": 70
+   },
+   {
+    "stage": "Build, run suite, fix breakage",
+    "min": 30
+   },
+   {
+    "stage": "Review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 290,
+  "reconcile": "Multi-class refactor touching framework wiring; close to typical for such tasks.",
+  "risks": "Hidden coupling in existing reference expansion or DI wiring (about 25%) could double the time.",
+  "estimate_min": 290,
+  "low_min": 130,
+  "high_min": 700
+ },
+ {
+  "item_id": "vals_49",
+  "kind": "Financial research question needing four quarters of AMD earnings releases and guidance",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "Find 4 earnings releases and prior-quarter guidance",
+    "min": 15
+   },
+   {
+    "stage": "Extract revenue/GM guidance and actual non-GAAP GP",
+    "min": 15
+   },
+   {
+    "stage": "Compute beat/miss and average",
+    "min": 8
+   },
+   {
+    "stage": "Format and check",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 42,
+  "reconcile": "Eight documents to find and cross-read; stage sum matches.",
+  "risks": "Guidance located in different documents or ambiguous quarter definitions (about 20%).",
+  "estimate_min": 42,
+  "low_min": 25,
+  "high_min": 85
+ },
+ {
+  "item_id": "cobol-modernization",
+  "kind": "Reading a COBOL program and reimplementing it in Python on a Linux box so output files match exactly",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Read COBOL, understand file layouts and logic",
+    "min": 25
+   },
+   {
+    "stage": "Set up GnuCOBOL, run baseline outputs",
+    "min": 10
+   },
+   {
+    "stage": "Write Python port",
+    "min": 30
+   },
+   {
+    "stage": "Diff outputs, fix fixed-width/rounding differences",
+    "min": 25
+   },
+   {
+    "stage": "Test on additional inputs",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "Matches typical for an exact-parity port of a modest program.",
+  "risks": "Fixed-width record, COMP-3 or rounding quirks (about 30%) could double it.",
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 220
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "kind": "Bug fix in xarray to_unstacked_dataset in the repo, hidden tests",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Reproduce and read to_unstacked_dataset",
+    "min": 15
+   },
+   {
+    "stage": "Find cause (squeezing the stacked dim conflicts)",
+    "min": 15
+   },
+   {
+    "stage": "Implement fix",
+    "min": 10
+   },
+   {
+    "stage": "Add test, run test suite for dataarray/dataset",
+    "min": 15
+   },
+   {
+    "stage": "Review changes",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Typical small focused library bug.",
+  "risks": "Subtle xarray MultiIndex behaviour (about 20%) could double it.",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 130
+ },
+ {
+  "item_id": "configure-git-webserver",
+  "kind": "Server setup at command line: bare git repo with post-receive hook and web server on port 8080",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Install git/ssh/web server, create user and bare repo",
+    "min": 10
+   },
+   {
+    "stage": "Write post-receive hook and web config on 8080",
+    "min": 10
+   },
+   {
+    "stage": "Test push and curl, fix perms/branch name",
+    "min": 12
+   }
+  ],
+  "stage_sum_min": 32,
+  "reconcile": "Standard sysadmin recipe; close to typical.",
+  "risks": "Permission or default-branch/hook issues, missing packages (about 25%).",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 75
+ },
+ {
+  "item_id": "BAM-5783",
+  "kind": "Bug fix for NPE in Bamboo build result summary from stack trace only",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "Read trace, locate line 133 in manager",
+    "min": 15
+   },
+   {
+    "stage": "Work out how null arises (no repro steps)",
+    "min": 50
+   },
+   {
+    "stage": "Fix with null handling and root cause",
+    "min": 25
+   },
+   {
+    "stage": "Unit test",
+    "min": 25
+   },
+   {
+    "stage": "Build/review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 130,
+  "reconcile": "Sparse report with no repro means diagnosis dominates.",
+  "risks": "Race condition or data-dependent cause that is hard to reproduce (about 35%).",
+  "estimate_min": 130,
+  "low_min": 50,
+  "high_min": 420
+ },
+ {
+  "item_id": "chess-best-move",
+  "kind": "Reading a board image and finding the winning move(s), command line",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "View image, transcribe position",
+    "min": 8
+   },
+   {
+    "stage": "Find winning moves with engine or analysis",
+    "min": 7
+   },
+   {
+    "stage": "Write file and verify multiple solutions",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 19,
+  "reconcile": "Close to typical if an engine is available.",
+  "risks": "Position misread or several winning moves (about 20%).",
+  "estimate_min": 18,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "kind": "Look up one figure in a paper table and count categories",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "Open paper, find CrowS-Pairs table",
+    "min": 4
+   },
+   {
+    "stage": "Compare LLaMA vs GPT3 per category",
+    "min": 4
+   },
+   {
+    "stage": "Answer",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 9,
+  "reconcile": "Simple lookup and count.",
+  "risks": "OCR or table-format trouble (about 15%).",
+  "estimate_min": 9,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "django__django-15569",
+  "kind": "One-line Django fix: clear lookup cache in _unregister_lookup plus test tweak",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "Read issue and query_utils",
+    "min": 5
+   },
+   {
+    "stage": "Add cache clear",
+    "min": 3
+   },
+   {
+    "stage": "Update schema test",
+    "min": 10
+   },
+   {
+    "stage": "Run relevant tests",
+    "min": 8
+   },
+   {
+    "stage": "Review",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Typical tiny patch with test adjustment.",
+  "risks": "Tests depending on cache state failing unexpectedly (about 15%).",
+  "estimate_min": 28,
+  "low_min": 15,
+  "high_min": 70
+ },
+ {
+  "item_id": "ZBX-25584",
+  "kind": "Performance regression diagnosis in Zabbix VMware collector between 7.0.5 and 7.0.6",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Read report, diff 7.0.5 to 7.0.6 vmware code",
+    "min": 50
+   },
+   {
+    "stage": "Set up VMware simulator/environment, reproduce",
+    "min": 60
+   },
+   {
+    "stage": "Profile to find busy loop",
+    "min": 50
+   },
+   {
+    "stage": "Fix",
+    "min": 40
+   },
+   {
+    "stage": "Test",
+    "min": 40
+   },
+   {
+    "stage": "Review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 260,
+  "reconcile": "Regression with environment dependency; stage sum is plausible.",
+  "risks": "Needs a real VMware environment or cause is environment-specific (about 35%).",
+  "estimate_min": 260,
+  "low_min": 100,
+  "high_min": 800
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "kind": "Data merge script across JSON, CSV and Parquet with conflict report",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Inspect three sources and schemas",
+    "min": 12
+   },
+   {
+    "stage": "Write loaders, field mapping",
+    "min": 15
+   },
+   {
+    "stage": "Merge with priority and conflict detection",
+    "min": 15
+   },
+   {
+    "stage": "Output parquet/json, formats and dates",
+    "min": 10
+   },
+   {
+    "stage": "Verify against criteria",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 62,
+  "reconcile": "Typical for a moderate ETL script.",
+  "risks": "Messy dates and ambiguous conflict definition (about 30%).",
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 140
+ },
+ {
+  "item_id": "vals_18",
+  "kind": "Financial lookup in MSCI 10-Q lease maturity table, with total and percent",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find 10-Q lease note",
+    "min": 7
+   },
+   {
+    "stage": "Sum first three years",
+    "min": 5
+   },
+   {
+    "stage": "Compute percentage",
+    "min": 3
+   },
+   {
+    "stage": "Check",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Straightforward filing lookup.",
+  "risks": "Wrong filing or period ambiguity (about 20%).",
+  "estimate_min": 18,
+  "low_min": 10,
+  "high_min": 45
+ },
+ {
+  "item_id": "OKAPI-191",
+  "kind": "Small error-handling bug in Okapi (empty LaunchDescriptor, 500 with message 0)",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Read issue, reproduce with module descriptor",
+    "min": 20
+   },
+   {
+    "stage": "Locate DiscoveryManager code path",
+    "min": 15
+   },
+   {
+    "stage": "Fix validation/error message",
+    "min": 15
+   },
+   {
+    "stage": "Add test",
+    "min": 20
+   },
+   {
+    "stage": "Build/review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Small bug in a familiar codebase.",
+  "risks": "Okapi's async Vert.x code complicates the path (about 20%).",
+  "estimate_min": 75,
+  "low_min": 35,
+  "high_min": 200
+ },
+ {
+  "item_id": "ZBX-26313",
+  "kind": "Zabbix SNMP walk preprocessing bug in C with an unusual value type line",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Read report, find walk parsing code",
+    "min": 25
+   },
+   {
+    "stage": "Reproduce with sample walk",
+    "min": 25
+   },
+   {
+    "stage": "Find why Wrong Type line fails whole parse",
+    "min": 30
+   },
+   {
+    "stage": "Fix parser to skip/handle line",
+    "min": 30
+   },
+   {
+    "stage": "Tests",
+    "min": 30
+   },
+   {
+    "stage": "Review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 155,
+  "reconcile": "Parser edge case in C codebase; typical.",
+  "risks": "Design question over how to treat bad lines (about 30%).",
+  "estimate_min": 155,
+  "low_min": 70,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_44",
+  "kind": "Single-figure lookup in Airbnb 10-K cash flow statement",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "Find 10-K",
+    "min": 3
+   },
+   {
+    "stage": "Read SBC line",
+    "min": 3
+   },
+   {
+    "stage": "Answer",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 7,
+  "reconcile": "Simple lookup.",
+  "risks": "Adjustment definition ambiguity (about 15%).",
+  "estimate_min": 7,
+  "low_min": 4,
+  "high_min": 20
+ },
+ {
+  "item_id": "PAGES-533",
+  "kind": "Frontend/postMessage bug fix in Magnolia pages module for external SPA Preview in Tab",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Read issue and relevant presenter code",
+    "min": 30
+   },
+   {
+    "stage": "Set up external SPA test and reproduce",
+    "min": 40
+   },
+   {
+    "stage": "Wire onNavigation through postMessage",
+    "min": 60
+   },
+   {
+    "stage": "Remove workaround, test",
+    "min": 50
+   },
+   {
+    "stage": "Review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 210,
+  "reconcile": "Cross-window messaging needs setup and testing.",
+  "risks": "Protocol on SPA side also changes (about 30%).",
+  "estimate_min": 210,
+  "low_min": 90,
+  "high_min": 560
+ },
+ {
+  "item_id": "OLMIS-4236",
+  "kind": "Flyway migration fix for NOT NULL column on existing data",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Read migration and schema",
+    "min": 15
+   },
+   {
+    "stage": "Write migration with default/backfill",
+    "min": 20
+   },
+   {
+    "stage": "Test on database with existing data",
+    "min": 30
+   },
+   {
+    "stage": "Check later migrations, review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Typical migration fix needing existing data.",
+  "risks": "Choosing correct backfill for type (about 25%).",
+  "estimate_min": 80,
+  "low_min": 40,
+  "high_min": 200
+ },
+ {
+  "item_id": "PAGES-240",
+  "kind": "Configuration/UX task following a migration guide in Magnolia",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Read guide",
+    "min": 10
+   },
+   {
+    "stage": "Set group and position",
+    "min": 15
+   },
+   {
+    "stage": "Hide old app",
+    "min": 10
+   },
+   {
+    "stage": "Fix columns captions/widths",
+    "min": 25
+   },
+   {
+    "stage": "Check in running instance, review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Config-level changes; typical.",
+  "risks": "Having to run the full instance repeatedly (about 25%).",
+  "estimate_min": 80,
+  "low_min": 40,
+  "high_min": 180
+ },
+ {
+  "item_id": "ZBX-26539",
+  "kind": "PHP frontend bug: tooltip shows raw HTML in service rule dropdown",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "Reproduce in frontend",
+    "min": 15
+   },
+   {
+    "stage": "Find where title attribute rendered",
+    "min": 20
+   },
+   {
+    "stage": "Fix escaping/strip",
+    "min": 15
+   },
+   {
+    "stage": "Test several locales",
+    "min": 15
+   },
+   {
+    "stage": "Review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Small UI bug.",
+  "risks": "Cause in shared widget used elsewhere (about 20%).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "django__django-14376",
+  "kind": "Replace deprecated mysqlclient kwargs in Django mysql backend, tests",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "Read issue and base.py",
+    "min": 5
+   },
+   {
+    "stage": "Change kwargs",
+    "min": 5
+   },
+   {
+    "stage": "Update tests",
+    "min": 12
+   },
+   {
+    "stage": "Run tests",
+    "min": 8
+   },
+   {
+    "stage": "Review",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Typical small Django patch.",
+  "risks": "Version-compat considerations (about 15%).",
+  "estimate_min": 35,
+  "low_min": 18,
+  "high_min": 90
+ },
+ {
+  "item_id": "vals_41",
+  "kind": "Comparing payout ratios of KO and competitors, finding competitor set and computing",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "Decide competitor set",
+    "min": 10
+   },
+   {
+    "stage": "Find dividends and net income for each",
+    "min": 25
+   },
+   {
+    "stage": "Compute ratios",
+    "min": 8
+   },
+   {
+    "stage": "Rank and check",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Several companies make it multi-lookup.",
+  "risks": "Competitor set ambiguity (about 30%).",
+  "estimate_min": 55,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_22",
+  "kind": "One date lookup in Smucker filing/news",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "Search filings",
+    "min": 6
+   },
+   {
+    "stage": "Find date statement",
+    "min": 4
+   },
+   {
+    "stage": "Answer",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 11,
+  "reconcile": "Simple lookup.",
+  "risks": "Information in obscure press release (about 20%).",
+  "estimate_min": 11,
+  "low_min": 5,
+  "high_min": 35
+ },
+ {
+  "item_id": "django__django-11163",
+  "kind": "One-condition fix in model_to_dict plus test",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "Read issue and code",
+    "min": 4
+   },
+   {
+    "stage": "Fix condition",
+    "min": 2
+   },
+   {
+    "stage": "Add test",
+    "min": 8
+   },
+   {
+    "stage": "Run tests",
+    "min": 8
+   },
+   {
+    "stage": "Review",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Tiny fix with fully specified change.",
+  "risks": "Other callers depending on old behaviour (about 15%).",
+  "estimate_min": 22,
+  "low_min": 12,
+  "high_min": 55
+ },
+ {
+  "item_id": "overfull-hbox",
+  "kind": "Trial and error LaTeX word substitution to remove overfull hbox warnings",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "Compile, read warnings",
+    "min": 8
+   },
+   {
+    "stage": "Inspect synonyms and lines",
+    "min": 10
+   },
+   {
+    "stage": "Substitute iteratively",
+    "min": 20
+   },
+   {
+    "stage": "Recompile until clean",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 48,
+  "reconcile": "Iterative search task; typical.",
+  "risks": "Interacting line breaks making many rounds (about 30%).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 120
+ },
+ {
+  "item_id": "django__django-15629",
+  "kind": "Django schema-editor fix to propagate db_collation to FK columns, with tests",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Read issue, reproduce SQL for MySQL",
+    "min": 25
+   },
+   {
+    "stage": "Find schema editor code for alter field and related fields",
+    "min": 25
+   },
+   {
+    "stage": "Implement collation propagation incl. rel fields",
+    "min": 35
+   },
+   {
+    "stage": "Tests incl. MySQL, sqlite behaviours",
+    "min": 35
+   },
+   {
+    "stage": "Review rework",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Known harder ORM ticket; typical.",
+  "risks": "Multi-backend behaviour and edge cases (about 35%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 400
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "kind": "Vaadin component feature: remove-all button in TokenField, refactor actions",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Read code of TokenField and actions",
+    "min": 40
+   },
+   {
+    "stage": "Implement button in component",
+    "min": 70
+   },
+   {
+    "stage": "Refactor RemoveAllTagsAction generically",
+    "min": 60
+   },
+   {
+    "stage": "Tests and manual UI check",
+    "min": 70
+   },
+   {
+    "stage": "Review rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 280,
+  "reconcile": "UI component feature with refactor; typical.",
+  "risks": "Vaadin styling or API quirks (about 30%).",
+  "estimate_min": 280,
+  "low_min": 120,
+  "high_min": 700
+ },
+ {
+  "item_id": "vals_40",
+  "kind": "Lookup of Floor & Decor Q4 2024 comps from earnings release",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "Find press release",
+    "min": 5
+   },
+   {
+    "stage": "Read comp sales",
+    "min": 4
+   },
+   {
+    "stage": "Answer",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 10,
+  "reconcile": "Simple lookup.",
+  "risks": "Release ambiguity between total and comparable (about 15%).",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "CRUC-2967",
+  "kind": "New event class emission in Crucible for review content change",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "Understand review model and event system",
+    "min": 50
+   },
+   {
+    "stage": "Add event class",
+    "min": 30
+   },
+   {
+    "stage": "Find all content-change code paths, emit events",
+    "min": 80
+   },
+   {
+    "stage": "Tests",
+    "min": 60
+   },
+   {
+    "stage": "Review rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 260,
+  "reconcile": "Many code paths make it long; matches.",
+  "risks": "Large number of mutation sites (about 30%).",
+  "estimate_min": 260,
+  "low_min": 110,
+  "high_min": 700
+ },
+ {
+  "item_id": "ZBX-24719",
+  "kind": "Zabbix Agent 2 Windows crash on system.run, hard to reproduce",
+  "typical_min": 400,
+  "stages": [
+   {
+    "stage": "Read logs, set up Windows agent with PSK",
+    "min": 70
+   },
+   {
+    "stage": "Reproduce",
+    "min": 60
+   },
+   {
+    "stage": "Debug Go code/panic path",
+    "min": 100
+   },
+   {
+    "stage": "Fix",
+    "min": 50
+   },
+   {
+    "stage": "Test",
+    "min": 50
+   },
+   {
+    "stage": "Review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "Windows environment specific crash; long.",
+  "risks": "Cannot reproduce without Windows setup (about 35%).",
+  "estimate_min": 340,
+  "low_min": 140,
+  "high_min": 900
+ },
+ {
+  "item_id": "ZBX-26410",
+  "kind": "Zabbix HA split-brain logic fix in C",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "Study HA manager code",
+    "min": 90
+   },
+   {
+    "stage": "Reproduce with paused node",
+    "min": 80
+   },
+   {
+    "stage": "Design fix (detect lost status)",
+    "min": 80
+   },
+   {
+    "stage": "Implement",
+    "min": 80
+   },
+   {
+    "stage": "Test HA scenarios",
+    "min": 80
+   },
+   {
+    "stage": "Review rework",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 460,
+  "reconcile": "Concurrency/state machine issue; long.",
+  "risks": "Complex HA state interactions (about 35%).",
+  "estimate_min": 430,
+  "low_min": 180,
+  "high_min": 1100
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "kind": "Fix StratifiedKFold shuffle semantics in scikit-learn with tests",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Read issue and _make_test_folds",
+    "min": 25
+   },
+   {
+    "stage": "Design fix to shuffle within strata",
+    "min": 35
+   },
+   {
+    "stage": "Implement",
+    "min": 25
+   },
+   {
+    "stage": "Update/add tests, fix other tests depending on order",
+    "min": 50
+   },
+   {
+    "stage": "Docs/whats_new, review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "Behaviour change with test fallout.",
+  "risks": "Existing tests and compat concerns (about 30%).",
+  "estimate_min": 160,
+  "low_min": 70,
+  "high_min": 400
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "kind": "Report template bug in OpenLMIS pick pack list for no-lot items",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "Reproduce with demo data",
+    "min": 30
+   },
+   {
+    "stage": "Find report template/query",
+    "min": 25
+   },
+   {
+    "stage": "Fix template/data to single line",
+    "min": 40
+   },
+   {
+    "stage": "Test with and without lots",
+    "min": 30
+   },
+   {
+    "stage": "Review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Moderate report fix; typical.",
+  "risks": "Jasper report template complexity (about 30%).",
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "FE-3043",
+  "kind": "Browser-specific rendering bug in FishEye source view on Chrome Mac",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "Set up Mac Chrome, reproduce",
+    "min": 25
+   },
+   {
+    "stage": "Debug CSS/JS layout timing",
+    "min": 50
+   },
+   {
+    "stage": "Fix",
+    "min": 30
+   },
+   {
+    "stage": "Cross-browser test",
+    "min": 25
+   },
+   {
+    "stage": "Review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 140,
+  "reconcile": "Browser-quirk bug; typical.",
+  "risks": "Cause is hard to find (about 35%).",
+  "estimate_min": 140,
+  "low_min": 50,
+  "high_min": 400
+ },
+ {
+  "item_id": "vals_02",
+  "kind": "Compare TJX actual Q4 FY25 pretax margin to guidance in bps",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "Find guidance in prior release",
+    "min": 7
+   },
+   {
+    "stage": "Find actual",
+    "min": 5
+   },
+   {
+    "stage": "Compute bps",
+    "min": 3
+   },
+   {
+    "stage": "Check",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Two-doc lookup.",
+  "risks": "Guidance restated (about 15%).",
+  "estimate_min": 18,
+  "low_min": 10,
+  "high_min": 40
+ },
+ {
+  "item_id": "OLMIS-1992",
+  "kind": "UI pagination component changes with docs, in OpenLMIS UI",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "Read component and issue, see states",
+    "min": 30
+   },
+   {
+    "stage": "Implement 'Showing no items' and zero state",
+    "min": 40
+   },
+   {
+    "stage": "Fix page list for invalid page",
+    "min": 50
+   },
+   {
+    "stage": "Styleguide docs",
+    "min": 30
+   },
+   {
+    "stage": "Tests",
+    "min": 40
+   },
+   {
+    "stage": "Review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Several acceptance items; typical.",
+  "risks": "Wide set of edge cases (about 30%).",
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 500
+ }
+]

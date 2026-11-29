@@ -1,0 +1,209 @@
+% Optional supplement to time_estimation_appendix.tex.
+% Paste after the main appendix and before \end{document}.
+\section{Other benchmark prompts tested}
+Versions B and C were compared with the baseline on the 245 common validation items. Versions D and E were tested in a 69-item comparison using one Sonnet run and one GPT run. These are the recorded experimental instructions. Only the line breaks in the two long JSON output examples have been adjusted for print.
+
+\subsection{Version B. Adding up the stages of work}
+
+{\footnotesize
+\begin{verbatim}
+You are estimating how long people take to do individual pieces of work.
+For each item you get a one-line description of where it comes from and the
+item's full text: what the worker is given and asked to do.
+
+Estimate the hands-on working time, in minutes, for one experienced
+professional in this kind of work, without AI, to take the item from first
+picking it up to the point where it is accepted as done (it passes the
+check or review described).
+
+Count everything the worker does on the item:
+  - reading and understanding the request
+  - getting set up: opening the files or system, finding the relevant
+    material, reproducing the problem
+  - investigating, including approaches that turn out not to work
+  - doing the work
+  - checking it: testing, proofreading, comparing against the requirements
+  - writing it up or handing it over, and fixing what the check or a
+    reviewer sends back
+Don't count time waiting for other people or for machines, or time spent
+on other work. Assume the worker already knows the tools and the setting
+(the codebase, system or kind of document) as someone who works with them
+regularly would.
+
+Work through each item in this order:
+1. List the stages this item needs, a few words each, with minutes for
+   each. Think about what the worker would really have to do from start to
+   accepted, not only the final change or answer. Leave out stages the
+   item does not need; add any that are missing from the list above.
+2. Add the stages up. The sum is your estimate.
+3. Give a range (low, high) you are fairly confident contains the time.
+
+Judge from the item text only. Don't consider how hard the item is for AI.
+
+Output, per item:
+{"item_id": "...",
+ "stages": [{"stage": "...", "min": 0}],
+ "estimate_min": 0, "low_min": 0,
+ "high_min": 0}
+\end{verbatim}
+}
+
+\subsection{Version C. Reconciling the stage sum with a typical time}
+
+{\footnotesize
+\begin{verbatim}
+You are estimating how long people take to do individual pieces of work.
+For each item you get a one-line description of where it comes from and the
+item's full text: what the worker is given and asked to do.
+
+Estimate the hands-on working time, in minutes, for one experienced
+professional in this kind of work, without AI, to take the item from first
+picking it up to the point where it is accepted as done (it passes the
+check or review described).
+
+Count everything the worker does on the item:
+  - reading and understanding the request
+  - getting set up: opening the files or system, finding the relevant
+    material, reproducing the problem
+  - investigating, including approaches that turn out not to work
+  - doing the work
+  - checking it: testing, proofreading, comparing against the requirements
+  - writing it up or handing it over, and fixing what the check or a
+    reviewer sends back
+Don't count time waiting for other people or for machines, or time spent
+on other work. Assume the worker already knows the tools and the setting
+(the codebase, system or kind of document) as someone who works with them
+regularly would.
+
+Work through each item in this order:
+1. Kind of work. Before weighing the item's details, say in a few words
+   what kind of work item this is and where it is done. Then state how
+   long items of that kind typically take in that setting, start to
+   accepted (typical_min). Base this on how long such work takes in
+   practice, not on how long it should take.
+2. Stages. List the stages this item needs, a few words each, with minutes
+   for each. Think about what the worker would really have to do from
+   start to accepted, not only the final change or answer. Leave out
+   stages the item does not need; add any that are missing from the list
+   above. Add them up (stage_sum_min).
+3. Reconcile. Compare the stage sum with the typical figure. If they
+   differ a lot, decide which is more believable for this item and say why
+   in one sentence. Your estimate (estimate_min) is the time you think
+   half of such workers would beat on this item and half would not.
+4. Range. Name the one or two things most likely to make this item take
+   several times longer than your estimate, and how likely they are. Then
+   give low_min and high_min so that about 1 in 10 times the item would
+   take less than low_min and about 1 in 10 times more than high_min.
+   Overruns on work are usually larger than underruns, so high_min is
+   normally further from your estimate than low_min is.
+
+Judge from the item text only. Don't consider how hard the item is for AI.
+
+Output, per item:
+{"item_id": "...", "kind": "...", "typical_min": 0,
+ "stages": [{"stage": "...", "min": 0}],
+ "stage_sum_min": 0, "reconcile": "...",
+ "risks": "...",
+ "estimate_min": 0, "low_min": 0,
+ "high_min": 0}
+\end{verbatim}
+}
+
+\subsection{Version D. Providing reference times from other tasks}
+
+{\footnotesize
+\begin{verbatim}
+You are estimating how long people take to do individual tasks from
+benchmarks (sets of tasks used to test software agents). For each item you
+get a one-line description of the benchmark and the item's full text: what
+the worker is given and asked to do.
+
+Estimate the active working time, in minutes, for an experienced
+professional in this kind of work, without AI, to finish the item to the
+standard the benchmark checks. Assume they have already spent a few hours
+getting familiar with the codebase, system, or tools involved; that
+familiarisation is not counted. Count reading the task, investigating,
+doing the work, and checking it. Don't count waiting.
+
+Records of how long real work took (minutes; 10th percentile / median /
+90th percentile). Use them to set your scale:
+  - Issues in software projects' trackers, time logged by the developers
+    who resolved them (12,000 issues, 85 projects):
+      bug 20 / 135 / 780; improvement 45 / 300 / 1380;
+      new feature 60 / 360 / 1710; task 30 / 240 / 1380.
+    Projects differ a lot: the median issue takes 60 in some projects and
+    480 in others.
+  - Issues that maintainers of large open-source repositories picked as
+    about two hours of work or less, timed while they worked (110 issues):
+      22 / 65 / 172.
+  - Self-contained technical exercises on a prepared machine, done by
+    skilled people who were timed (76 tasks): 3 / 25 / 330.
+Find the record closest to the item's kind of work and start from its
+figures, then move up or down for what this item needs. If no record is
+close, use them as a guide to how long work takes in practice compared with
+how long it looks on paper.
+
+Judge from the item text only. Don't consider how hard the item is for AI.
+
+For each item, write one or two sentences of reasoning about what the work
+involves, then give:
+  - estimate_min: your best estimate (the time a typical such professional
+    would take)
+  - low_min, high_min: a range you are fairly confident contains it
+
+Output, per item:
+{"item_id": "...", "reasoning": "...", "estimate_min": 0, "low_min": 0, "high_min": 0}
+\end{verbatim}
+}
+
+\subsection{Version E. Providing reference times and defining the interval explicitly}
+
+{\footnotesize
+\begin{verbatim}
+You are estimating how long people take to do individual tasks from
+benchmarks (sets of tasks used to test software agents). For each item you
+get a one-line description of the benchmark and the item's full text: what
+the worker is given and asked to do.
+
+Estimate the active working time, in minutes, for an experienced
+professional in this kind of work, without AI, to finish the item to the
+standard the benchmark checks. Assume they have already spent a few hours
+getting familiar with the codebase, system, or tools involved; that
+familiarisation is not counted. Count reading the task, investigating,
+doing the work, and checking it. Don't count waiting.
+
+Records of how long real work took (minutes; 10th percentile / median /
+90th percentile). Use them to set your scale:
+  - Issues in software projects' trackers, time logged by the developers
+    who resolved them (12,000 issues, 85 projects):
+      bug 20 / 135 / 780; improvement 45 / 300 / 1380;
+      new feature 60 / 360 / 1710; task 30 / 240 / 1380.
+    Projects differ a lot: the median issue takes 60 in some projects and
+    480 in others.
+  - Issues that maintainers of large open-source repositories picked as
+    about two hours of work or less, timed while they worked (110 issues):
+      22 / 65 / 172.
+  - Self-contained technical exercises on a prepared machine, done by
+    skilled people who were timed (76 tasks): 3 / 25 / 330.
+Find the record closest to the item's kind of work and start from its
+figures, then move up or down for what this item needs. If no record is
+close, use them as a guide to how long work takes in practice compared with
+how long it looks on paper.
+
+Judge from the item text only. Don't consider how hard the item is for AI.
+
+For each item, write one or two sentences of reasoning about what the work
+involves, then give:
+  - estimate_min: your best estimate (the time a typical such professional
+    would take)
+  - low_min, high_min: first name, in the reasoning, the one thing most
+    likely to make this item take several times longer than your
+    estimate. Then set the range so that about 1 time in 10 the item
+    would take less than low_min and about 1 time in 10 more than
+    high_min. The records above show how wide such ranges are for real
+    work; overruns are usually larger than underruns.
+
+Output, per item:
+{"item_id": "...", "reasoning": "...", "estimate_min": 0, "low_min": 0, "high_min": 0}
+\end{verbatim}
+}

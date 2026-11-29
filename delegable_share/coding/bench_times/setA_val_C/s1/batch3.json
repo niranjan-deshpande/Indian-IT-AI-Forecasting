@@ -1,0 +1,1133 @@
+[
+ {
+  "item_id": "pytest-dev__pytest-6197",
+  "kind": "regression bugfix in pytest collection code, with a test",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "find cause in collection of __init__.py",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "add test, run collection tests",
+    "min": 20
+   },
+   {
+    "stage": "changelog, cleanup",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Stage sum and typical agree.",
+  "risks": "Collection logic for Package/__init__ is subtle (about 25% chance of a longer detour through git history).",
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "kind": "look up one number in a local PDF",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "find the AR report file",
+    "min": 2
+   },
+   {
+    "stage": "pdfgrep for the result",
+    "min": 3
+   },
+   {
+    "stage": "read context to pick the right figure",
+    "min": 4
+   },
+   {
+    "stage": "confirm",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 10,
+  "reconcile": "Agree.",
+  "risks": "Report may be scanned so OCR is needed (about 15%), or the wording of 'best agent' is ambiguous.",
+  "estimate_min": 10,
+  "low_min": 4,
+  "high_min": 30
+ },
+ {
+  "item_id": "MGNLUI-6693",
+  "kind": "UI bug in Magnolia admin (Java/Vaadin), i18n locale handling",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "reproduce in both UIs",
+    "min": 40
+   },
+   {
+    "stage": "investigate locale resolution in UI6 vs UI5",
+    "min": 90
+   },
+   {
+    "stage": "fix",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "review rework",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 300,
+  "reconcile": "Sum slightly below typical; item is a defined bug so I take the sum.",
+  "risks": "Root cause may sit in shared i18n code with wider effects (about 25%); expected behaviour may need discussion.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 900
+ },
+ {
+  "item_id": "ZBX-24779",
+  "kind": "C server bug in Zabbix process/child handling",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "set up repro with perl and IPC::Run",
+    "min": 45
+   },
+   {
+    "stage": "investigate child reaping and signal handling in C",
+    "min": 120
+   },
+   {
+    "stage": "fix",
+    "min": 60
+   },
+   {
+    "stage": "test several cases",
+    "min": 45
+   },
+   {
+    "stage": "review rework",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 330,
+  "reconcile": "Sum near typical.",
+  "risks": "Process and signal bugs are hard to pin down (about 30% chance of doubling).",
+  "estimate_min": 330,
+  "low_min": 120,
+  "high_min": 1000
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "kind": "small bugfix in autodoc",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read, reproduce",
+    "min": 10
+   },
+   {
+    "stage": "locate in ModuleDocumenter members code",
+    "min": 10
+   },
+   {
+    "stage": "fix",
+    "min": 8
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "changelog, run suite",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Sum a bit below typical; the fix is a one-line None check.",
+  "risks": "Other callers of __all__ may break tests (about 15%).",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "CRUC-4928",
+  "kind": "Java concurrency/case-sensitivity bug in a commercial codebase",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read stack trace and code",
+    "min": 20
+   },
+   {
+    "stage": "understand the capitalisation scenario",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review rework",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Agree.",
+  "risks": "Real cause may lie deeper in blame calculation (about 20%).",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 400
+ },
+ {
+  "item_id": "vals_28",
+  "kind": "look up a table in a 10-K",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find FY2024 10-K",
+    "min": 5
+   },
+   {
+    "stage": "locate operating statistics table",
+    "min": 7
+   },
+   {
+    "stage": "transcribe KPIs and totals",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Agree.",
+  "risks": "Table may be long or KPIs defined in multiple places (about 20%).",
+  "estimate_min": 22,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "kv-store-grpc",
+  "kind": "short setup and coding task at command line",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "install grpc packages",
+    "min": 3
+   },
+   {
+    "stage": "write proto",
+    "min": 4
+   },
+   {
+    "stage": "generate code",
+    "min": 2
+   },
+   {
+    "stage": "write server",
+    "min": 8
+   },
+   {
+    "stage": "run in background and test",
+    "min": 8
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Agree.",
+  "risks": "pip install slow or version conflicts (about 15%).",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "MGNLUI-3440",
+  "kind": "UI accessibility improvement with i18n",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "find status renderer",
+    "min": 30
+   },
+   {
+    "stage": "decide approach",
+    "min": 30
+   },
+   {
+    "stage": "implement",
+    "min": 60
+   },
+   {
+    "stage": "i18n keys",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 220,
+  "reconcile": "Sum near typical.",
+  "risks": "Design discussion over text versus ALT may stall (about 25%); several apps may be affected.",
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 700
+ },
+ {
+  "item_id": "vals_11",
+  "kind": "financial research with calculation",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "find Q1 guidance",
+    "min": 8
+   },
+   {
+    "stage": "get monthly revenue",
+    "min": 8
+   },
+   {
+    "stage": "compute March growth for 3 years",
+    "min": 15
+   },
+   {
+    "stage": "projection and compare",
+    "min": 7
+   },
+   {
+    "stage": "write up",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Agree.",
+  "risks": "Ambiguity whether growth is month-on-month or year-on-year (about 30%).",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 100
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-9658",
+  "kind": "bugfix in autodoc mock handling",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "minimal repro",
+    "min": 20
+   },
+   {
+    "stage": "investigate mock display name",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "other mock cases, changelog",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "Sum a bit below typical; I take the sum.",
+  "risks": "Reproduction may need torch-like mocks and several attempts (about 25%).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "sympy__sympy-18199",
+  "kind": "small math-function bugfix",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read, understand nthroot_mod",
+    "min": 20
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "edge cases and doctests",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Agree.",
+  "risks": "Interaction with all_roots and composite moduli (about 20%).",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "raman-fitting",
+  "kind": "data fitting task at command line",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "inspect file format",
+    "min": 10
+   },
+   {
+    "stage": "parse",
+    "min": 10
+   },
+   {
+    "stage": "fit setup",
+    "min": 20
+   },
+   {
+    "stage": "check fit quality",
+    "min": 10
+   },
+   {
+    "stage": "write json",
+    "min": 5
+   },
+   {
+    "stage": "resolve definitions",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Agree.",
+  "risks": "Baseline/offset definitions unclear and tolerance unknown (about 30%).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_12",
+  "kind": "look up a figure in a proxy statement",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find proxy",
+    "min": 5
+   },
+   {
+    "stage": "director compensation table",
+    "min": 4
+   },
+   {
+    "stage": "verify total",
+    "min": 6
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Agree.",
+  "risks": "Total not shown, must sum (about 25%).",
+  "estimate_min": 15,
+  "low_min": 6,
+  "high_min": 40
+ },
+ {
+  "item_id": "BAM-5140",
+  "kind": "Java backend bug in upgrade manager",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 40
+   },
+   {
+    "stage": "read UpgradeManagerImpl",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 170,
+  "reconcile": "Agree.",
+  "risks": "Reproducing needs an import after install (about 25%).",
+  "estimate_min": 170,
+  "low_min": 60,
+  "high_min": 500
+ },
+ {
+  "item_id": "OLMIS-829",
+  "kind": "new feature in a Java microservice: entity, migration, endpoint, validation, tests",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "understand",
+    "min": 90
+   },
+   {
+    "stage": "design entity and migration",
+    "min": 120
+   },
+   {
+    "stage": "repository and service",
+    "min": 180
+   },
+   {
+    "stage": "controller and RAML",
+    "min": 150
+   },
+   {
+    "stage": "validation",
+    "min": 90
+   },
+   {
+    "stage": "tests",
+    "min": 300
+   },
+   {
+    "stage": "docs",
+    "min": 60
+   },
+   {
+    "stage": "review rework",
+    "min": 120
+   }
+  ],
+  "stage_sum_min": 1110,
+  "reconcile": "Agree.",
+  "risks": "Requirements unclear on upload format (about 30%).",
+  "estimate_min": 1100,
+  "low_min": 480,
+  "high_min": 2800
+ },
+ {
+  "item_id": "vals_36",
+  "kind": "look up a figure in a 10-K note",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find 10-K",
+    "min": 5
+   },
+   {
+    "stage": "find restructuring note",
+    "min": 8
+   },
+   {
+    "stage": "read cumulative total",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 20,
+  "reconcile": "Agree.",
+  "risks": "Several totals might fit (about 20%).",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 50
+ },
+ {
+  "item_id": "django__django-15103",
+  "kind": "small feature change in Django utils and template filter",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read, locate",
+    "min": 15
+   },
+   {
+    "stage": "change",
+    "min": 10
+   },
+   {
+    "stage": "docs and release note",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "run suite",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Agree.",
+  "risks": "Review asks for more changes (about 15%).",
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 120
+ },
+ {
+  "item_id": "qemu-startup",
+  "kind": "run qemu with telnet serial",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "inspect environment",
+    "min": 5
+   },
+   {
+    "stage": "build command",
+    "min": 8
+   },
+   {
+    "stage": "debug until login prompt",
+    "min": 10
+   },
+   {
+    "stage": "verify",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 28,
+  "reconcile": "Agree.",
+  "risks": "Boot hangs or wrong flags (about 25%).",
+  "estimate_min": 28,
+  "low_min": 12,
+  "high_min": 90
+ },
+ {
+  "item_id": "django__django-15957",
+  "kind": "ORM feature: sliced prefetch querysets",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "understand prefetch internals",
+    "min": 40
+   },
+   {
+    "stage": "design window function approach",
+    "min": 40
+   },
+   {
+    "stage": "implement",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 50
+   },
+   {
+    "stage": "docs",
+    "min": 15
+   },
+   {
+    "stage": "edge cases and suite",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Agree.",
+  "risks": "Backend support and edge cases (about 30%).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 700
+ },
+ {
+  "item_id": "django__django-11964",
+  "kind": "small bugfix in Choices enum",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "repro",
+    "min": 10
+   },
+   {
+    "stage": "understand",
+    "min": 15
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "related behaviour",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "docs",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Sum below typical; fix is a short __str__ addition.",
+  "risks": "Field getter behaviour might need more change (about 20%).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "django__django-16950",
+  "kind": "admin inline formset bug",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "repro",
+    "min": 30
+   },
+   {
+    "stage": "trace save_new",
+    "min": 40
+   },
+   {
+    "stage": "find fix",
+    "min": 30
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "other",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 160,
+  "reconcile": "Agree.",
+  "risks": "Cause deep in formset code (about 25%).",
+  "estimate_min": 160,
+  "low_min": 60,
+  "high_min": 450
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "kind": "backport bugfix in CMS light module handling",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "understand",
+    "min": 40
+   },
+   {
+    "stage": "decide approach",
+    "min": 30
+   },
+   {
+    "stage": "implement",
+    "min": 70
+   },
+   {
+    "stage": "test",
+    "min": 60
+   },
+   {
+    "stage": "backport",
+    "min": 30
+   },
+   {
+    "stage": "review rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 270,
+  "reconcile": "Agree.",
+  "risks": "Design not decided in the item (about 30%).",
+  "estimate_min": 270,
+  "low_min": 100,
+  "high_min": 800
+ },
+ {
+  "item_id": "OLMIS-1975",
+  "kind": "front end build bug",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "repro",
+    "min": 20
+   },
+   {
+    "stage": "find cause",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "verify offline",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Agree.",
+  "risks": "Build pipeline unfamiliar (about 25%).",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 400
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "kind": "tiny web server",
+  "typical_min": 8,
+  "stages": [
+   {
+    "stage": "write flask app",
+    "min": 3
+   },
+   {
+    "stage": "run in background",
+    "min": 2
+   },
+   {
+    "stage": "test",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 7,
+  "reconcile": "Agree.",
+  "risks": "Port issues (about 10%).",
+  "estimate_min": 7,
+  "low_min": 3,
+  "high_min": 20
+ },
+ {
+  "item_id": "MGNLREST-108",
+  "kind": "feature story: reference expansion in REST queries",
+  "typical_min": 1200,
+  "stages": [
+   {
+    "stage": "design format",
+    "min": 120
+   },
+   {
+    "stage": "implement expansion",
+    "min": 360
+   },
+   {
+    "stage": "shaping",
+    "min": 180
+   },
+   {
+    "stage": "tests",
+    "min": 300
+   },
+   {
+    "stage": "docs",
+    "min": 60
+   },
+   {
+    "stage": "review rework",
+    "min": 120
+   }
+  ],
+  "stage_sum_min": 1140,
+  "reconcile": "Agree.",
+  "risks": "Format decision is open (about 35%).",
+  "estimate_min": 1100,
+  "low_min": 480,
+  "high_min": 3000
+ },
+ {
+  "item_id": "OLMIS-4398",
+  "kind": "front-end config bug with the fix given",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "repro",
+    "min": 20
+   },
+   {
+    "stage": "config change",
+    "min": 10
+   },
+   {
+    "stage": "test pagination",
+    "min": 25
+   },
+   {
+    "stage": "related states",
+    "min": 15
+   },
+   {
+    "stage": "PR",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Agree.",
+  "risks": "Other bugs behind pagination (about 20%).",
+  "estimate_min": 80,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "path-tracing",
+  "kind": "reverse-engineer an image into a small C program",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "examine image",
+    "min": 20
+   },
+   {
+    "stage": "infer scene",
+    "min": 40
+   },
+   {
+    "stage": "write renderer",
+    "min": 50
+   },
+   {
+    "stage": "iterate to similarity",
+    "min": 60
+   },
+   {
+    "stage": "size limit",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 180,
+  "reconcile": "Agree.",
+  "risks": "Image may be complex (about 30%).",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_48",
+  "kind": "financial research on earnings guidance",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "guidance history",
+    "min": 10
+   },
+   {
+    "stage": "actual results",
+    "min": 8
+   },
+   {
+    "stage": "compare",
+    "min": 5
+   },
+   {
+    "stage": "FY2025 guidance",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Agree.",
+  "risks": "Guidance revised during year (about 25%).",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 75
+ },
+ {
+  "item_id": "vals_31",
+  "kind": "look up a table in a 10-Q",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find 10-Q",
+    "min": 4
+   },
+   {
+    "stage": "originations table",
+    "min": 6
+   },
+   {
+    "stage": "compute split",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Agree.",
+  "risks": "Nine-month figure may need Q-sum (about 20%).",
+  "estimate_min": 15,
+  "low_min": 6,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_46",
+  "kind": "financial research: guidance versus results",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "find Q1 2024 guidance",
+    "min": 10
+   },
+   {
+    "stage": "Q3 result",
+    "min": 8
+   },
+   {
+    "stage": "midpoint",
+    "min": 5
+   },
+   {
+    "stage": "percent",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Agree.",
+  "risks": "Guidance metric hard to find (about 30%).",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 80
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "kind": "fix failing tests in small library",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "run tests",
+    "min": 2
+   },
+   {
+    "stage": "read failures",
+    "min": 5
+   },
+   {
+    "stage": "fix bugs",
+    "min": 15
+   },
+   {
+    "stage": "rerun",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 25,
+  "reconcile": "Agree.",
+  "risks": "Many bugs (about 20%).",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 70
+ },
+ {
+  "item_id": "django__django-13807",
+  "kind": "small bugfix in sqlite backend",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "find site",
+    "min": 8
+   },
+   {
+    "stage": "fix quoting",
+    "min": 5
+   },
+   {
+    "stage": "tests",
+    "min": 12
+   },
+   {
+    "stage": "run sqlite tests",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "Agree.",
+  "risks": "Further unquoted sites (about 15%).",
+  "estimate_min": 40,
+  "low_min": 18,
+  "high_min": 100
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "kind": "debug runtime crash in compiler GC",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "read HACKING, build",
+    "min": 30
+   },
+   {
+    "stage": "find changes",
+    "min": 20
+   },
+   {
+    "stage": "reproduce",
+    "min": 20
+   },
+   {
+    "stage": "debug sweeping",
+    "min": 90
+   },
+   {
+    "stage": "rebuild and bootstrap",
+    "min": 30
+   },
+   {
+    "stage": "run tests",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 210,
+  "reconcile": "Sum a bit below typical.",
+  "risks": "Bug subtle in free-space compression (about 35%).",
+  "estimate_min": 210,
+  "low_min": 80,
+  "high_min": 600
+ },
+ {
+  "item_id": "OLMIS-2292",
+  "kind": "API documentation task: RAML and JSON schema",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read code",
+    "min": 20
+   },
+   {
+    "stage": "descriptions",
+    "min": 20
+   },
+   {
+    "stage": "schemas",
+    "min": 40
+   },
+   {
+    "stage": "RAML and Swagger check",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Agree.",
+  "risks": "Schema mismatches (about 20%).",
+  "estimate_min": 110,
+  "low_min": 45,
+  "high_min": 300
+ }
+]

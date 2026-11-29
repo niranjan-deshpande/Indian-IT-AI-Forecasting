@@ -1,0 +1,247 @@
+[
+ {
+  "item_id": "OLMIS-5242",
+  "reasoning": "The main overrun risk is an unexpected dependency on the supervisory node elsewhere in the approval workflow. Implement the specified reset and test rejection and resubmission for both standard and emergency requisitions.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 480
+ },
+ {
+  "item_id": "UIU-175",
+  "reasoning": "The main overrun risk is that item status is not already available in the loans page data. Replace the column, match the design, and check the display and tests.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 480
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "The main overrun risk is preserving stratification and compatibility across uneven class sizes while changing the shuffle algorithm. Reproduce the pairing problem, fix the split assignment, and add tests for randomness and existing guarantees.",
+  "estimate_min": 210,
+  "low_min": 60,
+  "high_min": 700
+ },
+ {
+  "item_id": "metr_local_research__atari_epochs",
+  "reasoning": "The main overrun risk is locating the relevant Atari hyperparameter among the saved documents. Find the PPO paper, check its experimental settings, and return the epoch count.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 45
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "reasoning": "The main overrun risk is that the existing styling uses capitalization rules that interact with other find-bar labels. Locate the result-group style, apply the agreed CSS transformation, and check the display.",
+  "estimate_min": 60,
+  "low_min": 15,
+  "high_min": 240
+ },
+ {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "The main overrun risk is handling MultiIndex coordinates correctly across other stacking cases. Reproduce the roundtrip failure, adjust unstacking, and add regression tests for single- and multi-dimensional variables.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 540
+ },
+ {
+  "item_id": "vals_38",
+  "reasoning": "The main overrun risk is that the requested guidance metrics vary across reporting periods and must be reconciled across multiple releases. Review Delta earnings reports and compile the guided metrics.",
+  "estimate_min": 35,
+  "low_min": 12,
+  "high_min": 120
+ },
+ {
+  "item_id": "metr_local_research_tex__ar_report",
+  "reasoning": "The main overrun risk is finding the relevant report and interpreting its agent-performance table. Search the locally saved papers and verify the task count.",
+  "estimate_min": 15,
+  "low_min": 4,
+  "high_min": 55
+ },
+ {
+  "item_id": "merge-diff-arc-agi-task",
+  "reasoning": "The main overrun risk is inferring the hidden grid transformation from limited examples. Set up the branches and merge, resolve conflicts, implement the inferred mapping, and check all examples.",
+  "estimate_min": 180,
+  "low_min": 40,
+  "high_min": 720
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "The main overrun risk is disentangling application-specific removal actions from the reusable token component. Move the functionality, adapt the actions generically, and test the resulting UI behavior.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 900
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "The main overrun risk is a subtle heap invariant violation that requires extensive runtime debugging. Investigate the collector changes, fix the bootstrap crash, and run the basic compiler tests.",
+  "estimate_min": 900,
+  "low_min": 180,
+  "high_min": 3000
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "reasoning": "The main overrun risk is that stale coordinate names arise from several index-reset paths. Trace the broken invariant, fix the responsible bookkeeping, and add regression coverage.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 540
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "reasoning": "The main overrun risk is discovering how the unknown language expresses loops, arithmetic, and conditional output from examples alone. Probe the interpreter through programs, implement Collatz, and test edge cases.",
+  "estimate_min": 150,
+  "low_min": 35,
+  "high_min": 600
+ },
+ {
+  "item_id": "ZBX-26056",
+  "reasoning": "The main overrun risk is identifying the underlying failed database transaction in a complex autoregistration and template-copy sequence. Reproduce the issue, trace error handling, fix it, and add regression coverage.",
+  "estimate_min": 360,
+  "low_min": 90,
+  "high_min": 1440
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "reasoning": "The main overrun risk is configuring Magnolia personalization and request context correctly end to end. Extend the React demo with the age form and personalized component, then verify all variants.",
+  "estimate_min": 420,
+  "low_min": 120,
+  "high_min": 1500
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The main overrun risk is locating the particular comparison against a random baseline in the saved research materials. Search the documents and verify the environment against the reported results.",
+  "estimate_min": 20,
+  "low_min": 5,
+  "high_min": 75
+ },
+ {
+  "item_id": "vals_09",
+  "reasoning": "The main overrun risk is reconciling the correct reported revenue figures across filings. Find 2022 and 2024 revenue, calculate the two-year CAGR, and check the arithmetic.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 45
+ },
+ {
+  "item_id": "pytorch-model-recovery",
+  "reasoning": "The main overrun risk is inferring the architecture and activation functions from weights and examples. Reconstruct and validate the model, optimize only the output layer, and verify the saved TorchScript state and loss.",
+  "estimate_min": 210,
+  "low_min": 55,
+  "high_min": 840
+ },
+ {
+  "item_id": "FE-4220",
+  "reasoning": "The main overrun risk is reproducing the full LDAP-to-Jira-to-FishEye synchronization setup. Trace username normalization through group association, fix it, and test mixed-case users.",
+  "estimate_min": 300,
+  "low_min": 75,
+  "high_min": 1200
+ },
+ {
+  "item_id": "mailman",
+  "reasoning": "The main overrun risk is getting Postfix and Mailman routing, confirmation replies, and local delivery working together. Configure both services and iterate on the provided end-to-end tests.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 900
+ },
+ {
+  "item_id": "STCOR-48",
+  "reasoning": "The main overrun risk is integrating translation collection with module discovery and the existing build or startup process. Implement per-language merging and check loading with multiple active modules.",
+  "estimate_min": 300,
+  "low_min": 75,
+  "high_min": 1080
+ },
+ {
+  "item_id": "FE-3300",
+  "reasoning": "The main overrun risk is handling Mercurial copies and moves across filter boundaries without corrupting history. Reuse or adapt filtering logic, implement slurping behavior, and add focused repository tests.",
+  "estimate_min": 600,
+  "low_min": 180,
+  "high_min": 2100
+ },
+ {
+  "item_id": "OLMIS-829",
+  "reasoning": "The main overrun risk is integrating per-facility transfer configuration with the existing fulfillment and credential storage workflows. Implement the FTP and local-folder settings, validation, persistence, and tests.",
+  "estimate_min": 600,
+  "low_min": 150,
+  "high_min": 2100
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "The main overrun risk is the number and interdependence of hidden defects in the ORM. Run the supplied tests, trace and fix each failure, and rerun the suite.",
+  "estimate_min": 120,
+  "low_min": 25,
+  "high_min": 540
+ },
+ {
+  "item_id": "metr_make_web_server__hello",
+  "reasoning": "The main overrun risk is a local port or background-process configuration problem. Implement the single endpoint, start the server, and verify its response.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 25
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "reasoning": "The main overrun risk is implementing numerically robust adaptive envelopes and log-concavity checks for varied domains. Build the modular R sampler, validate inputs, and test against known distributions.",
+  "estimate_min": 720,
+  "low_min": 240,
+  "high_min": 2400
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "reasoning": "The main overrun risk is inconsistent data types, missing values, or date formats across the actual source files. Inspect and normalize the inputs, merge by priority, generate the conflict report, and verify both outputs.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 540
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "reasoning": "The main overrun risk is the intermittent spinner hang being caused by a timing-dependent error path. Reproduce and trace the authorization failure, fix loading-state cleanup, and test repeated attempts.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 900
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "The main overrun risk is learning the unknown language's control flow and variable semantics from the sample programs. Implement Fibonacci and test the base cases and several subsequent values.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 480
+ },
+ {
+  "item_id": "distribution-search",
+  "reasoning": "The main overrun risk is finding a numerically stable parameterization that satisfies both KL constraints simultaneously. Derive a compact distribution family, solve for parameters, and verify the saved array.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 480
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "reasoning": "The main overrun risk is that the candidate hypotheses are unavailable, making the requested letter impossible to identify from queries alone. If they can be accessed, select distinguishing inputs and verify the matching hypothesis.",
+  "estimate_min": 30,
+  "low_min": 8,
+  "high_min": 120
+ },
+ {
+  "item_id": "overfull-hbox",
+  "reasoning": "The main overrun risk is that many line overflows interact, requiring repeated compilations and carefully chosen synonym substitutions. Inspect warnings, make permitted replacements, and recompile until clean.",
+  "estimate_min": 90,
+  "low_min": 20,
+  "high_min": 420
+ },
+ {
+  "item_id": "BAM-658",
+  "reasoning": "The main overrun risk is finding that ordering is shared with other project selection views or performed outside the UI. Apply case-insensitive sorting and add or update a regression test.",
+  "estimate_min": 90,
+  "low_min": 25,
+  "high_min": 360
+ },
+ {
+  "item_id": "CRUC-2174",
+  "reasoning": "The main overrun risk is reconstructing the upload-item review state and verifying the query against realistic persisted data. Correct the invalid Hibernate query and test editing an affected review.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 600
+ },
+ {
+  "item_id": "django__django-16032",
+  "reasoning": "The main overrun risk is preserving query selection and annotation masking semantics for other subqueries. Trace the alias and annotation interaction, fix the RHS selection, and add regression tests.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 900
+ }
+]

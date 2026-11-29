@@ -1,0 +1,81 @@
+task,version,coder,scenario,setting,coverage,S,D,fixed_benchmark_S,original_benchmark,new_occupation_S,prior_occupation_S,archived_task_S
+1282,original,1,base,,1.0,0.0842491583565105,0.48392177629504884,0.08203956390339029,eva_bench,0.18732259466849202,0.20580868818547285,0.3518757734143241
+1282,original,1,"base, rho 0.5 (tests/state)",,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+1282,original,2,base,,1.0,0.0919581097521363,0.6073282694087988,0.0875266055523313,eva_bench,0.18785508429545464,0.20580868818547285,0.3518757734143241
+1282,original,2,"base, rho 0.5 (tests/state)",,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+14651,original,1,base,,1.0,0.00887020592318381,0.17338963713800915,0.00887020592318381,sweeper_bench,0.1526782977791575,0.1526480819625711,0.0081
+14651,original,1,"base, rho 0.5 (tests/state)",,1.0,0.00887020592318381,0.17338963713800915,0.00887020592318381,sweeper_bench,0.11164860488137904,0.11161838906479263,0.0081
+14651,original,2,base,,1.0,0.00887020592318381,0.17338963713800915,0.00887020592318381,sweeper_bench,0.1526782977791575,0.1526480819625711,0.0081
+14651,original,2,"base, rho 0.5 (tests/state)",,1.0,0.00887020592318381,0.17338963713800915,0.00887020592318381,sweeper_bench,0.11164860488137904,0.11161838906479263,0.0081
+21533,original,1,base,,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,original,1,"base, rho 0.5 (tests/state)",,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,original,2,base,,1.0,0.002048098302189551,0.07915907706536392,0.002048098302189551,apex_accounting,0.0290314141854739,0.03268908514798085,0.0857
+21533,original,2,"base, rho 0.5 (tests/state)",,1.0,0.002048098302189551,0.07915907706536392,0.002048098302189551,apex_accounting,0.0290314141854739,0.03268908514798085,0.0857
+2518,original,1,base,,1.0,0.0,0.0,0.0,apex_accounting,0.08201718518518519,0.08201718518518519,0.0
+2518,original,1,"base, rho 0.5 (tests/state)",,1.0,0.0,0.0,0.0,apex_accounting,0.02879003532763533,0.02879003532763533,0.0
+2518,original,2,base,,1.0,0.0,0.0,0.0,apex_accounting,0.08201718518518519,0.08201718518518519,0.0
+2518,original,2,"base, rho 0.5 (tests/state)",,1.0,0.0,0.0,0.0,apex_accounting,0.02879003532763533,0.02879003532763533,0.0
+21533,1a,1,base,An accountant handles invoice entry; a separate clerk schedules payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,1a,1,"base, rho 0.5 (tests/state)",An accountant handles invoice entry; a separate clerk schedules payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,1a,2,base,An accountant handles invoice entry; a separate clerk schedules payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,1a,2,"base, rho 0.5 (tests/state)",An accountant handles invoice entry; a separate clerk schedules payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,1b,1,base,An accountant prepares payment batches for a controller to release.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,1b,1,"base, rho 0.5 (tests/state)",An accountant prepares payment batches for a controller to release.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,1b,2,base,An accountant prepares payment batches for a controller to release.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,1b,2,"base, rho 0.5 (tests/state)",An accountant prepares payment batches for a controller to release.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+2518,1a,1,base,A payroll clerk can correct time and wage entries directly in the payroll system.,1.0,0.3028127467871402,0.9754888468794147,0.0,apex_accounting,0.09792563832123895,0.08201718518518519,0.0
+2518,1a,1,"base, rho 0.5 (tests/state)",A payroll clerk can correct time and wage entries directly in the payroll system.,1.0,0.3028127467871402,0.9754888468794147,0.0,apex_accounting,0.04469848846368908,0.02879003532763533,0.0
+2518,1a,2,base,A payroll clerk can correct time and wage entries directly in the payroll system.,1.0,0.38534885190481394,0.9994913932942076,0.0,apex_accounting,0.10226172315989963,0.08201718518518519,0.0
+2518,1a,2,"base, rho 0.5 (tests/state)",A payroll clerk can correct time and wage entries directly in the payroll system.,1.0,0.38534885190481394,0.9994913932942076,0.0,apex_accounting,0.049034573302349775,0.02879003532763533,0.0
+2518,1b,1,base,"A payroll clerk investigates discrepancies, but a separate processor enters adjustments.",1.0,0.05956130514528713,0.6500790469657519,0.0,apex_accounting,0.08514627483441338,0.08201718518518519,0.0
+2518,1b,1,"base, rho 0.5 (tests/state)","A payroll clerk investigates discrepancies, but a separate processor enters adjustments.",1.0,0.05956130514528713,0.6500790469657519,0.0,apex_accounting,0.03191912497686352,0.02879003532763533,0.0
+2518,1b,2,base,"A payroll clerk investigates discrepancies, but a separate processor enters adjustments.",1.0,0.0,0.0,0.0,apex_accounting,0.08201718518518519,0.08201718518518519,0.0
+2518,1b,2,"base, rho 0.5 (tests/state)","A payroll clerk investigates discrepancies, but a separate processor enters adjustments.",1.0,0.0,0.0,0.0,apex_accounting,0.02879003532763533,0.02879003532763533,0.0
+1282,1a,1,base,A support specialist troubleshoots with users by phone.,1.0,0.14873132197165403,0.5831725780816991,0.14873132197165403,eva_bench,0.19177664833766578,0.20580868818547285,0.3518757734143241
+1282,1a,1,"base, rho 0.5 (tests/state)",A support specialist troubleshoots with users by phone.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+1282,1a,2,base,A support specialist troubleshoots with users by phone.,1.0,0.18876042082148237,0.7356704484497388,0.18876042082148237,eva_bench,0.19454162619526244,0.20580868818547285,0.3518757734143241
+1282,1a,2,"base, rho 0.5 (tests/state)",A support specialist troubleshoots with users by phone.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+1282,1b,1,base,A support specialist handles inquiries through an asynchronous ticket queue.,1.0,0.01539118439749865,0.3143955998542252,0.010590992554684086,eva_bench,0.18256628541381964,0.20580868818547285,0.3518757734143241
+1282,1b,1,"base, rho 0.5 (tests/state)",A support specialist handles inquiries through an asynchronous ticket queue.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+1282,1b,2,base,A support specialist handles inquiries through an asynchronous ticket queue.,1.0,0.018617728122053832,0.3908727783830614,0.012559300404704416,eva_bench,0.1827891563305103,0.20580868818547285,0.3518757734143241
+1282,1b,2,"base, rho 0.5 (tests/state)",A support specialist handles inquiries through an asynchronous ticket queue.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+14651,1a,1,base,A QA analyst sends reproducible customer defects directly to developers.,1.0,0.007103983678161519,0.25516683514842264,0.007103983678161519,sweeper_bench,0.15260900741693098,0.1526480819625711,0.0081
+14651,1a,1,"base, rho 0.5 (tests/state)",A QA analyst sends reproducible customer defects directly to developers.,1.0,0.007103983678161519,0.25516683514842264,0.007103983678161519,sweeper_bench,0.11157931451915251,0.11161838906479263,0.0081
+14651,1a,2,base,A QA analyst sends reproducible customer defects directly to developers.,1.0,0.006228401488140307,0.14592861886570493,0.006228401488140307,sweeper_bench,0.15257465760207803,0.1526480819625711,0.0081
+14651,1a,2,"base, rho 0.5 (tests/state)",A QA analyst sends reproducible customer defects directly to developers.,1.0,0.006228401488140307,0.14592861886570493,0.006228401488140307,sweeper_bench,0.11154496470429956,0.11161838906479263,0.0081
+14651,1b,1,base,A QA analyst investigates referrals and returns findings to technical support.,1.0,0.11662622533069118,0.8273035713174841,0.049023003373212526,sweeper_bench,0.15690565571096796,0.1526480819625711,0.0081
+14651,1b,1,"base, rho 0.5 (tests/state)",A QA analyst investigates referrals and returns findings to technical support.,1.0,0.0,0.0,0.049023003373212526,sweeper_bench,0.11130061935284577,0.11161838906479263,0.0081
+14651,1b,2,base,A QA analyst investigates referrals and returns findings to technical support.,1.0,0.38607273223549526,0.9989738364458846,0.04140013048914965,sweeper_bench,0.1674762654497617,0.1526480819625711,0.0081
+14651,1b,2,"base, rho 0.5 (tests/state)",A QA analyst investigates referrals and returns findings to technical support.,1.0,0.38607273223549526,0.9989738364458846,0.04140013048914965,sweeper_bench,0.12644657255198327,0.11161838906479263,0.0081
+2518,2a,1,base,A payroll clerk maintains both time records and payroll calculations for a small employer.,1.0,0.0,0.0,0.0,apex_accounting,0.08201718518518519,0.08201718518518519,0.0
+2518,2a,1,"base, rho 0.5 (tests/state)",A payroll clerk maintains both time records and payroll calculations for a small employer.,1.0,0.0,0.0,0.0,apex_accounting,0.02879003532763533,0.02879003532763533,0.0
+2518,2a,2,base,A payroll clerk maintains both time records and payroll calculations for a small employer.,1.0,0.0,0.0,0.0,apex_accounting,0.08201718518518519,0.08201718518518519,0.0
+2518,2a,2,"base, rho 0.5 (tests/state)",A payroll clerk maintains both time records and payroll calculations for a small employer.,1.0,0.0,0.0,0.0,apex_accounting,0.02879003532763533,0.02879003532763533,0.0
+2518,2b,1,base,"A payroll clerk reconciles source records, while a separate payroll specialist prepares the pay run.",1.0,0.0,0.0,0.0,apex_accounting,0.08201718518518519,0.08201718518518519,0.0
+2518,2b,1,"base, rho 0.5 (tests/state)","A payroll clerk reconciles source records, while a separate payroll specialist prepares the pay run.",1.0,0.0,0.0,0.0,apex_accounting,0.02879003532763533,0.02879003532763533,0.0
+2518,2b,2,base,"A payroll clerk reconciles source records, while a separate payroll specialist prepares the pay run.",1.0,0.0,0.0,0.0,apex_accounting,0.08201718518518519,0.08201718518518519,0.0
+2518,2b,2,"base, rho 0.5 (tests/state)","A payroll clerk reconciles source records, while a separate payroll specialist prepares the pay run.",1.0,0.0,0.0,0.0,apex_accounting,0.02879003532763533,0.02879003532763533,0.0
+1282,2a,1,base,A help-desk specialist resolves users' hardware and software questions during calls.,1.0,0.16138007680624464,0.6293099462304563,0.16138007680624464,eva_bench,0.19265035092025493,0.20580868818547285,0.3518757734143241
+1282,2a,1,"base, rho 0.5 (tests/state)",A help-desk specialist resolves users' hardware and software questions during calls.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+1282,2a,2,base,A help-desk specialist resolves users' hardware and software questions during calls.,1.0,0.12904822907654914,0.598713928945181,0.12904822907654914,eva_bench,0.1904170545024871,0.20580868818547285,0.3518757734143241
+1282,2a,2,"base, rho 0.5 (tests/state)",A help-desk specialist resolves users' hardware and software questions during calls.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+1282,2b,1,base,A support specialist handles user questions through an asynchronous ticket queue.,1.0,0.07330770904348645,0.686582957119874,0.062354027231198456,eva_bench,0.18656682284374967,0.20580868818547285,0.3518757734143241
+1282,2b,1,"base, rho 0.5 (tests/state)",A support specialist handles user questions through an asynchronous ticket queue.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+1282,2b,2,base,A support specialist handles user questions through an asynchronous ticket queue.,1.0,0.04223679552278111,0.4926767811349991,0.034386886141158944,eva_bench,0.1844206244438719,0.20580868818547285,0.3518757734143241
+1282,2b,2,"base, rho 0.5 (tests/state)",A support specialist handles user questions through an asynchronous ticket queue.,1.0,0.0,0.0,0.0,eva_bench,0.07224450645954492,0.08513769564029508,0.1866570984602345
+14651,2a,1,base,A QA analyst investigates support referrals and hands reproducible defects to development.,1.0,0.035960821027565856,0.391907641472716,0.00887020592318381,sweeper_bench,0.15374108505794554,0.1526480819625711,0.0081
+14651,2a,1,"base, rho 0.5 (tests/state)",A QA analyst investigates support referrals and hands reproducible defects to development.,1.0,0.0,0.0,0.00887020592318381,sweeper_bench,0.11130061935284577,0.11161838906479263,0.0081
+14651,2a,2,base,A QA analyst investigates support referrals and hands reproducible defects to development.,1.0,0.0003197186751237791,0.05805127776480415,0.0003197186751237791,sweeper_bench,0.15234285507917955,0.1526480819625711,0.0081
+14651,2a,2,"base, rho 0.5 (tests/state)",A QA analyst investigates support referrals and hands reproducible defects to development.,1.0,0.0003197186751237791,0.05805127776480415,0.0003197186751237791,sweeper_bench,0.11131316218140108,0.11161838906479263,0.0081
+14651,2b,1,base,A QA analyst investigates support referrals and provides support with a tested workaround when possible.,1.0,0.007658181108443091,0.0984972246968056,0.007658181108443091,sweeper_bench,0.15263074904134855,0.1526480819625711,0.0081
+14651,2b,1,"base, rho 0.5 (tests/state)",A QA analyst investigates support referrals and provides support with a tested workaround when possible.,1.0,0.007658181108443091,0.0984972246968056,0.007658181108443091,sweeper_bench,0.11160105614357008,0.11161838906479263,0.0081
+14651,2b,2,base,A QA analyst investigates support referrals and provides support with a tested workaround when possible.,1.0,0.06272565894586465,0.5820588480762493,0.01940595610682363,sweeper_bench,0.15479109182777298,0.1526480819625711,0.0081
+14651,2b,2,"base, rho 0.5 (tests/state)",A QA analyst investigates support referrals and provides support with a tested workaround when possible.,1.0,0.0,0.0,0.01940595610682363,sweeper_bench,0.11130061935284577,0.11161838906479263,0.0081
+21533,2a,1,base,An accountant prepares invoices for payment; accounts payable releases the payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,2a,1,"base, rho 0.5 (tests/state)",An accountant prepares invoices for payment; accounts payable releases the payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,2a,2,base,An accountant prepares invoices for payment; accounts payable releases the payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,2a,2,"base, rho 0.5 (tests/state)",An accountant prepares invoices for payment; accounts payable releases the payments.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,2b,1,base,An accountant processes invoices and releases payments under delegated authority.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,2b,1,"base, rho 0.5 (tests/state)",An accountant processes invoices and releases payments under delegated authority.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,2b,2,base,An accountant processes invoices and releases payments under delegated authority.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857
+21533,2b,2,"base, rho 0.5 (tests/state)",An accountant processes invoices and releases payments under delegated authority.,1.0,0.0,0.0,0.0,apex_accounting,0.028941861293833245,0.03268908514798085,0.0857

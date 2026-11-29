@@ -1,0 +1,1161 @@
+[
+ {
+  "item_id": "django__django-13109",
+  "kind": "Small ORM fix in Django with a regression test",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read issue",
+    "min": 5
+   },
+   {
+    "stage": "locate ForeignKey.validate",
+    "min": 5
+   },
+   {
+    "stage": "switch to _base_manager",
+    "min": 3
+   },
+   {
+    "stage": "write test with custom manager",
+    "min": 15
+   },
+   {
+    "stage": "run related suites",
+    "min": 10
+   },
+   {
+    "stage": "fixups",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Stage sum is a bit under typical because the change is one line; test writing dominates.",
+  "risks": "Existing tests may depend on default manager behavior (about 20%); docs/release note requests.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 120
+ },
+ {
+  "item_id": "CRUC-5494",
+  "kind": "Small null-guard bug fix in a large Java web app",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find code and understand",
+    "min": 20
+   },
+   {
+    "stage": "reproduce mid-upgrade state",
+    "min": 15
+   },
+   {
+    "stage": "fix",
+    "min": 10
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Sum is close to typical; reproducing the index-upgrade state is the awkward part.",
+  "risks": "Hard-to-reproduce state or UI template changes (about 25%).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "kind": "Black-box probing with curl to pick among candidate functions",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "read task",
+    "min": 2
+   },
+   {
+    "stage": "probe inputs",
+    "min": 8
+   },
+   {
+    "stage": "compare to hypotheses",
+    "min": 5
+   },
+   {
+    "stage": "submit",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 16,
+  "reconcile": "Both agree; hypotheses are not shown so assume a modest list.",
+  "risks": "Several similar hypotheses needing many probes (about 25%).",
+  "estimate_min": 15,
+  "low_min": 6,
+  "high_min": 45
+ },
+ {
+  "item_id": "OKAPI-264",
+  "kind": "Test fix in a Java/Vert.x project",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find tests",
+    "min": 15
+   },
+   {
+    "stage": "understand path routing between auth and sample module",
+    "min": 15
+   },
+   {
+    "stage": "adjust tests to exercise correct path",
+    "min": 30
+   },
+   {
+    "stage": "run suite",
+    "min": 10
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Close to typical; the task is vague so understanding intent costs time.",
+  "risks": "Tests turn out to reveal real bugs once paths are corrected (about 20%).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "ZBX-25149",
+  "kind": "Platform-specific C build fix in Zabbix",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read log",
+    "min": 5
+   },
+   {
+    "stage": "find ZBX_VMSTAT_DATA definition and guards",
+    "min": 15
+   },
+   {
+    "stage": "fix include/ifdef",
+    "min": 15
+   },
+   {
+    "stage": "build check (AIX or other)",
+    "min": 20
+   },
+   {
+    "stage": "regression build on other platforms",
+    "min": 10
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Slightly under typical because the error points to one header.",
+  "risks": "Needs real AIX access and further errors after the first is fixed (about 35%).",
+  "estimate_min": 70,
+  "low_min": 25,
+  "high_min": 240
+ },
+ {
+  "item_id": "CRUC-6086",
+  "kind": "UI tweak in a Java web app",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "find popup code",
+    "min": 20
+   },
+   {
+    "stage": "find DVCS check",
+    "min": 20
+   },
+   {
+    "stage": "change template or JS",
+    "min": 20
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "Close to typical.",
+  "risks": "Metric needs a replacement or backend change rather than hiding (about 20%).",
+  "estimate_min": 95,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "mailman",
+  "kind": "Server configuration of postfix plus mailman3 at command line",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read task",
+    "min": 5
+   },
+   {
+    "stage": "inspect existing config",
+    "min": 10
+   },
+   {
+    "stage": "write mailman.cfg",
+    "min": 15
+   },
+   {
+    "stage": "postfix integration and maps",
+    "min": 25
+   },
+   {
+    "stage": "create list and policy",
+    "min": 10
+   },
+   {
+    "stage": "test via eval",
+    "min": 25
+   },
+   {
+    "stage": "debug",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Sum a little above typical; mail plumbing usually needs debugging.",
+  "risks": "Postfix/mailman LMTP wiring problems (about 40%).",
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 240
+ },
+ {
+  "item_id": "UIIN-49",
+  "kind": "React UI feature in a FOLIO module",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read ticket and image",
+    "min": 10
+   },
+   {
+    "stage": "find component",
+    "min": 15
+   },
+   {
+    "stage": "implement headline",
+    "min": 30
+   },
+   {
+    "stage": "styling",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 105,
+  "reconcile": "Close to typical.",
+  "risks": "Design ambiguity and review rounds (about 30%).",
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 260
+ },
+ {
+  "item_id": "django__django-13821",
+  "kind": "Version-support drop in Django",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "update version check",
+    "min": 10
+   },
+   {
+    "stage": "docs and release notes",
+    "min": 15
+   },
+   {
+    "stage": "remove conditionals",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Matches typical.",
+  "risks": "Many scattered version conditionals found (about 25%).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "MGNLUI-5956",
+  "kind": "Frontend feature in Magnolia UI (Vaadin)",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "understand",
+    "min": 15
+   },
+   {
+    "stage": "find dialog definition and presenter",
+    "min": 30
+   },
+   {
+    "stage": "add property",
+    "min": 15
+   },
+   {
+    "stage": "implement width behavior and CSS",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 155,
+  "reconcile": "Sum below typical because large-codebase overhead is included in typical.",
+  "risks": "Layout side effects and review rounds (about 30%).",
+  "estimate_min": 150,
+  "low_min": 70,
+  "high_min": 450
+ },
+ {
+  "item_id": "vals_01",
+  "kind": "Financial lookup in 10-Ks",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find filings and values",
+    "min": 10
+   },
+   {
+    "stage": "compute change",
+    "min": 3
+   },
+   {
+    "stage": "verify",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Agree.",
+  "risks": "Definition ambiguity of ARPU, regional vs global (about 25%).",
+  "estimate_min": 18,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "ZBX-24702",
+  "kind": "Performance regression in Zabbix web service",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "set up repro",
+    "min": 40
+   },
+   {
+    "stage": "compare versions",
+    "min": 60
+   },
+   {
+    "stage": "find cause",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 250,
+  "reconcile": "Sum below typical; regression hunts commonly overrun.",
+  "risks": "Cause is in browser/Chrome-driver interaction (about 30%).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 900
+ },
+ {
+  "item_id": "OLMIS-4473",
+  "kind": "Null-pointer bug fix in a Java microservice",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 10
+   },
+   {
+    "stage": "locate",
+    "min": 10
+   },
+   {
+    "stage": "repro with legacy order",
+    "min": 20
+   },
+   {
+    "stage": "null guard",
+    "min": 10
+   },
+   {
+    "stage": "unit tests",
+    "min": 25
+   },
+   {
+    "stage": "build and run",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "Close to typical.",
+  "risks": "Data migration also requested (about 25%).",
+  "estimate_min": 95,
+  "low_min": 40,
+  "high_min": 240
+ },
+ {
+  "item_id": "STRIPES-96",
+  "kind": "Small UI navigation change in a React app",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "find",
+    "min": 15
+   },
+   {
+    "stage": "understand routing",
+    "min": 15
+   },
+   {
+    "stage": "implement",
+    "min": 25
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 80,
+  "reconcile": "Close.",
+  "risks": "Routing quirks (about 20%).",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 200
+ },
+ {
+  "item_id": "vals_39",
+  "kind": "Financial lookup in filings",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find reconciliation",
+    "min": 10
+   },
+   {
+    "stage": "list adjustments",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Agree.",
+  "risks": "Multiple years/format differences (about 15%).",
+  "estimate_min": 15,
+  "low_min": 6,
+  "high_min": 40
+ },
+ {
+  "item_id": "ZBX-26056",
+  "kind": "Server-side C bug in Zabbix autoregistration",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 10
+   },
+   {
+    "stage": "reproduce with template import",
+    "min": 40
+   },
+   {
+    "stage": "find cause in failed transaction",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 210,
+  "reconcile": "Sum below typical; DB-state bugs overrun.",
+  "risks": "Root cause in a deeper transaction path (about 35%).",
+  "estimate_min": 200,
+  "low_min": 80,
+  "high_min": 700
+ },
+ {
+  "item_id": "vals_23",
+  "kind": "Financial lookup in 10-K debt note",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find filing",
+    "min": 5
+   },
+   {
+    "stage": "debt table",
+    "min": 8
+   },
+   {
+    "stage": "subtract",
+    "min": 4
+   },
+   {
+    "stage": "verify",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 22,
+  "reconcile": "Agree.",
+  "risks": "Face value vs carrying value ambiguity (about 25%).",
+  "estimate_min": 22,
+  "low_min": 10,
+  "high_min": 60
+ },
+ {
+  "item_id": "video-processing",
+  "kind": "Short computer-vision scripting task",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "inspect video",
+    "min": 10
+   },
+   {
+    "stage": "background subtraction",
+    "min": 30
+   },
+   {
+    "stage": "takeoff and landing heuristics",
+    "min": 40
+   },
+   {
+    "stage": "tune and test",
+    "min": 20
+   },
+   {
+    "stage": "write toml",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Agree.",
+  "risks": "Heuristic fails on hidden videos with one example (about 30%).",
+  "estimate_min": 110,
+  "low_min": 50,
+  "high_min": 300
+ },
+ {
+  "item_id": "train-fasttext",
+  "kind": "Short ML training exercise",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "inspect data",
+    "min": 8
+   },
+   {
+    "stage": "preprocess",
+    "min": 10
+   },
+   {
+    "stage": "train",
+    "min": 15
+   },
+   {
+    "stage": "tune size and accuracy",
+    "min": 20
+   },
+   {
+    "stage": "check",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 63,
+  "reconcile": "Sum above typical; tuning may be unneeded.",
+  "risks": "Accuracy threshold needs tuning or size over limit (about 30%).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "OLMIS-6317",
+  "kind": "Auth behavior change in a Java microservice",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 10
+   },
+   {
+    "stage": "find token creation",
+    "min": 30
+   },
+   {
+    "stage": "understand service account flow",
+    "min": 40
+   },
+   {
+    "stage": "implement",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "review",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 190,
+  "reconcile": "Sum slightly under typical.",
+  "risks": "Spans multiple services/config (about 35%).",
+  "estimate_min": 180,
+  "low_min": 80,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_42",
+  "kind": "Open-ended financial decomposition",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "gather figures",
+    "min": 10
+   },
+   {
+    "stage": "decompose",
+    "min": 15
+   },
+   {
+    "stage": "caveats",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Agree.",
+  "risks": "Method disagreement with expert (about 30%).",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 120
+ },
+ {
+  "item_id": "psf__requests-6028",
+  "kind": "Library bug fix with hard-to-reproduce environment",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "research Python 3.8.12 change",
+    "min": 20
+   },
+   {
+    "stage": "find in utils",
+    "min": 20
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "run suite",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Agree.",
+  "risks": "Hard to reproduce without a proxy (about 30%).",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 240
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-14053",
+  "kind": "Small bug fix in scikit-learn",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 3
+   },
+   {
+    "stage": "repro",
+    "min": 5
+   },
+   {
+    "stage": "locate",
+    "min": 5
+   },
+   {
+    "stage": "fix",
+    "min": 5
+   },
+   {
+    "stage": "test",
+    "min": 10
+   },
+   {
+    "stage": "run",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 33,
+  "reconcile": "Agree.",
+  "risks": "Feature name indexing subtleties (about 15%).",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "django__django-13449",
+  "kind": "SQLite SQL-generation bug in Django",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "understand cast handling",
+    "min": 20
+   },
+   {
+    "stage": "fix",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "run suite",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 75,
+  "reconcile": "Agree.",
+  "risks": "Fix must cover other backends/functions (about 25%).",
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_06",
+  "kind": "Quick fact lookup",
+  "typical_min": 5,
+  "stages": [
+   {
+    "stage": "lookup",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 5,
+  "reconcile": "Agree.",
+  "risks": "Ambiguity of date (about 5%).",
+  "estimate_min": 5,
+  "low_min": 2,
+  "high_min": 15
+ },
+ {
+  "item_id": "vals_04",
+  "kind": "Filing lookup",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find proxy",
+    "min": 8
+   },
+   {
+    "stage": "read nominees",
+    "min": 5
+   },
+   {
+    "stage": "verify",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 16,
+  "reconcile": "Agree.",
+  "risks": "Multiple nominees/ambiguity (about 20%).",
+  "estimate_min": 15,
+  "low_min": 6,
+  "high_min": 40
+ },
+ {
+  "item_id": "merge-diff-arc-agi-task",
+  "kind": "Git operations plus puzzle inference",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "fetch bundles",
+    "min": 10
+   },
+   {
+    "stage": "merge conflicts",
+    "min": 15
+   },
+   {
+    "stage": "infer map function",
+    "min": 20
+   },
+   {
+    "stage": "implement",
+    "min": 10
+   },
+   {
+    "stage": "verify",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Agree.",
+  "risks": "Puzzle rule hard to infer (about 30%).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 200
+ },
+ {
+  "item_id": "OKAPI-252",
+  "kind": "Small behavior change in a Java project",
+  "typical_min": 75,
+  "stages": [
+   {
+    "stage": "find code",
+    "min": 15
+   },
+   {
+    "stage": "remove call",
+    "min": 10
+   },
+   {
+    "stage": "update tests",
+    "min": 25
+   },
+   {
+    "stage": "run",
+    "min": 10
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 70,
+  "reconcile": "Agree.",
+  "risks": "Tests/other modules depend on the call (about 20%).",
+  "estimate_min": 65,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "django__django-13344",
+  "kind": "Async middleware bug in Django",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "reproduce under ASGI",
+    "min": 15
+   },
+   {
+    "stage": "understand handler",
+    "min": 25
+   },
+   {
+    "stage": "find fix",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "run",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Agree.",
+  "risks": "Subtle async adaption (about 30%).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_34",
+  "kind": "Filing lookup",
+  "typical_min": 12,
+  "stages": [
+   {
+    "stage": "find reconciliation",
+    "min": 8
+   },
+   {
+    "stage": "pick largest",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 12,
+  "reconcile": "Agree.",
+  "risks": "Units ambiguity (about 15%).",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "kind": "Small string-escape fix",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "find template",
+    "min": 15
+   },
+   {
+    "stage": "fix",
+    "min": 5
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Agree.",
+  "risks": "Escaping at multiple layers (about 25%).",
+  "estimate_min": 50,
+  "low_min": 20,
+  "high_min": 150
+ },
+ {
+  "item_id": "ZBX-24708",
+  "kind": "Frontend visual bug in Zabbix",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "set up repro",
+    "min": 30
+   },
+   {
+    "stage": "find hover code",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test browsers",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Sum below typical.",
+  "risks": "Rendering issue intricate (about 30%).",
+  "estimate_min": 130,
+  "low_min": 50,
+  "high_min": 400
+ },
+ {
+  "item_id": "FE-3300",
+  "kind": "Feature with abstraction and tests in FishEye",
+  "typical_min": 600,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 15
+   },
+   {
+    "stage": "study git implementation",
+    "min": 45
+   },
+   {
+    "stage": "abstract shared code",
+    "min": 60
+   },
+   {
+    "stage": "hg slurp implementation",
+    "min": 90
+   },
+   {
+    "stage": "copy/move handling",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 90
+   },
+   {
+    "stage": "review",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 400,
+  "reconcile": "Sum below typical; multi-part scope.",
+  "risks": "Hg edge cases (about 35%).",
+  "estimate_min": 380,
+  "low_min": 150,
+  "high_min": 1200
+ },
+ {
+  "item_id": "CRUC-3922",
+  "kind": "Front-end cleanup in Crucible",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "find",
+    "min": 20
+   },
+   {
+    "stage": "remove calls",
+    "min": 15
+   },
+   {
+    "stage": "CSS adjust",
+    "min": 30
+   },
+   {
+    "stage": "test pages",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 110,
+  "reconcile": "Agree.",
+  "risks": "Many pages affected (about 25%).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "FOLIO-451",
+  "kind": "Systemd service file improvements",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read",
+    "min": 5
+   },
+   {
+    "stage": "inspect files",
+    "min": 15
+   },
+   {
+    "stage": "fix instance ID",
+    "min": 25
+   },
+   {
+    "stage": "wait for Okapi",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "Agree.",
+  "risks": "Hard to test systemd (about 25%).",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 250
+ }
+]

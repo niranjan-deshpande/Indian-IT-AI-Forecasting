@@ -1,0 +1,842 @@
+[
+ {
+  "item_id": "OLMIS-1975",
+  "stages": [
+   {
+    "stage": "Reproduce offline and inspect asset loading",
+    "min": 35
+   },
+   {
+    "stage": "Fix font packaging or offline caching",
+    "min": 60
+   },
+   {
+    "stage": "Test offline and regression cases",
+    "min": 40
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 15
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "stages": [
+   {
+    "stage": "Inspect data and runtime environment",
+    "min": 25
+   },
+   {
+    "stage": "Implement model feature extraction and probe training",
+    "min": 75
+   },
+   {
+    "stage": "Validate, tune and generate predictions",
+    "min": 45
+   },
+   {
+    "stage": "Check submission format",
+    "min": 10
+   }
+  ],
+  "estimate_min": 155,
+  "low_min": 75,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_26",
+  "stages": [
+   {
+    "stage": "Locate FY2024 debt disclosures",
+    "min": 15
+   },
+   {
+    "stage": "Extract debenture terms and reconcile series",
+    "min": 35
+   },
+   {
+    "stage": "Check and summarize with sources",
+    "min": 15
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "BAM-807",
+  "stages": [
+   {
+    "stage": "Locate URL construction and reproduce issue",
+    "min": 35
+   },
+   {
+    "stage": "Correct parameter generation",
+    "min": 30
+   },
+   {
+    "stage": "Add tests and verify ViewVC compatibility",
+    "min": 45
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 10
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 55,
+  "high_min": 240
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "stages": [
+   {
+    "stage": "Inspect inputs, schemas and dependencies",
+    "min": 25
+   },
+   {
+    "stage": "Implement normalization, merging and conflict reporting",
+    "min": 80
+   },
+   {
+    "stage": "Validate dates, types, conflicts and output files",
+    "min": 45
+   },
+   {
+    "stage": "Fix edge cases and final check",
+    "min": 25
+   }
+  ],
+  "estimate_min": 175,
+  "low_min": 90,
+  "high_min": 330
+ },
+ {
+  "item_id": "vals_47",
+  "stages": [
+   {
+    "stage": "Find prior-quarter guidance and FY2024 results",
+    "min": 20
+   },
+   {
+    "stage": "Compare corresponding metrics",
+    "min": 20
+   },
+   {
+    "stage": "Check figures and write sourced summary",
+    "min": 15
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 100
+ },
+ {
+  "item_id": "ZBX-25139",
+  "stages": [
+   {
+    "stage": "Reproduce empty query-field behavior",
+    "min": 40
+   },
+   {
+    "stage": "Trace form and request validation; inspect patch",
+    "min": 45
+   },
+   {
+    "stage": "Implement fix",
+    "min": 45
+   },
+   {
+    "stage": "Test saving, reopening and HTTP item requests",
+    "min": 55
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 15
+   }
+  ],
+  "estimate_min": 200,
+  "low_min": 90,
+  "high_min": 400
+ },
+ {
+  "item_id": "UIU-195",
+  "stages": [
+   {
+    "stage": "Reproduce creation and inspect alert and requests",
+    "min": 45
+   },
+   {
+    "stage": "Trace post-creation detail-view failure",
+    "min": 55
+   },
+   {
+    "stage": "Implement fix",
+    "min": 45
+   },
+   {
+    "stage": "Test creation and detail-view regressions",
+    "min": 45
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 15
+   }
+  ],
+  "estimate_min": 205,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "ZBX-24652",
+  "stages": [
+   {
+    "stage": "Reproduce filtering across affected pages",
+    "min": 40
+   },
+   {
+    "stage": "Trace shared trimming and assess implications",
+    "min": 65
+   },
+   {
+    "stage": "Implement targeted fix",
+    "min": 65
+   },
+   {
+    "stage": "Add tests and check other filters",
+    "min": 80
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 20
+   }
+  ],
+  "estimate_min": 270,
+  "low_min": 120,
+  "high_min": 540
+ },
+ {
+  "item_id": "vals_46",
+  "stages": [
+   {
+    "stage": "Find Q1 guidance and Q3 reported volume",
+    "min": 20
+   },
+   {
+    "stage": "Calculate midpoint and percentage difference",
+    "min": 10
+   },
+   {
+    "stage": "Verify and cite answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 75
+ },
+ {
+  "item_id": "ZBX-25824",
+  "stages": [
+   {
+    "stage": "Study logs and construct reproducible polling scenario",
+    "min": 120
+   },
+   {
+    "stage": "Investigate scheduling and availability regression",
+    "min": 210
+   },
+   {
+    "stage": "Implement scheduling fix",
+    "min": 150
+   },
+   {
+    "stage": "Add regression tests and exercise flapping cases",
+    "min": 180
+   },
+   {
+    "stage": "Review, refine and hand off",
+    "min": 60
+   }
+  ],
+  "estimate_min": 720,
+  "low_min": 300,
+  "high_min": 1500
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "stages": [
+   {
+    "stage": "Inspect examples and infer language constructs",
+    "min": 60
+   },
+   {
+    "stage": "Experiment with interpreter and test hypotheses",
+    "min": 75
+   },
+   {
+    "stage": "Write Collatz program",
+    "min": 55
+   },
+   {
+    "stage": "Test varied inputs and correct errors",
+    "min": 50
+   }
+  ],
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 540
+ },
+ {
+  "item_id": "ZBX-26256",
+  "stages": [
+   {
+    "stage": "Set up and reproduce scheduled-report date cases",
+    "min": 90
+   },
+   {
+    "stage": "Trace scheduling and date-boundary logic",
+    "min": 120
+   },
+   {
+    "stage": "Fix scheduling and update documentation if needed",
+    "min": 90
+   },
+   {
+    "stage": "Add tests for report cycles and date ranges",
+    "min": 120
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 30
+   }
+  ],
+  "estimate_min": 450,
+  "low_min": 180,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_10",
+  "stages": [
+   {
+    "stage": "Find latest relevant filing and share-count date",
+    "min": 15
+   },
+   {
+    "stage": "Extract outstanding shares by class",
+    "min": 10
+   },
+   {
+    "stage": "Verify and format answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "chess-best-move",
+  "stages": [
+   {
+    "stage": "Inspect image and transcribe board position",
+    "min": 20
+   },
+   {
+    "stage": "Set up position and analyze candidate moves",
+    "min": 25
+   },
+   {
+    "stage": "Check all winning moves and write output",
+    "min": 15
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_15",
+  "stages": [
+   {
+    "stage": "Locate offering announcement and securities filings",
+    "min": 20
+   },
+   {
+    "stage": "Extract and reconcile requested terms",
+    "min": 40
+   },
+   {
+    "stage": "Verify and prepare sourced summary",
+    "min": 20
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 40,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_38",
+  "stages": [
+   {
+    "stage": "Locate recent quarterly earnings releases",
+    "min": 15
+   },
+   {
+    "stage": "Compile and reconcile guided metrics",
+    "min": 25
+   },
+   {
+    "stage": "Verify and summarize",
+    "min": 10
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 100
+ },
+ {
+  "item_id": "MGNLREST-108",
+  "stages": [
+   {
+    "stage": "Inspect query architecture and clarify response design",
+    "min": 120
+   },
+   {
+    "stage": "Design expansion, shaping and depth handling",
+    "min": 150
+   },
+   {
+    "stage": "Implement reference expansion and query integration",
+    "min": 360
+   },
+   {
+    "stage": "Add tests for nesting, links, cycles and depth",
+    "min": 240
+   },
+   {
+    "stage": "Update documentation and refine after review",
+    "min": 90
+   }
+  ],
+  "estimate_min": 960,
+  "low_min": 420,
+  "high_min": 2100
+ },
+ {
+  "item_id": "OLMIS-2615",
+  "stages": [
+   {
+    "stage": "Inspect existing domain and API conventions",
+    "min": 75
+   },
+   {
+    "stage": "Design model, identifiers, validation and persistence",
+    "min": 100
+   },
+   {
+    "stage": "Implement model, repository, service and controller",
+    "min": 240
+   },
+   {
+    "stage": "Update RAML and database migrations",
+    "min": 90
+   },
+   {
+    "stage": "Add CRUD, uniqueness and validation tests",
+    "min": 180
+   },
+   {
+    "stage": "Review and refine",
+    "min": 45
+   }
+  ],
+  "estimate_min": 730,
+  "low_min": 360,
+  "high_min": 1350
+ },
+ {
+  "item_id": "fix-ocaml-gc",
+  "stages": [
+   {
+    "stage": "Inspect changes and reproduce bootstrap crash",
+    "min": 90
+   },
+   {
+    "stage": "Debug collector invariants and isolate defect",
+    "min": 240
+   },
+   {
+    "stage": "Implement and refine fix",
+    "min": 120
+   },
+   {
+    "stage": "Bootstrap and run basic tests; investigate failures",
+    "min": 150
+   },
+   {
+    "stage": "Review final changes",
+    "min": 30
+   }
+  ],
+  "estimate_min": 630,
+  "low_min": 240,
+  "high_min": 1500
+ },
+ {
+  "item_id": "FE-3300",
+  "stages": [
+   {
+    "stage": "Inspect Git filtering and Mercurial slurping",
+    "min": 120
+   },
+   {
+    "stage": "Design shared filtering and move/copy handling",
+    "min": 120
+   },
+   {
+    "stage": "Implement include/exclude support",
+    "min": 240
+   },
+   {
+    "stage": "Add slurp tests for boundary cases",
+    "min": 180
+   },
+   {
+    "stage": "Run regressions and refine after review",
+    "min": 90
+   }
+  ],
+  "estimate_min": 750,
+  "low_min": 360,
+  "high_min": 1500
+ },
+ {
+  "item_id": "vals_20",
+  "stages": [
+   {
+    "stage": "Locate FY2024 vendor concentration disclosures",
+    "min": 20
+   },
+   {
+    "stage": "Extract relevant dependencies and quantify risk",
+    "min": 20
+   },
+   {
+    "stage": "Check and summarize with source",
+    "min": 10
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_06",
+  "stages": [
+   {
+    "stage": "Find reliable source covering the specified date",
+    "min": 10
+   },
+   {
+    "stage": "Verify and answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "vals_40",
+  "stages": [
+   {
+    "stage": "Locate Q4 2024 results release",
+    "min": 10
+   },
+   {
+    "stage": "Verify same-store sales figure and answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 30
+ },
+ {
+  "item_id": "raman-fitting",
+  "stages": [
+   {
+    "stage": "Inspect spectrum file and determine data format",
+    "min": 20
+   },
+   {
+    "stage": "Select peak windows and fit model",
+    "min": 40
+   },
+   {
+    "stage": "Check fit quality and parameter conventions",
+    "min": 30
+   },
+   {
+    "stage": "Write and validate results JSON",
+    "min": 10
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 200
+ },
+ {
+  "item_id": "ZBX-26586",
+  "stages": [
+   {
+    "stage": "Reproduce Windows plugin build failure",
+    "min": 45
+   },
+   {
+    "stage": "Trace version extraction and build scripts",
+    "min": 50
+   },
+   {
+    "stage": "Fix parsing or build configuration",
+    "min": 45
+   },
+   {
+    "stage": "Test affected plugins and version formats",
+    "min": 60
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 15
+   }
+  ],
+  "estimate_min": 215,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "distribution-search",
+  "stages": [
+   {
+    "stage": "Derive suitable parameterized distribution",
+    "min": 35
+   },
+   {
+    "stage": "Implement numerical solution and save array",
+    "min": 35
+   },
+   {
+    "stage": "Verify normalization and both KL tolerances",
+    "min": 20
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 180
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect autodoc member selection",
+    "min": 25
+   },
+   {
+    "stage": "Fix handling of empty __all__",
+    "min": 25
+   },
+   {
+    "stage": "Add regression tests and run relevant suite",
+    "min": 40
+   },
+   {
+    "stage": "Review changes",
+    "min": 10
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 200
+ },
+ {
+  "item_id": "kv-store-grpc",
+  "stages": [
+   {
+    "stage": "Inspect environment and install dependencies",
+    "min": 20
+   },
+   {
+    "stage": "Define proto and generate bindings",
+    "min": 25
+   },
+   {
+    "stage": "Implement and start server",
+    "min": 35
+   },
+   {
+    "stage": "Test RPCs and background process",
+    "min": 25
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 55,
+  "high_min": 200
+ },
+ {
+  "item_id": "django__django-13109",
+  "stages": [
+   {
+    "stage": "Inspect validation and existing manager tests",
+    "min": 25
+   },
+   {
+    "stage": "Change manager selection",
+    "min": 15
+   },
+   {
+    "stage": "Add regression tests for archived related objects",
+    "min": 45
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 50,
+  "high_min": 200
+ },
+ {
+  "item_id": "OKAPI-264",
+  "stages": [
+   {
+    "stage": "Inspect test routing and reproduce incorrect coverage",
+    "min": 45
+   },
+   {
+    "stage": "Correct paths and relevant assertions",
+    "min": 45
+   },
+   {
+    "stage": "Run tests and verify auth behavior",
+    "min": 45
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 15
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "install-windows-3.11",
+  "stages": [
+   {
+    "stage": "Inspect image, tools and existing environment",
+    "min": 25
+   },
+   {
+    "stage": "Configure QEMU, snapshot and monitor input",
+    "min": 45
+   },
+   {
+    "stage": "Boot to desktop and troubleshoot",
+    "min": 45
+   },
+   {
+    "stage": "Configure nginx and remote access",
+    "min": 35
+   },
+   {
+    "stage": "Verify VNC, keyboard control and running processes",
+    "min": 30
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 80,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_03",
+  "stages": [
+   {
+    "stage": "Locate four earnings guidance releases",
+    "min": 25
+   },
+   {
+    "stage": "Calculate low, high and range as midpoint percentage",
+    "min": 20
+   },
+   {
+    "stage": "Verify figures and format answer",
+    "min": 15
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 110
+ },
+ {
+  "item_id": "matplotlib__matplotlib-25479",
+  "stages": [
+   {
+    "stage": "Reproduce behavior in current repository",
+    "min": 30
+   },
+   {
+    "stage": "Trace registry and pyplot name handling",
+    "min": 45
+   },
+   {
+    "stage": "Implement compatible fix",
+    "min": 45
+   },
+   {
+    "stage": "Add tests for registration and plotting",
+    "min": 55
+   },
+   {
+    "stage": "Run regressions and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 200,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "FOLIO-1161",
+  "stages": [
+   {
+    "stage": "Inspect build logs and account provisioning flow",
+    "min": 60
+   },
+   {
+    "stage": "Reproduce and identify missing-admin cause",
+    "min": 90
+   },
+   {
+    "stage": "Fix provisioning or deployment sequencing",
+    "min": 75
+   },
+   {
+    "stage": "Validate snapshot and VM build paths",
+    "min": 90
+   },
+   {
+    "stage": "Review and handoff",
+    "min": 25
+   }
+  ],
+  "estimate_min": 340,
+  "low_min": 150,
+  "high_min": 720
+ }
+]

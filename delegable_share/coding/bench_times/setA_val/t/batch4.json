@@ -1,0 +1,226 @@
+[
+ {
+  "item_id": "CWD-1589",
+  "reasoning": "Trace the picker search and the User Browser's existing matching logic, then add full-name matching and regression tests.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "ZBX-24528",
+  "reasoning": "Reproduce the MySQL-specific login failure, prevent database details from reaching unauthenticated users, and test both the error and normal login paths.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ {
+  "item_id": "OLMIS-6609",
+  "reasoning": "Profile the endpoint with representative data, optimize the origin-service bottleneck, and verify the sub-second target and correctness.",
+  "estimate_min": 600,
+  "low_min": 240,
+  "high_min": 1440
+ },
+ {
+  "item_id": "vals_48",
+  "reasoning": "Locate the relevant FY2023 and FY2024 guidance and results, compare adjusted EPS, and find FY2025 guidance.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 90
+ },
+ {
+  "item_id": "MGNLUI-5956",
+  "reasoning": "Add the definition property and propagate it to dialog sizing, then check spacing, existing height behavior, and default dialogs.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "STRIPES-96",
+  "reasoning": "Investigate console routing and menu state, change persistence of the submenu, and verify navigation across console pages.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_31",
+  "reasoning": "Find loanDepot's nine-month origination figures in its latest available filing and calculate or report the purchase/refinance breakdown.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 55
+ },
+ {
+  "item_id": "OKAPI-252",
+  "reasoning": "Trace module disassociation and tenant lifecycle calls, remove the inappropriate DELETE invocation, and test disabling separately from data purging.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_47",
+  "reasoning": "Find the prior quarter's full-year guidance and the FY2024 results, then compare the guided metrics with actuals.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 75
+ },
+ {
+  "item_id": "ZBX-25264",
+  "reasoning": "Reproduce the widget save error, trace the failing configuration handling, and add a fix and regression coverage.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 540
+ },
+ {
+  "item_id": "FE-3976",
+  "reasoning": "Inspect the platform-specific monitor initialization, avoid the invalid Unix cast on Windows, and test supported behavior on both platforms.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_09",
+  "reasoning": "Find Palantir's 2022 and 2024 revenue figures and compute the two-year compound annual growth rate.",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "STRIPES-92",
+  "reasoning": "Review the existing documentation and architecture, organize an onboarding path, write the overview, and check its links and technical accuracy.",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 720
+ },
+ {
+  "item_id": "vals_07",
+  "reasoning": "Locate the transaction-close disclosure and identify the total consideration for the specified Endeavor assets, checking which components are included.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 75
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "The candidate hypotheses and letter IDs are unavailable in the supplied text, so the requested answer cannot be determined from it. The estimate assumes the candidates are made available and covers designing and running distinguishing tests.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 90
+ },
+ {
+  "item_id": "vals_36",
+  "reasoning": "Find the merger-related restructuring disclosure in Warner Bros. Discovery's 2024 filing and identify the cumulative costs incurred through year-end.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "MGNLUI-8708",
+  "reasoning": "Find the relevant queries and configuration path, apply a configurable default limit, and test capped and customized results.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-24719",
+  "reasoning": "Reproduce the Windows agent failure with encryption and remote script execution, diagnose the crash or shutdown, and test a fix across affected execution paths.",
+  "estimate_min": 600,
+  "low_min": 240,
+  "high_min": 1440
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "reasoning": "Update schema references and the raml-util location to the current repository conventions, then run schema and build checks.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 360
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "reasoning": "Extend the React demo with age-based personalization, configure the Magnolia content and request context, and verify all variants end to end.",
+  "estimate_min": 480,
+  "low_min": 240,
+  "high_min": 960
+ },
+ {
+  "item_id": "OLMIS-4398",
+  "reasoning": "Update the specified state URL configuration and verify pagination and page-size changes persist through URL parameters.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 150
+ },
+ {
+  "item_id": "PAGES-240",
+  "reasoning": "Apply migration guidelines to app grouping, legacy app visibility, and column definitions, then check the migrated UI.",
+  "estimate_min": 180,
+  "low_min": 75,
+  "high_min": 360
+ },
+ {
+  "item_id": "PAGES-533",
+  "reasoning": "Trace navigation events between the external SPA and editor, wire the postMessage flow, and test preview and related navigation behavior.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 660
+ },
+ {
+  "item_id": "vals_30",
+  "reasoning": "Find Dutch Bros' 2024 revenue and gross margin, apply the growth and margin assumptions, and calculate 2026 gross profit.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_01",
+  "reasoning": "Find comparable Netflix average revenue per paying user figures for 2019 and 2024 and calculate the change, checking the reporting definitions.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 75
+ },
+ {
+  "item_id": "FE-4220",
+  "reasoning": "Trace username normalization through synchronization and group association, reproduce the mixed-case failure, and add regression tests.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 660
+ },
+ {
+  "item_id": "ZBX-25584",
+  "reasoning": "Investigate the version regression in the VMware collector, reproduce or profile the high utilization, and validate a fix against monitoring workloads.",
+  "estimate_min": 720,
+  "low_min": 300,
+  "high_min": 1800
+ },
+ {
+  "item_id": "vals_13",
+  "reasoning": "Extract revenue, operating cash flow, and capex for the three years, calculate free cash flow margins, and describe the trend.",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_41",
+  "reasoning": "Choose comparable competitors, obtain FY2024 dividends and earnings or payout ratios, calculate consistently, and rank them.",
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 100
+ },
+ {
+  "item_id": "OLMIS-844",
+  "reasoning": "Identify test data leakage and cleanup dependencies, implement reliable database cleanup, and run integration tests in varied orders.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 720
+ },
+ {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "Move the clear-all behavior into the token field, adapt existing tag actions generically, and test component and action behavior.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 600
+ },
+ {
+  "item_id": "CRUC-2174",
+  "reasoning": "Trace the failing Hibernate query and upload-review edit path, correct the invalid property reference, and test editing reviews with uploads.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 360
+ }
+]

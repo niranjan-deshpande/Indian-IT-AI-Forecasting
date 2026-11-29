@@ -36,12 +36,14 @@ def spent():
 _LOCK = threading.Lock()
 
 
-def chat_json(messages, purpose, model=DEFAULT_MODEL, timeout=600):
+def chat_json(messages, purpose, model=DEFAULT_MODEL, timeout=600, max_completion_tokens=None):
     """Send a chat completion that must return a JSON object. Returns (parsed, usage)."""
     if spent() >= PROJECT_CAP_USD:
         raise RuntimeError(f"OpenAI project cap ${PROJECT_CAP_USD} reached ({spent():.2f} spent)")
-    body = json.dumps({"model": model, "messages": messages,
-                       "response_format": {"type": "json_object"}}).encode()
+    payload = {"model": model, "messages": messages, "response_format": {"type": "json_object"}}
+    if max_completion_tokens is not None:
+        payload["max_completion_tokens"] = max_completion_tokens
+    body = json.dumps(payload).encode()
     req = urllib.request.Request(
         "https://api.openai.com/v1/chat/completions", data=body,
         headers={"Authorization": f"Bearer {_key()}", "Content-Type": "application/json"})

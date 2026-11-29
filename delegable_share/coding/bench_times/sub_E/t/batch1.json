@@ -1,0 +1,247 @@
+[
+ {
+  "item_id": "ZBX-24500",
+  "reasoning": "The main overrun risk is shared PSK identity handling across hosts and proxies. The developer must reproduce the security issue, enforce consistency or isolation, and test legitimate encrypted connections.",
+  "estimate_min": 360,
+  "low_min": 90,
+  "high_min": 1200
+ },
+ {
+  "item_id": "video-processing",
+  "reasoning": "The main overrun risk is reliably identifying foot contact across varied runners using only classical vision. The work includes inspecting the sample, developing and tuning detection, and checking the script and TOML output.",
+  "estimate_min": 480,
+  "low_min": 150,
+  "high_min": 1800
+ },
+ {
+  "item_id": "OLMIS-2596",
+  "reasoning": "The main overrun risk is an obscure failure in a secondary request after authorization succeeds. Reproduction, tracing the erroneous response, fixing it, and regression testing are needed.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 720
+ },
+ {
+  "item_id": "metr_local_research_tex__more_bias",
+  "reasoning": "The main overrun risk is an awkward or ambiguous PDF table. The worker must locate the paper, compare the category values, and check the count.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_07",
+  "reasoning": "The main overrun risk is distinguishing transaction-close consideration from announced deal values or later adjustments. The analyst must find and verify the relevant acquisition disclosure.",
+  "estimate_min": 25,
+  "low_min": 8,
+  "high_min": 85
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "The main overrun risk is testing module absence across the relevant build configurations. The report suggests a targeted provider injection and conditional registration, followed by regression checks.",
+  "estimate_min": 100,
+  "low_min": 30,
+  "high_min": 360
+ },
+ {
+  "item_id": "ZBX-26256",
+  "reasoning": "The main overrun risk is reproducing date-dependent scheduling across weekly and monthly cycles. The developer must trace scheduling logic, fix and test boundaries, and assess documentation.",
+  "estimate_min": 300,
+  "low_min": 75,
+  "high_min": 1100
+ },
+ {
+  "item_id": "qemu-startup",
+  "reasoning": "The main overrun risk is getting the Alpine guest to expose its login prompt on the forwarded serial console. The worker must configure QEMU, start it in the background, and verify telnet readiness.",
+  "estimate_min": 25,
+  "low_min": 7,
+  "high_min": 100
+ },
+ {
+  "item_id": "FOLIO-451",
+  "reasoning": "The main overrun risk is reconciling deployment and undeployment with Okapi's actual instance identifiers. The service files need changes for identifier handling and startup readiness, plus lifecycle tests.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 840
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "reasoning": "The main overrun risk is safely reconciling persisted module state with removal and reinstallation. The developer must choose and backport an approach and test lifecycle behavior on the older branch.",
+  "estimate_min": 360,
+  "low_min": 90,
+  "high_min": 1200
+ },
+ {
+  "item_id": "UIIN-57",
+  "reasoning": "The main overrun risk is missing backend support or unclear location-filter semantics. The work likely involves retrieving configured locations, adding the filter, integrating search, and checking behavior.",
+  "estimate_min": 300,
+  "low_min": 75,
+  "high_min": 1100
+ },
+ {
+  "item_id": "django__django-11400",
+  "reasoning": "The main overrun risk is preserving ordering precedence and compatibility across both filter classes. The developer must adjust choice ordering and add tests for model and admin ordering.",
+  "estimate_min": 100,
+  "low_min": 30,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_16",
+  "reasoning": "The main overrun risk is locating consistently defined gross booking values for all three years. The analyst must gather revenue and booking values, calculate rates, and check the trend.",
+  "estimate_min": 25,
+  "low_min": 8,
+  "high_min": 75
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "The main overrun risk is that the candidate hypotheses are unavailable, making the requested letter impossible to identify from the text alone. If the list is accessible on the machine, discriminating probes and verification could be fairly quick; the estimate is conditional on that access.",
+  "estimate_min": 30,
+  "low_min": 8,
+  "high_min": 150
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "reasoning": "The main overrun risk is hidden schema references or build assumptions depending on symlinks. The developer must update references and directory layout, then validate the RAML and build.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 600
+ },
+ {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "The main overrun risk is multiple interacting parser defects revealed by the test suite. The worker must run tests, diagnose failures, fix the converter, and rerun checks.",
+  "estimate_min": 60,
+  "low_min": 15,
+  "high_min": 240
+ },
+ {
+  "item_id": "CRUC-6315",
+  "reasoning": "The main overrun risk is preserving configuration durability and compatibility across filesystem failure modes. The fix likely requires safe temporary-file writes and replacement, with disk-full regression tests.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 840
+ },
+ {
+  "item_id": "vals_10",
+  "reasoning": "The main overrun risk is choosing the correct reporting date and class-specific outstanding share counts. The analyst must locate and verify the latest relevant filing disclosure.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 50
+ },
+ {
+  "item_id": "ZBX-24708",
+  "reasoning": "The main overrun risk is a tooltip layout defect triggered by duplicate item names or dynamic sizing. Reproducing the graph, correcting the display, and testing hover variants are needed.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 540
+ },
+ {
+  "item_id": "ZBX-26410",
+  "reasoning": "The main overrun risk is designing a race-safe HA fencing or state-transition fix without introducing other availability failures. Reproduction and failover regression testing span multiple nodes and database state.",
+  "estimate_min": 600,
+  "low_min": 150,
+  "high_min": 2100
+ },
+ {
+  "item_id": "vals_31",
+  "reasoning": "The main overrun risk is locating the nine-month purchase-versus-refinance breakdown rather than quarterly or total originations. The analyst must verify the relevant filing or earnings materials and report the figures.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 100
+ },
+ {
+  "item_id": "ZBX-25824",
+  "reasoning": "The main overrun risk is a subtle interaction between unreachable scheduling, discovery checks, and host availability transitions. The developer must reproduce flapping, trace the regression, change scheduling, and test related polling behavior.",
+  "estimate_min": 600,
+  "low_min": 150,
+  "high_min": 2100
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "The main overrun risk is model inference or resource constraints when extracting usable representations. The worker must inspect the datasets, train and validate a sentiment probe, and generate correctly formatted predictions.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 600
+ },
+ {
+  "item_id": "FOLIO-567",
+  "reasoning": "The main overrun risk is an underlying infrastructure or application failure rather than a simple service restart. The worker must diagnose availability, restore the demo, and verify access.",
+  "estimate_min": 120,
+  "low_min": 25,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_25",
+  "reasoning": "The main overrun risk is locating the geographic employee breakdown in the correct annual filing. The analyst must extract the counts, calculate the percentage, and check the arithmetic.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 45
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The main overrun risk is maintaining serialization compatibility for chained traceback representations. The developer must trace report serialization and deserialization, implement the fix, and test explicit and implicit chains.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 600
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "reasoning": "The main overrun risk is preserving the distinction between absent and empty exports in other autodoc paths. The likely targeted fix needs regression tests for empty and populated __all__.",
+  "estimate_min": 65,
+  "low_min": 20,
+  "high_min": 210
+ },
+ {
+  "item_id": "vals_22",
+  "reasoning": "The main overrun risk is distinguishing the distribution center's opening from production at the associated manufacturing facility. The analyst must locate and verify the relevant company or project announcement.",
+  "estimate_min": 20,
+  "low_min": 6,
+  "high_min": 70
+ },
+ {
+  "item_id": "CWD-1589",
+  "reasoning": "The main overrun risk is that the user picker and browser use different directory search APIs. The developer must add full-name matching and test partial matches alongside existing username and email searches.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_24",
+  "reasoning": "The main overrun risk is capturing regulatory risks spread across several sections without conflating them with general business risks. The analyst must review the 10-K and synthesize the material points.",
+  "estimate_min": 40,
+  "low_min": 12,
+  "high_min": 120
+ },
+ {
+  "item_id": "PAGES-240",
+  "reasoning": "The main overrun risk is interaction between old and migrated app definitions across deployment configurations. The developer must update app placement, visibility, and column layout and check the UI.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 600
+ },
+ {
+  "item_id": "OLMIS-6085",
+  "reasoning": "The main overrun risk is double escaping across notification templating and delivery layers. The developer must trace the newline, fix rendering, and test the resulting digest.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 420
+ },
+ {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "reasoning": "The main overrun risk is extracting and reading the relevant table accurately from the PDF. The worker must compare all zero-shot task values and verify the task names.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 40
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "reasoning": "The main overrun risk is report grouping or layout logic shared with lot-bearing items. The developer must reproduce the no-lot case, adjust the report, and test both cases.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 840
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "reasoning": "The main overrun risk is a subtle interaction between prolog insertion, role syntax, and Docutils document structure. The developer must reproduce the issue, fix parsing or insertion, and test heading and toctree regressions.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 600
+ }
+]

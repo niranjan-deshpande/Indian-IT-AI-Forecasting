@@ -1,0 +1,1141 @@
+[
+ {
+  "item_id": "ZBX-26410",
+  "kind": "C server bug fix in HA manager (hard to reproduce, race/timing logic), with review",
+  "typical_min": 360,
+  "stages": [
+   {
+    "stage": "read report, find HA manager code",
+    "min": 30
+   },
+   {
+    "stage": "set up two-node HA and reproduce via pause",
+    "min": 45
+   },
+   {
+    "stage": "diagnose why node re-marks itself active",
+    "min": 60
+   },
+   {
+    "stage": "implement fix in ha manager",
+    "min": 45
+   },
+   {
+    "stage": "test failover and recovery scenarios",
+    "min": 45
+   },
+   {
+    "stage": "write up, review rework",
+    "min": 35
+   }
+  ],
+  "stage_sum_min": 260,
+  "reconcile": "Stage sum is close to typical for an HA bug in server code; reproduction setup dominates.",
+  "risks": "Root cause may be subtle timing logic needing several design iterations or reviewer pushback; moderate chance (25%).",
+  "estimate_min": 260,
+  "low_min": 100,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_32",
+  "kind": "Financial analyst question needing 10-K debt figures, assumption choices and calculation",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "find Boeing 2024 10-K debt and interest",
+    "min": 12
+   },
+   {
+    "stage": "decide assumptions (weighted rate, fixed vs floating, tax)",
+    "min": 8
+   },
+   {
+    "stage": "calculate net income impact and percent",
+    "min": 8
+   },
+   {
+    "stage": "check and write answer",
+    "min": 7
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Stage sum matches typical for a 10-K lookup plus simple calculation.",
+  "risks": "Ambiguity on which debt is refinanced and tax treatment could add rework; likely 30%.",
+  "estimate_min": 35,
+  "low_min": 18,
+  "high_min": 80
+ },
+ {
+  "item_id": "multi-source-data-merger",
+  "kind": "Small scripting task at the command line with three file formats and a hidden-test spec",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "inspect three sources and schemas",
+    "min": 10
+   },
+   {
+    "stage": "write merge script with mappings and date normalisation",
+    "min": 15
+   },
+   {
+    "stage": "conflict report logic",
+    "min": 10
+   },
+   {
+    "stage": "run and check outputs against spec",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Stage sum agrees with typical; mostly data-format quirks like date formats and nulls.",
+  "risks": "Messy hidden edge cases in dates or type coercion, or missing parquet libraries, could double time (25%).",
+  "estimate_min": 45,
+  "low_min": 22,
+  "high_min": 110
+ },
+ {
+  "item_id": "pylint-dev__pylint-7277",
+  "kind": "Small Python bug fix in a known open-source repo with a test",
+  "typical_min": 50,
+  "stages": [
+   {
+    "stage": "read issue, find sys.path removal code",
+    "min": 10
+   },
+   {
+    "stage": "reproduce with runpy",
+    "min": 8
+   },
+   {
+    "stage": "implement check for first entry",
+    "min": 7
+   },
+   {
+    "stage": "add test",
+    "min": 12
+   },
+   {
+    "stage": "run test suite and fix fallout",
+    "min": 13
+   }
+  ],
+  "stage_sum_min": 50,
+  "reconcile": "Matches typical for a small guarded-fix; test writing with runpy takes some care.",
+  "risks": "Hidden tests may expect specific behaviour for cwd variants, causing rework (25%).",
+  "estimate_min": 50,
+  "low_min": 22,
+  "high_min": 130
+ },
+ {
+  "item_id": "MGNLUI-6175",
+  "kind": "Vaadin/CMS UI improvement touching i18n labels and CSS across many places",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read issue, find CSS and i18n files",
+    "min": 25
+   },
+   {
+    "stage": "reproduce in German UI",
+    "min": 25
+   },
+   {
+    "stage": "decide approach and change CSS",
+    "min": 25
+   },
+   {
+    "stage": "audit and fix labels in message bundles",
+    "min": 50
+   },
+   {
+    "stage": "test in UI across apps",
+    "min": 30
+   },
+   {
+    "stage": "review rework",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 180,
+  "reconcile": "Stage sum a bit under typical because label audit across modules can sprawl.",
+  "risks": "Many i18n files need review in several languages (35%), plus design discussion.",
+  "estimate_min": 170,
+  "low_min": 60,
+  "high_min": 520
+ },
+ {
+  "item_id": "UIU-206",
+  "kind": "Front-end task replacing ad hoc plurals with react-intl plural messages in translations",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read issue, find usages",
+    "min": 10
+   },
+   {
+    "stage": "learn/confirm FormatJS plural syntax",
+    "min": 15
+   },
+   {
+    "stage": "rewrite message strings in en and de",
+    "min": 15
+   },
+   {
+    "stage": "update call sites and tests",
+    "min": 25
+   },
+   {
+    "stage": "run tests and manual check",
+    "min": 15
+   },
+   {
+    "stage": "review rework",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 95,
+  "reconcile": "Consistent with typical for a small front-end change in a known repo.",
+  "risks": "Other translation files or several call sites may be affected (25%).",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ {
+  "item_id": "ZBX-22770",
+  "kind": "C agent plugin change (smartctl) needing parse of self-test status and template trigger update",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "read issue, find smart plugin code",
+    "min": 20
+   },
+   {
+    "stage": "set up smartctl output with running self test",
+    "min": 35
+   },
+   {
+    "stage": "understand JSON output fields",
+    "min": 25
+   },
+   {
+    "stage": "change plugin and template trigger",
+    "min": 60
+   },
+   {
+    "stage": "test",
+    "min": 50
+   },
+   {
+    "stage": "write up, review rework",
+    "min": 40
+   }
+  ],
+  "stage_sum_min": 230,
+  "reconcile": "Stage sum a bit under typical; hardware-dependent testing is awkward.",
+  "risks": "Need real or mocked disk with running test, and template/trigger and docs changes (30%).",
+  "estimate_min": 230,
+  "low_min": 90,
+  "high_min": 700
+ },
+ {
+  "item_id": "FOLIO-1128",
+  "kind": "Maintenance task on a Java/RMB module converting schema refs and moving raml-util",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read issue and linked FOLIO-573 docs",
+    "min": 15
+   },
+   {
+    "stage": "change $ref in schemas to filename",
+    "min": 30
+   },
+   {
+    "stage": "move raml-util and fix paths",
+    "min": 25
+   },
+   {
+    "stage": "build and run tests",
+    "min": 25
+   },
+   {
+    "stage": "fix breakages, PR",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Estimate near typical; build breakage after path changes is the main uncertainty.",
+  "risks": "Build and generated-code failures could take long (30%).",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 360
+ },
+ {
+  "item_id": "django__django-14311",
+  "kind": "Small Django autoreloader fix with test",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read issue and autoreload code",
+    "min": 12
+   },
+   {
+    "stage": "reproduce with -m dotted module",
+    "min": 10
+   },
+   {
+    "stage": "fix get_child_arguments logic",
+    "min": 12
+   },
+   {
+    "stage": "add test",
+    "min": 15
+   },
+   {
+    "stage": "run test suite",
+    "min": 11
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Matches typical for a small Django core fix with ticket review.",
+  "risks": "Edge cases around __spec__ and package vs module could lead to rework (25%).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 160
+ },
+ {
+  "item_id": "ZBX-24528",
+  "kind": "PHP front-end/API error handling bug needing MySQL without utf8mb4 setup",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read issue, find login code",
+    "min": 15
+   },
+   {
+    "stage": "set up non-utf8mb4 MySQL and reproduce",
+    "min": 40
+   },
+   {
+    "stage": "find where DB error leaks, fix",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review rework",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 135,
+  "reconcile": "Stage sum close to typical; setup of special DB charset dominates.",
+  "risks": "Fix may need to be in the DB layer affecting other flows (25%).",
+  "estimate_min": 135,
+  "low_min": 50,
+  "high_min": 380
+ },
+ {
+  "item_id": "django__django-9296",
+  "kind": "Small Django feature adding Paginator.__iter__ with test and docs",
+  "typical_min": 35,
+  "stages": [
+   {
+    "stage": "read issue, view Paginator",
+    "min": 6
+   },
+   {
+    "stage": "implement __iter__",
+    "min": 5
+   },
+   {
+    "stage": "add test",
+    "min": 10
+   },
+   {
+    "stage": "add docs and release note",
+    "min": 8
+   },
+   {
+    "stage": "run tests",
+    "min": 6
+   }
+  ],
+  "stage_sum_min": 35,
+  "reconcile": "Matches typical for a tiny feature with a test.",
+  "risks": "Maintainer discussion about design is possible but not counted heavily (15%).",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "vals_19",
+  "kind": "Financial analyst lookup of two effective tax rates in Oracle 10-K and bps change",
+  "typical_min": 18,
+  "stages": [
+   {
+    "stage": "find ORCL FY2024 10-K",
+    "min": 5
+   },
+   {
+    "stage": "locate tax provision and pre-tax income",
+    "min": 6
+   },
+   {
+    "stage": "compute rates and delta in bps",
+    "min": 4
+   },
+   {
+    "stage": "check and format",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Close to typical.",
+  "risks": "Rate stated differently in text vs table could cause extra checking (15%).",
+  "estimate_min": 18,
+  "low_min": 9,
+  "high_min": 45
+ },
+ {
+  "item_id": "django__django-12663",
+  "kind": "Django ORM regression fix needing understanding of lookup preparation, plus test",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read issue and build test project",
+    "min": 15
+   },
+   {
+    "stage": "reproduce and trace to lazy object handling",
+    "min": 25
+   },
+   {
+    "stage": "implement fix",
+    "min": 15
+   },
+   {
+    "stage": "write regression test",
+    "min": 15
+   },
+   {
+    "stage": "run test suite",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 85,
+  "reconcile": "Stage sum consistent with typical for an ORM regression.",
+  "risks": "Finding correct place in query/ lookups code could take several attempts (30%).",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 280
+ },
+ {
+  "item_id": "mailman",
+  "kind": "Sysadmin configuration of Postfix and Mailman3 with eval script",
+  "typical_min": 180,
+  "stages": [
+   {
+    "stage": "read task and inspect installed setup",
+    "min": 20
+   },
+   {
+    "stage": "configure mailman.cfg and postfix",
+    "min": 50
+   },
+   {
+    "stage": "set domain, create list and policy",
+    "min": 25
+   },
+   {
+    "stage": "mbox delivery config",
+    "min": 20
+   },
+   {
+    "stage": "iterate with eval.py and debug",
+    "min": 50
+   }
+  ],
+  "stage_sum_min": 165,
+  "reconcile": "Stage sum matches typical; mail stack debugging is slow.",
+  "risks": "Integration (LMTP, aliases, hyperkitty/db) failures can multiply time (40%).",
+  "estimate_min": 170,
+  "low_min": 70,
+  "high_min": 480
+ },
+ {
+  "item_id": "CRUC-4710",
+  "kind": "Java bug fix in Crucible needing non-request context rendering path",
+  "typical_min": 300,
+  "stages": [
+   {
+    "stage": "read stack trace, find code",
+    "min": 30
+   },
+   {
+    "stage": "set up reproduction with plugin commit listener",
+    "min": 50
+   },
+   {
+    "stage": "design fix for context-free rendering",
+    "min": 50
+   },
+   {
+    "stage": "implement",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 240,
+  "reconcile": "Stage sum a bit under typical for legacy product code.",
+  "risks": "Deep coupling to request filter could require redesign (35%).",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 700
+ },
+ {
+  "item_id": "vals_11",
+  "kind": "Financial analyst forecast needing TSMC monthly revenue and guidance, historical March growth",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "find Q1 guidance",
+    "min": 8
+   },
+   {
+    "stage": "collect monthly revenue for 3 years of Feb, Mar and Jan",
+    "min": 15
+   },
+   {
+    "stage": "compute March growth rates and average",
+    "min": 8
+   },
+   {
+    "stage": "project Q1 and compare",
+    "min": 8
+   },
+   {
+    "stage": "write up",
+    "min": 6
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Close to typical.",
+  "risks": "Monthly data in NT$ vs USD and guidance exchange rate assumptions (30%).",
+  "estimate_min": 45,
+  "low_min": 22,
+  "high_min": 110
+ },
+ {
+  "item_id": "UIU-175",
+  "kind": "Front-end story to add and remove columns in a loans list with test updates",
+  "typical_min": 90,
+  "stages": [
+   {
+    "stage": "read story, locate component",
+    "min": 10
+   },
+   {
+    "stage": "add item status column and heading",
+    "min": 20
+   },
+   {
+    "stage": "remove loan status column",
+    "min": 10
+   },
+   {
+    "stage": "translations and tests",
+    "min": 25
+   },
+   {
+    "stage": "manual check",
+    "min": 12
+   },
+   {
+    "stage": "review rework",
+    "min": 13
+   }
+  ],
+  "stage_sum_min": 90,
+  "reconcile": "Matches typical for a small UI story.",
+  "risks": "Design mismatch or sort/column config issues (25%).",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 230
+ },
+ {
+  "item_id": "query-optimize",
+  "kind": "SQL optimisation of unknown query on SQLite with equal output",
+  "typical_min": 60,
+  "stages": [
+   {
+    "stage": "read query and inspect schema",
+    "min": 10
+   },
+   {
+    "stage": "profile and find slow parts",
+    "min": 15
+   },
+   {
+    "stage": "rewrite query",
+    "min": 20
+   },
+   {
+    "stage": "verify same output",
+    "min": 10
+   },
+   {
+    "stage": "save solution",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 60,
+  "reconcile": "Estimate matches typical.",
+  "risks": "Output equivalence under ties/ordering could make several iterations (30%).",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 180
+ },
+ {
+  "item_id": "install-windows-3.11",
+  "kind": "Sysadmin QEMU, VNC, nginx and QMP monitor setup with GUI boot",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read task, check qemu and image",
+    "min": 10
+   },
+   {
+    "stage": "launch qemu with snapshot, vnc, monitor",
+    "min": 25
+   },
+   {
+    "stage": "debug boot and display",
+    "min": 30
+   },
+   {
+    "stage": "nginx web interface on port 80",
+    "min": 25
+   },
+   {
+    "stage": "test keyboard via monitor",
+    "min": 15
+   },
+   {
+    "stage": "verify desktop",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "Stage sum close to typical; old OS boot issues add risk.",
+  "risks": "Image boot failure or novnc setup problems (35%).",
+  "estimate_min": 115,
+  "low_min": 45,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_42",
+  "kind": "Financial analyst decomposition of Uber revenue growth into take rate versus volume",
+  "typical_min": 45,
+  "stages": [
+   {
+    "stage": "find gross bookings and revenue 2023 and 2024",
+    "min": 15
+   },
+   {
+    "stage": "compute take rates",
+    "min": 8
+   },
+   {
+    "stage": "decompose growth",
+    "min": 10
+   },
+   {
+    "stage": "check segments and write up",
+    "min": 12
+   }
+  ],
+  "stage_sum_min": 45,
+  "reconcile": "Close to typical.",
+  "risks": "Ambiguity in decomposition method (30%).",
+  "estimate_min": 45,
+  "low_min": 22,
+  "high_min": 110
+ },
+ {
+  "item_id": "OLMIS-4459",
+  "kind": "Java/Angular reporting bug with jasper report layout needing a setup of OpenLMIS data",
+  "typical_min": 240,
+  "stages": [
+   {
+    "stage": "read issue, find report code",
+    "min": 25
+   },
+   {
+    "stage": "set up env and reproduce via steps",
+    "min": 50
+   },
+   {
+    "stage": "fix report template for no-lot",
+    "min": 50
+   },
+   {
+    "stage": "test",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "stage_sum_min": 195,
+  "reconcile": "Stage sum slightly below typical for system with heavy setup.",
+  "risks": "Environment setup and report template quirks (35%).",
+  "estimate_min": 210,
+  "low_min": 80,
+  "high_min": 600
+ },
+ {
+  "item_id": "vals_22",
+  "kind": "Financial analyst lookup of a specific fact in a press release",
+  "typical_min": 8,
+  "stages": [
+   {
+    "stage": "search and find source",
+    "min": 5
+   },
+   {
+    "stage": "verify date",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 8,
+  "reconcile": "Close to typical.",
+  "risks": "Information might be in an older press release requiring more searching (20%).",
+  "estimate_min": 8,
+  "low_min": 4,
+  "high_min": 25
+ },
+ {
+  "item_id": "openssl-selfsigned-cert",
+  "kind": "Routine sysadmin task with openssl and short Python script",
+  "typical_min": 25,
+  "stages": [
+   {
+    "stage": "read requirements",
+    "min": 3
+   },
+   {
+    "stage": "generate key and cert",
+    "min": 5
+   },
+   {
+    "stage": "pem and verification file",
+    "min": 5
+   },
+   {
+    "stage": "write check script",
+    "min": 8
+   },
+   {
+    "stage": "test and fix",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 26,
+  "reconcile": "Matches typical.",
+  "risks": "Format details in hidden tests could cause iterations (20%).",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "django__django-14376",
+  "kind": "Small Django change swapping deprecated kwargs, with test",
+  "typical_min": 40,
+  "stages": [
+   {
+    "stage": "read issue and find code",
+    "min": 8
+   },
+   {
+    "stage": "change kwargs",
+    "min": 5
+   },
+   {
+    "stage": "update tests",
+    "min": 12
+   },
+   {
+    "stage": "run MySQL-related tests",
+    "min": 10
+   },
+   {
+    "stage": "release notes check",
+    "min": 5
+   }
+  ],
+  "stage_sum_min": 40,
+  "reconcile": "Matches typical for a small change.",
+  "risks": "Tests needing MySQL setup or version compatibility rework (20%).",
+  "estimate_min": 40,
+  "low_min": 18,
+  "high_min": 100
+ },
+ {
+  "item_id": "matplotlib__matplotlib-25479",
+  "kind": "Matplotlib colormap naming bug requiring thinking about semantics and regression tests",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read long issue, check current code",
+    "min": 20
+   },
+   {
+    "stage": "reproduce",
+    "min": 10
+   },
+   {
+    "stage": "design fix for name handling",
+    "min": 25
+   },
+   {
+    "stage": "implement",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "run suite, review rework",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 120,
+  "reconcile": "Stage sum near typical; design ambiguity matters.",
+  "risks": "Maintainers may want different semantics, causing rework (35%).",
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 360
+ },
+ {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "kind": "Lookup in a local paper table comparing LLaMA sizes on tasks",
+  "typical_min": 10,
+  "stages": [
+   {
+    "stage": "find the table in the paper",
+    "min": 4
+   },
+   {
+    "stage": "compare 33B vs 65B across tasks",
+    "min": 4
+   },
+   {
+    "stage": "format answer",
+    "min": 1
+   }
+  ],
+  "stage_sum_min": 9,
+  "reconcile": "Matches typical.",
+  "risks": "PDF extraction trouble (15%).",
+  "estimate_min": 9,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "OLMIS-1975",
+  "kind": "Front-end offline-capability bug requiring investigation of assets caching",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read issue, reproduce offline",
+    "min": 25
+   },
+   {
+    "stage": "find how icons are loaded",
+    "min": 25
+   },
+   {
+    "stage": "bundle font locally",
+    "min": 30
+   },
+   {
+    "stage": "test offline",
+    "min": 25
+   },
+   {
+    "stage": "review rework",
+    "min": 20
+   }
+  ],
+  "stage_sum_min": 125,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Service worker/caching complexities (30%).",
+  "estimate_min": 125,
+  "low_min": 50,
+  "high_min": 380
+ },
+ {
+  "item_id": "MGNLREST-160",
+  "kind": "Java refactor in REST framework with dependency injection design, tests",
+  "typical_min": 420,
+  "stages": [
+   {
+    "stage": "read issue, linked DEV-649",
+    "min": 30
+   },
+   {
+    "stage": "study NodeWriter and dispatch servlet",
+    "min": 40
+   },
+   {
+    "stage": "implement canonical format expander",
+    "min": 90
+   },
+   {
+    "stage": "register provider and inject",
+    "min": 60
+   },
+   {
+    "stage": "tests",
+    "min": 80
+   },
+   {
+    "stage": "review rework",
+    "min": 60
+   }
+  ],
+  "stage_sum_min": 360,
+  "reconcile": "Stage sum a bit below typical for design-heavy refactors with review.",
+  "risks": "Design disagreement and test breakage (35%).",
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 1000
+ },
+ {
+  "item_id": "CRUC-2174",
+  "kind": "Java bug fix with Hibernate HQL query error in legacy code",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read issue, find HQL query",
+    "min": 20
+   },
+   {
+    "stage": "reproduce in editor",
+    "min": 25
+   },
+   {
+    "stage": "fix query",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review rework",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 100,
+  "reconcile": "Close to typical; the stack trace points directly at the query.",
+  "risks": "Reproduction needs upload items data (25%).",
+  "estimate_min": 100,
+  "low_min": 40,
+  "high_min": 300
+ },
+ {
+  "item_id": "django__django-11138",
+  "kind": "Django DB backends timezone fix across MySQL, SQLite, Oracle with tests",
+  "typical_min": 150,
+  "stages": [
+   {
+    "stage": "read long issue, find operations code",
+    "min": 20
+   },
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "design fix to use database tz",
+    "min": 30
+   },
+   {
+    "stage": "implement across three backends",
+    "min": 35
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "run suite and review rework",
+    "min": 25
+   }
+  ],
+  "stage_sum_min": 155,
+  "reconcile": "Stage sum matches typical.",
+  "risks": "Backend-specific behaviours and hidden test details (35%).",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 450
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-9658",
+  "kind": "Sphinx autodoc mock bug requiring finding how mocked bases are rendered",
+  "typical_min": 120,
+  "stages": [
+   {
+    "stage": "read issue and set up",
+    "min": 15
+   },
+   {
+    "stage": "reproduce with mocked class",
+    "min": 20
+   },
+   {
+    "stage": "trace to mock module name handling",
+    "min": 30
+   },
+   {
+    "stage": "implement fix",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 20
+   },
+   {
+    "stage": "run suite",
+    "min": 15
+   }
+  ],
+  "stage_sum_min": 115,
+  "reconcile": "Matches typical.",
+  "risks": "Root cause in mock __name__ handling may be tricky (30%).",
+  "estimate_min": 115,
+  "low_min": 45,
+  "high_min": 340
+ },
+ {
+  "item_id": "vals_18",
+  "kind": "Financial analyst lookup of operating lease maturities from MSCI 10-K and share of total",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find 10-K lease maturity table",
+    "min": 8
+   },
+   {
+    "stage": "sum first three years",
+    "min": 4
+   },
+   {
+    "stage": "compute percentage",
+    "min": 3
+   },
+   {
+    "stage": "check and write",
+    "min": 3
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Close to typical.",
+  "risks": "Ambiguity on date and 10-K vs 10-Q (20%).",
+  "estimate_min": 20,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "vals_14",
+  "kind": "Financial analyst inventory turnover calculation for US Steel",
+  "typical_min": 20,
+  "stages": [
+   {
+    "stage": "find FY2024 10-K COGS and inventory",
+    "min": 8
+   },
+   {
+    "stage": "compute average inventory and turnover",
+    "min": 6
+   },
+   {
+    "stage": "check and write",
+    "min": 4
+   }
+  ],
+  "stage_sum_min": 18,
+  "reconcile": "Matches typical.",
+  "risks": "Definition ambiguity (average vs ending inventory) (20%).",
+  "estimate_min": 18,
+  "low_min": 9,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_12",
+  "kind": "Financial analyst lookup of director compensation in 3D Systems proxy",
+  "typical_min": 15,
+  "stages": [
+   {
+    "stage": "find proxy statement",
+    "min": 5
+   },
+   {
+    "stage": "locate director compensation table",
+    "min": 5
+   },
+   {
+    "stage": "sum total",
+    "min": 3
+   },
+   {
+    "stage": "check",
+    "min": 2
+   }
+  ],
+  "stage_sum_min": 15,
+  "reconcile": "Matches typical.",
+  "risks": "Need to hunt for the right proxy (20%).",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "vals_15",
+  "kind": "Financial analyst summary of preferred stock offering terms from KKR filing/press release",
+  "typical_min": 30,
+  "stages": [
+   {
+    "stage": "find prospectus supplement or 8-K",
+    "min": 8
+   },
+   {
+    "stage": "extract terms",
+    "min": 12
+   },
+   {
+    "stage": "verify and write summary",
+    "min": 10
+   }
+  ],
+  "stage_sum_min": 30,
+  "reconcile": "Matches typical.",
+  "risks": "Terms spread across several documents (25%).",
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 75
+ }
+]

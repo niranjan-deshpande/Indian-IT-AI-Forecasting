@@ -8,6 +8,9 @@ and a systematic bias largely cancels. First used blind on items with published 
 Coders: two Sonnet subagents and GPT-6.1 Terra; median of the three. Coders see the item text and
 a one-line description of the benchmark, never the published time, any AI result, or the model.
 
+Trial versions B to E (`benchmark_times_v*.md`) were tested on the calibration validation set in
+Nov 2026 (`../calibration/README.md`). None is adopted; this file is still the production prompt.
+
 ## Prompt
 
 ```
@@ -141,6 +144,14 @@ Output, per item:
 - `online_mind2web`: a task on a named live consumer website (find or filter listings, add
   specific options to a cart or booking); the worker completes it in a browser; done when the
   final page or answer meets every stated condition.
+- `officeval`: an office-document job: one or more Word, Excel, PowerPoint or PDF files (listed
+  under the instruction, not shown) and a written instruction to reformat, restructure, extract
+  from or otherwise rework them; done when the delivered files meet every stated requirement.
+- `metr_hcast`: a self-contained technical task on a Linux machine (debug a small library, a
+  short programming or data-analysis exercise, or answer a question from documents saved
+  locally); done when an automatic check of the result passes.
+- `jira_issue`: an issue from a software project's tracker (a bug report, improvement or task),
+  done by a developer who works on that project; done when the issue is resolved.
 
 ## v2: reference items (anchors)
 

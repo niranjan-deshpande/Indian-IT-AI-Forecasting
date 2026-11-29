@@ -1,0 +1,894 @@
+[
+ {
+  "item_id": "ZBX-24702",
+  "stages": [
+   {
+    "stage": "Read report and set up reproduction",
+    "min": 45
+   },
+   {
+    "stage": "Investigate timeout and version regression",
+    "min": 180
+   },
+   {
+    "stage": "Implement fix",
+    "min": 120
+   },
+   {
+    "stage": "Test report generation and regressions",
+    "min": 120
+   },
+   {
+    "stage": "Review and handover",
+    "min": 30
+   }
+  ],
+  "estimate_min": 495,
+  "low_min": 180,
+  "high_min": 1000
+ },
+ {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "stages": [
+   {
+    "stage": "Locate paper and reasoning results table",
+    "min": 5
+   },
+   {
+    "stage": "Compare model scores and check task names",
+    "min": 5
+   },
+   {
+    "stage": "Format and verify answer",
+    "min": 2
+   }
+  ],
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 25
+ },
+ {
+  "item_id": "CRUC-6086",
+  "stages": [
+   {
+    "stage": "Reproduce and locate popup implementation",
+    "min": 35
+   },
+   {
+    "stage": "Trace repository-type handling and change column display",
+    "min": 55
+   },
+   {
+    "stage": "Add and run tests for DVCS and other repositories",
+    "min": 55
+   },
+   {
+    "stage": "Review and handover",
+    "min": 15
+   }
+  ],
+  "estimate_min": 160,
+  "low_min": 75,
+  "high_min": 340
+ },
+ {
+  "item_id": "BAM-2293",
+  "stages": [
+   {
+    "stage": "Set up and reproduce Perforce repository change",
+    "min": 75
+   },
+   {
+    "stage": "Trace cleanup and old client-root state",
+    "min": 120
+   },
+   {
+    "stage": "Implement cleanup fix",
+    "min": 120
+   },
+   {
+    "stage": "Test repository changes and cleanup regressions",
+    "min": 120
+   },
+   {
+    "stage": "Review and handover",
+    "min": 30
+   }
+  ],
+  "estimate_min": 465,
+  "low_min": 210,
+  "high_min": 960
+ },
+ {
+  "item_id": "scikit-learn__scikit-learn-14053",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect export_text",
+    "min": 25
+   },
+   {
+    "stage": "Diagnose indexing and implement fix",
+    "min": 40
+   },
+   {
+    "stage": "Add regression tests and run relevant suite",
+    "min": 45
+   },
+   {
+    "stage": "Review changes",
+    "min": 10
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 50,
+  "high_min": 240
+ },
+ {
+  "item_id": "CRUC-2174",
+  "stages": [
+   {
+    "stage": "Reproduce upload review edit failure",
+    "min": 40
+   },
+   {
+    "stage": "Trace Hibernate query and determine correction",
+    "min": 45
+   },
+   {
+    "stage": "Fix query and add regression coverage",
+    "min": 60
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 80,
+  "high_min": 360
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-9658",
+  "stages": [
+   {
+    "stage": "Create minimal mocked-inheritance reproduction",
+    "min": 45
+   },
+   {
+    "stage": "Investigate mock metadata and base rendering",
+    "min": 100
+   },
+   {
+    "stage": "Implement correction",
+    "min": 70
+   },
+   {
+    "stage": "Add and run autodoc regression tests",
+    "min": 75
+   },
+   {
+    "stage": "Review changes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 305,
+  "low_min": 140,
+  "high_min": 600
+ },
+ {
+  "item_id": "MAGNOLIA-6741",
+  "stages": [
+   {
+    "stage": "Locate original fix and assess 5.4 compatibility",
+    "min": 45
+   },
+   {
+    "stage": "Backport and resolve differences",
+    "min": 100
+   },
+   {
+    "stage": "Test module removal, reinstallation and startup",
+    "min": 100
+   },
+   {
+    "stage": "Review and handover",
+    "min": 25
+   }
+  ],
+  "estimate_min": 270,
+  "low_min": 100,
+  "high_min": 540
+ },
+ {
+  "item_id": "MGNLUI-6693",
+  "stages": [
+   {
+    "stage": "Reproduce language differences in both UIs",
+    "min": 60
+   },
+   {
+    "stage": "Trace locale selection and related behavior",
+    "min": 120
+   },
+   {
+    "stage": "Implement consistent fallback behavior",
+    "min": 100
+   },
+   {
+    "stage": "Test apps, languages and regressions",
+    "min": 120
+   },
+   {
+    "stage": "Review and handover",
+    "min": 25
+   }
+  ],
+  "estimate_min": 425,
+  "low_min": 180,
+  "high_min": 850
+ },
+ {
+  "item_id": "sympy__sympy-17630",
+  "stages": [
+   {
+    "stage": "Reproduce and trace scalar zero creation",
+    "min": 45
+   },
+   {
+    "stage": "Determine shape-preserving fix and implement it",
+    "min": 90
+   },
+   {
+    "stage": "Add block multiplication and zero-matrix tests",
+    "min": 60
+   },
+   {
+    "stage": "Run relevant tests and review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 225,
+  "low_min": 100,
+  "high_min": 450
+ },
+ {
+  "item_id": "sympy__sympy-15599",
+  "stages": [
+   {
+    "stage": "Inspect suggested patch and existing simplification",
+    "min": 30
+   },
+   {
+    "stage": "Apply or adapt fix",
+    "min": 30
+   },
+   {
+    "stage": "Test integer assumptions and modulo edge cases",
+    "min": 60
+   },
+   {
+    "stage": "Run suite and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "CRUC-4710",
+  "stages": [
+   {
+    "stage": "Reproduce comment creation outside HTTP context",
+    "min": 60
+   },
+   {
+    "stage": "Trace rendering and context dependencies",
+    "min": 120
+   },
+   {
+    "stage": "Implement context-safe rendering",
+    "min": 120
+   },
+   {
+    "stage": "Test plugin and normal request paths",
+    "min": 120
+   },
+   {
+    "stage": "Review and handover",
+    "min": 30
+   }
+  ],
+  "estimate_min": 450,
+  "low_min": 200,
+  "high_min": 900
+ },
+ {
+  "item_id": "FOLIO-958",
+  "stages": [
+   {
+    "stage": "Inspect build configuration and reproduce upload failure",
+    "min": 60
+   },
+   {
+    "stage": "Investigate Packer, network and Vagrant Cloud behavior",
+    "min": 150
+   },
+   {
+    "stage": "Implement and configure resolution",
+    "min": 90
+   },
+   {
+    "stage": "Verify build and upload",
+    "min": 75
+   },
+   {
+    "stage": "Document and hand over",
+    "min": 25
+   }
+  ],
+  "estimate_min": 400,
+  "low_min": 150,
+  "high_min": 850
+ },
+ {
+  "item_id": "OLMIS-5242",
+  "stages": [
+   {
+    "stage": "Reproduce rejection and approval workflow",
+    "min": 60
+   },
+   {
+    "stage": "Locate rejection state handling",
+    "min": 35
+   },
+   {
+    "stage": "Reset supervisory node and add tests",
+    "min": 65
+   },
+   {
+    "stage": "Verify normal and emergency workflows",
+    "min": 65
+   },
+   {
+    "stage": "Review and handover",
+    "min": 15
+   }
+  ],
+  "estimate_min": 240,
+  "low_min": 100,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-25584",
+  "stages": [
+   {
+    "stage": "Set up VMware monitoring and reproduce regression",
+    "min": 90
+   },
+   {
+    "stage": "Investigate version changes and collector behavior",
+    "min": 240
+   },
+   {
+    "stage": "Implement fix",
+    "min": 150
+   },
+   {
+    "stage": "Test utilization, data collection and regressions",
+    "min": 150
+   },
+   {
+    "stage": "Review and handover",
+    "min": 30
+   }
+  ],
+  "estimate_min": 660,
+  "low_min": 240,
+  "high_min": 1440
+ },
+ {
+  "item_id": "ZBX-26539",
+  "stages": [
+   {
+    "stage": "Reproduce and locate tooltip rendering",
+    "min": 35
+   },
+   {
+    "stage": "Correct tooltip content or rendering",
+    "min": 45
+   },
+   {
+    "stage": "Test dropdown and related tooltips",
+    "min": 50
+   },
+   {
+    "stage": "Review and handover",
+    "min": 15
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_32",
+  "stages": [
+   {
+    "stage": "Find Boeing 2024 debt and income figures",
+    "min": 20
+   },
+   {
+    "stage": "Determine interest and tax assumptions",
+    "min": 15
+   },
+   {
+    "stage": "Calculate dollar and percentage impact",
+    "min": 10
+   },
+   {
+    "stage": "Check calculations and cite sources",
+    "min": 10
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 110
+ },
+ {
+  "item_id": "BAM-658",
+  "stages": [
+   {
+    "stage": "Locate and reproduce dropdown ordering",
+    "min": 25
+   },
+   {
+    "stage": "Implement case-insensitive sort",
+    "min": 25
+   },
+   {
+    "stage": "Add tests and verify ordering",
+    "min": 35
+   },
+   {
+    "stage": "Review and handover",
+    "min": 10
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 40,
+  "high_min": 190
+ },
+ {
+  "item_id": "vals_00",
+  "stages": [
+   {
+    "stage": "Locate relevant filings and merger disclosures",
+    "min": 20
+   },
+   {
+    "stage": "Identify operational effects and management response",
+    "min": 20
+   },
+   {
+    "stage": "Write and verify sourced summary",
+    "min": 15
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 110
+ },
+ {
+  "item_id": "psf__requests-6028",
+  "stages": [
+   {
+    "stage": "Set up authenticated proxy reproduction",
+    "min": 60
+   },
+   {
+    "stage": "Trace Python and proxy authentication behavior",
+    "min": 120
+   },
+   {
+    "stage": "Implement compatibility fix",
+    "min": 90
+   },
+   {
+    "stage": "Add proxy regression tests and run suite",
+    "min": 90
+   },
+   {
+    "stage": "Review changes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 380,
+  "low_min": 160,
+  "high_min": 780
+ },
+ {
+  "item_id": "django__django-15629",
+  "stages": [
+   {
+    "stage": "Reproduce collation failure and inspect migration SQL",
+    "min": 60
+   },
+   {
+    "stage": "Trace foreign-key type and schema alteration logic",
+    "min": 120
+   },
+   {
+    "stage": "Implement collation propagation",
+    "min": 120
+   },
+   {
+    "stage": "Add migration and backend regression tests",
+    "min": 120
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 450,
+  "low_min": 200,
+  "high_min": 900
+ },
+ {
+  "item_id": "vals_41",
+  "stages": [
+   {
+    "stage": "Choose comparable competitors and locate FY24 figures",
+    "min": 25
+   },
+   {
+    "stage": "Calculate payout ratios consistently",
+    "min": 20
+   },
+   {
+    "stage": "Rank, check and cite results",
+    "min": 15
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_44",
+  "stages": [
+   {
+    "stage": "Locate Airbnb 2024 filing and cash-flow adjustment",
+    "min": 12
+   },
+   {
+    "stage": "Verify amount and period",
+    "min": 8
+   },
+   {
+    "stage": "Provide sourced answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "write-compressor",
+  "stages": [
+   {
+    "stage": "Inspect decompressor format and input data",
+    "min": 75
+   },
+   {
+    "stage": "Design and implement compatible encoder",
+    "min": 180
+   },
+   {
+    "stage": "Improve compression to meet size limit",
+    "min": 150
+   },
+   {
+    "stage": "Round-trip test and verify output size",
+    "min": 45
+   }
+  ],
+  "estimate_min": 450,
+  "low_min": 180,
+  "high_min": 1000
+ },
+ {
+  "item_id": "FE-3043",
+  "stages": [
+   {
+    "stage": "Set up Mac Chrome and reproduce rendering issue",
+    "min": 60
+   },
+   {
+    "stage": "Investigate initial layout and resize behavior",
+    "min": 120
+   },
+   {
+    "stage": "Implement rendering fix",
+    "min": 75
+   },
+   {
+    "stage": "Test browsers and source views",
+    "min": 90
+   },
+   {
+    "stage": "Review and handover",
+    "min": 20
+   }
+  ],
+  "estimate_min": 365,
+  "low_min": 150,
+  "high_min": 750
+ },
+ {
+  "item_id": "django__django-9296",
+  "stages": [
+   {
+    "stage": "Inspect paginator and existing tests",
+    "min": 15
+   },
+   {
+    "stage": "Implement iterator",
+    "min": 10
+   },
+   {
+    "stage": "Add tests and documentation",
+    "min": 35
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 75,
+  "low_min": 35,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_18",
+  "stages": [
+   {
+    "stage": "Find MSCI lease maturity disclosure",
+    "min": 15
+   },
+   {
+    "stage": "Sum next three years and calculate percentage",
+    "min": 15
+   },
+   {
+    "stage": "Check units, period and source",
+    "min": 10
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 80
+ },
+ {
+  "item_id": "cobol-modernization",
+  "stages": [
+   {
+    "stage": "Inspect COBOL, file layouts and execution environment",
+    "min": 120
+   },
+   {
+    "stage": "Map business logic and byte-level file semantics",
+    "min": 180
+   },
+   {
+    "stage": "Implement Python equivalent",
+    "min": 300
+   },
+   {
+    "stage": "Build varied fixtures and compare COBOL outputs",
+    "min": 240
+   },
+   {
+    "stage": "Fix discrepancies and perform final checks",
+    "min": 120
+   }
+  ],
+  "estimate_min": 960,
+  "low_min": 360,
+  "high_min": 2100
+ },
+ {
+  "item_id": "PAGES-240",
+  "stages": [
+   {
+    "stage": "Review migration guidelines and app configuration",
+    "min": 35
+   },
+   {
+    "stage": "Set app group, position and legacy visibility",
+    "min": 45
+   },
+   {
+    "stage": "Adjust columns and sizing",
+    "min": 50
+   },
+   {
+    "stage": "Verify migrated and legacy app behavior",
+    "min": 60
+   },
+   {
+    "stage": "Review and handover",
+    "min": 15
+   }
+  ],
+  "estimate_min": 205,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "compile-compcert",
+  "stages": [
+   {
+    "stage": "Inspect environment and build requirements",
+    "min": 30
+   },
+   {
+    "stage": "Obtain source and configure dependencies and target",
+    "min": 75
+   },
+   {
+    "stage": "Build and troubleshoot",
+    "min": 90
+   },
+   {
+    "stage": "Verify compiler with sample programs",
+    "min": 30
+   }
+  ],
+  "estimate_min": 225,
+  "low_min": 70,
+  "high_min": 540
+ },
+ {
+  "item_id": "OLMIS-4743",
+  "stages": [
+   {
+    "stage": "Inspect example pipeline and cce-ui build",
+    "min": 45
+   },
+   {
+    "stage": "Write Jenkinsfile and branch publishing conditions",
+    "min": 100
+   },
+   {
+    "stage": "Configure multibranch Jenkins job and credentials",
+    "min": 75
+   },
+   {
+    "stage": "Test stages, branch gating and downstream trigger",
+    "min": 120
+   },
+   {
+    "stage": "Review and document",
+    "min": 20
+   }
+  ],
+  "estimate_min": 360,
+  "low_min": 150,
+  "high_min": 720
+ },
+ {
+  "item_id": "ZBX-26410",
+  "stages": [
+   {
+    "stage": "Set up HA reproduction and observe failover",
+    "min": 100
+   },
+   {
+    "stage": "Trace state transitions and race conditions",
+    "min": 240
+   },
+   {
+    "stage": "Implement safe recovery and fencing behavior",
+    "min": 210
+   },
+   {
+    "stage": "Test failover, recovery and concurrency regressions",
+    "min": 210
+   },
+   {
+    "stage": "Review and handover",
+    "min": 40
+   }
+  ],
+  "estimate_min": 800,
+  "low_min": 360,
+  "high_min": 1680
+ },
+ {
+  "item_id": "django__django-14311",
+  "stages": [
+   {
+    "stage": "Reproduce module and package launch cases",
+    "min": 35
+   },
+   {
+    "stage": "Trace autoreloader argument reconstruction",
+    "min": 50
+   },
+   {
+    "stage": "Implement detection fix",
+    "min": 45
+   },
+   {
+    "stage": "Add tests for launch variants and run suite",
+    "min": 60
+   },
+   {
+    "stage": "Review changes",
+    "min": 10
+   }
+  ],
+  "estimate_min": 200,
+  "low_min": 90,
+  "high_min": 400
+ },
+ {
+  "item_id": "django__django-16032",
+  "stages": [
+   {
+    "stage": "Reproduce subquery error and inspect generated SQL",
+    "min": 40
+   },
+   {
+    "stage": "Trace annotations, aliases and selected fields",
+    "min": 100
+   },
+   {
+    "stage": "Implement selection-clearing fix",
+    "min": 75
+   },
+   {
+    "stage": "Add regression and related query tests",
+    "min": 75
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 310,
+  "low_min": 140,
+  "high_min": 620
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "stages": [
+   {
+    "stage": "Run tests and inspect library",
+    "min": 30
+   },
+   {
+    "stage": "Diagnose failures and related code paths",
+    "min": 90
+   },
+   {
+    "stage": "Implement fixes",
+    "min": 120
+   },
+   {
+    "stage": "Run tests, investigate remaining failures and refine",
+    "min": 90
+   },
+   {
+    "stage": "Review final changes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 345,
+  "low_min": 120,
+  "high_min": 750
+ }
+]

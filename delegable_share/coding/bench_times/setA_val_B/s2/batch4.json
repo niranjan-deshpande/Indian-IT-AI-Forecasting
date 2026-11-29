@@ -1,0 +1,926 @@
+[
+ {
+  "item_id": "BAM-5783",
+  "stages": [
+   {
+    "stage": "read trace, locate line 133",
+    "min": 15
+   },
+   {
+    "stage": "work out which null and how it arises",
+    "min": 45
+   },
+   {
+    "stage": "reproduce/unit test",
+    "min": 40
+   },
+   {
+    "stage": "fix and null-safe handling",
+    "min": 20
+   },
+   {
+    "stage": "run tests, review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 75,
+  "high_min": 300
+ },
+ {
+  "item_id": "OLMIS-4236",
+  "stages": [
+   {
+    "stage": "read error, open migration",
+    "min": 10
+   },
+   {
+    "stage": "set up db with 3.2 data to reproduce",
+    "min": 30
+   },
+   {
+    "stage": "rewrite migration (add nullable, backfill, set not null)",
+    "min": 35
+   },
+   {
+    "stage": "test on existing and fresh db",
+    "min": 30
+   },
+   {
+    "stage": "PR and review fixes",
+    "min": 25
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "FE-4220",
+  "stages": [
+   {
+    "stage": "read report, set up LDAP/JIRA sync or equivalent",
+    "min": 60
+   },
+   {
+    "stage": "find group-association code path and case handling",
+    "min": 60
+   },
+   {
+    "stage": "fix lowercase normalisation",
+    "min": 30
+   },
+   {
+    "stage": "test and regression checks",
+    "min": 45
+   },
+   {
+    "stage": "review/handover",
+    "min": 25
+   }
+  ],
+  "estimate_min": 220,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-26586",
+  "stages": [
+   {
+    "stage": "read report, set up Windows mingw build",
+    "min": 40
+   },
+   {
+    "stage": "find where rc defines are generated in makefile",
+    "min": 40
+   },
+   {
+    "stage": "fix version-define quoting",
+    "min": 25
+   },
+   {
+    "stage": "rebuild and verify plugins",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "stages": [
+   {
+    "stage": "read task, probe inputs of varying length",
+    "min": 15
+   },
+   {
+    "stage": "test candidate hypotheses",
+    "min": 20
+   },
+   {
+    "stage": "confirm and submit",
+    "min": 5
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 90
+ },
+ {
+  "item_id": "django__django-15503",
+  "stages": [
+   {
+    "stage": "read issue, reproduce on sqlite",
+    "min": 20
+   },
+   {
+    "stage": "find KeyTransform has_key lookup code",
+    "min": 25
+   },
+   {
+    "stage": "fix numeric key handling for sqlite/mysql/oracle",
+    "min": 35
+   },
+   {
+    "stage": "write tests",
+    "min": 20
+   },
+   {
+    "stage": "run test suite and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "sympy__sympy-13878",
+  "stages": [
+   {
+    "stage": "read issue, study stats module",
+    "min": 30
+   },
+   {
+    "stage": "implement _cdf for ~13 distributions with formulas",
+    "min": 150
+   },
+   {
+    "stage": "debug hangs/edge cases",
+    "min": 60
+   },
+   {
+    "stage": "write tests via differentiate-vs-pdf",
+    "min": 60
+   },
+   {
+    "stage": "run test suite, review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 340,
+  "low_min": 240,
+  "high_min": 720
+ },
+ {
+  "item_id": "django__django-14238",
+  "stages": [
+   {
+    "stage": "read, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "find AutoFieldMeta subclass check",
+    "min": 15
+   },
+   {
+    "stage": "fix _subclasses and subclasscheck",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 15
+   },
+   {
+    "stage": "run tests, review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 75,
+  "low_min": 35,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_47",
+  "stages": [
+   {
+    "stage": "find Q4 2024 results and prior guidance",
+    "min": 25
+   },
+   {
+    "stage": "compare metrics",
+    "min": 15
+   },
+   {
+    "stage": "write answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 90
+ },
+ {
+  "item_id": "django__django-15629",
+  "stages": [
+   {
+    "stage": "read, set up mysql-like schema tests",
+    "min": 25
+   },
+   {
+    "stage": "trace schema editor FK alter logic",
+    "min": 40
+   },
+   {
+    "stage": "implement collation propagation to related fields",
+    "min": 45
+   },
+   {
+    "stage": "tests",
+    "min": 35
+   },
+   {
+    "stage": "run suite, review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 175,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "MGNLUI-4457",
+  "stages": [
+   {
+    "stage": "read ticket, inspect design",
+    "min": 15
+   },
+   {
+    "stage": "find field styles and disabled state CSS",
+    "min": 25
+   },
+   {
+    "stage": "implement opacity 40%",
+    "min": 15
+   },
+   {
+    "stage": "check across field types in browser",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 45,
+  "high_min": 180
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "stages": [
+   {
+    "stage": "read ticket",
+    "min": 10
+   },
+   {
+    "stage": "find find-bar group label code",
+    "min": 20
+   },
+   {
+    "stage": "apply CSS text-transform",
+    "min": 15
+   },
+   {
+    "stage": "browser check",
+    "min": 15
+   },
+   {
+    "stage": "review/handover",
+    "min": 10
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 30,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_41",
+  "stages": [
+   {
+    "stage": "pull KO dividends and EPS/net income",
+    "min": 20
+   },
+   {
+    "stage": "identify competitors, pull their data",
+    "min": 40
+   },
+   {
+    "stage": "compute and rank",
+    "min": 15
+   },
+   {
+    "stage": "write up",
+    "min": 10
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 45,
+  "high_min": 150
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "stages": [
+   {
+    "stage": "probe pairs of integers",
+    "min": 10
+   },
+   {
+    "stage": "test hypotheses",
+    "min": 10
+   },
+   {
+    "stage": "submit",
+    "min": 3
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 8,
+  "high_min": 45
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11510",
+  "stages": [
+   {
+    "stage": "read, reproduce",
+    "min": 25
+   },
+   {
+    "stage": "trace include directive and source-read",
+    "min": 45
+   },
+   {
+    "stage": "implement fix",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "run suite, review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "compile-compcert",
+  "stages": [
+   {
+    "stage": "read task, check environment",
+    "min": 10
+   },
+   {
+    "stage": "install Coq/OCaml/menhir deps with right versions",
+    "min": 35
+   },
+   {
+    "stage": "fetch source, configure arch",
+    "min": 15
+   },
+   {
+    "stage": "build (active time, fix errors)",
+    "min": 30
+   },
+   {
+    "stage": "verify ccomp works",
+    "min": 10
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 45,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_46",
+  "stages": [
+   {
+    "stage": "find Q1 2024 guidance for Q3 volume",
+    "min": 20
+   },
+   {
+    "stage": "find Q3 actual",
+    "min": 15
+   },
+   {
+    "stage": "compute percent vs midpoint",
+    "min": 10
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 75
+ },
+ {
+  "item_id": "bn-fit-modify",
+  "stages": [
+   {
+    "stage": "read task, explore data",
+    "min": 15
+   },
+   {
+    "stage": "structure learning, find 6-edge DAG",
+    "min": 35
+   },
+   {
+    "stage": "fit BN, do intervention",
+    "min": 30
+   },
+   {
+    "stage": "sample and save outputs",
+    "min": 15
+   },
+   {
+    "stage": "check formats",
+    "min": 10
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 45,
+  "high_min": 180
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "stages": [
+   {
+    "stage": "read, reproduce intermittent hang",
+    "min": 40
+   },
+   {
+    "stage": "find loading modal/error handling code",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "retest repeatedly",
+    "min": 25
+   },
+   {
+    "stage": "PR/review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "django__django-11400",
+  "stages": [
+   {
+    "stage": "read, locate filters.py",
+    "min": 15
+   },
+   {
+    "stage": "implement ordering fallback",
+    "min": 25
+   },
+   {
+    "stage": "related-only ordering",
+    "min": 15
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "run suite, review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 50,
+  "high_min": 180
+ },
+ {
+  "item_id": "vals_01",
+  "stages": [
+   {
+    "stage": "find Netflix ARPU data 2019-2024",
+    "min": 25
+   },
+   {
+    "stage": "compute change/CAGR",
+    "min": 10
+   },
+   {
+    "stage": "write answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 20,
+  "high_min": 75
+ },
+ {
+  "item_id": "ZBX-26056",
+  "stages": [
+   {
+    "stage": "read, set up autoregistration scenario",
+    "min": 60
+   },
+   {
+    "stage": "trace C code for failed transaction/error message",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 35
+   },
+   {
+    "stage": "test",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 210,
+  "low_min": 100,
+  "high_min": 400
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-7590",
+  "stages": [
+   {
+    "stage": "read, study cpp domain parser",
+    "min": 45
+   },
+   {
+    "stage": "implement UDL parsing for literals",
+    "min": 90
+   },
+   {
+    "stage": "tests",
+    "min": 40
+   },
+   {
+    "stage": "debug edge cases",
+    "min": 30
+   },
+   {
+    "stage": "run suite, review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 240,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "django__django-11163",
+  "stages": [
+   {
+    "stage": "read, locate model_to_dict",
+    "min": 10
+   },
+   {
+    "stage": "change condition",
+    "min": 5
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "run tests, review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 70
+ },
+ {
+  "item_id": "kv-store-grpc",
+  "stages": [
+   {
+    "stage": "read task",
+    "min": 5
+   },
+   {
+    "stage": "install grpc packages",
+    "min": 8
+   },
+   {
+    "stage": "write proto and generate",
+    "min": 8
+   },
+   {
+    "stage": "write server",
+    "min": 10
+   },
+   {
+    "stage": "run and test with client",
+    "min": 12
+   }
+  ],
+  "estimate_min": 43,
+  "low_min": 20,
+  "high_min": 70
+ },
+ {
+  "item_id": "django__django-15569",
+  "stages": [
+   {
+    "stage": "read, locate",
+    "min": 10
+   },
+   {
+    "stage": "add cache clear",
+    "min": 5
+   },
+   {
+    "stage": "adjust test",
+    "min": 15
+   },
+   {
+    "stage": "run tests, review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 75
+ },
+ {
+  "item_id": "MGNLFE-100",
+  "stages": [
+   {
+    "stage": "read, set up react example",
+    "min": 40
+   },
+   {
+    "stage": "investigate editor context update bubbling",
+    "min": 50
+   },
+   {
+    "stage": "implement fix",
+    "min": 35
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 75,
+  "high_min": 300
+ },
+ {
+  "item_id": "BAM-4212",
+  "stages": [
+   {
+    "stage": "read trace, set up functional test env",
+    "min": 45
+   },
+   {
+    "stage": "find classpath/dependency cause",
+    "min": 50
+   },
+   {
+    "stage": "add or exclude dependency",
+    "min": 25
+   },
+   {
+    "stage": "run functional tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 165,
+  "low_min": 75,
+  "high_min": 300
+ },
+ {
+  "item_id": "cobol-modernization",
+  "stages": [
+   {
+    "stage": "read cobol program",
+    "min": 30
+   },
+   {
+    "stage": "set up gnucobol, run baseline",
+    "min": 20
+   },
+   {
+    "stage": "write python replicating logic and fixed-width formats",
+    "min": 70
+   },
+   {
+    "stage": "compare outputs, debug mismatches",
+    "min": 50
+   },
+   {
+    "stage": "edge cases",
+    "min": 20
+   }
+  ],
+  "estimate_min": 190,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "MGNLUI-3440",
+  "stages": [
+   {
+    "stage": "read, find activation status rendering",
+    "min": 25
+   },
+   {
+    "stage": "implement text status or alt text",
+    "min": 40
+   },
+   {
+    "stage": "i18n keys",
+    "min": 20
+   },
+   {
+    "stage": "test in browser",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "UIIN-57",
+  "stages": [
+   {
+    "stage": "read, clarify with design/dev",
+    "min": 20
+   },
+   {
+    "stage": "add location filter to search UI",
+    "min": 60
+   },
+   {
+    "stage": "wire to backend locations list",
+    "min": 40
+   },
+   {
+    "stage": "tests",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 175,
+  "low_min": 90,
+  "high_min": 330
+ },
+ {
+  "item_id": "OLMIS-4473",
+  "stages": [
+   {
+    "stage": "read trace",
+    "min": 10
+   },
+   {
+    "stage": "reproduce with old data",
+    "min": 30
+   },
+   {
+    "stage": "fix null handling in OrderDto",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 25
+   },
+   {
+    "stage": "PR/review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 50,
+  "high_min": 180
+ },
+ {
+  "item_id": "MGNLUI-5956",
+  "stages": [
+   {
+    "stage": "read ticket",
+    "min": 10
+   },
+   {
+    "stage": "find dialog definition and width CSS",
+    "min": 30
+   },
+   {
+    "stage": "add wide property to definition",
+    "min": 25
+   },
+   {
+    "stage": "styles for wide mode",
+    "min": 30
+   },
+   {
+    "stage": "tests and browser check",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 70,
+  "high_min": 260
+ },
+ {
+  "item_id": "vals_37",
+  "stages": [
+   {
+    "stage": "find Q3'24 guidance",
+    "min": 20
+   },
+   {
+    "stage": "find Q4'24 actuals and gross bookings",
+    "min": 20
+   },
+   {
+    "stage": "compute margin and bps diff",
+    "min": 10
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 90
+ },
+ {
+  "item_id": "django__django-13344",
+  "stages": [
+   {
+    "stage": "read, reproduce with asgi",
+    "min": 25
+   },
+   {
+    "stage": "trace middleware handling in base handler",
+    "min": 35
+   },
+   {
+    "stage": "fix coroutine adaptation",
+    "min": 30
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "run suite, review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 70,
+  "high_min": 260
+ }
+]

@@ -1,0 +1,67 @@
+# Delegable share
+
+The share of an occupation's working hours that a firm would save by handing work to an AI agent
+instead of having a person do it with AI help. The project goal and the four-step argument are in
+the [repo README](../README.md). This file says where things stand and where each thing lives.
+
+## Where things stand (29 Nov 2026)
+
+| Step of the argument | Status | Where |
+|--|--|--|
+| 1. The model | Written and running. The running model differs from the spec in a few places (see the note at the top of `SPEC.md`). A small pilot found that results for one task can swing by 30 points depending on which benchmark it is matched to. | `SPEC.md`, `DECISIONS.md`, `calibration/unit_definitions/` |
+| 2. Reliability of LLM inputs | Human time is tested on a validation set: the coders rank items about as well as human forecasters, but their level differs by kind of work by a factor of about 2. Review time, benchmark match and unit type are not yet tested. The test set is untouched. | `calibration/README.md` |
+| 3. Predictions | 79 occupations coded (3 pilot, 10 + 7 IT/BPO, 16 comparison, 43 across the economy), snapshot of 10 Nov 2026. To be re-run once the time prompt is settled. | `page_text.md`, `coding/stage2/*/delegable/` |
+| 4. Empirical validation | One exploratory pass against the Anthropic Economic Index: our measure predicts which tasks are used about as well as a "done at a computer" flag, and a little worse than Eloundou's score. The test over time has not been run. | `calibration/aei/NOTE.md` |
+
+## How the model uses the inputs
+
+A work item taking a person `h` hours is delegated when `π(h)(1−κ)h > a + b·h`: the expected hours
+saved exceed the review hours. `π` is the chance the output is accepted. It depends on `h` relative
+to the horizon `H` of the benchmark the item is matched to (the task length at which an AI model
+succeeds half the time).
+
+Sources of the inputs:
+
+- **Data:** benchmark scores and their dates, the O\*NET task list and importance ratings.
+- **Mixed:** each benchmark's horizon. Scores are data, but the horizon's scale comes from the
+  coders' estimates of how long a person takes on the benchmark's items.
+- **Set by us from published studies:** steepness of the success curve (0.84), the saving from AI
+  assistance by domain (κ), the context multipliers (1, 3, 10), reviewer strictness (ρ), and the
+  two live-service parameters (placeholders).
+- **LLM-coded:** the units of work and their types, time shares, duplicates, human time per work
+  item, review time, context category, domain, the benchmark match, and human time per benchmark
+  item.
+
+Human time enters through the ratio `h / H`, and both parts come from the same coders. A bias
+common to all kinds of work cancels; a bias that differs between the work item and its benchmark
+does not. This is why the calibration work judges results by kind of work.
+
+## Files
+
+| Path | What it is |
+|--|--|
+| `SPEC.md` | The model and plan as written on 9 Nov (v2). Read with the status note at its top. |
+| `DECISIONS.md` | Dated log of every change since the spec, newest first. The authority on what the pipeline does now. |
+| `PILOT_LESSONS.md` | Condensed lessons from the three-occupation pilot, with the pipeline table. |
+| `page_text.md`, `page_text_long.md` | Text of the published results page and its longer version. |
+| `prompts/` | Coder instructions. `RUNNING.md` says how coders are run. `benchmark_times_v{B..E}.md` are trial versions from the calibration work, none adopted. The two `.tex` files are prompt drafts for the note to Andrei. |
+| `scripts/` | Pipeline code (units, features and match, benchmark item times, horizons, D and S, page build). |
+| `data/` | O\*NET task lists for each occupation set, with Eloundou labels. |
+| `benchmarks/` | Benchmark catalog, per-benchmark data and sources, fitted horizons (`HORIZONS.md`). |
+| `coding/` | Raw coder outputs and combined tables by stage and run. `openai_ledger.jsonl` logs every OpenAI call. |
+| `calibration/` | Tests of the LLM inputs against ground truth, and of the output against the Economic Index. |
+
+## Rebuilding
+
+Run from the repo root.
+
+- D and S for a run: `python3 delegable_share/scripts/delegable.py <run> [units_csv]` (runs: `pilot_v4c`, `bpo_v1`, `comp_v1`, `more_v1`; the units table defaults to the pilot's, so pass the run's own `coding/stage1/<run>_final/` table for the others).
+- Results page: `python3 delegable_share/scripts/build_page.py pilot_v4c bpo_v1 comp_v1 more_v1`. All four run names are needed. The builder borrows its template and helpers from `archive/03_health_check/` and `archive/01_pilot/`.
+- Calibration tables: see `calibration/README.md`.
+
+## Rules for LLM coding
+
+- Coders run as Claude subagents (Sonnet by default, Opus for adjudication), never the session's own model.
+- OpenAI calls go through `scripts/openai_client.py` (ledger, $80 project cap); GPT-6.1 Terra or Sol only.
+- Benchmark items about security exploits are excluded.
+- The calibration test set is not shown to any coder until the prompt is final.

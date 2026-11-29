@@ -1,0 +1,910 @@
+[
+ {
+  "item_id": "vals_38",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find recent earnings releases and outlook sections",
+    "min": 8
+   },
+   {
+    "stage": "list guided metrics across several quarters",
+    "min": 10
+   },
+   {
+    "stage": "write up",
+    "min": 4
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 15,
+  "high_min": 40
+ },
+ {
+  "item_id": "metr_local_research__atari_epochs",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find PPO paper locally and locate Atari hyperparameter table",
+    "min": 3
+   },
+   {
+    "stage": "confirm figure and format answer",
+    "min": 1
+   }
+  ],
+  "estimate_min": 5,
+  "low_min": 3,
+  "high_min": 12
+ },
+ {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "stages": [
+   {
+    "stage": "read library and run tests",
+    "min": 8
+   },
+   {
+    "stage": "diagnose failures",
+    "min": 15
+   },
+   {
+    "stage": "fix multiple bugs",
+    "min": 20
+   },
+   {
+    "stage": "rerun and verify",
+    "min": 7
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 25,
+  "high_min": 90
+ },
+ {
+  "item_id": "vals_05",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find 2025 capex guidance for AMZN, META, GOOG",
+    "min": 12
+   },
+   {
+    "stage": "compare and write answer",
+    "min": 4
+   }
+  ],
+  "estimate_min": 17,
+  "low_min": 10,
+  "high_min": 35
+ },
+ {
+  "item_id": "FE-4220",
+  "stages": [
+   {
+    "stage": "read issue and set up",
+    "min": 15
+   },
+   {
+    "stage": "locate username/group sync code, reproduce",
+    "min": 40
+   },
+   {
+    "stage": "fix case handling",
+    "min": 30
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   },
+   {
+    "stage": "write up",
+    "min": 5
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11510",
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 20
+   },
+   {
+    "stage": "trace include directive and source-read handling",
+    "min": 45
+   },
+   {
+    "stage": "implement fix",
+    "min": 35
+   },
+   {
+    "stage": "add test, run suite",
+    "min": 30
+   },
+   {
+    "stage": "review fixes",
+    "min": 10
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "django__django-16032",
+  "stages": [
+   {
+    "stage": "read ticket, add test, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "trace alias/annotate in subquery select clearing",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "run test suite",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 45,
+  "high_min": 180
+ },
+ {
+  "item_id": "ZBX-26586",
+  "stages": [
+   {
+    "stage": "read report, set up Windows build",
+    "min": 25
+   },
+   {
+    "stage": "inspect resource.rc and Makefile defines",
+    "min": 25
+   },
+   {
+    "stage": "fix quoting/define handling",
+    "min": 25
+   },
+   {
+    "stage": "test across plugins",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "django__django-15503",
+  "stages": [
+   {
+    "stage": "read ticket, write test, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "investigate KeyTransform has_key on sqlite/mysql/oracle",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test and run suite",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "OLMIS-844",
+  "stages": [
+   {
+    "stage": "read issue, set up service and tests",
+    "min": 25
+   },
+   {
+    "stage": "find which tests leave data and reproduce order dependence",
+    "min": 60
+   },
+   {
+    "stage": "add cleanup",
+    "min": 40
+   },
+   {
+    "stage": "run full integration suite",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 160,
+  "low_min": 90,
+  "high_min": 400
+ },
+ {
+  "item_id": "vals_45",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "read 10-K, 10-Qs and press releases for acquisitions",
+    "min": 30
+   },
+   {
+    "stage": "analyze revenue mix",
+    "min": 20
+   },
+   {
+    "stage": "write answer",
+    "min": 12
+   }
+  ],
+  "estimate_min": 63,
+  "low_min": 45,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_16",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "get revenue and GBV from 10-Ks",
+    "min": 10
+   },
+   {
+    "stage": "compute take rates",
+    "min": 3
+   },
+   {
+    "stage": "write comment",
+    "min": 3
+   }
+  ],
+  "estimate_min": 17,
+  "low_min": 10,
+  "high_min": 30
+ },
+ {
+  "item_id": "OLMIS-7519",
+  "stages": [
+   {
+    "stage": "read issue, set up UI",
+    "min": 25
+   },
+   {
+    "stage": "find view orders and create order code",
+    "min": 35
+   },
+   {
+    "stage": "implement table display and edit action",
+    "min": 90
+   },
+   {
+    "stage": "tests",
+    "min": 45
+   },
+   {
+    "stage": "review rework",
+    "min": 40
+   }
+  ],
+  "estimate_min": 235,
+  "low_min": 180,
+  "high_min": 600
+ },
+ {
+  "item_id": "ZBX-24500",
+  "stages": [
+   {
+    "stage": "read report, set up server proxy agent",
+    "min": 30
+   },
+   {
+    "stage": "reproduce",
+    "min": 25
+   },
+   {
+    "stage": "find frontend/server logic changing proxy PSK",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 40
+   },
+   {
+    "stage": "test and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 165,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_20",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find 10-K risk factors on vendors",
+    "min": 15
+   },
+   {
+    "stage": "extract details",
+    "min": 8
+   },
+   {
+    "stage": "write answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 29,
+  "low_min": 15,
+  "high_min": 45
+ },
+ {
+  "item_id": "vals_26",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find 10-K debt note",
+    "min": 12
+   },
+   {
+    "stage": "extract terms",
+    "min": 8
+   },
+   {
+    "stage": "write",
+    "min": 5
+   }
+  ],
+  "estimate_min": 26,
+  "low_min": 15,
+  "high_min": 40
+ },
+ {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find paper, locate zero-shot common sense table",
+    "min": 4
+   },
+   {
+    "stage": "compare columns",
+    "min": 3
+   },
+   {
+    "stage": "format answer",
+    "min": 1
+   }
+  ],
+  "estimate_min": 9,
+  "low_min": 5,
+  "high_min": 15
+ },
+ {
+  "item_id": "vals_21",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find 10-K nights booked and GBV",
+    "min": 10
+   },
+   {
+    "stage": "compute 3 years",
+    "min": 4
+   },
+   {
+    "stage": "format",
+    "min": 2
+   }
+  ],
+  "estimate_min": 17,
+  "low_min": 10,
+  "high_min": 30
+ },
+ {
+  "item_id": "write-compressor",
+  "stages": [
+   {
+    "stage": "read decompressor source",
+    "min": 15
+   },
+   {
+    "stage": "understand format",
+    "min": 20
+   },
+   {
+    "stage": "write compressor",
+    "min": 40
+   },
+   {
+    "stage": "verify size and roundtrip",
+    "min": 15
+   },
+   {
+    "stage": "debug and tune",
+    "min": 20
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "django__django-11138",
+  "stages": [
+   {
+    "stage": "read ticket, reproduce",
+    "min": 20
+   },
+   {
+    "stage": "study backends tz conversion code",
+    "min": 35
+   },
+   {
+    "stage": "implement fix across mysql, sqlite, oracle",
+    "min": 45
+   },
+   {
+    "stage": "tests and run suite",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 90,
+  "high_min": 300
+ },
+ {
+  "item_id": "pydata__xarray-6992",
+  "stages": [
+   {
+    "stage": "read issue and reproduce",
+    "min": 15
+   },
+   {
+    "stage": "study DataVariables and index refactor",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "test and run suite",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "matplotlib__matplotlib-25479",
+  "stages": [
+   {
+    "stage": "read issue and reproduce",
+    "min": 15
+   },
+   {
+    "stage": "trace colormap name handling and registry",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "tests and suite",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "MGNLUI-4721",
+  "stages": [
+   {
+    "stage": "read issue, mocks",
+    "min": 20
+   },
+   {
+    "stage": "find button styles",
+    "min": 25
+   },
+   {
+    "stage": "implement states for four button types",
+    "min": 100
+   },
+   {
+    "stage": "visual check",
+    "min": 35
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "estimate_min": 210,
+  "low_min": 120,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_09",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "get revenue from 10-Ks",
+    "min": 6
+   },
+   {
+    "stage": "compute CAGR",
+    "min": 2
+   },
+   {
+    "stage": "write",
+    "min": 1
+   }
+  ],
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 20
+ },
+ {
+  "item_id": "ZBX-24528",
+  "stages": [
+   {
+    "stage": "read report, set up",
+    "min": 25
+   },
+   {
+    "stage": "reproduce with MySQL",
+    "min": 20
+   },
+   {
+    "stage": "find error handling code",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "test and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "OLMIS-5242",
+  "stages": [
+   {
+    "stage": "read issue, set up",
+    "min": 30
+   },
+   {
+    "stage": "reproduce multi-user flow",
+    "min": 25
+   },
+   {
+    "stage": "fix reject handling",
+    "min": 20
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_33",
+  "stages": [
+   {
+    "stage": "read question",
+    "min": 1
+   },
+   {
+    "stage": "find channel partner revenue percent in 10-K",
+    "min": 8
+   },
+   {
+    "stage": "verify and answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 12,
+  "low_min": 8,
+  "high_min": 25
+ },
+ {
+  "item_id": "distribution-search",
+  "stages": [
+   {
+    "stage": "read task",
+    "min": 5
+   },
+   {
+    "stage": "design distribution family",
+    "min": 20
+   },
+   {
+    "stage": "solve parameters numerically",
+    "min": 25
+   },
+   {
+    "stage": "verify and save",
+    "min": 10
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 120
+ },
+ {
+  "item_id": "pytorch-model-cli",
+  "stages": [
+   {
+    "stage": "read task, inspect files",
+    "min": 10
+   },
+   {
+    "stage": "write C inference tool",
+    "min": 40
+   },
+   {
+    "stage": "png and json weight loading",
+    "min": 30
+   },
+   {
+    "stage": "test and debug",
+    "min": 30
+   },
+   {
+    "stage": "prediction file",
+    "min": 5
+   }
+  ],
+  "estimate_min": 115,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "cancel-async-tasks",
+  "stages": [
+   {
+    "stage": "read task",
+    "min": 3
+   },
+   {
+    "stage": "write run_tasks",
+    "min": 15
+   },
+   {
+    "stage": "handle cancellation cleanup",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 12
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 75
+ },
+ {
+  "item_id": "CRUC-4710",
+  "stages": [
+   {
+    "stage": "read issue and stack trace",
+    "min": 15
+   },
+   {
+    "stage": "find rendering context dependency",
+    "min": 35
+   },
+   {
+    "stage": "fix outside-request rendering",
+    "min": 40
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 135,
+  "low_min": 60,
+  "high_min": 300
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-7590",
+  "stages": [
+   {
+    "stage": "read issue",
+    "min": 10
+   },
+   {
+    "stage": "study C++ domain parser",
+    "min": 40
+   },
+   {
+    "stage": "implement UDL parsing",
+    "min": 60
+   },
+   {
+    "stage": "tests and run suite",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 155,
+  "low_min": 90,
+  "high_min": 360
+ },
+ {
+  "item_id": "django__django-12708",
+  "stages": [
+   {
+    "stage": "read ticket, reproduce",
+    "min": 20
+   },
+   {
+    "stage": "study schema editor",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "tests and run suite",
+    "min": 25
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 60,
+  "high_min": 240
+ },
+ {
+  "item_id": "sympy__sympy-15599",
+  "stages": [
+   {
+    "stage": "read issue and patch",
+    "min": 10
+   },
+   {
+    "stage": "apply and check logic",
+    "min": 15
+   },
+   {
+    "stage": "run tests",
+    "min": 15
+   },
+   {
+    "stage": "edge cases",
+    "min": 15
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 25,
+  "high_min": 100
+ },
+ {
+  "item_id": "ZBX-25868",
+  "stages": [
+   {
+    "stage": "read report, set up",
+    "min": 25
+   },
+   {
+    "stage": "reproduce",
+    "min": 25
+   },
+   {
+    "stage": "find SQL permission code",
+    "min": 40
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 145,
+  "low_min": 90,
+  "high_min": 300
+ }
+]

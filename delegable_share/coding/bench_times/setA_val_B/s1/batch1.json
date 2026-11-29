@@ -1,0 +1,838 @@
+[
+ {
+  "item_id": "ZBX-26256",
+  "stages": [
+   {
+    "stage": "read report, set up reports service and reproduce",
+    "min": 60
+   },
+   {
+    "stage": "trace scheduler code for exact-date handling",
+    "min": 90
+   },
+   {
+    "stage": "fix and rebuild",
+    "min": 60
+   },
+   {
+    "stage": "test weekly/monthly cases",
+    "min": 45
+   },
+   {
+    "stage": "docs update, review rework",
+    "min": 45
+   }
+  ],
+  "estimate_min": 300,
+  "low_min": 150,
+  "high_min": 480
+ },
+ {
+  "item_id": "MGNLUI-4713",
+  "stages": [
+   {
+    "stage": "read, find Find Bar group labels",
+    "min": 20
+   },
+   {
+    "stage": "add CSS text-transform",
+    "min": 15
+   },
+   {
+    "stage": "check in browser, tests",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 40,
+  "high_min": 120
+ },
+ {
+  "item_id": "pytest-dev__pytest-10081",
+  "stages": [
+   {
+    "stage": "read, reproduce with pdb",
+    "min": 15
+   },
+   {
+    "stage": "find unittest skip handling in runner",
+    "min": 25
+   },
+   {
+    "stage": "fix condition for class-level skip",
+    "min": 15
+   },
+   {
+    "stage": "add test, run suite",
+    "min": 20
+   }
+  ],
+  "estimate_min": 75,
+  "low_min": 45,
+  "high_min": 120
+ },
+ {
+  "item_id": "OLMIS-5159",
+  "stages": [
+   {
+    "stage": "read, set up env and data",
+    "min": 45
+   },
+   {
+    "stage": "reproduce through UI flow",
+    "min": 30
+   },
+   {
+    "stage": "trace order quantity in shipment view code",
+    "min": 60
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "tests, review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 210,
+  "low_min": 180,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_24",
+  "stages": [
+   {
+    "stage": "find 10-K, locate regulatory risk factors",
+    "min": 15
+   },
+   {
+    "stage": "read and note",
+    "min": 25
+   },
+   {
+    "stage": "write summary",
+    "min": 15
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 55,
+  "high_min": 90
+ },
+ {
+  "item_id": "pytest-dev__pytest-5787",
+  "stages": [
+   {
+    "stage": "read, understand xdist serialization",
+    "min": 30
+   },
+   {
+    "stage": "reproduce with xdist",
+    "min": 15
+   },
+   {
+    "stage": "implement chain serialization/deserialization",
+    "min": 60
+   },
+   {
+    "stage": "tests, edge cases",
+    "min": 40
+   },
+   {
+    "stage": "review rework",
+    "min": 20
+   }
+  ],
+  "estimate_min": 165,
+  "low_min": 165,
+  "high_min": 360
+ },
+ {
+  "item_id": "FE-3976",
+  "stages": [
+   {
+    "stage": "read stack trace, find code",
+    "min": 15
+   },
+   {
+    "stage": "fix cast with platform check",
+    "min": 20
+   },
+   {
+    "stage": "test on Windows",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 65,
+  "high_min": 150
+ },
+ {
+  "item_id": "BAM-2293",
+  "stages": [
+   {
+    "stage": "understand and set up Perforce",
+    "min": 45
+   },
+   {
+    "stage": "reproduce",
+    "min": 30
+   },
+   {
+    "stage": "investigate clearing logic",
+    "min": 45
+   },
+   {
+    "stage": "fix",
+    "min": 30
+   },
+   {
+    "stage": "test, review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 185,
+  "high_min": 420
+ },
+ {
+  "item_id": "metr_sentiment_probe__easy",
+  "stages": [
+   {
+    "stage": "load model, inspect data",
+    "min": 15
+   },
+   {
+    "stage": "extract activations",
+    "min": 20
+   },
+   {
+    "stage": "train probe, evaluate",
+    "min": 20
+   },
+   {
+    "stage": "predict, write output",
+    "min": 10
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 65,
+  "high_min": 120
+ },
+ {
+  "item_id": "pypi-server",
+  "stages": [
+   {
+    "stage": "create package and build",
+    "min": 15
+   },
+   {
+    "stage": "set up pypi server",
+    "min": 20
+   },
+   {
+    "stage": "debug install via index-url",
+    "min": 15
+   },
+   {
+    "stage": "verify",
+    "min": 10
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 60,
+  "high_min": 120
+ },
+ {
+  "item_id": "django__django-14493",
+  "stages": [
+   {
+    "stage": "read, locate code",
+    "min": 10
+   },
+   {
+    "stage": "fix unbound variable",
+    "min": 10
+   },
+   {
+    "stage": "add test, run",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 50,
+  "high_min": 90
+ },
+ {
+  "item_id": "query-optimize",
+  "stages": [
+   {
+    "stage": "read query and schema",
+    "min": 15
+   },
+   {
+    "stage": "profile, find slow parts",
+    "min": 30
+   },
+   {
+    "stage": "rewrite and verify identical output",
+    "min": 40
+   },
+   {
+    "stage": "iterate",
+    "min": 20
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 105,
+  "high_min": 240
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8638",
+  "stages": [
+   {
+    "stage": "read, reproduce",
+    "min": 20
+   },
+   {
+    "stage": "investigate python domain xref resolution",
+    "min": 50
+   },
+   {
+    "stage": "implement fix",
+    "min": 30
+   },
+   {
+    "stage": "tests, check regressions",
+    "min": 35
+   },
+   {
+    "stage": "review rework",
+    "min": 15
+   }
+  ],
+  "estimate_min": 150,
+  "low_min": 150,
+  "high_min": 360
+ },
+ {
+  "item_id": "FE-931",
+  "stages": [
+   {
+    "stage": "read, review log4j changes",
+    "min": 30
+   },
+   {
+    "stage": "find overriding method",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 25
+   },
+   {
+    "stage": "test, review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 110,
+  "high_min": 240
+ },
+ {
+  "item_id": "ZBX-25824",
+  "stages": [
+   {
+    "stage": "read, understand unreachable poller logic",
+    "min": 45
+   },
+   {
+    "stage": "reproduce with SNMP discovery",
+    "min": 60
+   },
+   {
+    "stage": "investigate server code",
+    "min": 90
+   },
+   {
+    "stage": "fix",
+    "min": 60
+   },
+   {
+    "stage": "tests, review",
+    "min": 60
+   }
+  ],
+  "estimate_min": 315,
+  "low_min": 315,
+  "high_min": 720
+ },
+ {
+  "item_id": "OLMIS-6609",
+  "stages": [
+   {
+    "stage": "set up service and data",
+    "min": 45
+   },
+   {
+    "stage": "profile endpoint",
+    "min": 45
+   },
+   {
+    "stage": "find slow queries/code",
+    "min": 45
+   },
+   {
+    "stage": "optimize",
+    "min": 60
+   },
+   {
+    "stage": "verify timing, tests, review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 240,
+  "low_min": 240,
+  "high_min": 540
+ },
+ {
+  "item_id": "vals_13",
+  "stages": [
+   {
+    "stage": "find financial statements",
+    "min": 10
+   },
+   {
+    "stage": "compute FCF margins",
+    "min": 10
+   },
+   {
+    "stage": "write trend",
+    "min": 5
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 25,
+  "high_min": 45
+ },
+ {
+  "item_id": "OKAPI-269",
+  "stages": [
+   {
+    "stage": "understand ModuleDescriptor design",
+    "min": 30
+   },
+   {
+    "stage": "change data model and JSON schema",
+    "min": 90
+   },
+   {
+    "stage": "update routing code",
+    "min": 90
+   },
+   {
+    "stage": "update tests and docs",
+    "min": 60
+   },
+   {
+    "stage": "review rework",
+    "min": 30
+   }
+  ],
+  "estimate_min": 300,
+  "low_min": 300,
+  "high_min": 720
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "stages": [
+   {
+    "stage": "read hypotheses",
+    "min": 10
+   },
+   {
+    "stage": "design test inputs, query",
+    "min": 25
+   },
+   {
+    "stage": "narrow down",
+    "min": 15
+   }
+  ],
+  "estimate_min": 50,
+  "low_min": 50,
+  "high_min": 100
+ },
+ {
+  "item_id": "vals_10",
+  "stages": [
+   {
+    "stage": "find latest filing cover page",
+    "min": 5
+   },
+   {
+    "stage": "read share counts, format",
+    "min": 3
+   }
+  ],
+  "estimate_min": 8,
+  "low_min": 8,
+  "high_min": 15
+ },
+ {
+  "item_id": "UIU-206",
+  "stages": [
+   {
+    "stage": "read, learn react-intl plural",
+    "min": 20
+   },
+   {
+    "stage": "implement plural messages",
+    "min": 20
+   },
+   {
+    "stage": "update translations",
+    "min": 15
+   },
+   {
+    "stage": "test, review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 75,
+  "low_min": 75,
+  "high_min": 150
+ },
+ {
+  "item_id": "mteb-leaderboard",
+  "stages": [
+   {
+    "stage": "find leaderboard",
+    "min": 5
+   },
+   {
+    "stage": "check Mean (Task) as of date",
+    "min": 10
+   },
+   {
+    "stage": "write result",
+    "min": 2
+   }
+  ],
+  "estimate_min": 17,
+  "low_min": 17,
+  "high_min": 45
+ },
+ {
+  "item_id": "ZBX-22770",
+  "stages": [
+   {
+    "stage": "read, find SMART plugin and template",
+    "min": 30
+   },
+   {
+    "stage": "work out self-test status values",
+    "min": 30
+   },
+   {
+    "stage": "change trigger/plugin",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 140,
+  "low_min": 140,
+  "high_min": 300
+ },
+ {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "stages": [
+   {
+    "stage": "study sample programs",
+    "min": 40
+   },
+   {
+    "stage": "learn language semantics",
+    "min": 40
+   },
+   {
+    "stage": "write program",
+    "min": 40
+   },
+   {
+    "stage": "debug, test",
+    "min": 40
+   }
+  ],
+  "estimate_min": 160,
+  "low_min": 160,
+  "high_min": 360
+ },
+ {
+  "item_id": "metr_local_research__which_does_worse",
+  "stages": [
+   {
+    "stage": "search local documents",
+    "min": 15
+   },
+   {
+    "stage": "find answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 25,
+  "high_min": 60
+ },
+ {
+  "item_id": "adaptive-rejection-sampler",
+  "stages": [
+   {
+    "stage": "read paper algorithm",
+    "min": 30
+   },
+   {
+    "stage": "install R",
+    "min": 10
+   },
+   {
+    "stage": "implement sampler",
+    "min": 90
+   },
+   {
+    "stage": "input validation, log-concavity checks",
+    "min": 30
+   },
+   {
+    "stage": "write tests",
+    "min": 45
+   },
+   {
+    "stage": "debug",
+    "min": 40
+   }
+  ],
+  "estimate_min": 245,
+  "low_min": 245,
+  "high_min": 480
+ },
+ {
+  "item_id": "django__django-11400",
+  "stages": [
+   {
+    "stage": "read, locate code",
+    "min": 15
+   },
+   {
+    "stage": "implement ordering fallback",
+    "min": 20
+   },
+   {
+    "stage": "tests, run",
+    "min": 30
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 75,
+  "low_min": 75,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_17",
+  "stages": [
+   {
+    "stage": "search filings for retention metric",
+    "min": 10
+   },
+   {
+    "stage": "read definition",
+    "min": 10
+   },
+   {
+    "stage": "write",
+    "min": 5
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 25,
+  "high_min": 45
+ },
+ {
+  "item_id": "MGNLUI-4779",
+  "stages": [
+   {
+    "stage": "read, find injection",
+    "min": 20
+   },
+   {
+    "stage": "change to Provider injection",
+    "min": 30
+   },
+   {
+    "stage": "conditional registration, test CE build",
+    "min": 35
+   },
+   {
+    "stage": "review",
+    "min": 15
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 200
+ },
+ {
+  "item_id": "BAM-807",
+  "stages": [
+   {
+    "stage": "read, find diff URL code",
+    "min": 25
+   },
+   {
+    "stage": "remove parameter",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 20
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 70,
+  "low_min": 70,
+  "high_min": 150
+ },
+ {
+  "item_id": "vals_15",
+  "stages": [
+   {
+    "stage": "find prospectus/8-K",
+    "min": 15
+   },
+   {
+    "stage": "read terms",
+    "min": 15
+   },
+   {
+    "stage": "write summary",
+    "min": 10
+   }
+  ],
+  "estimate_min": 40,
+  "low_min": 40,
+  "high_min": 75
+ },
+ {
+  "item_id": "CWD-1589",
+  "stages": [
+   {
+    "stage": "read, find picker search",
+    "min": 25
+   },
+   {
+    "stage": "add name matching",
+    "min": 30
+   },
+   {
+    "stage": "test, review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 85,
+  "high_min": 180
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "stages": [
+   {
+    "stage": "read, reproduce",
+    "min": 20
+   },
+   {
+    "stage": "investigate rst_prolog handling",
+    "min": 40
+   },
+   {
+    "stage": "implement fix",
+    "min": 25
+   },
+   {
+    "stage": "tests",
+    "min": 30
+   },
+   {
+    "stage": "review rework",
+    "min": 15
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 130,
+  "high_min": 300
+ },
+ {
+  "item_id": "UIIN-4",
+  "stages": [
+   {
+    "stage": "read, look at pattern from other apps",
+    "min": 30
+   },
+   {
+    "stage": "build detail pane",
+    "min": 120
+   },
+   {
+    "stage": "tests, review",
+    "min": 60
+   }
+  ],
+  "estimate_min": 210,
+  "low_min": 210,
+  "high_min": 480
+ },
+ {
+  "item_id": "build-pov-ray",
+  "stages": [
+   {
+    "stage": "find sources",
+    "min": 20
+   },
+   {
+    "stage": "extract, fix old code compile errors",
+    "min": 60
+   },
+   {
+    "stage": "install, verify",
+    "min": 15
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 95,
+  "high_min": 240
+ }
+]

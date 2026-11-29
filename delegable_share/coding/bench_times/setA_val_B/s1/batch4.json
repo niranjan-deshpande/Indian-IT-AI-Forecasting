@@ -1,0 +1,810 @@
+[
+ {
+  "item_id": "tune-mjcf",
+  "stages": [
+   {
+    "stage": "read task, run eval, profile baseline",
+    "min": 15
+   },
+   {
+    "stage": "try timestep/solver/contact/option tweaks",
+    "min": 50
+   },
+   {
+    "stage": "verify tolerance and speed repeatedly",
+    "min": 30
+   },
+   {
+    "stage": "final checks",
+    "min": 10
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 75,
+  "high_min": 200
+ },
+ {
+  "item_id": "vals_25",
+  "stages": [
+   {
+    "stage": "find MSFT 10-K employee count",
+    "min": 8
+   },
+   {
+    "stage": "locate US vs international split",
+    "min": 7
+   },
+   {
+    "stage": "calculate and write answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 12,
+  "high_min": 40
+ },
+ {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "stages": [
+   {
+    "stage": "study sample programs, infer language",
+    "min": 40
+   },
+   {
+    "stage": "design fibonacci loop in language",
+    "min": 30
+   },
+   {
+    "stage": "debug and test edge cases n=0,1,large",
+    "min": 30
+   },
+   {
+    "stage": "write submission",
+    "min": 5
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 60,
+  "high_min": 200
+ },
+ {
+  "item_id": "bn-fit-modify",
+  "stages": [
+   {
+    "stage": "read task, inspect data",
+    "min": 10
+   },
+   {
+    "stage": "structure learning, choose DAG fitting 6 edges",
+    "min": 35
+   },
+   {
+    "stage": "fit BN and apply intervention",
+    "min": 30
+   },
+   {
+    "stage": "sample, write three output files, check formats",
+    "min": 20
+   }
+  ],
+  "estimate_min": 95,
+  "low_min": 70,
+  "high_min": 180
+ },
+ {
+  "item_id": "sparql-university",
+  "stages": [
+   {
+    "stage": "read ontology and data schema",
+    "min": 20
+   },
+   {
+    "stage": "write query with EU filter, professor, count students",
+    "min": 35
+   },
+   {
+    "stage": "test, debug, validate counts and date logic",
+    "min": 30
+   },
+   {
+    "stage": "write file",
+    "min": 3
+   }
+  ],
+  "estimate_min": 88,
+  "low_min": 70,
+  "high_min": 180
+ },
+ {
+  "item_id": "ZBX-25264",
+  "stages": [
+   {
+    "stage": "reproduce widget error, find logs",
+    "min": 25
+   },
+   {
+    "stage": "locate PHP code for local time column validation",
+    "min": 30
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "test and handle review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 95,
+  "high_min": 240
+ },
+ {
+  "item_id": "sympy__sympy-17630",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 8
+   },
+   {
+    "stage": "trace Zero vs ZeroMatrix in _blockmul",
+    "min": 25
+   },
+   {
+    "stage": "fix",
+    "min": 12
+   },
+   {
+    "stage": "add test, run test suite",
+    "min": 20
+   }
+  ],
+  "estimate_min": 65,
+  "low_min": 65,
+  "high_min": 150
+ },
+ {
+  "item_id": "pylint-dev__pylint-7277",
+  "stages": [
+   {
+    "stage": "reproduce with runpy",
+    "min": 8
+   },
+   {
+    "stage": "read modify_sys_path code",
+    "min": 10
+   },
+   {
+    "stage": "implement check for first item",
+    "min": 10
+   },
+   {
+    "stage": "tests and run test suite",
+    "min": 20
+   }
+  ],
+  "estimate_min": 48,
+  "low_min": 45,
+  "high_min": 110
+ },
+ {
+  "item_id": "UIU-175",
+  "stages": [
+   {
+    "stage": "read story and design, find loans component",
+    "min": 25
+   },
+   {
+    "stage": "add item status column, remove loan status",
+    "min": 30
+   },
+   {
+    "stage": "update translations and tests",
+    "min": 30
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 105,
+  "low_min": 105,
+  "high_min": 260
+ },
+ {
+  "item_id": "django__django-16263",
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 15
+   },
+   {
+    "stage": "read get_count and annotation handling in Query",
+    "min": 40
+   },
+   {
+    "stage": "implement stripping of unused annotations",
+    "min": 50
+   },
+   {
+    "stage": "tests and edge cases such as filters, aggregates, ordering",
+    "min": 45
+   },
+   {
+    "stage": "run test suite",
+    "min": 20
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 170,
+  "high_min": 420
+ },
+ {
+  "item_id": "STCOR-16",
+  "stages": [
+   {
+    "stage": "read stripes-core locale and bindings code",
+    "min": 25
+   },
+   {
+    "stage": "implement setPluginPref action, reducer, wire to settings",
+    "min": 45
+   },
+   {
+    "stage": "test manually",
+    "min": 25
+   },
+   {
+    "stage": "tests and review fixes",
+    "min": 25
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 120,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_00",
+  "stages": [
+   {
+    "stage": "search news, filings and press releases",
+    "min": 25
+   },
+   {
+    "stage": "read and summarize",
+    "min": 20
+   },
+   {
+    "stage": "write answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 55,
+  "low_min": 55,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_35",
+  "stages": [
+   {
+    "stage": "find Redfin acquisition press release by Rocket",
+    "min": 8
+   },
+   {
+    "stage": "extract per share, equity and enterprise value",
+    "min": 8
+   },
+   {
+    "stage": "verify and write",
+    "min": 4
+   }
+  ],
+  "estimate_min": 20,
+  "low_min": 20,
+  "high_min": 45
+ },
+ {
+  "item_id": "astropy__astropy-7166",
+  "stages": [
+   {
+    "stage": "read InheritDocstrings",
+    "min": 8
+   },
+   {
+    "stage": "handle property with isinstance check",
+    "min": 10
+   },
+   {
+    "stage": "add test and run suite",
+    "min": 12
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 30,
+  "high_min": 75
+ },
+ {
+  "item_id": "django__django-9296",
+  "stages": [
+   {
+    "stage": "read Paginator",
+    "min": 5
+   },
+   {
+    "stage": "add __iter__",
+    "min": 3
+   },
+   {
+    "stage": "add test and docs",
+    "min": 12
+   },
+   {
+    "stage": "run tests",
+    "min": 5
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 25,
+  "high_min": 60
+ },
+ {
+  "item_id": "MGNLUI-2614",
+  "stages": [
+   {
+    "stage": "reproduce with missing i18n key",
+    "min": 20
+   },
+   {
+    "stage": "find action bar button CSS",
+    "min": 20
+   },
+   {
+    "stage": "fix styling, check across browsers",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 80,
+  "low_min": 80,
+  "high_min": 200
+ },
+ {
+  "item_id": "openssl-selfsigned-cert",
+  "stages": [
+   {
+    "stage": "read requirements",
+    "min": 4
+   },
+   {
+    "stage": "generate key, cert, pem, set permissions",
+    "min": 8
+   },
+   {
+    "stage": "write verification.txt",
+    "min": 5
+   },
+   {
+    "stage": "write check_cert.py",
+    "min": 12
+   },
+   {
+    "stage": "test",
+    "min": 6
+   }
+  ],
+  "estimate_min": 35,
+  "low_min": 35,
+  "high_min": 70
+ },
+ {
+  "item_id": "astropy__astropy-13579",
+  "stages": [
+   {
+    "stage": "read issue, reproduce",
+    "min": 20
+   },
+   {
+    "stage": "trace SlicedLowLevelWCS.world_to_pixel dropped dimension handling",
+    "min": 45
+   },
+   {
+    "stage": "implement fix",
+    "min": 30
+   },
+   {
+    "stage": "add tests, run suite",
+    "min": 30
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 125,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_07",
+  "stages": [
+   {
+    "stage": "find TKO 8-K or 10-Q on Endeavor close",
+    "min": 10
+   },
+   {
+    "stage": "locate consideration figure",
+    "min": 10
+   },
+   {
+    "stage": "verify and write",
+    "min": 5
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 25,
+  "high_min": 60
+ },
+ {
+  "item_id": "vals_14",
+  "stages": [
+   {
+    "stage": "get US Steel FY2024 10-K COGS and inventory",
+    "min": 10
+   },
+   {
+    "stage": "compute average inventory and turnover",
+    "min": 5
+   },
+   {
+    "stage": "write answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 18,
+  "low_min": 18,
+  "high_min": 40
+ },
+ {
+  "item_id": "portfolio-optimization",
+  "stages": [
+   {
+    "stage": "read skeleton, baseline, setup",
+    "min": 15
+   },
+   {
+    "stage": "implement C extension with covariance loop",
+    "min": 35
+   },
+   {
+    "stage": "build, debug ctypes or numpy C-API",
+    "min": 30
+   },
+   {
+    "stage": "test accuracy, benchmark speed",
+    "min": 20
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 240
+ },
+ {
+  "item_id": "MGNLFE-107",
+  "stages": [
+   {
+    "stage": "clone demo repo, run Magnolia, understand p13n",
+    "min": 60
+   },
+   {
+    "stage": "build page, form, age to segment logic",
+    "min": 60
+   },
+   {
+    "stage": "pass value to Magnolia via cookie or header, configure personalization in Magnolia",
+    "min": 60
+   },
+   {
+    "stage": "test and review fixes",
+    "min": 40
+   }
+  ],
+  "estimate_min": 220,
+  "low_min": 220,
+  "high_min": 500
+ },
+ {
+  "item_id": "ZBX-24652",
+  "stages": [
+   {
+    "stage": "reproduce",
+    "min": 15
+   },
+   {
+    "stage": "find trim in filter handling",
+    "min": 25
+   },
+   {
+    "stage": "fix across multiple filters (maintenance, actions, hostgroups, templates)",
+    "min": 40
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 110,
+  "low_min": 110,
+  "high_min": 260
+ },
+ {
+  "item_id": "vals_43",
+  "stages": [
+   {
+    "stage": "find ABNB 10-K 2024 key metrics",
+    "min": 10
+   },
+   {
+    "stage": "locate Asia Pacific nights per booking",
+    "min": 10
+   },
+   {
+    "stage": "verify and answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 23,
+  "high_min": 60
+ },
+ {
+  "item_id": "install-windows-3.11",
+  "stages": [
+   {
+    "stage": "read task, inspect image, qemu version",
+    "min": 10
+   },
+   {
+    "stage": "configure qemu with VNC, monitor or QMP socket, snapshot",
+    "min": 25
+   },
+   {
+    "stage": "set up nginx on port 80 with web VNC",
+    "min": 30
+   },
+   {
+    "stage": "debug boot and test keyboard input",
+    "min": 25
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 90,
+  "high_min": 220
+ },
+ {
+  "item_id": "MGNLUI-8708",
+  "stages": [
+   {
+    "stage": "read ticket, find query code",
+    "min": 20
+   },
+   {
+    "stage": "add limit with setLimit, config property",
+    "min": 30
+   },
+   {
+    "stage": "test",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 15
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 90,
+  "high_min": 220
+ },
+ {
+  "item_id": "torch-tensor-parallelism",
+  "stages": [
+   {
+    "stage": "read spec",
+    "min": 10
+   },
+   {
+    "stage": "implement column and row parallel layers",
+    "min": 35
+   },
+   {
+    "stage": "set up distributed test, verify forward, gradients",
+    "min": 35
+   },
+   {
+    "stage": "debug",
+    "min": 20
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 240
+ },
+ {
+  "item_id": "vals_27",
+  "stages": [
+   {
+    "stage": "find Netflix 10-K material cash requirements",
+    "min": 10
+   },
+   {
+    "stage": "sum obligations for 2025",
+    "min": 8
+   },
+   {
+    "stage": "verify and write",
+    "min": 4
+   }
+  ],
+  "estimate_min": 22,
+  "low_min": 22,
+  "high_min": 55
+ },
+ {
+  "item_id": "STCOR-48",
+  "stages": [
+   {
+    "stage": "read, plan approach for merging translations",
+    "min": 30
+   },
+   {
+    "stage": "implement webpack plugin or build step to merge JSONs",
+    "min": 60
+   },
+   {
+    "stage": "integrate with stripes-core loading",
+    "min": 40
+   },
+   {
+    "stage": "test, review fixes",
+    "min": 40
+   }
+  ],
+  "estimate_min": 170,
+  "low_min": 170,
+  "high_min": 400
+ },
+ {
+  "item_id": "django__django-12663",
+  "stages": [
+   {
+    "stage": "read and reproduce",
+    "min": 20
+   },
+   {
+    "stage": "trace resolution of lazy object in Subquery nested lookup",
+    "min": 45
+   },
+   {
+    "stage": "implement fix",
+    "min": 25
+   },
+   {
+    "stage": "test and suite",
+    "min": 30
+   }
+  ],
+  "estimate_min": 120,
+  "low_min": 120,
+  "high_min": 300
+ },
+ {
+  "item_id": "CRUC-6315",
+  "stages": [
+   {
+    "stage": "read, find config write code",
+    "min": 25
+   },
+   {
+    "stage": "implement write to temp file then atomic rename",
+    "min": 30
+   },
+   {
+    "stage": "test with disk full simulation",
+    "min": 25
+   },
+   {
+    "stage": "review fixes",
+    "min": 20
+   }
+  ],
+  "estimate_min": 100,
+  "low_min": 100,
+  "high_min": 250
+ },
+ {
+  "item_id": "vals_37",
+  "stages": [
+   {
+    "stage": "find Lyft Q3'24 guidance and Q4 results",
+    "min": 15
+   },
+   {
+    "stage": "compute margins and bps difference",
+    "min": 10
+   },
+   {
+    "stage": "verify and write",
+    "min": 5
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 30,
+  "high_min": 70
+ },
+ {
+  "item_id": "BAM-658",
+  "stages": [
+   {
+    "stage": "find dropdown code",
+    "min": 20
+   },
+   {
+    "stage": "add case-insensitive sort",
+    "min": 15
+   },
+   {
+    "stage": "test",
+    "min": 15
+   },
+   {
+    "stage": "review",
+    "min": 10
+   }
+  ],
+  "estimate_min": 60,
+  "low_min": 60,
+  "high_min": 150
+ },
+ {
+  "item_id": "OLMIS-5064",
+  "stages": [
+   {
+    "stage": "reproduce hanging spinner, intermittent",
+    "min": 40
+   },
+   {
+    "stage": "trace loading modal handling on error",
+    "min": 35
+   },
+   {
+    "stage": "fix",
+    "min": 20
+   },
+   {
+    "stage": "test and review",
+    "min": 30
+   }
+  ],
+  "estimate_min": 125,
+  "low_min": 125,
+  "high_min": 300
+ },
+ {
+  "item_id": "vals_47",
+  "stages": [
+   {
+    "stage": "find Lemonade Q4 2024 results and FY2024 guidance",
+    "min": 15
+   },
+   {
+    "stage": "compare results to guidance by metric",
+    "min": 15
+   },
+   {
+    "stage": "write answer",
+    "min": 8
+   }
+  ],
+  "estimate_min": 38,
+  "low_min": 38,
+  "high_min": 90
+ }
+]

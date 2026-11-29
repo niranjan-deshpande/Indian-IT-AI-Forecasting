@@ -1,0 +1,818 @@
+[
+ {
+  "item_id": "vals_07",
+  "stages": [
+   {
+    "stage": "Find transaction announcement and relevant filing",
+    "min": 12
+   },
+   {
+    "stage": "Identify close-date consideration and reconcile components",
+    "min": 15
+   },
+   {
+    "stage": "Verify and report answer",
+    "min": 5
+   }
+  ],
+  "estimate_min": 32,
+  "low_min": 15,
+  "high_min": 65
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect parsing behavior",
+    "min": 35
+   },
+   {
+    "stage": "Trace prolog insertion and heading handling",
+    "min": 55
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 60
+   },
+   {
+    "stage": "Run relevant tests and review changes",
+    "min": 30
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 75,
+  "high_min": 360
+ },
+ {
+  "item_id": "MGNLUI-6175",
+  "stages": [
+   {
+    "stage": "Reproduce and locate affected styling and labels",
+    "min": 35
+   },
+   {
+    "stage": "Remove transformations and adjust affected translations",
+    "min": 95
+   },
+   {
+    "stage": "Test German and other language UI cases",
+    "min": 55
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "estimate_min": 200,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "OLMIS-5159",
+  "stages": [
+   {
+    "stage": "Reproduce requisition and shipment cases",
+    "min": 55
+   },
+   {
+    "stage": "Trace order quantity and line-item filtering",
+    "min": 60
+   },
+   {
+    "stage": "Implement correction and regression tests",
+    "min": 75
+   },
+   {
+    "stage": "Verify shipment workflows and hand over",
+    "min": 40
+   }
+  ],
+  "estimate_min": 230,
+  "low_min": 100,
+  "high_min": 450
+ },
+ {
+  "item_id": "portfolio-optimization",
+  "stages": [
+   {
+    "stage": "Inspect baseline, skeletons and data interfaces",
+    "min": 30
+   },
+   {
+    "stage": "Implement C calculation and Python integration",
+    "min": 100
+   },
+   {
+    "stage": "Build and debug correctness and memory handling",
+    "min": 70
+   },
+   {
+    "stage": "Benchmark large portfolios and refine performance",
+    "min": 55
+   },
+   {
+    "stage": "Final validation and handover",
+    "min": 15
+   }
+  ],
+  "estimate_min": 270,
+  "low_min": 120,
+  "high_min": 540
+ },
+ {
+  "item_id": "django__django-12663",
+  "stages": [
+   {
+    "stage": "Reproduce regression and inspect relevant change",
+    "min": 40
+   },
+   {
+    "stage": "Trace lazy value and subquery field preparation",
+    "min": 65
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 75
+   },
+   {
+    "stage": "Run related ORM tests and review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 220,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "vals_31",
+  "stages": [
+   {
+    "stage": "Find relevant quarterly filing or earnings materials",
+    "min": 10
+   },
+   {
+    "stage": "Extract nine-month purchase and refinancing figures",
+    "min": 12
+   },
+   {
+    "stage": "Check breakdown and report",
+    "min": 5
+   }
+  ],
+  "estimate_min": 27,
+  "low_min": 12,
+  "high_min": 55
+ },
+ {
+  "item_id": "ZBX-24528",
+  "stages": [
+   {
+    "stage": "Set up and reproduce MySQL login failure",
+    "min": 55
+   },
+   {
+    "stage": "Trace database error handling and security implications",
+    "min": 60
+   },
+   {
+    "stage": "Implement fix and automated tests",
+    "min": 85
+   },
+   {
+    "stage": "Verify login behavior across relevant cases",
+    "min": 45
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "estimate_min": 260,
+  "low_min": 120,
+  "high_min": 480
+ },
+ {
+  "item_id": "ZBX-22770",
+  "stages": [
+   {
+    "stage": "Inspect SMART data and reproduce or simulate running test",
+    "min": 50
+   },
+   {
+    "stage": "Determine status codes and trigger behavior",
+    "min": 55
+   },
+   {
+    "stage": "Update monitoring logic or template and tests",
+    "min": 80
+   },
+   {
+    "stage": "Verify running, passed and failed cases",
+    "min": 45
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "estimate_min": 245,
+  "low_min": 110,
+  "high_min": 480
+ },
+ {
+  "item_id": "CWD-1589",
+  "stages": [
+   {
+    "stage": "Reproduce and compare user browser search",
+    "min": 35
+   },
+   {
+    "stage": "Trace picker search and directory query support",
+    "min": 55
+   },
+   {
+    "stage": "Implement name matching and tests",
+    "min": 75
+   },
+   {
+    "stage": "Verify picker behavior and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 200,
+  "low_min": 90,
+  "high_min": 400
+ },
+ {
+  "item_id": "sphinx-doc__sphinx-8638",
+  "stages": [
+   {
+    "stage": "Reproduce unwanted links and inspect example",
+    "min": 45
+   },
+   {
+    "stage": "Trace autodoc and cross-reference resolution",
+    "min": 80
+   },
+   {
+    "stage": "Implement scoped fix and regression tests",
+    "min": 95
+   },
+   {
+    "stage": "Run related tests and review behavior",
+    "min": 45
+   }
+  ],
+  "estimate_min": 265,
+  "low_min": 120,
+  "high_min": 510
+ },
+ {
+  "item_id": "pytest-dev__pytest-6197",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect collection regression",
+    "min": 35
+   },
+   {
+    "stage": "Trace package collection and intended behavior",
+    "min": 55
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 70
+   },
+   {
+    "stage": "Run collection tests and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 195,
+  "low_min": 85,
+  "high_min": 380
+ },
+ {
+  "item_id": "pylint-dev__pylint-7277",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect path initialization",
+    "min": 25
+   },
+   {
+    "stage": "Implement conditional path handling",
+    "min": 25
+   },
+   {
+    "stage": "Add tests for runpy and normal invocation",
+    "min": 45
+   },
+   {
+    "stage": "Run tests and review",
+    "min": 20
+   }
+  ],
+  "estimate_min": 115,
+  "low_min": 50,
+  "high_min": 220
+ },
+ {
+  "item_id": "OLMIS-4473",
+  "stages": [
+   {
+    "stage": "Reproduce legacy order failure and inspect data",
+    "min": 40
+   },
+   {
+    "stage": "Trace update details and compatibility expectations",
+    "min": 45
+   },
+   {
+    "stage": "Implement null-safe handling and regression tests",
+    "min": 60
+   },
+   {
+    "stage": "Verify order retrieval and printing",
+    "min": 35
+   }
+  ],
+  "estimate_min": 180,
+  "low_min": 75,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_33",
+  "stages": [
+   {
+    "stage": "Find Cloudflare fiscal 2024 filing",
+    "min": 7
+   },
+   {
+    "stage": "Locate and verify channel partner disclosure",
+    "min": 8
+   },
+   {
+    "stage": "Report answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 18,
+  "low_min": 7,
+  "high_min": 35
+ },
+ {
+  "item_id": "vals_22",
+  "stages": [
+   {
+    "stage": "Find company or project announcement",
+    "min": 10
+   },
+   {
+    "stage": "Verify expected production timing and report",
+    "min": 8
+   }
+  ],
+  "estimate_min": 18,
+  "low_min": 7,
+  "high_min": 40
+ },
+ {
+  "item_id": "ZBX-24500",
+  "stages": [
+   {
+    "stage": "Reproduce encrypted proxy and agent configuration",
+    "min": 60
+   },
+   {
+    "stage": "Trace PSK identity validation and connection failure",
+    "min": 90
+   },
+   {
+    "stage": "Implement consistency or authorization safeguards",
+    "min": 110
+   },
+   {
+    "stage": "Add tests and verify proxy and agent scenarios",
+    "min": 85
+   },
+   {
+    "stage": "Security review and handover",
+    "min": 25
+   }
+  ],
+  "estimate_min": 370,
+  "low_min": 170,
+  "high_min": 720
+ },
+ {
+  "item_id": "pydata__xarray-6599",
+  "stages": [
+   {
+    "stage": "Reproduce and compare regression behavior",
+    "min": 35
+   },
+   {
+    "stage": "Trace coordinate selection and datetime handling",
+    "min": 65
+   },
+   {
+    "stage": "Implement fix and targeted regression tests",
+    "min": 75
+   },
+   {
+    "stage": "Run related numerical tests and review",
+    "min": 40
+   }
+  ],
+  "estimate_min": 215,
+  "low_min": 90,
+  "high_min": 420
+ },
+ {
+  "item_id": "BAM-5140",
+  "stages": [
+   {
+    "stage": "Reproduce import and inspect upgrade task state",
+    "min": 55
+   },
+   {
+    "stage": "Trace task collection lifecycle and import paths",
+    "min": 65
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 85
+   },
+   {
+    "stage": "Verify import and upgrade scenarios",
+    "min": 55
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 15
+   }
+  ],
+  "estimate_min": 275,
+  "low_min": 120,
+  "high_min": 540
+ },
+ {
+  "item_id": "ZBX-25149",
+  "stages": [
+   {
+    "stage": "Inspect AIX build failure and type declarations",
+    "min": 35
+   },
+   {
+    "stage": "Correct include or platform guards",
+    "min": 35
+   },
+   {
+    "stage": "Build and check AIX and other relevant configurations",
+    "min": 50
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 10
+   }
+  ],
+  "estimate_min": 130,
+  "low_min": 50,
+  "high_min": 270
+ },
+ {
+  "item_id": "CRUC-2967",
+  "stages": [
+   {
+    "stage": "Identify review content mutation paths and event conventions",
+    "min": 60
+   },
+   {
+    "stage": "Choose and implement event behavior",
+    "min": 85
+   },
+   {
+    "stage": "Add tests for additions and removals",
+    "min": 75
+   },
+   {
+    "stage": "Verify event delivery and review changes",
+    "min": 40
+   }
+  ],
+  "estimate_min": 260,
+  "low_min": 110,
+  "high_min": 520
+ },
+ {
+  "item_id": "OLMIS-7519",
+  "stages": [
+   {
+    "stage": "Inspect order listing, drafts and navigation",
+    "min": 65
+   },
+   {
+    "stage": "Implement listing and draft edit flow",
+    "min": 160
+   },
+   {
+    "stage": "Handle status, actions and empty date fields",
+    "min": 75
+   },
+   {
+    "stage": "Add automated tests and exercise workflows",
+    "min": 100
+   },
+   {
+    "stage": "Review and hand over",
+    "min": 20
+   }
+  ],
+  "estimate_min": 420,
+  "low_min": 200,
+  "high_min": 840
+ },
+ {
+  "item_id": "mteb-leaderboard",
+  "stages": [
+   {
+    "stage": "Find Scandinavian leaderboard and historical August 2025 data",
+    "min": 25
+   },
+   {
+    "stage": "Identify highest Mean (Task) and verify model ID",
+    "min": 15
+   },
+   {
+    "stage": "Write and check result file",
+    "min": 5
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 100
+ },
+ {
+  "item_id": "OLMIS-2292",
+  "stages": [
+   {
+    "stage": "Inspect endpoints and existing search documentation",
+    "min": 35
+   },
+   {
+    "stage": "Define or reuse request and response schemas",
+    "min": 65
+   },
+   {
+    "stage": "Write endpoint descriptions and update RAML",
+    "min": 50
+   },
+   {
+    "stage": "Build and verify generated documentation",
+    "min": 35
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 80,
+  "high_min": 360
+ },
+ {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "stages": [
+   {
+    "stage": "Obtain candidate hypothesis list if accessible",
+    "min": 15
+   },
+   {
+    "stage": "Design and run distinguishing queries",
+    "min": 20
+   },
+   {
+    "stage": "Verify and submit hypothesis letter",
+    "min": 10
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 120
+ },
+ {
+  "item_id": "vals_36",
+  "stages": [
+   {
+    "stage": "Find 2024 filing and merger restructuring note",
+    "min": 10
+   },
+   {
+    "stage": "Determine cumulative incurred costs and verify scope",
+    "min": 12
+   },
+   {
+    "stage": "Report answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 50
+ },
+ {
+  "item_id": "vals_37",
+  "stages": [
+   {
+    "stage": "Find Q3 guidance and Q4 results",
+    "min": 15
+   },
+   {
+    "stage": "Calculate midpoint comparison in basis points",
+    "min": 10
+   },
+   {
+    "stage": "Verify units and report",
+    "min": 5
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 60
+ },
+ {
+  "item_id": "OLMIS-4398",
+  "stages": [
+   {
+    "stage": "Reproduce and inspect state configuration",
+    "min": 25
+   },
+   {
+    "stage": "Update URL parameters and add regression coverage",
+    "min": 35
+   },
+   {
+    "stage": "Verify pagination and review",
+    "min": 25
+   }
+  ],
+  "estimate_min": 85,
+  "low_min": 35,
+  "high_min": 170
+ },
+ {
+  "item_id": "sympy__sympy-13878",
+  "stages": [
+   {
+    "stage": "Inspect distribution implementations and CDF conventions",
+    "min": 55
+   },
+   {
+    "stage": "Research and implement precomputed CDF formulas",
+    "min": 240
+   },
+   {
+    "stage": "Add symbolic, numeric and boundary tests",
+    "min": 150
+   },
+   {
+    "stage": "Debug special cases and run related tests",
+    "min": 100
+   },
+   {
+    "stage": "Review changes and hand over",
+    "min": 25
+   }
+  ],
+  "estimate_min": 570,
+  "low_min": 300,
+  "high_min": 1080
+ },
+ {
+  "item_id": "vals_34",
+  "stages": [
+   {
+    "stage": "Find fiscal 2023 adjusted EBITDA reconciliation",
+    "min": 10
+   },
+   {
+    "stage": "Compare adjustments and verify amount",
+    "min": 10
+   },
+   {
+    "stage": "Report answer",
+    "min": 3
+   }
+  ],
+  "estimate_min": 23,
+  "low_min": 10,
+  "high_min": 45
+ },
+ {
+  "item_id": "django__django-16950",
+  "stages": [
+   {
+    "stage": "Reproduce admin inline failure",
+    "min": 45
+   },
+   {
+    "stage": "Trace formset foreign-key and default handling",
+    "min": 75
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 90
+   },
+   {
+    "stage": "Run admin and formset tests and review",
+    "min": 45
+   }
+  ],
+  "estimate_min": 255,
+  "low_min": 110,
+  "high_min": 480
+ },
+ {
+  "item_id": "vals_16",
+  "stages": [
+   {
+    "stage": "Find annual revenue and gross booking values",
+    "min": 15
+   },
+   {
+    "stage": "Calculate three take rates and check units",
+    "min": 10
+   },
+   {
+    "stage": "Write and verify trend summary",
+    "min": 5
+   }
+  ],
+  "estimate_min": 30,
+  "low_min": 15,
+  "high_min": 55
+ },
+ {
+  "item_id": "vals_49",
+  "stages": [
+   {
+    "stage": "Identify four quarters and locate earnings releases and guidance",
+    "min": 35
+   },
+   {
+    "stage": "Extract revenue guidance, margin guidance and actual gross profit",
+    "min": 25
+   },
+   {
+    "stage": "Calculate quarterly and average beats or misses",
+    "min": 20
+   },
+   {
+    "stage": "Reconcile figures and format answer",
+    "min": 10
+   }
+  ],
+  "estimate_min": 90,
+  "low_min": 45,
+  "high_min": 165
+ },
+ {
+  "item_id": "django__django-11964",
+  "stages": [
+   {
+    "stage": "Reproduce enum string behavior and inspect choices implementation",
+    "min": 35
+   },
+   {
+    "stage": "Determine compatible string and integer enum behavior",
+    "min": 50
+   },
+   {
+    "stage": "Implement fix and regression tests",
+    "min": 65
+   },
+   {
+    "stage": "Run choices and model tests and review",
+    "min": 35
+   }
+  ],
+  "estimate_min": 185,
+  "low_min": 80,
+  "high_min": 360
+ },
+ {
+  "item_id": "vals_24",
+  "stages": [
+   {
+    "stage": "Find FY 2024 10-K risk disclosures",
+    "min": 10
+   },
+   {
+    "stage": "Extract and organize regulatory risks",
+    "min": 25
+   },
+   {
+    "stage": "Write and verify concise summary",
+    "min": 10
+   }
+  ],
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 80
+ }
+]
