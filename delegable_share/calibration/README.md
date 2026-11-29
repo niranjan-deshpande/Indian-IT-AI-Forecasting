@@ -16,8 +16,25 @@ until the prompt is final. All iteration is on the validation set.**
 | C | Is review time right? | Published review-to-production ratios (translation, proofreading, tax, code review) | Not started |
 | D | Does the output predict real use? | Anthropic Economic Index | One exploratory cross-section (`aei/`) |
 | E | Does the benchmark match matter? | Leave one benchmark out, use the second-best match | Not started; `unit_definitions/` is a first look |
+| F | Are unit definitions stable? | None needed: reword an O\*NET statement several times and check that the coder produces the same units | Not started. `unit_definitions/` compared two runs on the same wording, which is a different check. |
 
 Candidate sources for each set are in `search/`.
+
+**Two properties, not one.** We want the estimates to be *accurate* (the measures above, fixed on
+16 Nov and judged by source: level, typical error, no source clearly worse, range coverage near
+80%) and *stable*: a small change that should not matter (rewording, item order, a fresh run)
+should not move them. Stability has no fixed measure yet. The pilot's one figure is that
+independent re-runs of the length question differ by a factor of 1.17 (90th percentile 1.5).
+Before the next prompt comparison, fix a stability measure alongside the accuracy ones, for
+example the median ratio between two runs of the same prompt on reworded items.
+
+**Candidate prompt not yet run: ways of doing the unit.** The coder lists the main ways an
+experienced worker completes the unit, gives each a share of cases and its own 10th, 50th and
+90th percentile time, and we combine them into one distribution. Draft in
+`../prompts/time_estimation_appendix.tex` (Prompt 2). Two cautions from what we have seen:
+version B's stage-by-stage breakdown raised every estimate without improving accuracy, so this
+needs the same validation test before use; and the shares of cases are themselves LLM guesses
+with no evidence behind them (`unit_definitions/RESULTS.md`).
 
 ## What we have found
 
@@ -72,6 +89,8 @@ distinctive claim is about timing, which a single cross-section does not test.
 2. Run Set B, since it asks the production question.
 3. Run the Economic Index test over its four dated releases, with outcomes fixed in advance.
 4. Test review time (Set C) and the benchmark match (Set E).
+5. Run the paraphrase test of unit definitions (Set F) and the ways-of-doing-the-unit prompt on
+   the validation set, with a stability measure fixed first.
 
 ## Files
 
