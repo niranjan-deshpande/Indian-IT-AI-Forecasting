@@ -1,6 +1,6 @@
 # Downloaded source documents (filings, transcripts, PDFs): 2.3 GB, third-party material.
 # Every source URL is recorded in the data and audit files.
-data/sources/
+archive/data/sources/
 
 .claude/
 __pycache__/
@@ -9,10 +9,10 @@ __pycache__/
 
 # Raw downloads behind the round-3/round-4 measurements (official files, filings, transcripts; >1 GB).
 # Each FINDINGS.md records the source URLs; scripts re-download into raw/.
-*/explore/**/raw/
+**/explore/**/raw/
 
 # Output-side downloads for the health-check contradiction checks.
-*/explore/**/raw_output/
+**/explore/**/raw_output/
 
 # Local secrets (API keys)
 .env

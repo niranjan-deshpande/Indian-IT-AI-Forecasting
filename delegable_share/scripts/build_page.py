@@ -16,13 +16,13 @@ Inputs (all read, never written):
 Model settings (beta, q, lambda, m levels) are imported from scripts/delegable.py so the page and the
 numbers cannot drift apart.
 
-Text conventions (page_text.md): as in 03_health_check/health_check_text.md, plus
+Text conventions (page_text.md): as in archive/03_health_check/health_check_text.md, plus
   {{token}}             a number computed here (see tokens()); the build fails on an unknown token
   $...$, $$...$$        math, rendered by KaTeX
   ::: gentable NAME     a table generated here; caption lines, then optional "---" and a note line
   ::: if-bpo / ::: if-no-bpo   shown only when the BPO run is present / absent
 The page reuses the stylesheet and chart/footnote/contents scripts of
-03_health_check/scripts/health_check_template.html, so the tabs stay in step.
+archive/03_health_check/scripts/health_check_template.html, so the tabs stay in step.
 """
 import html
 import json
@@ -39,14 +39,14 @@ sys.dont_write_bytecode = True  # leave no .pyc behind for the imported helpers
 HERE = Path(__file__).resolve().parent
 DS = HERE.parent
 REPO = DS.parent
-sys.path.insert(0, str(REPO / "01_pilot" / "scripts" / "note"))  # shared helpers, as the other builders
+sys.path.insert(0, str(REPO / "archive" / "01_pilot" / "scripts" / "note"))  # shared helpers, as the other builders
 sys.path.insert(0, str(HERE))
 from build_note import REPO_URL, inline, pipe_table  # noqa: E402
 import delegable as DL  # noqa: E402  (model settings only; nothing is recomputed)
 
 OUT = REPO / "docs" / "delegable-share.html"
 TEXT = DS / "page_text.md"
-TEMPLATE = REPO / "03_health_check" / "scripts" / "health_check_template.html"
+TEMPLATE = REPO / "archive" / "03_health_check" / "scripts" / "health_check_template.html"
 KATEX = "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9"
 CRUMBS = ('<a href="index.html">Pilot note</a> · <a href="two-questions.html">Two questions (working draft)</a> · '
           '<a href="health-check.html">Health check</a> · <a href="theta-model.html">Estimating θ (working draft)</a> · '
