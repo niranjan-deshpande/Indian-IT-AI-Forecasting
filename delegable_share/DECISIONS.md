@@ -14,6 +14,21 @@ Changes to `SPEC.md` (v2) agreed since it was written, and the record of what wa
 - **Page build.** `build_page.py` needs all four run names (`pilot_v4c bpo_v1 comp_v1 more_v1`);
   with fewer it stops on unknown tokens in `page_text.md`.
 
+## 2026-11-30 — API coder harness (`scripts/coder.py`)
+
+Built and tested the harness every API coder will go through (IMPLEMENTATION_PLAN sections 5
+and 8). OpenRouter only (user: use the project's OpenRouter credit where possible). Project cap
+$400 (user agreed); each run sets its own cap. One item per call; answers cached by a hash of
+model, messages and parameters, so runs resume for free; every row records run, prompt
+version, model and provider; replies that are not valid JSON or fail the caller's checks are
+re-sampled. Offline tests pass. Smoke test on 3 validation items with two cheap models
+(Claude Haiku 5.5, Gemini 3.1 Flash Lite): all valid, $0.0024 in total, rerun served from cache
+at $0. Earlier code (`openai_client.py`, subagent briefs) is left as it was for the pilot runs.
+
+Also from the 30 Nov code audit (not yet fixed, changes results): `delegable.py` scores an item
+whose match rating is "none" if its best match is named. One item is affected (comp_v1 7286b,
+Management Analysts, GDPval). To fix with the model changes.
+
 ## 2026-11-30 — Stretched-times scenario removed; new live-service rule agreed
 
 - **Removed** the two "decompressed spread" scenarios (all time estimates stretched by 1/0.37)

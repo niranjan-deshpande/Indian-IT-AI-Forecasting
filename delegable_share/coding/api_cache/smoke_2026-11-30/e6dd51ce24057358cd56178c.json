@@ -1,0 +1,25 @@
+{
+ "key": "e6dd51ce24057358cd56178c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "The worker must run the pytest suite on a small markdown-to-HTML converter, read the failing tests, locate the bugs in the converter source, and fix them without touching the tests file. For a small library with a handful of failures this is a short debugging exercise, though the single biggest risk is a subtle parsing bug (e.g., edge cases in nested markup or escaping) that takes much longer to isolate than the visible errors suggest.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60,
+  "estimate_min_note": "Most likely source of a multi-fold overrun: a subtle edge-case bug in the parser that requires tracing through the conversion logic before the tests pass."
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__markdown\", \"reasoning\": \"The worker must run the pytest suite on a small markdown-to-HTML converter, read the failing tests, locate the bugs in the converter source, and fix them without touching the tests file. For a small library with a handful of failures this is a short debugging exercise, though the single biggest risk is a subtle parsing bug (e.g., edge cases in nested markup or escaping) that takes much longer to isolate than the visible errors suggest.\", \"estimate_min\": 20, \"low_min\": 8, \"high_min\": 60, \"estimate_min_note\": \"Most likely source of a multi-fold overrun: a subtle edge-case bug in the parser that requires tracing through the conversion logic before the tests pass.\"}",
+ "problems": [],
+ "usd": 0.0002326,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796077932-xh4AeiWu62Gwy6CSSKGJ",
+ "cost_estimated": false,
+ "prompt_tokens": 1051,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:32:14"
+}

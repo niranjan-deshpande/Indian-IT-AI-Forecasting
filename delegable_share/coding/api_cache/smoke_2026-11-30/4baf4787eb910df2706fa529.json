@@ -1,0 +1,24 @@
+{
+ "key": "4baf4787eb910df2706fa529",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-3300",
+  "reasoning": "A bug in the FishEye/Crucible codebase: the developer must add include/exclude path filtering to Mercurial slurping, reuse or abstract the existing git logic, handle copies and moves into and out of the watched space, and write slurp tests. Familiarity is assumed, so this is a moderate-sized change with design judgment and tests. The biggest risk is that the git code is tangled or the hg history/copy-tracking semantics take much longer to get right than expected.",
+  "estimate_min": 360,
+  "low_min": 180,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"FE-3300\", \"reasoning\": \"A bug in the FishEye/Crucible codebase: the developer must add include/exclude path filtering to Mercurial slurping, reuse or abstract the existing git logic, handle copies and moves into and out of the watched space, and write slurp tests. Familiarity is assumed, so this is a moderate-sized change with design judgment and tests. The biggest risk is that the git code is tangled or the hg history/copy-tracking semantics take much longer to get right than expected.\", \"estimate_min\": 360, \"low_min\": 180, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.0002171,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796077932-qhzJr1kj04K844CGB7hY",
+ "cost_estimated": false,
+ "prompt_tokens": 1171,
+ "completion_tokens": 200,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:32:14"
+}

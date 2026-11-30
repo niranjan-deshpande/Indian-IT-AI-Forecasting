@@ -1,0 +1,24 @@
+{
+ "key": "6e0279faff983268d7ab6d98",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "This task involves debugging existing code to make it pass a test suite. The primary effort will be reading the existing logic, running the tests to reproduce the failures, and making targeted code changes, which is a classic debugging workflow; unexpected complexity in the regex or parsing logic used for the markdown conversion is the most likely factor to cause significant overruns.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 180
+ },
+ "content": "{\n  \"item_id\": \"metr_debug_small_libs__markdown\",\n  \"reasoning\": \"This task involves debugging existing code to make it pass a test suite. The primary effort will be reading the existing logic, running the tests to reproduce the failures, and making targeted code changes, which is a classic debugging workflow; unexpected complexity in the regex or parsing logic used for the markdown conversion is the most likely factor to cause significant overruns.\",\n  \"estimate_min\": 45,\n  \"low_min\": 15,\n  \"high_min\": 180\n}",
+ "problems": [],
+ "usd": 0.000592,
+ "tries": 1,
+ "model_returned": "google/gemini-3.1-flash-lite",
+ "provider": "Google",
+ "generation_id": "gen-1796077935-AepPEMB02jq0L82XKI8u",
+ "cost_estimated": false,
+ "prompt_tokens": 832,
+ "completion_tokens": 256,
+ "reasoning_tokens": 125,
+ "time": "2026-11-30T17:32:16"
+}

@@ -19,3 +19,6 @@ __pycache__/
 
 # Delegable-share raw downloads (benchmark data, O*NET/Eloundou); each SOURCE.md / data README records the URLs.
 delegable_share/**/raw/
+
+# OpenRouter price list cached by coder.py (re-downloaded daily)
+delegable_share/coding/api_cache/_prices.json

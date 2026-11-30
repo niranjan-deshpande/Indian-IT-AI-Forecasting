@@ -1,4 +1,35 @@
-# Running the coders as Claude subagents (not API calls)
+# Running the coders
+
+## From 30 Nov 2026: API coders through `scripts/coder.py` (final paper)
+
+All coding for the paper runs through the API, on OpenRouter (the project's $500 credit). The
+Anthropic and OpenAI keys in `.env` are the user's own money; use them only if asked.
+`scripts/coder.py` is the only way coders are called. It:
+
+- logs every HTTP call, failed tries included, to `coding/api_ledger.jsonl`, and refuses a call
+  that would take the project past **$400** or a run past the cap the caller sets;
+- caches each valid answer in `coding/api_cache/<run>/` under a hash of model, messages and
+  parameters, so a stopped run resumes without paying again, and any prompt or model change is a
+  fresh call; `replicate=1, 2, ...` asks for an independent repeat (stability tests);
+- parses the reply as JSON and re-samples (up to 3 tries) if it fails the caller's checks;
+- writes run, prompt version, requested model, the model and provider that answered,
+  parameters, tokens and cost into every output row;
+- asks OpenRouter only for providers that support every parameter sent and do not keep prompts
+  for training; refuses Fable and Astra models.
+
+**One item per call** (fresh context each time), so the batch-order safeguards below are no
+longer needed. Each coder's reasoning effort is set explicitly and recorded in the rows.
+Tests: `python3 delegable_share/scripts/test_coder.py` (offline). Smoke test:
+`scripts/coder_smoke.py` (3 validation items, a fraction of a cent).
+
+Not yet supported: OpenRouter's half-price `:batch` variants (asynchronous `/api/v1/batches`).
+Worth adding before the 2,000-statement run.
+
+The rest of this file describes the subagent set-up used for all results up to 30 Nov 2026.
+
+---
+
+# Earlier set-up: coders as Claude subagents (not API calls)
 
 Decision 2026-11-09: every coding stage runs as Claude Code subagents launched from a
 session, which costs nothing extra under the enterprise plan, rather than as API calls.
