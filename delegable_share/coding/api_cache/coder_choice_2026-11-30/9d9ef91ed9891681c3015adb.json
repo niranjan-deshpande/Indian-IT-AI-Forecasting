@@ -1,0 +1,24 @@
+{
+ "key": "9d9ef91ed9891681c3015adb",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "This is a new-feature story in the OpenLMIS fulfillment service. It needs an FTP/local transfer-properties entity (a host, port, username, password and path variant, plus a local-path variant) tied to a facility, a DB migration, a repository, and probably an API or import path with validation, RAML docs and tests. The pattern is well-defined for someone who knows the service, so it is a few hours of work. The most likely cause of a several-fold overrun is that the 'tied by facility code' requirement turns into a full CSV/bulk-upload or CRUD endpoint with its own security, plus review rework.",
+  "estimate_min": 300,
+  "low_min": 90,
+  "high_min": 1300
+ },
+ "content": "{\"item_id\": \"OLMIS-829\", \"reasoning\": \"This is a new-feature story in the OpenLMIS fulfillment service. It needs an FTP/local transfer-properties entity (a host, port, username, password and path variant, plus a local-path variant) tied to a facility, a DB migration, a repository, and probably an API or import path with validation, RAML docs and tests. The pattern is well-defined for someone who knows the service, so it is a few hours of work. The most likely cause of a several-fold overrun is that the 'tied by facility code' requirement turns into a full CSV/bulk-upload or CRUD endpoint with its own security, plus review rework.\", \"estimate_min\": 300, \"low_min\": 90, \"high_min\": 1300}",
+ "problems": [],
+ "usd": 0.008524,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079160-VGqAkGV5gmU4XlwglQrq",
+ "cost_estimated": false,
+ "prompt_tokens": 1612,
+ "completion_tokens": 530,
+ "reasoning_tokens": 283,
+ "time": "2026-11-30T17:52:45"
+}

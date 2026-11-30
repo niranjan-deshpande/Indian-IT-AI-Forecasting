@@ -1,0 +1,24 @@
+{
+ "key": "d21a70a4c52291a46a4110e4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "BAM-658",
+  "reasoning": "This is a small UI bug: the project dropdown on the create-plan/project page should be sorted case-insensitively by name instead of by creation order. The work is to find where the list is built (an action or template), add a case-insensitive comparator, and check it with a test or a manual run. The thing most likely to make it take several times longer is the list being built in several places or by a shared service, which would need more changes and test updates.",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 200
+ },
+ "content": "{\"item_id\":\"BAM-658\",\"reasoning\":\"This is a small UI bug: the project dropdown on the create-plan/project page should be sorted case-insensitively by name instead of by creation order. The work is to find where the list is built (an action or template), add a case-insensitive comparator, and check it with a test or a manual run. The thing most likely to make it take several times longer is the list being built in several places or by a shared service, which would need more changes and test updates.\",\"estimate_min\":40,\"low_min\":15,\"high_min\":200}",
+ "problems": [],
+ "usd": 0.005646,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079160-jHCkKPGff44MdzFfEwJf",
+ "cost_estimated": false,
+ "prompt_tokens": 1053,
+ "completion_tokens": 354,
+ "reasoning_tokens": 185,
+ "time": "2026-11-30T17:52:44"
+}

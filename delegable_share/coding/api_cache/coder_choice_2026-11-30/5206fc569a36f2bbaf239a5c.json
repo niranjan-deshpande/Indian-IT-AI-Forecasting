@@ -1,0 +1,24 @@
+{
+ "key": "5206fc569a36f2bbaf239a5c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "Review the text and image tag-removal actions, add a clear-all button to TokenField, and verify that the generic behavior works for both use cases. The main overrun risk is that clearing tokens through the field\u2019s value binding does not update the stored tags the same way the existing actions do.",
+  "estimate_min": 180,
+  "low_min": 55,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"MGNLUI-5830\",\"reasoning\":\"Review the text and image tag-removal actions, add a clear-all button to TokenField, and verify that the generic behavior works for both use cases. The main overrun risk is that clearing tokens through the field\u2019s value binding does not update the stored tags the same way the existing actions do.\",\"estimate_min\":180,\"low_min\":55,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.005536,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796079177-l4WbZbClb36qn13dLEsN",
+ "cost_estimated": false,
+ "prompt_tokens": 793,
+ "completion_tokens": 395,
+ "reasoning_tokens": 297,
+ "time": "2026-11-30T17:53:04"
+}

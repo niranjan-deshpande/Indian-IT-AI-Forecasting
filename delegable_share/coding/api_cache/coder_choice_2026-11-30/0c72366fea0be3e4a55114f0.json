@@ -1,0 +1,24 @@
+{
+ "key": "0c72366fea0be3e4a55114f0",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-4459",
+  "reasoning": "The main overrun risk is that the extra row comes from the report's data grouping rather than a simple display rule. The developer needs to reproduce the order workflow, fix the Pick Pack List so the fill quantity appears on the item row when there is no lot, and verify that items with lots still render correctly.",
+  "estimate_min": 110,
+  "low_min": 40,
+  "high_min": 360
+ },
+ "content": "{\"item_id\":\"OLMIS-4459\",\"reasoning\":\"The main overrun risk is that the extra row comes from the report's data grouping rather than a simple display rule. The developer needs to reproduce the order workflow, fix the Pick Pack List so the fill quantity appears on the item row when there is no lot, and verify that items with lots still render correctly.\",\"estimate_min\":110,\"low_min\":40,\"high_min\":360}",
+ "problems": [],
+ "usd": 0.005446,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796079177-NYlBep1R0cyjtjhoH7j6",
+ "cost_estimated": false,
+ "prompt_tokens": 913,
+ "completion_tokens": 362,
+ "reasoning_tokens": 262,
+ "time": "2026-11-30T17:53:04"
+}

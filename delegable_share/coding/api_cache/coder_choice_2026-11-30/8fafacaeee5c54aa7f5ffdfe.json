@@ -1,0 +1,24 @@
+{
+ "key": "8fafacaeee5c54aa7f5ffdfe",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5242",
+  "reasoning": "The fix is small and specified: clear the supervisory node on rejection, then verify that resubmitted regular and emergency requisitions return to the first approver. The main overrun risk is having to build test fixtures for the multi-role approval workflow rather than reusing an existing setup.",
+  "estimate_min": 55,
+  "low_min": 20,
+  "high_min": 165
+ },
+ "content": "{\"item_id\":\"OLMIS-5242\",\"reasoning\":\"The fix is small and specified: clear the supervisory node on rejection, then verify that resubmitted regular and emergency requisitions return to the first approver. The main overrun risk is having to build test fixtures for the multi-role approval workflow rather than reusing an existing setup.\",\"estimate_min\":55,\"low_min\":20,\"high_min\":165}",
+ "problems": [],
+ "usd": 0.005772,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796079177-tsMKS7aPF4hWb7wjJ2zV",
+ "cost_estimated": false,
+ "prompt_tokens": 926,
+ "completion_tokens": 392,
+ "reasoning_tokens": 298,
+ "time": "2026-11-30T17:53:04"
+}

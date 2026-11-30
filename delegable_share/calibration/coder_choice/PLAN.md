@@ -61,3 +61,23 @@ from its family.
 
 We also look at the median of candidate trios, because the pipeline uses the median of three
 coders.
+
+## Addendum (30 Nov 2026, before running): reasoning check
+
+In the trial, Sonnet 5.5 (effort high) used no reasoning tokens and Sol 6.2 (effort medium)
+almost none. A one-item probe found that effort `xhigh` makes both reason. A reasoning token
+budget had no effect on Sonnet.
+
+- **Run.** The same 20 repeat items, Sonnet 5.5 and Sol 6.2 at effort `xhigh`, one call each.
+- **Measures.** Three things:
+  - **Shift.** The median factor between each item's `xhigh` estimate and its default
+    estimate. It is compared with the factor between two default calls, ×1.00 for both models.
+    We also report the median signed ratio, to see whether reasoning moves estimates in one
+    direction.
+  - **Accuracy on these 20 items**, under both settings: level, typical error, and range
+    coverage for point times.
+  - **Cost:** reasoning tokens and cost per item.
+- **Reading.** If the shift is small (a median factor of about ×1.15 or less) and accuracy is
+  no better, keep the default effort. It is the setting the trial tested, and it is cheaper.
+  If reasoning clearly improves typical error or coverage, use `xhigh`. With 20 items, only
+  large differences in accuracy can be told from noise.

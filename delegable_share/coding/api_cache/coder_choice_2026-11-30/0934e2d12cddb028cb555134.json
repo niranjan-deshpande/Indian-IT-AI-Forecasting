@@ -1,0 +1,24 @@
+{
+ "key": "0934e2d12cddb028cb555134",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-1128",
+  "reasoning": "The work is to change the mod-feesfines schemas from symlink-style $ref to filename $ref and move the raml-util submodule into the ramls directory. That means editing the schema refs, RAML includes, the pom/build config and any submodule paths, then rebuilding and fixing generated-class or test breakage. It is mostly mechanical but touches many files and needs a build check. The thing most likely to make it take several times longer is the RMB codegen or build failing on the new ref and path layout, which would need debugging or an RMB upgrade.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 450
+ },
+ "content": "{\"item_id\":\"FOLIO-1128\",\"reasoning\":\"The work is to change the mod-feesfines schemas from symlink-style $ref to filename $ref and move the raml-util submodule into the ramls directory. That means editing the schema refs, RAML includes, the pom/build config and any submodule paths, then rebuilding and fixing generated-class or test breakage. It is mostly mechanical but touches many files and needs a build check. The thing most likely to make it take several times longer is the RMB codegen or build failing on the new ref and path layout, which would need debugging or an RMB upgrade.\",\"estimate_min\":120,\"low_min\":40,\"high_min\":450}",
+ "problems": [],
+ "usd": 0.006458,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079164-jYr5b0MfegPtJWP8PXm5",
+ "cost_estimated": false,
+ "prompt_tokens": 1119,
+ "completion_tokens": 422,
+ "reasoning_tokens": 203,
+ "time": "2026-11-30T17:52:48"
+}

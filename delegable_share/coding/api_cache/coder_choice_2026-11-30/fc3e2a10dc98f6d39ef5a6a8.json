@@ -1,0 +1,24 @@
+{
+ "key": "fc3e2a10dc98f6d39ef5a6a8",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "This is a new feature in the stripes-core build and runtime. It needs a webpack plugin or step that finds the translation files of all enabled modules, merges them into one JSON file per language, and emits it. stripes-core must then load that file at startup, with some checking across modules and locales. For a developer who knows the codebase this is a few hours of work, in line with the tracker median for new features and a bit below it. The thing most likely to make it several times longer is key-namespacing conflicts between modules, or trouble with the webpack plugin API and the startup loading path, which would force design iteration and review.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 900
+ },
+ "content": "{\"item_id\":\"STCOR-48\",\"reasoning\":\"This is a new feature in the stripes-core build and runtime. It needs a webpack plugin or step that finds the translation files of all enabled modules, merges them into one JSON file per language, and emits it. stripes-core must then load that file at startup, with some checking across modules and locales. For a developer who knows the codebase this is a few hours of work, in line with the tracker median for new features and a bit below it. The thing most likely to make it several times longer is key-namespacing conflicts between modules, or trouble with the webpack plugin API and the startup loading path, which would force design iteration and review.\",\"estimate_min\":240,\"low_min\":60,\"high_min\":900}",
+ "problems": [],
+ "usd": 0.006842,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079164-86wTVSTEuFOJ0MvnFQ8S",
+ "cost_estimated": false,
+ "prompt_tokens": 1181,
+ "completion_tokens": 448,
+ "reasoning_tokens": 218,
+ "time": "2026-11-30T17:52:48"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "1e03a3a7031345305b83f2c6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "Hosts and proxies that share a PSK identity but have different keys collide, because the server and proxy cache PSKs by identity. The likely fix is API/frontend validation (CHost, CProxy, possibly autoregistration and the server config cache) that rejects a PSK with an existing identity but a different value, plus testing across the cases. The main risk is that the fix turns out to span several components, or that maintainers disagree about the intended behaviour, which would stretch the work several times over.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"ZBX-24500\",\"reasoning\":\"Hosts and proxies that share a PSK identity but have different keys collide, because the server and proxy cache PSKs by identity. The likely fix is API/frontend validation (CHost, CProxy, possibly autoregistration and the server config cache) that rejects a PSK with an existing identity but a different value, plus testing across the cases. The main risk is that the fix turns out to span several components, or that maintainers disagree about the intended behaviour, which would stretch the work several times over.\",\"estimate_min\":150,\"low_min\":40,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.007638,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079160-RuGluV3se4nDzuGpwnO8",
+ "cost_estimated": false,
+ "prompt_tokens": 1314,
+ "completion_tokens": 501,
+ "reasoning_tokens": 302,
+ "time": "2026-11-30T17:52:45"
+}

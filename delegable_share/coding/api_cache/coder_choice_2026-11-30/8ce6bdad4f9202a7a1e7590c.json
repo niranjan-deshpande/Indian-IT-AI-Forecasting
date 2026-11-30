@@ -1,0 +1,24 @@
+{
+ "key": "8ce6bdad4f9202a7a1e7590c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The fix is in `_pytest/reports.py`. Report serialization (`_to_json`/`_from_json`) only keeps the last `reprtraceback`/`reprcrash`, so it must be extended to handle `ExceptionChainRepr`. That means serializing each chain element (traceback, crash, description) and rebuilding the chain on deserialization, including the nested repr entries, and then testing it against the xdist-style round trip. It is a modest change of about 50 lines, but it needs careful reading of the repr class structure. The thing most likely to make it take several times longer is hidden tests that expect a specific serialization format, or subtle failures when rebuilding the nested repr objects, which would need long debugging.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 300
+ },
+ "content": "{\"item_id\":\"pytest-dev__pytest-5787\",\"reasoning\":\"The fix is in `_pytest/reports.py`. Report serialization (`_to_json`/`_from_json`) only keeps the last `reprtraceback`/`reprcrash`, so it must be extended to handle `ExceptionChainRepr`. That means serializing each chain element (traceback, crash, description) and rebuilding the chain on deserialization, including the nested repr entries, and then testing it against the xdist-style round trip. It is a modest change of about 50 lines, but it needs careful reading of the repr class structure. The thing most likely to make it take several times longer is hidden tests that expect a specific serialization format, or subtle failures when rebuilding the nested repr objects, which would need long debugging.\",\"estimate_min\":90,\"low_min\":35,\"high_min\":300}",
+ "problems": [],
+ "usd": 0.010336,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079171-d117q1TLZUFibBuADRQt",
+ "cost_estimated": false,
+ "prompt_tokens": 2248,
+ "completion_tokens": 584,
+ "reasoning_tokens": 302,
+ "time": "2026-11-30T17:52:56"
+}

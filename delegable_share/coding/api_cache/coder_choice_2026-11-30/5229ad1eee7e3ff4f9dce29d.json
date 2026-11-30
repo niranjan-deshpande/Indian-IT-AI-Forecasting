@@ -1,0 +1,24 @@
+{
+ "key": "5229ad1eee7e3ff4f9dce29d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The worker must search the saved papers and webpages (extracting text with PyPDF2 or BeautifulSoup) for a results table that compares PPO with a random baseline across continuous-control environments. They then identify the one environment where PPO scores lower and give just its name. This is mostly locating and reading the right table. The main risk of taking several times longer is that the numbers sit in a figure or an awkwardly extracted table, or that several papers report conflicting results, so the comparison has to be reconstructed by hand.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 45
+ },
+ "content": "{\"item_id\": \"metr_local_research__which_does_worse\", \"reasoning\": \"The worker must search the saved papers and webpages (extracting text with PyPDF2 or BeautifulSoup) for a results table that compares PPO with a random baseline across continuous-control environments. They then identify the one environment where PPO scores lower and give just its name. This is mostly locating and reading the right table. The main risk of taking several times longer is that the numbers sit in a figure or an awkwardly extracted table, or that several papers report conflicting results, so the comparison has to be reconstructed by hand.\", \"estimate_min\": 15, \"low_min\": 5, \"high_min\": 45}",
+ "problems": [],
+ "usd": 0.007656,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079168-StbcTDxfD7PimK7LGbhA",
+ "cost_estimated": false,
+ "prompt_tokens": 1128,
+ "completion_tokens": 540,
+ "reasoning_tokens": 321,
+ "time": "2026-11-30T17:52:54"
+}

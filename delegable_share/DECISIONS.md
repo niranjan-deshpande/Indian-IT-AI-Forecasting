@@ -19,7 +19,14 @@ Changes to `SPEC.md` (v2) agreed since it was written, and the record of what wa
 User's candidates: GPT-6.2 Sol, GPT-6.1 Terra, Claude Sonnet 5.5, Claude Haiku 5.5, DeepSeek V4.1
 Flash, Gemini 4 Hydrogen. Prompt version E, one item per call, the 70-item validation sub-sample,
 plus a repeat call on 20 items. Measures fixed beforehand in `calibration/coder_choice/PLAN.md`;
-results in `calibration/coder_choice/RESULTS.md`. Cost $2.10. Not yet a decision on the models.
+results in `calibration/coder_choice/RESULTS.md`. Cost $2.10. **Agreed (user, 30 Nov): the coders are
+Claude Sonnet 5.5, GPT-6.2 Sol and Gemini 4 Hydrogen**, at their default reasoning effort (Sonnet
+high, Sol medium, Hydrogen medium, sent explicitly).
+- **Reasoning check** (`calibration/coder_choice/REASONING.md`, rule fixed beforehand in
+  PLAN.md): with effort `xhigh`, Sonnet and Sol do reason (median 197 and 332 tokens), but their
+  estimates on the 20 repeat items move by a median factor of only ×1.13 and ×1.11, in no
+  consistent direction, and accuracy is no better (Sonnet's typical error ×2.56 → ×3.16, Sol's
+  ×2.69 → ×2.80; coverage 63% → 58% and 58% → 58%). Default effort kept. Cost $0.27.
 
 - All 540 calls returned valid answers (DeepSeek needed 3 re-samples).
 - No model or trio removes the level difference between kinds of work: spread across sources

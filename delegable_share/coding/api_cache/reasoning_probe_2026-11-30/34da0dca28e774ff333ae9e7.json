@@ -1,0 +1,24 @@
+{
+ "key": "34da0dca28e774ff333ae9e7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-4220",
+  "reasoning": "A bug in FishEye/Crucible where external user sync (LDAP via JIRA) with Force Lowercase Username on loses group associations for mixed-case usernames. The likely cause is that the sync lowercases the username for the user but looks up or stores group membership with the original case. The developer has to reproduce a multi-system setup, find the sync path, fix the case handling, and test. The fix is probably small but the investigation takes time. The figure sits near the bug median for this kind of project, slightly lower because the cause is a recognizable case-normalization problem. The most likely cause of a multiple-times overrun is that case handling is inconsistent across several sync and storage paths, such as existing data and several directory types, or that reproducing the setup is difficult.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"FE-4220\", \"reasoning\": \"A bug in FishEye/Crucible where external user sync (LDAP via JIRA) with Force Lowercase Username on loses group associations for mixed-case usernames. The likely cause is that the sync lowercases the username for the user but looks up or stores group membership with the original case. The developer has to reproduce a multi-system setup, find the sync path, fix the case handling, and test. The fix is probably small but the investigation takes time. The figure sits near the bug median for this kind of project, slightly lower because the cause is a recognizable case-normalization problem. The most likely cause of a multiple-times overrun is that case handling is inconsistent across several sync and storage paths, such as existing data and several directory types, or that reproducing the setup is difficult.\", \"estimate_min\": 120, \"low_min\": 35, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.005178,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079114-yzXrkUZKsg63QwyjBjqA",
+ "cost_estimated": false,
+ "prompt_tokens": 1144,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:51:57"
+}

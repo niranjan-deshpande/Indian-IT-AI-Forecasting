@@ -1,0 +1,24 @@
+{
+ "key": "7f51a4cd4d6c006cb0d33225",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5242",
+  "reasoning": "The issue already names the fix: set the supervisory node to null when a requisition is rejected. The developer has to find the reject code in the requisition service, make the change, and update or add a unit test. They should also check that emergency requisitions behave the same way, and may reproduce the multi-user flow to confirm. Bug records have a median of about 135 minutes, but this one is well localized, so I estimate lower. The most likely cause of a much longer task is that the reject path is more tangled than the hint suggests, for example if the supervisory node is also used in status history or in the approval logic, or if the fix needs a data migration or changes in several places. The setup for reproducing the bug across multiple users and roles could also eat time.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 330
+ },
+ "content": "{\"item_id\": \"OLMIS-5242\", \"reasoning\": \"The issue already names the fix: set the supervisory node to null when a requisition is rejected. The developer has to find the reject code in the requisition service, make the change, and update or add a unit test. They should also check that emergency requisitions behave the same way, and may reproduce the multi-user flow to confirm. Bug records have a median of about 135 minutes, but this one is well localized, so I estimate lower. The most likely cause of a much longer task is that the reject path is more tangled than the hint suggests, for example if the supervisory node is also used in status history or in the approval logic, or if the fix needs a data migration or changes in several places. The setup for reproducing the bug across multiple users and roles could also eat time.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 330}",
+ "problems": [],
+ "usd": 0.00536,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079160-Ys6zcCaB76CbyzpyxbX4",
+ "cost_estimated": false,
+ "prompt_tokens": 1305,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:52:43"
+}

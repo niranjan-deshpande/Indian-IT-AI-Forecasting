@@ -1,0 +1,24 @@
+{
+ "key": "5977f81ac1959894837118ed",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-4220",
+  "reasoning": "The fix is probably small: normalise the username to lowercase when the Jira/Crowd sync maps group memberships, since 'Force Lowercase Username' stores the user in lowercase but the group lookup uses the original mixed-case name. Most of the time goes on reproducing the LDAP > JIRA > FishEye chain, finding the right sync code path, and testing with mixed-case users. The thing most likely to make it take several times longer is that the case mismatch appears in several places (membership sync, caching, existing data migration), or that the environment is hard to reproduce.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"FE-4220\",\"reasoning\":\"The fix is probably small: normalise the username to lowercase when the Jira/Crowd sync maps group memberships, since 'Force Lowercase Username' stores the user in lowercase but the group lookup uses the original mixed-case name. Most of the time goes on reproducing the LDAP > JIRA > FishEye chain, finding the right sync code path, and testing with mixed-case users. The thing most likely to make it take several times longer is that the case mismatch appears in several places (membership sync, caching, existing data migration), or that the environment is hard to reproduce.\",\"estimate_min\":120,\"low_min\":35,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.006528,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796079117-TcHM9shjtzbO4xm5mjJK",
+ "cost_estimated": false,
+ "prompt_tokens": 1144,
+ "completion_tokens": 424,
+ "reasoning_tokens": 198,
+ "time": "2026-11-30T17:52:01"
+}
