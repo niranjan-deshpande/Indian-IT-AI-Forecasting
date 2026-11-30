@@ -10,7 +10,9 @@ Stage 2 (build) writes into delegable_share/data/:
   pilot_tasks.csv          one row per O*NET task statement, 3 pilot occupations
   bpo_tasks.csv            same, 13 BPO occupations
   comparison_tasks.csv     same, 16 hand-picked comparison occupations (control_group column)
+  more_tasks.csv           same, 50 second-wave occupations (control_group: bpo_extra or general)
   occupation_summary.csv   per-occupation checks: code exists, task counts, ratings, Eloundou match
+  eloundou_match_stats.json   Eloundou match statistics over the whole O*NET task file
 
 Downloaded files are untrusted data: this script only writes bytes, unzips with a path check
 and parses tables. Nothing downloaded is executed. Run with `python3 -I`.

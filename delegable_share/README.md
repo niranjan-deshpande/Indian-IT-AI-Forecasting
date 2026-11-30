@@ -82,6 +82,7 @@ person was given.
 
 Run from the repo root.
 
+- Horizons: `python3 delegable_share/scripts/horizons.py main,bpo,comp --today 2026-11-10` (the benchmark item-time runs and snapshot date behind the current outputs; the date must equal `TODAY` in `delegable.py`). Run before `delegable.py`.
 - D and S for a run: `python3 delegable_share/scripts/delegable.py <run> [units_csv]` (runs: `pilot_v4c`, `bpo_v1`, `comp_v1`, `more_v1`; the units table defaults to the pilot's, so pass the run's own `coding/stage1/<run>_final/` table for the others).
 - Results page: `python3 delegable_share/scripts/build_page.py pilot_v4c bpo_v1 comp_v1 more_v1`. All four run names are needed. The builder borrows its template and helpers from `archive/03_health_check/` and `archive/01_pilot/`.
 - Calibration tables: see `calibration/README.md`.

@@ -1,18 +1,29 @@
-"""Delegable share D per work item and per occupation (SPEC §2 with DECISIONS changes).
+"""Delegable share D and net saving S per work item and per occupation (SPEC §2 with DECISIONS changes).
 
-  python3 scripts/delegable.py <stage2_run> [units_csv]
+  python3 delegable_share/scripts/delegable.py <stage2_run> [units_csv]
+
+units_csv is relative to delegable_share/ and defaults to the pilot's table
+(coding/stage1/v2_final/units_final.csv); for the other runs pass
+coding/stage1/<run>_final/units_final.csv.
 
 Per coded item (DISCRETE or LIVE_SERVICE):
   item lengths ~ lognormal fitted to the coded p10/p50/p90 (percentiles across items, so the
   hours-weighted density g(h) is lognormal(mu + sigma^2, sigma));
-  pi(h) = rho_b * sigma(beta * [ln H_b - ln(m h)]), H_b from benchmarks/horizons.csv;
+  pi(h) = rho_b * sigma(beta * [ln H_b - ln(m h)]), H_b from benchmarks/horizons.csv
+  (column H_today_min: aligned to TODAY by horizons.py); rho_b = 1 in the base case, 0.5 for
+  benchmarks graded by tests or state in the second headline case;
   DISCRETE:      delegate if pi (1-kappa) h > a + b h                       (a, b: item's review line)
   LIVE_SERVICE:  delegate if pi (1-kappa) h > q (a + b h) + (1 - pi) lambda h
-  D = share of g's hours where the rule holds.
-INTERPERSONAL, PHYSICAL, NO_DELIVERABLE: D = 0. Best match "none", or a benchmark without a
+                 (q/lambda rule; DECISIONS 2026-11-30 agreed a pass-or-fail rule to replace it,
+                 not yet coded here)
+  D = share of g's hours where the rule holds; S = expected net hours saved (gain minus cost)
+  over those hours, as a share of all of g's hours.
+INTERPERSONAL, PHYSICAL, NO_DELIVERABLE: D = S = 0. Best match "none", or a benchmark without a
 horizon: D undetermined (reported as uncovered weight, not filled).
 
-Outputs in coding/stage2/<run>/delegable/: items.csv (every scenario), RESULTS.md.
+Outputs in coding/stage2/<run>/delegable/: items.csv (every scenario), RESULTS.md, and
+timeline.csv (occupation S and D from 24 months before TODAY to 12 months after, base and
+rho-0.5 cases).
 """
 import csv
 import math
@@ -35,7 +46,7 @@ SCENARIOS = {
     "+12 months (pooled trend)": dict(months_ahead=12),
 }
 NGRID = 401
-TODAY = "2026-11-10"  # snapshot date; horizons are aligned to this date in horizons.py
+TODAY = "2026-11-10"  # snapshot date; must equal horizons.py --today (its default), which aligns H_today_min to it
 
 
 def lognormal_fit(p10, p50, p90):

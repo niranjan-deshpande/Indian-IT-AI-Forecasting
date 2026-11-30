@@ -7,6 +7,11 @@
 
 Only DISCRETE and LIVE_SERVICE parts are coded. Each coder gets all items in its own random
 order, split into batches of ~17 that mix occupations. Files: coding/stage2/<run>/.
+
+build and terra here are the separate Stage 2 pass (pilot runs `pilot`, `pilot_v3`). From
+pilot_v4c on, Stages 2 and 3 are coded in one pass by stage23.py; validate and combine here are
+still used on those runs. The review line a + b*h is fitted per item from the three coded review
+times (DECISIONS 2026-11-09); stakes is coded and reported but does not enter the model.
 """
 import collections
 import csv

@@ -1,8 +1,12 @@
 """Reconcile Stage 1 disagreements between two coders (Claude subagent vs GPT-6.1 Terra).
 
-Protocol (DECISIONS.md): each side sees both codings and both sets of reasoning, labelled X/Y in
-random order, and picks one or writes a revision. If both pick the same coding, it is settled.
-Otherwise an Opus subagent adjudicates. Every round is kept.
+Pilot protocol (DECISIONS 2026-11-09): each side sees both codings and both sets of reasoning,
+labelled X/Y in random order, and picks one or writes a revision. If both pick the same coding, it
+is settled. Otherwise an Opus subagent adjudicates. Every round is kept.
+
+From the BPO run on there is no reconcile round (DECISIONS 2026-11-10): run `build` (for the
+dispute key; its Claude briefs go unused), skip `terra`, then `adjudicate` sends every dispute
+to the Opus adjudicator, and `finalize`.
 
   python3 scripts/reconcile_stage1.py build      <tag>  # find disputes, write briefs + key
   python3 scripts/reconcile_stage1.py terra      <tag>  # Terra's round

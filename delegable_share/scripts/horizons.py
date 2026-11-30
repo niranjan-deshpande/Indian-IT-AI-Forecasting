@@ -1,6 +1,10 @@
 """Fit benchmark horizons with a fixed slope: location only, from overall scores.
 
-  python3 scripts/horizons.py <bench_times_run[,run2]> [--today YYYY-MM-DD]
+  python3 delegable_share/scripts/horizons.py <bench_times_run[,run2]> [--today YYYY-MM-DD]
+
+Current outputs (snapshot of 10 Nov 2026) were built with
+  python3 delegable_share/scripts/horizons.py main,bpo,comp --today 2026-11-10
+--today defaults to 2026-11-10, which must equal TODAY in delegable.py.
 
 For each benchmark b and model j with overall score s_j, solve for H_bj in
 
@@ -10,8 +14,10 @@ where t_i are our coders' estimated human times for a random sample of b's items
 three coders, coding/bench_times/<run>/estimates.csv). beta is fixed (DECISIONS 2026-11-09).
 Variants: beta in BETAS.
 
-Snapshot horizon H_b(today) = the largest H among models released on or before today (frontier).
+Latest horizon H_now = the largest H among models released on or before today (frontier).
 Trend: OLS of ln H on release date over frontier models (models that beat every earlier H).
+Common date: H_today = H_now moved forward to today at the pooled doubling time (median over
+benchmarks with >= 4 frontier points; DECISIONS 2026-11-10). delegable.py uses H_today.
 
 Inputs:  benchmarks/data/<b>/scores.csv, benchmarks/data/grading.json
 Outputs: benchmarks/horizons_fits.csv (every model x variant), benchmarks/horizons.csv
@@ -45,7 +51,7 @@ def ordinal(d):
 
 def main():
     run = sys.argv[1]
-    today = sys.argv[sys.argv.index("--today") + 1] if "--today" in sys.argv else "2026-11-09"
+    today = sys.argv[sys.argv.index("--today") + 1] if "--today" in sys.argv else "2026-11-10"
     times = {}
     for rn in run.split(","):  # several timing runs can be combined, e.g. main,bpo
         for r in csv.DictReader(open(ROOT / "coding" / "bench_times" / rn / "estimates.csv")):
@@ -57,8 +63,7 @@ def main():
         if not sc.exists():
             continue
         rows = [r for r in csv.DictReader(open(sc)) if r.get("score") not in (None, "")]
-        for vname, beta in BETAS.items():
-            v = vname
+        for v, beta in BETAS.items():
             lt = [math.log(t) for t in ts]
             pts = []
             for r in rows:

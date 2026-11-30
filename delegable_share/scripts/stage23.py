@@ -4,10 +4,12 @@
   python3 scripts/stage23.py terra   <run>              # coder t (GPT-6.1 Terra)
   python3 scripts/stage23.py check   <run>              # validate match fields
   python3 scripts/stage23.py matches <run>              # combine matches -> matches.csv, MATCHES.md
-  python3 scripts/stage23.py priming <run> <runA> <runB> # features vs two separate-stage runs
+  python3 scripts/stage23.py adjudicate <run>           # Opus brief for three-way splits on best match
+  python3 scripts/stage23.py apply_adj <run>            # adjudicated.json -> matches_final.csv
+  python3 scripts/stage23.py priming <run> <runA> <runB> # features vs two separate-stage runs (pilot check)
 
 Features are validated and combined with stage2.py (validate / combine) on the same run dir:
-coding/stage2/<run>/. Batches: ~34 items (2 per coder), to limit Claude subagent overhead.
+coding/stage2/<run>/. Batches: up to BATCH items (env, default 34), to limit Claude subagent overhead.
 """
 import collections
 import csv

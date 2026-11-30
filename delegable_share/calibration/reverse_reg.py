@@ -1,4 +1,10 @@
-import csv, math, random, sys
+"""Slope of log truth on log estimate (and the reverse) for the original 82 timing-validation items
+(Terminal-Bench 2 and SWE-bench Verified; runs `validation` and `validation_anchored`), with
+bootstrap CIs. Prints only.
+  python3 calibration/reverse_reg.py        (from delegable_share/; reads coding/bench_times/<run>/)
+"""
+import csv, math, pathlib, random, sys
+BT = pathlib.Path(__file__).resolve().parents[1] / "coding" / "bench_times"
 random.seed(1)
 def fit(x, y):
     n=len(x); mx=sum(x)/n; my=sum(y)/n
@@ -14,7 +20,7 @@ def boot(x,y,key,B=4000):
         except ZeroDivisionError: pass
     out.sort(); return out[int(.025*len(out))], out[int(.975*len(out))]
 for run in ("validation","validation_anchored"):
-    rows=list(csv.DictReader(open(f"{run}/estimates.csv")))
+    rows=list(csv.DictReader(open(BT / run / "estimates.csv")))
     for bm in ("terminal-bench-2.0","swe-bench-verified"):
         T=[];E=[]
         for r in rows:

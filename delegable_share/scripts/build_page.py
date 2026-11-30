@@ -1,20 +1,26 @@
 """Build docs/delegable-share.html from delegable_share/page_text.md and the run CSVs.
 
-    python3 delegable_share/scripts/build_page.py [pilot_run] [bpo_run]      e.g. pilot_v4c bpo_v1
+    python3 delegable_share/scripts/build_page.py pilot_v4c bpo_v1 comp_v1 more_v1
 
-pilot_run defaults to pilot_v4c. If bpo_run is given and coding/stage2/<bpo_run>/delegable/items.csv
-exists, the "::: if-bpo" blocks of page_text.md are shown with the BPO charts and table; otherwise the
-"::: if-no-bpo" blocks are shown instead (the "in progress" note).
+Arguments: pilot_run, bpo_run, then further runs (comparison set, second wave). Pass all four:
+with the pilot run alone the build stops on unknown tokens in page_text.md, and with two or three
+it builds a page that silently leaves out the missing runs' occupations. If
+coding/stage2/<bpo_run>/delegable/items.csv exists, the "::: if-bpo" blocks of page_text.md are
+shown with the BPO charts and table; otherwise the "::: if-no-bpo" blocks are shown instead (the "in progress" note). Further runs feed the grouped
+charts (groups from the control_group column of data/comparison_tasks.csv and more_tasks.csv;
+bpo_extra occupations count as IT/BPO).
 
 Inputs (all read, never written):
   coding/stage2/<run>/delegable/items.csv   per item, every scenario (delegable.py)
+  coding/stage2/<run>/delegable/timeline.csv   occupation S and D by month (delegable.py)
   coding/stage2/<run>/features.csv          coded lengths, review lines, kappa, context
   coding/stage2/<run>/matches_final.csv     benchmark match and its rating
-  benchmarks/horizons.csv                   horizons per benchmark (horizons.py)
-  coding/bench_times/validation/estimates.csv   blind time estimates vs published times
+  benchmarks/horizons.csv, horizons_fits.csv   horizons per benchmark and per model (horizons.py)
+  coding/bench_times/validation{,_anchored}/estimates.csv   blind time estimates vs published times
   data/pilot_tasks.csv                      for the count of rated pilot statements
-Model settings (beta, q, lambda, m levels) are imported from scripts/delegable.py so the page and the
-numbers cannot drift apart.
+  data/comparison_tasks.csv, more_tasks.csv, occupation_descriptions.csv   groups and hover text
+Model settings (beta, q, lambda, m levels) and the snapshot date TODAY are imported from
+scripts/delegable.py so the page and the numbers cannot drift apart.
 
 Text conventions (page_text.md): as in archive/03_health_check/health_check_text.md, plus
   {{token}}             a number computed here (see tokens()); the build fails on an unknown token
@@ -135,7 +141,7 @@ EXAMPLES = ["1282b", "14662a"]  # worked examples on the page: a ticket reply, a
 MONTHS = ("January February March April May June July August September October November December").split()
 
 
-TODAY = "2026-11-10"
+TODAY = DL.TODAY
 
 
 BENCH.update({"apex_accounting": "APEX-Accounting", "dualentry": "DualEntry", "vals_finance_agent": "Vals Finance Agent",
@@ -640,7 +646,7 @@ def fig(name, title="", legend="", note=""):
             + '</div><figcaption>{caption}</figcaption></figure>')
 
 
-def figure_shells(pilot, bpo, comp=None):
+def figure_shells(pilot, bpo):
     rho = sw("#235fa6") + "ρ = 1</span>" + sw("#9fb8d6") + "ρ = 0.5 for test- and state-graded benchmarks</span>"
     types = "".join(sw(TYPE_CSS[t]) + TYPE_LAB[t] + "</span>" for t in TYPES)
     item_types = (sw(TYPE_CSS["DISCRETE"]) + "Discrete</span>" + sw(TYPE_CSS["LIVE_SERVICE"]) + "Live service</span>"
@@ -678,7 +684,7 @@ def figure_shells(pilot, bpo, comp=None):
     return shells
 
 
-# ---------------------------------------------------------------- text rendering (as in build_health_check.py, plus math)
+# ---------------------------------------------------------------- text rendering (as in archive/03_health_check/scripts/build_health_check.py, plus math)
 
 def slug(t):
     return re.sub(r"[^a-z0-9]+", "-", re.sub("<[^>]+>", "", t).lower()).strip("-")
@@ -1169,14 +1175,13 @@ def main():
         else:
             print(f"BPO run {args[1]}: {p.relative_to(REPO)} not found; showing the in-progress note")
     extra = [Run(a) for a in args[2:] if (DS / "coding" / "stage2" / a / "delegable" / "items.csv").exists()]
-    comp = extra[0] if extra else None
 
     raw = TEXT.read_text(encoding="utf-8")
     fm, body = raw[3:].split("\n---", 1)
     body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
     front = dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in fm.strip().splitlines()))
     tok = tokens(pilot)
-    tok["today_long"] = "10 November 2026"
+    tok["today_long"] = f"{int(TODAY[8:])} {MONTHS[int(TODAY[5:7]) - 1]} {TODAY[:4]}"
     groups = group_of(pilot, bpo, extra)
     if bpo:  # IT/BPO set = the BPO run plus IT/BPO occupations from later runs (bpo_extra)
         bpo_all = SimpleNamespace(occs=list(bpo.occs), agg=dict(bpo.agg))
@@ -1214,7 +1219,7 @@ def main():
         gentables["bpo_summary"] = lambda: gt_summary(bpo_all)
 
     repo = f'<a href="{REPO_URL}">{REPO_URL.replace("https://", "")}</a>'
-    doc = Doc({"repo": repo}, notes, figure_shells(pilot, bpo, comp), gentables, bpo is not None)
+    doc = Doc({"repo": repo}, notes, figure_shells(pilot, bpo), gentables, bpo is not None)
     main_html = doc.render(body.splitlines())
     missing = [k for k in doc.order if k not in notes]
     assert not missing, f"undefined footnotes: {missing}"

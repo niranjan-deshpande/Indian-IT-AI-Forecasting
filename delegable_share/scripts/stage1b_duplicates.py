@@ -7,6 +7,7 @@
 Inputs: coding/stage1/<tag>/units.csv. Items with type DISCRETE or LIVE_SERVICE are compared
 (the others get D = 0, so duplicates among them don't change anything).
 Outputs: coding/stage1/<tag>/dedupe/{briefs,claude,terra}/<onetsoc>.json and DUPLICATES.md.
+Pairs flagged by one model only are settled, and all pairs collapsed, by reconcile_dupes.py.
 """
 import collections
 import csv
@@ -93,6 +94,8 @@ def main():
         (ROOT / "coding" / "stage1" / tag / "DUPLICATES.md").write_text("\n".join(out))
         print("\n".join(out))
     elif cmd == "apply":
+        # Superseded by reconcile_dupes.py apply, which also takes adjudicated pairs and merges
+        # chained pairs as one group; this pairwise merge would double-average a three-way group.
         # Collapse pairs flagged by both models: keep the first ID, weight = mean of the two.
         agreed = []
         for code in occ:

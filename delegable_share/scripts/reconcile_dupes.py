@@ -5,6 +5,10 @@
   python3 scripts/reconcile_dupes.py apply    <tag>  # collapse final pairs -> units_final.csv
 
 Working files: coding/stage1/<tag>/dedupe/reconcile/.
+Env NOROUND=1 (used from the BPO run on): `build` only writes disputes.json and makes no Terra
+call, so `adjudicate` sends every one-model pair to the Opus adjudicator.
+`apply` merges chained pairs as one group (weight = mean over the group); this replaces
+stage1b_duplicates.py apply.
 """
 import csv
 import json
