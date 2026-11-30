@@ -1,0 +1,24 @@
+{
+ "key": "1fc152342368419f485f3709",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5242",
+  "reasoning": "The bug is well-specified with reproduction steps and the exact fix identified (resetting the supervisory node to null upon rejection), so the work mainly involves locating the rejection logic, applying the fix for both regular and emergency requisitions, and updating or adding tests. The most likely cause of a major overrun is if nulling the supervisory node breaks downstream assumptions in approval history, permissions, or notifications, or if emergency requisitions follow a separate code path requiring broader test setup.",
+  "estimate_min": 75,
+  "low_min": 20,
+  "high_min": 240
+ },
+ "content": "{\n  \"item_id\": \"OLMIS-5242\",\n  \"reasoning\": \"The bug is well-specified with reproduction steps and the exact fix identified (resetting the supervisory node to null upon rejection), so the work mainly involves locating the rejection logic, applying the fix for both regular and emergency requisitions, and updating or adding tests. The most likely cause of a major overrun is if nulling the supervisory node breaks downstream assumptions in approval history, permissions, or notifications, or if emergency requisitions follow a separate code path requiring broader test setup.\",\n  \"estimate_min\": 75,\n  \"low_min\": 20,\n  \"high_min\": 240\n}",
+ "problems": [],
+ "usd": 0.00795,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078113-wk1R7jLyRuaym1wyT4Bf",
+ "cost_estimated": false,
+ "prompt_tokens": 1095,
+ "completion_tokens": 841,
+ "reasoning_tokens": 685,
+ "time": "2026-11-30T17:35:18"
+}

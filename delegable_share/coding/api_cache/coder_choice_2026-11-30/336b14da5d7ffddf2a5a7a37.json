@@ -1,0 +1,24 @@
+{
+ "key": "336b14da5d7ffddf2a5a7a37",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "reasoning": "This is a small autodoc bug: an empty `__all__` list is treated as absent, so every member is documented. The fix is a one-line condition change in ModuleDocumenter's member selection, but the worker must reproduce the issue, trace how `__all__` is read and filtered, and check existing tests. That puts it near the maintainer-picked small-issue median, though the bug-type median is higher. The most likely cause of a much longer time is an unexpected interaction with other member-filtering paths or existing tests that encode the old behaviour.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"sphinx-doc__sphinx-8595\", \"reasoning\": \"This is a small autodoc bug: an empty `__all__` list is treated as absent, so every member is documented. The fix is a one-line condition change in ModuleDocumenter's member selection, but the worker must reproduce the issue, trace how `__all__` is read and filtered, and check existing tests. That puts it near the maintainer-picked small-issue median, though the bug-type median is higher. The most likely cause of a much longer time is an unexpected interaction with other member-filtering paths or existing tests that encode the old behaviour.\", \"estimate_min\": 60, \"low_min\": 25, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.0003525,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078126-d6giBVKbPQ3jJkrFW9lB",
+ "cost_estimated": false,
+ "prompt_tokens": 1285,
+ "completion_tokens": 448,
+ "reasoning_tokens": 219,
+ "time": "2026-11-30T17:35:29"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "bc4563887b77696177aff31a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "django__django-16032",
+  "reasoning": "The issue provides a ready-to-run reproduction test, so the work involves tracing how __in clears selected fields and annotation masks on RHS subqueries when QuerySet.alias() follows annotate(), implementing the fix in Django's ORM query/lookup code, and running the ORM test suite. The main risk of taking several times longer is if changing how annotation_select_mask or select fields are cleared introduces subtle regressions in related ORM features (such as values(), nested subqueries, or other lookups) that require deeper debugging of sql/query.py.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"django__django-16032\", \"reasoning\": \"The issue provides a ready-to-run reproduction test, so the work involves tracing how __in clears selected fields and annotation masks on RHS subqueries when QuerySet.alias() follows annotate(), implementing the fix in Django's ORM query/lookup code, and running the ORM test suite. The main risk of taking several times longer is if changing how annotation_select_mask or select fields are cleared introduces subtle regressions in related ORM features (such as values(), nested subqueries, or other lookups) that require deeper debugging of sql/query.py.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0103275,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078357-gfAjiCdDed7ZZiciylcb",
+ "cost_estimated": false,
+ "prompt_tokens": 1140,
+ "completion_tokens": 1149,
+ "reasoning_tokens": 985,
+ "time": "2026-11-30T17:39:24"
+}

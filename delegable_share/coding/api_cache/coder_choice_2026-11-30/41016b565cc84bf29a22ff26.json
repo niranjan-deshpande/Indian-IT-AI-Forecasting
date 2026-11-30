@@ -1,0 +1,24 @@
+{
+ "key": "41016b565cc84bf29a22ff26",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The worker must trace how pytest represents chained exceptions and serializes/deserializes test reports for plugins like xdist, update the report serialization logic to preserve the full exception chain, and write thorough unit tests. The thing most likely to make this take several times longer is handling edge cases across all nested representation types and maintaining backwards compatibility with existing report serialization consumers.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"pytest-dev__pytest-5787\", \"reasoning\": \"The worker must trace how pytest represents chained exceptions and serializes/deserializes test reports for plugins like xdist, update the report serialization logic to preserve the full exception chain, and write thorough unit tests. The thing most likely to make this take several times longer is handling edge cases across all nested representation types and maintaining backwards compatibility with existing report serialization consumers.\", \"estimate_min\": 120, \"low_min\": 40, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0112815,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078355-QxktXfWYjCxZPWBypkQ8",
+ "cost_estimated": false,
+ "prompt_tokens": 1896,
+ "completion_tokens": 1125,
+ "reasoning_tokens": 999,
+ "time": "2026-11-30T17:39:23"
+}

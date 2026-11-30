@@ -1,0 +1,24 @@
+{
+ "key": "2705df9a727fb2b91d668f30",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "The work involves reproducing the PSK key change scenario, tracing how proxy and host PSK identities are stored and matched, identifying why editing an agent PSK affects the proxy connection, and implementing a permission or identity-validation fix with tests. The most likely cause of a much longer duration is a deep PSK caching or lookup bug in the C proxy/server code, requiring changes across multiple components and extensive regression testing.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 720
+ },
+ "content": "{\"item_id\": \"ZBX-24500\", \"reasoning\": \"The work involves reproducing the PSK key change scenario, tracing how proxy and host PSK identities are stored and matched, identifying why editing an agent PSK affects the proxy connection, and implementing a permission or identity-validation fix with tests. The most likely cause of a much longer duration is a deep PSK caching or lookup bug in the C proxy/server code, requiring changes across multiple components and extensive regression testing.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 720}",
+ "problems": [],
+ "usd": 0.00269763,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078105-eBWw4Oq1JQ6kRpsrLGih",
+ "cost_estimated": false,
+ "prompt_tokens": 962,
+ "completion_tokens": 3869,
+ "reasoning_tokens": 3749,
+ "time": "2026-11-30T17:35:21"
+}

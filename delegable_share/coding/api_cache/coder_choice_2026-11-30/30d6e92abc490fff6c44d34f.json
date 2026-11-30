@@ -1,0 +1,24 @@
+{
+ "key": "30d6e92abc490fff6c44d34f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "distribution-search",
+  "reasoning": "The work involves deriving a distribution over 150,000 tokens that satisfies two KL divergence constraints, which requires recognizing that all probabilities must be positive and that a few high-probability tokens plus many extremely small probabilities can meet both. The professional would parameterize the distribution (e.g., two or three probability levels), solve the resulting equations with scipy.optimize, and save the array. The most likely cause of a several-times-longer run is a solver that fails to converge or overlooking the need for strictly positive probabilities, which makes the backward KL infinite.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"distribution-search\", \"reasoning\": \"The work involves deriving a distribution over 150,000 tokens that satisfies two KL divergence constraints, which requires recognizing that all probabilities must be positive and that a few high-probability tokens plus many extremely small probabilities can meet both. The professional would parameterize the distribution (e.g., two or three probability levels), solve the resulting equations with scipy.optimize, and save the array. The most likely cause of a several-times-longer run is a solver that fails to converge or overlooking the need for strictly positive probabilities, which makes the backward KL infinite.\", \"estimate_min\": 45, \"low_min\": 15, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.006979146,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Fireworks",
+ "generation_id": "gen-1796078183-yUKL9xiJjFIVKQWqXawT",
+ "cost_estimated": false,
+ "prompt_tokens": 1013,
+ "completion_tokens": 11509,
+ "reasoning_tokens": 9026,
+ "time": "2026-11-30T17:37:42"
+}

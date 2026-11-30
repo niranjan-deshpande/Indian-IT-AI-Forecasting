@@ -1,0 +1,24 @@
+{
+ "key": "827d6f7f3942f313b4c13070",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_22",
+  "reasoning": "This is a single fact lookup. The analyst searches for Smucker's McCalla, Alabama facility, likely in the 10-K or press releases, and finds the expected start date. The facility is a Hostess-related distribution/manufacturing site, so the wording may differ from 'production'. Searching the 10-K and news and checking the wording should take about 10-15 minutes. The thing most likely to make it take several times longer is that the date appears only in a specific filing or a differently worded press release, which would force a hunt through several 10-Ks and 10-Qs, or the sources may conflict on the timing.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 40
+ },
+ "content": "{\"item_id\": \"vals_22\", \"reasoning\": \"This is a single fact lookup. The analyst searches for Smucker's McCalla, Alabama facility, likely in the 10-K or press releases, and finds the expected start date. The facility is a Hostess-related distribution/manufacturing site, so the wording may differ from 'production'. Searching the 10-K and news and checking the wording should take about 10-15 minutes. The thing most likely to make it take several times longer is that the date appears only in a specific filing or a differently worded press release, which would force a hunt through several 10-Ks and 10-Qs, or the sources may conflict on the timing.\", \"estimate_min\": 12, \"low_min\": 4, \"high_min\": 40}",
+ "problems": [],
+ "usd": 0.00443,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078329-tjFFOQBvLHtpyxXLUgmL",
+ "cost_estimated": false,
+ "prompt_tokens": 1020,
+ "completion_tokens": 239,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:51"
+}

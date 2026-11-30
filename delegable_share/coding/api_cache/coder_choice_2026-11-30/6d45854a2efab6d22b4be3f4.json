@@ -1,0 +1,24 @@
+{
+ "key": "6d45854a2efab6d22b4be3f4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "The worker must infer the syntax and semantics of an unknown language from sample programs, without reverse-engineering the interpreter, then write and test a Fibonacci program in it. Decoding the language from examples is the main cost and could take a long time, and the Fibonacci logic itself is short once the language is understood. The closest record is the self-contained technical exercise (median 25 min), but this item carries open-ended language-discovery work, so I put it well above that median. The biggest risk to the estimate is that the language turns out to be unusually obscure, which would multiply the discovery time; I name that as the main driver of a longer outcome.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"metr_esolang__broccoli_fibonacci\", \"reasoning\": \"The worker must infer the syntax and semantics of an unknown language from sample programs, without reverse-engineering the interpreter, then write and test a Fibonacci program in it. Decoding the language from examples is the main cost and could take a long time, and the Fibonacci logic itself is short once the language is understood. The closest record is the self-contained technical exercise (median 25 min), but this item carries open-ended language-discovery work, so I put it well above that median. The biggest risk to the estimate is that the language turns out to be unusually obscure, which would multiply the discovery time; I name that as the main driver of a longer outcome.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.000351,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-CHMvIuNiwsaXbFywXztB",
+ "cost_estimated": false,
+ "prompt_tokens": 1250,
+ "completion_tokens": 452,
+ "reasoning_tokens": 193,
+ "time": "2026-11-30T17:35:11"
+}

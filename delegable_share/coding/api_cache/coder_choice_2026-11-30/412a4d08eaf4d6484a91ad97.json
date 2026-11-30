@@ -1,0 +1,24 @@
+{
+ "key": "412a4d08eaf4d6484a91ad97",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "reasoning": "The cause is in autodoc's ModuleDocumenter.get_object_members, where `if not self.__all__:` treats an empty list the same as None. The fix is to check `self.__all__ is None` instead, and the code around it needs a quick look so that an empty `__all__` skips all members. Most of the time goes to finding the spot, reproducing the bug, and running the existing tests. The thing most likely to make this take several times longer is an existing test or another code path (such as ignore-module-all handling or the sorting of skipped members) that behaves unexpectedly once the check changes.",
+  "estimate_min": 25,
+  "low_min": 8,
+  "high_min": 90
+ },
+ "content": "{\"item_id\": \"sphinx-doc__sphinx-8595\", \"reasoning\": \"The cause is in autodoc's ModuleDocumenter.get_object_members, where `if not self.__all__:` treats an empty list the same as None. The fix is to check `self.__all__ is None` instead, and the code around it needs a quick look so that an empty `__all__` skips all members. Most of the time goes to finding the spot, reproducing the bug, and running the existing tests. The thing most likely to make this take several times longer is an existing test or another code path (such as ignore-module-all handling or the sorting of skipped members) that behaves unexpectedly once the check changes.\", \"estimate_min\": 25, \"low_min\": 8, \"high_min\": 90}",
+ "problems": [],
+ "usd": 0.00501,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078326-lbt1hXvJdqvOIRhXSFva",
+ "cost_estimated": false,
+ "prompt_tokens": 1285,
+ "completion_tokens": 244,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:48"
+}

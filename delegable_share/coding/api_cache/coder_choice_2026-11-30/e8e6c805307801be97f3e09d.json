@@ -1,0 +1,24 @@
+{
+ "key": "e8e6c805307801be97f3e09d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "This requires reproducing a multi-node PSK setup, tracing how the server/proxy configuration cache stores PSK identities, and fixing a collision where changing a host PSK can overwrite the proxy PSK. The most likely overrun is if the fix needs a schema/API/cache rework or broader regression testing across server, proxy, agent, and frontend rather than a localized key change.",
+  "estimate_min": 300,
+  "low_min": 90,
+  "high_min": 1200
+ },
+ "content": "{\"item_id\": \"ZBX-24500\", \"reasoning\": \"This requires reproducing a multi-node PSK setup, tracing how the server/proxy configuration cache stores PSK identities, and fixing a collision where changing a host PSK can overwrite the proxy PSK. The most likely overrun is if the fix needs a schema/API/cache rework or broader regression testing across server, proxy, agent, and frontend rather than a localized key change.\", \"estimate_min\": 300, \"low_min\": 90, \"high_min\": 1200}",
+ "problems": [],
+ "usd": 0.004240492,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078119-3fIU0gIwBLWAi02rdPff",
+ "cost_estimated": false,
+ "prompt_tokens": 962,
+ "completion_tokens": 6488,
+ "reasoning_tokens": 6369,
+ "time": "2026-11-30T17:35:45"
+}

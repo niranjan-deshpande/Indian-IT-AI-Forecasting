@@ -1,0 +1,24 @@
+{
+ "key": "5214300c3a97f6be2901f9af",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5064",
+  "reasoning": "An intermittent race between authorization errors and loading-state updates could make reproduction and diagnosis take several times longer. The developer must reproduce the multi-session scenario, fix the spinner cleanup, and check that unauthorized pages and normal loading still behave correctly.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 960
+ },
+ "content": "{\"item_id\":\"OLMIS-5064\",\"reasoning\":\"An intermittent race between authorization errors and loading-state updates could make reproduction and diagnosis take several times longer. The developer must reproduce the multi-session scenario, fix the spinner cleanup, and check that unauthorized pages and normal loading still behave correctly.\",\"estimate_min\":240,\"low_min\":60,\"high_min\":960}",
+ "problems": [],
+ "usd": 0.001631,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078109-7Y2mVDX8yIAwAIwKucRs",
+ "cost_estimated": false,
+ "prompt_tokens": 886,
+ "completion_tokens": 149,
+ "reasoning_tokens": 66,
+ "time": "2026-11-30T17:35:13"
+}

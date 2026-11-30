@@ -1,0 +1,24 @@
+{
+ "key": "dc53054cb57668ebc95a4f5b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "distribution-search",
+  "reasoning": "The work is to construct a 150,000-entry probability distribution whose forward and backward KL divergences from uniform both equal 10 within 0.001. Forward KL equals log(N) minus entropy, and backward KL ties the mean of -log P to log(N), so a parametric family (a few large masses plus a tail of tiny values) can be tuned numerically with a simple solver, then checked and saved to /app/dist.npy. The main risk is that the two constraints interact awkwardly and the numerical tuning needs repeated adjustment, which could easily triple the time.",
+  "estimate_min": 40,
+  "low_min": 15,
+  "high_min": 120
+ },
+ "content": "{\"item_id\": \"distribution-search\", \"reasoning\": \"The work is to construct a 150,000-entry probability distribution whose forward and backward KL divergences from uniform both equal 10 within 0.001. Forward KL equals log(N) minus entropy, and backward KL ties the mean of -log P to log(N), so a parametric family (a few large masses plus a tail of tiny values) can be tuned numerically with a simple solver, then checked and saved to /app/dist.npy. The main risk is that the two constraints interact awkwardly and the numerical tuning needs repeated adjustment, which could easily triple the time.\", \"estimate_min\": 40, \"low_min\": 15, \"high_min\": 120}",
+ "problems": [],
+ "usd": 0.0004607,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078123-reycDMRa3ZEZBv65S9uf",
+ "cost_estimated": false,
+ "prompt_tokens": 1372,
+ "completion_tokens": 647,
+ "reasoning_tokens": 416,
+ "time": "2026-11-30T17:35:27"
+}

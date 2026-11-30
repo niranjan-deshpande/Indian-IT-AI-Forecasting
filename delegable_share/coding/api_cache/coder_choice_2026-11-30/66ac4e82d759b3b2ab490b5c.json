@@ -1,0 +1,24 @@
+{
+ "key": "66ac4e82d759b3b2ab490b5c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "The main risk is that discovering active modules and integrating generated translation files into the existing build pipeline requires substantial architectural changes. The work includes implementing language-wise merging, handling module and key conflicts, and testing the generated files with stripes-core.",
+  "estimate_min": 360,
+  "low_min": 75,
+  "high_min": 1440
+ },
+ "content": "{\"item_id\":\"STCOR-48\",\"reasoning\":\"The main risk is that discovering active modules and integrating generated translation files into the existing build pipeline requires substantial architectural changes. The work includes implementing language-wise merging, handling module and key conflicts, and testing the generated files with stripes-core.\",\"estimate_min\":360,\"low_min\":75,\"high_min\":1440}",
+ "problems": [],
+ "usd": 0.001656,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078234-wkmfpDpzUrb2N29zTQN2",
+ "cost_estimated": false,
+ "prompt_tokens": 836,
+ "completion_tokens": 164,
+ "reasoning_tokens": 81,
+ "time": "2026-11-30T17:37:18"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "e6adf3d190209d3022f7394f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "adaptive-rejection-sampler",
+  "reasoning": "This requires implementing a nontrivial statistical algorithm in R from a paper, including modular auxiliary functions, input validation, log-concavity checks, and stochastic tests against known distributions. The main risk is debugging numerical edge cases in the envelope construction/log-concavity detection and choosing robust stochastic test tolerances, which can multiply the time several-fold.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"adaptive-rejection-sampler\", \"reasoning\": \"This requires implementing a nontrivial statistical algorithm in R from a paper, including modular auxiliary functions, input validation, log-concavity checks, and stochastic tests against known distributions. The main risk is debugging numerical edge cases in the envelope construction/log-concavity detection and choosing robust stochastic test tolerances, which can multiply the time several-fold.\", \"estimate_min\": 240, \"low_min\": 90, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.00094464,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "InferenceNet",
+ "generation_id": "gen-1796078186-g9FO8TAnzCbYG3Ch6K1b",
+ "cost_estimated": false,
+ "prompt_tokens": 1280,
+ "completion_tokens": 1456,
+ "reasoning_tokens": 1345,
+ "time": "2026-11-30T17:36:36"
+}

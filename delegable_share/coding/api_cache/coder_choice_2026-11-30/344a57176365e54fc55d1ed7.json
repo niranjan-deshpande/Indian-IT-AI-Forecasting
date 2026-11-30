@@ -1,0 +1,24 @@
+{
+ "key": "344a57176365e54fc55d1ed7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "Reproduce the roundtrip failure, locate the non-MultiIndex branch of `to_unstacked_dataset`, and drop the scalar stacked-dimension coordinate that conflicts when constructing the Dataset. The main risk making this take several times longer is hidden tests covering related stacking/unstacking edge cases, such as extra coordinates or MultiIndex handling, forcing a broader fix.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 120
+ },
+ "content": "{\"item_id\": \"pydata__xarray-4094\", \"reasoning\": \"Reproduce the roundtrip failure, locate the non-MultiIndex branch of `to_unstacked_dataset`, and drop the scalar stacked-dimension coordinate that conflicts when constructing the Dataset. The main risk making this take several times longer is hidden tests covering related stacking/unstacking edge cases, such as extra coordinates or MultiIndex handling, forcing a broader fix.\", \"estimate_min\": 30, \"low_min\": 10, \"high_min\": 120}",
+ "problems": [],
+ "usd": 0.0175011648,
+ "tries": 2,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "River",
+ "generation_id": "gen-1796078276-Tu6bLPI0zABJwNyK9sF6",
+ "cost_estimated": false,
+ "prompt_tokens": 1440,
+ "completion_tokens": 13846,
+ "reasoning_tokens": 13730,
+ "time": "2026-11-30T17:39:06"
+}

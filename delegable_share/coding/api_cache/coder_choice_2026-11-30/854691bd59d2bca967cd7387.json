@@ -1,0 +1,24 @@
+{
+ "key": "854691bd59d2bca967cd7387",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "The fix is in StratifiedKFold._make_test_folds. Shuffling is currently applied to the order of folds, not to samples within each class. The fix is to shuffle the samples inside each stratum, then split each class into n_splits chunks. The known fix rewrote this by shuffling per class with rng.shuffle, and it needs careful handling to keep the allocation across folds balanced and to match the hidden tests, which likely compare exact outputs or check that results differ across random states. The code change is small, but understanding the existing allocation logic and getting it right under the tests takes a while. Existing tests and docs also need updating. The most likely cause of a much longer time is that the hidden tests expect a specific implementation (per-class shuffle in a particular way) and several attempts are needed to match it, or that other tests break.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"scikit-learn__scikit-learn-13124\", \"reasoning\": \"The fix is in StratifiedKFold._make_test_folds. Shuffling is currently applied to the order of folds, not to samples within each class. The fix is to shuffle the samples inside each stratum, then split each class into n_splits chunks. The known fix rewrote this by shuffling per class with rng.shuffle, and it needs careful handling to keep the allocation across folds balanced and to match the hidden tests, which likely compare exact outputs or check that results differ across random states. The code change is small, but understanding the existing allocation logic and getting it right under the tests takes a while. Existing tests and docs also need updating. The most likely cause of a much longer time is that the hidden tests expect a specific implementation (per-class shuffle in a particular way) and several attempts are needed to match it, or that other tests break.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.01134,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078325-9ITBlpt9Wf9d4SByURkJ",
+ "cost_estimated": false,
+ "prompt_tokens": 4070,
+ "completion_tokens": 320,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:48"
+}

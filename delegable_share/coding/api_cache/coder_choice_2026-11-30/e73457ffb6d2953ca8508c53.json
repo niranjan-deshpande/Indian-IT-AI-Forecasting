@@ -1,0 +1,24 @@
+{
+ "key": "e73457ffb6d2953ca8508c53",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "adaptive-rejection-sampler",
+  "reasoning": "The work covers installing R, implementing the Gilks and Wild adaptive rejection sampler with tangent-line envelopes, squeeze steps, and log-concavity checks, adding input validation, writing a statistical test suite with PASS/FAIL output, and generating sample files. That is a multi-part, modular implementation comparable to a sizeable feature issue, so I start near the new-feature and improvement medians and settle around four hours. The biggest risk is debugging envelope construction and the rejection logic until the statistical tests pass, which could easily double the time.",
+  "estimate_min": 240,
+  "low_min": 120,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"adaptive-rejection-sampler\", \"reasoning\": \"The work covers installing R, implementing the Gilks and Wild adaptive rejection sampler with tangent-line envelopes, squeeze steps, and log-concavity checks, adding input validation, writing a statistical test suite with PASS/FAIL output, and generating sample files. That is a multi-part, modular implementation comparable to a sizeable feature issue, so I start near the new-feature and improvement medians and settle around four hours. The biggest risk is debugging envelope construction and the rejection logic until the statistical tests pass, which could easily double the time.\", \"estimate_min\": 240, \"low_min\": 120, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.0004142,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078123-QNSduo2C97PVhcHbqk9a",
+ "cost_estimated": false,
+ "prompt_tokens": 1797,
+ "completion_tokens": 469,
+ "reasoning_tokens": 233,
+ "time": "2026-11-30T17:35:26"
+}

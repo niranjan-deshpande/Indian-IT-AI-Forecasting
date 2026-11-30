@@ -1,0 +1,24 @@
+{
+ "key": "d568f63c824067960c5702b2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CWD-1589",
+  "reasoning": "This is a small, well-scoped bug fix in an existing web application: add full-name matching to the group-management user picker search and align it with the existing User Browser behavior. The main risk is that the picker and User Browser use different search paths, so the change may require touching multiple backend/UI layers and adding tests.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"CWD-1589\", \"reasoning\": \"This is a small, well-scoped bug fix in an existing web application: add full-name matching to the group-management user picker search and align it with the existing User Browser behavior. The main risk is that the picker and User Browser use different search paths, so the change may require touching multiple backend/UI layers and adding tests.\", \"estimate_min\": 60, \"low_min\": 25, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.0015804,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Ionstream",
+ "generation_id": "gen-1796078105-RiNubbeySdrD8VWYsXHI",
+ "cost_estimated": false,
+ "prompt_tokens": 867,
+ "completion_tokens": 2010,
+ "reasoning_tokens": 1902,
+ "time": "2026-11-30T17:35:15"
+}

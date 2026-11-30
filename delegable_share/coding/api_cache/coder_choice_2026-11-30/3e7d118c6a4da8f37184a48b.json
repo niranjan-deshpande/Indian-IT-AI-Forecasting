@@ -1,0 +1,24 @@
+{
+ "key": "3e7d118c6a4da8f37184a48b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-451",
+  "reasoning": "The task is to fix systemd unit files so they stop assuming a fixed Okapi instance ID and instead handle undeploy correctly, and to add a wait-for-Okapi step at deploy time. The change itself is small, but the developer must understand how module deployment and instance IDs work in Okapi, test deploy and undeploy cycles against a running instance, and verify the wait logic. The main risk that could multiply the time is discovering that instance ID handling is entangled with deployment scripts or Okapi's API in ways that need reworking across several modules.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"FOLIO-451\", \"reasoning\": \"The task is to fix systemd unit files so they stop assuming a fixed Okapi instance ID and instead handle undeploy correctly, and to add a wait-for-Okapi step at deploy time. The change itself is small, but the developer must understand how module deployment and instance IDs work in Okapi, test deploy and undeploy cycles against a running instance, and verify the wait logic. The main risk that could multiply the time is discovering that instance ID handling is entangled with deployment scripts or Okapi's API in ways that need reworking across several modules.\", \"estimate_min\": 150, \"low_min\": 60, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0002234,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078114-5fXJQp5Ub2T0iDHPTHoV",
+ "cost_estimated": false,
+ "prompt_tokens": 1099,
+ "completion_tokens": 227,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:15"
+}

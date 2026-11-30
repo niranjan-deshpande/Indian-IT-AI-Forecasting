@@ -1,0 +1,24 @@
+{
+ "key": "64ec6b5f9ec42297da4d3876",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "reasoning": "This is a bug in a large open-source project: rst_prolog insertion breaks when a document's first heading starts with a domain role. The worker must reproduce it, trace the prolog-insertion logic in Sphinx's rst utilities (which guesses where docinfo/field lists end), write a fix that handles role-prefixed headings, and check it against the existing tests. The main risk that could make this take several times longer is the subtle interaction between docutils' title and docinfo parsing, which could force a deeper change to the parsing approach. Estimate is in line with the bug records, slightly above the median for maintainer-timed fixes.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"sphinx-doc__sphinx-11445\", \"reasoning\": \"This is a bug in a large open-source project: rst_prolog insertion breaks when a document's first heading starts with a domain role. The worker must reproduce it, trace the prolog-insertion logic in Sphinx's rst utilities (which guesses where docinfo/field lists end), write a fix that handles role-prefixed headings, and check it against the existing tests. The main risk that could make this take several times longer is the subtle interaction between docutils' title and docinfo parsing, which could force a deeper change to the parsing approach. Estimate is in line with the bug records, slightly above the median for maintainer-timed fixes.\", \"estimate_min\": 90, \"low_min\": 35, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0004124,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078126-jtWgmhwzPAAizqYzIeYm",
+ "cost_estimated": false,
+ "prompt_tokens": 1754,
+ "completion_tokens": 474,
+ "reasoning_tokens": 216,
+ "time": "2026-11-30T17:35:29"
+}

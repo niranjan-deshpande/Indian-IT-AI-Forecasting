@@ -1,0 +1,24 @@
+{
+ "key": "6c12b54861335aee1fe36b69",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CWD-1589",
+  "reasoning": "A bug in the Crowd user picker search: the developer must locate the search query logic for the new user picker, add full-name matching consistent with the User Browser search, and verify it, likely touching backend query/filter code and tests. The biggest risk is that the user-picker search is built on a shared directory search layer where adding name matching requires changes across several components or regression testing, which could multiply the time. A typical bug record median is about 135 minutes, and this seems a modest but non-trivial fix.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 330
+ },
+ "content": "{\"item_id\": \"CWD-1589\", \"reasoning\": \"A bug in the Crowd user picker search: the developer must locate the search query logic for the new user picker, add full-name matching consistent with the User Browser search, and verify it, likely touching backend query/filter code and tests. The biggest risk is that the user-picker search is built on a shared directory search layer where adding name matching requires changes across several components or regression testing, which could multiply the time. A typical bug record median is about 135 minutes, and this seems a modest but non-trivial fix.\", \"estimate_min\": 120, \"low_min\": 45, \"high_min\": 330}",
+ "problems": [],
+ "usd": 0.0002153,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-886mfZz3J7mL7AnAxrjf",
+ "cost_estimated": false,
+ "prompt_tokens": 1138,
+ "completion_tokens": 203,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

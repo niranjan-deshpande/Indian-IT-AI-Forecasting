@@ -1,0 +1,24 @@
+{
+ "key": "b3276fe24c33de383b48aae4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "UIIN-57",
+  "reasoning": "This task requires adding a location filter to the inventory search UI, fetching shelving locations from settings/API, wiring the selected location into the search query, and adding tests. The main risk is that the backend search may not already support filtering by location, or requirements may expand to multiple location types, causing cross-module changes and several times longer effort.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 960
+ },
+ "content": "{\"item_id\": \"UIIN-57\", \"reasoning\": \"This task requires adding a location filter to the inventory search UI, fetching shelving locations from settings/API, wiring the selected location into the search query, and adding tests. The main risk is that the backend search may not already support filtering by location, or requirements may expand to multiple location types, causing cross-module changes and several times longer effort.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 960}",
+ "problems": [],
+ "usd": 0.001746314,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "InferenceNet",
+ "generation_id": "gen-1796078136-LXVkrKv9Sc6WIkVBtmRc",
+ "cost_estimated": false,
+ "prompt_tokens": 838,
+ "completion_tokens": 2868,
+ "reasoning_tokens": 2759,
+ "time": "2026-11-30T17:35:55"
+}

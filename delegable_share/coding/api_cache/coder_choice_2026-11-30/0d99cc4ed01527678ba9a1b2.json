@@ -1,0 +1,24 @@
+{
+ "key": "0d99cc4ed01527678ba9a1b2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_16",
+  "reasoning": "The analyst must pull total revenue and gross booking value for FY2022, FY2023 and FY2024 from Airbnb's 10-K filings or earnings materials, divide revenue by GBV for each year, and write one sentence on the trend. Most of the time goes to locating the correct figures and confirming the GBV definition is consistent across years. The biggest risk that would make it take several times longer is if GBV is not cleanly reported in the filings for one year and has to be reconstructed or reconciled from shareholder letters.",
+  "estimate_min": 25,
+  "low_min": 12,
+  "high_min": 60
+ },
+ "content": "{\"item_id\": \"vals_16\", \"reasoning\": \"The analyst must pull total revenue and gross booking value for FY2022, FY2023 and FY2024 from Airbnb's 10-K filings or earnings materials, divide revenue by GBV for each year, and write one sentence on the trend. Most of the time goes to locating the correct figures and confirming the GBV definition is consistent across years. The biggest risk that would make it take several times longer is if GBV is not cleanly reported in the filings for one year and has to be reconstructed or reconciled from shareholder letters.\", \"estimate_min\": 25, \"low_min\": 12, \"high_min\": 60}",
+ "problems": [],
+ "usd": 0.0003004,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078130-Cb2bM9vD66mSwwEAk3G9",
+ "cost_estimated": false,
+ "prompt_tokens": 1059,
+ "completion_tokens": 389,
+ "reasoning_tokens": 174,
+ "time": "2026-11-30T17:35:33"
+}

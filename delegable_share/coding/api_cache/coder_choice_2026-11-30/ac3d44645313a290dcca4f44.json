@@ -1,0 +1,24 @@
+{
+ "key": "ac3d44645313a290dcca4f44",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "The work is to debug a custom change to the OCaml runtime's major heap sweeping (run-length compressed free space). The bug has to be found by reading the diff or runtime code in a compiler bootstrap that crashes. A full OCaml build takes several minutes and each debug iteration needs a rebuild. An experienced person who knows the GC could spot the bug by reading the sweep, allocation and free-list code, but crashes during bootstrap are hard to trace and may need gdb or debug runtime flags. Then the basic testsuite has to pass. The thing most likely to make it take several times longer is a subtle heap-corruption bug, such as an off-by-one in the run-length encoding, that only shows up late and needs many rebuild cycles. I estimate about 2 hours.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"fix-ocaml-gc\", \"reasoning\": \"The work is to debug a custom change to the OCaml runtime's major heap sweeping (run-length compressed free space). The bug has to be found by reading the diff or runtime code in a compiler bootstrap that crashes. A full OCaml build takes several minutes and each debug iteration needs a rebuild. An experienced person who knows the GC could spot the bug by reading the sweep, allocation and free-list code, but crashes during bootstrap are hard to trace and may need gdb or debug runtime flags. Then the basic testsuite has to pass. The thing most likely to make it take several times longer is a subtle heap-corruption bug, such as an off-by-one in the run-length encoding, that only shows up late and needs many rebuild cycles. I estimate about 2 hours.\", \"estimate_min\": 120, \"low_min\": 35, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.005258,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078320-TREcR9UUkSTy94A6JxuQ",
+ "cost_estimated": false,
+ "prompt_tokens": 1104,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:43"
+}

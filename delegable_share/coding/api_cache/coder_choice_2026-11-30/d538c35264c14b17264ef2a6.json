@@ -1,0 +1,24 @@
+{
+ "key": "d538c35264c14b17264ef2a6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__ar_report",
+  "reasoning": "This is a lookup task: find the AR report (likely METR's 'Autonomy Evaluation Report' or similar) among the saved papers, locate the best-performing agent, and read off the number of tasks it completed. It needs listing the files, pdfgrep, and probably checking a table or figure, perhaps with OCR. The thing most likely to make it take several times longer is the number appearing only in a figure or image, which would need OCR, or the report being ambiguous about which count to use. The closest record is the technical exercises one, with a median of 25 minutes, and this is at the easy end of that range.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 30
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__ar_report\", \"reasoning\": \"This is a lookup task: find the AR report (likely METR's 'Autonomy Evaluation Report' or similar) among the saved papers, locate the best-performing agent, and read off the number of tasks it completed. It needs listing the files, pdfgrep, and probably checking a table or figure, perhaps with OCR. The thing most likely to make it take several times longer is the number appearing only in a figure or image, which would need OCR, or the report being ambiguous about which count to use. The closest record is the technical exercises one, with a median of 25 minutes, and this is at the easy end of that range.\", \"estimate_min\": 8, \"low_min\": 3, \"high_min\": 30}",
+ "problems": [],
+ "usd": 0.004666,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078230-a7nTDD4xILop7pOu42ua",
+ "cost_estimated": false,
+ "prompt_tokens": 1098,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:12"
+}

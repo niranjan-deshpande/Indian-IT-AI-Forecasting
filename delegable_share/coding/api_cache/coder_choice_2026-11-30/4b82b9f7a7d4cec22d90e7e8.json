@@ -1,0 +1,24 @@
+{
+ "key": "4b82b9f7a7d4cec22d90e7e8",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "The task is a small, self-contained debugging job: run the provided pytest suite, inspect failures in a simple Markdown-to-HTML converter, and fix the implementation without editing tests. An experienced developer would likely identify and correct common bugs in parsing or HTML generation in about half an hour. The main risk of a much longer duration is hidden or interacting edge-case failures in Markdown parsing that require deeper investigation.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 120
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__markdown\", \"reasoning\": \"The task is a small, self-contained debugging job: run the provided pytest suite, inspect failures in a simple Markdown-to-HTML converter, and fix the implementation without editing tests. An experienced developer would likely identify and correct common bugs in parsing or HTML generation in about half an hour. The main risk of a much longer duration is hidden or interacting edge-case failures in Markdown parsing that require deeper investigation.\", \"estimate_min\": 30, \"low_min\": 10, \"high_min\": 120}",
+ "problems": [],
+ "usd": 0.0015381,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "DigitalOcean",
+ "generation_id": "gen-1796078160-Bw5LYmW7Y3ZyNZyyUMsW",
+ "cost_estimated": false,
+ "prompt_tokens": 784,
+ "completion_tokens": 1513,
+ "reasoning_tokens": 1386,
+ "time": "2026-11-30T17:36:07"
+}

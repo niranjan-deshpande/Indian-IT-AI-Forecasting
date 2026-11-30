@@ -1,0 +1,24 @@
+{
+ "key": "ad2fdc0666b0b4ccc3315eee",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "The biggest risk of an overrun is finding that host and proxy PSK settings are validated in separate paths, so the fix needs to cover more than one configuration entry point. The developer would trace how shared PSK identities are handled, fix the conflict, and verify that valid shared configurations still work without letting a host edit disconnect the proxy.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 840
+ },
+ "content": "{\"item_id\":\"ZBX-24500\",\"reasoning\":\"The biggest risk of an overrun is finding that host and proxy PSK settings are validated in separate paths, so the fix needs to cover more than one configuration entry point. The developer would trace how shared PSK identities are handled, fix the conflict, and verify that valid shared configurations still work without letting a host edit disconnect the proxy.\",\"estimate_min\":240,\"low_min\":60,\"high_min\":840}",
+ "problems": [],
+ "usd": 0.00323,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-ik860iFK1ZfWTvLVyLXV",
+ "cost_estimated": false,
+ "prompt_tokens": 910,
+ "completion_tokens": 141,
+ "reasoning_tokens": 36,
+ "time": "2026-11-30T17:35:08"
+}

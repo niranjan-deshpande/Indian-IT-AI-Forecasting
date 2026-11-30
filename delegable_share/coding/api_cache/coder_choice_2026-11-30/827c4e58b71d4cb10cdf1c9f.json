@@ -1,0 +1,24 @@
+{
+ "key": "827c4e58b71d4cb10cdf1c9f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "This new feature adds a clear-all button to the TokenField component and moves the remove-all-tags logic out of the AI text and image actions into the component, then adjusts RemoveAllTagsAction to work generically with content tags. That means reading the existing field and action code, refactoring across two modules, adding the UI button, and testing. The biggest risk is that the refactor touches the field's internal UI/data-binding code and the AI modules' action wiring, which could take several times longer than estimated. The new-feature median in the tracker records is 360 minutes, and this scope looks somewhat smaller than a typical feature.",
+  "estimate_min": 240,
+  "low_min": 120,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"MGNLUI-5830\", \"reasoning\": \"This new feature adds a clear-all button to the TokenField component and moves the remove-all-tags logic out of the AI text and image actions into the component, then adjusts RemoveAllTagsAction to work generically with content tags. That means reading the existing field and action code, refactoring across two modules, adding the UI button, and testing. The biggest risk is that the refactor touches the field's internal UI/data-binding code and the AI modules' action wiring, which could take several times longer than estimated. The new-feature median in the tracker records is 360 minutes, and this scope looks somewhat smaller than a typical feature.\", \"estimate_min\": 240, \"low_min\": 120, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.0003109,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078111-zSOq2lL1CKoSizfeMg2H",
+ "cost_estimated": false,
+ "prompt_tokens": 1154,
+ "completion_tokens": 391,
+ "reasoning_tokens": 144,
+ "time": "2026-11-30T17:35:13"
+}

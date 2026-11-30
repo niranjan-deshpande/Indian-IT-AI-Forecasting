@@ -1,0 +1,24 @@
+{
+ "key": "688866caeefd8c4f24ccec35",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CRUC-2174",
+  "reasoning": "The stack trace pinpoints an HQL syntax error (`fr.ui != null` instead of referencing the `ui` alias or `fr.uploadItem`), so locating and fixing the query is straightforward, though the developer still needs to check for similar queries, verify the UploadItem behavior when editing a pre-commit review, and add or run tests. The main risk of an overrun is if reproducing the edit-review flow in the test suite is difficult or uncovers further issues with how UploadItems are handled.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 240
+ },
+ "content": "{\n  \"item_id\": \"CRUC-2174\",\n  \"reasoning\": \"The stack trace pinpoints an HQL syntax error (`fr.ui != null` instead of referencing the `ui` alias or `fr.uploadItem`), so locating and fixing the query is straightforward, though the developer still needs to check for similar queries, verify the UploadItem behavior when editing a pre-commit review, and add or run tests. The main risk of an overrun is if reproducing the edit-review flow in the test suite is difficult or uncovers further issues with how UploadItems are handled.\",\n  \"estimate_min\": 60,\n  \"low_min\": 20,\n  \"high_min\": 240\n}",
+ "problems": [],
+ "usd": 0.009699,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078105-DOvoNbV02dQuE5HsI0rl",
+ "cost_estimated": false,
+ "prompt_tokens": 1051,
+ "completion_tokens": 1083,
+ "reasoning_tokens": 918,
+ "time": "2026-11-30T17:35:12"
+}

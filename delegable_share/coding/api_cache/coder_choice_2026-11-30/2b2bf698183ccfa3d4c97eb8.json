@@ -1,0 +1,24 @@
+{
+ "key": "2b2bf698183ccfa3d4c97eb8",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26056",
+  "reasoning": "A Zabbix server bug: after a template is unlinked, relinking via autoregistration fails inside a failed DB transaction, and the error message prints (null). The developer has to reproduce it with the template that has many items, find which query actually failed (likely a unique-constraint or similar error while copying items or triggers), and fix the copy logic and the error message. This is C code in the DB layer. Reproducing it and tracing it through the logs takes a while, and the fix itself is probably small. The most likely cause of a several-times overrun is a deep root cause, such as a template-linking conflict with leftover items or triggers, or an issue that only shows up on one database backend. That would mean reworking the linking logic and adding tests.",
+  "estimate_min": 180,
+  "low_min": 50,
+  "high_min": 720
+ },
+ "content": "{\"item_id\":\"ZBX-26056\",\"reasoning\":\"A Zabbix server bug: after a template is unlinked, relinking via autoregistration fails inside a failed DB transaction, and the error message prints (null). The developer has to reproduce it with the template that has many items, find which query actually failed (likely a unique-constraint or similar error while copying items or triggers), and fix the copy logic and the error message. This is C code in the DB layer. Reproducing it and tracing it through the logs takes a while, and the fix itself is probably small. The most likely cause of a several-times overrun is a deep root cause, such as a template-linking conflict with leftover items or triggers, or an issue that only shows up on one database backend. That would mean reworking the linking logic and adding tests.\",\"estimate_min\":180,\"low_min\":50,\"high_min\":720}",
+ "problems": [],
+ "usd": 0.005908,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078194-UJATDRRw3Pf4SH2UWWbz",
+ "cost_estimated": false,
+ "prompt_tokens": 1584,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:37"
+}

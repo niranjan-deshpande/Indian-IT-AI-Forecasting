@@ -1,0 +1,24 @@
+{
+ "key": "7bd0c138f6f1ec42234efaff",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "The fix is small: inject a Provider<ContentTypeRegistry> in UiFrameworkModule and register the YAML multi-construct only if the module is present. The time goes into reproducing the CE build failure, understanding the Guice/module setup, and running the UI tests. This is a bug with a clear hint, so it should sit near the lower-middle of the bug range. The thing most likely to make it take several times longer is that the Provider change surfaces further hidden dependencies on content-types elsewhere in the UI, or that the build and tests are slow and hard to reproduce.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"MGNLUI-4779\", \"reasoning\": \"The fix is small: inject a Provider<ContentTypeRegistry> in UiFrameworkModule and register the YAML multi-construct only if the module is present. The time goes into reproducing the CE build failure, understanding the Guice/module setup, and running the UI tests. This is a bug with a clear hint, so it should sit near the lower-middle of the bug range. The thing most likely to make it take several times longer is that the Provider change surfaces further hidden dependencies on content-types elsewhere in the UI, or that the build and tests are slow and hard to reproduce.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.004636,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078199-kwTUrauSJuiVKzjhZbpM",
+ "cost_estimated": false,
+ "prompt_tokens": 1133,
+ "completion_tokens": 237,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:41"
+}

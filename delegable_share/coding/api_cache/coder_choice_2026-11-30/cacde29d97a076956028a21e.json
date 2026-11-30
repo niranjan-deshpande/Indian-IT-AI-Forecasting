@@ -1,0 +1,24 @@
+{
+ "key": "cacde29d97a076956028a21e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-2596",
+  "reasoning": "A bug where an error message appears even though the requisition authorize action succeeds. The developer has to reproduce it, trace the UI/API flow (likely a post-authorize step such as a notification, redirect, or a failing follow-up call), fix it and test. Bug median is about 135 min. This one is vague and may be intermittent, so I put it slightly above that. The main risk is a hard-to-reproduce cause in the backend, such as a notification or async failure after the transaction commits, which could take several times longer.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 800
+ },
+ "content": "{\"item_id\": \"OLMIS-2596\", \"reasoning\": \"A bug where an error message appears even though the requisition authorize action succeeds. The developer has to reproduce it, trace the UI/API flow (likely a post-authorize step such as a notification, redirect, or a failing follow-up call), fix it and test. Bug median is about 135 min. This one is vague and may be intermittent, so I put it slightly above that. The main risk is a hard-to-reproduce cause in the backend, such as a notification or async failure after the transaction commits, which could take several times longer.\", \"estimate_min\": 150, \"low_min\": 40, \"high_min\": 800}",
+ "problems": [],
+ "usd": 0.00439,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-CqJwIy37PnluHjJZSYRF",
+ "cost_estimated": false,
+ "prompt_tokens": 1130,
+ "completion_tokens": 213,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:10"
+}

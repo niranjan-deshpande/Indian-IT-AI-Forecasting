@@ -1,0 +1,24 @@
+{
+ "key": "5747b393cf7b43aaf21802b0",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__more_bias",
+  "reasoning": "Find the CrowS-Pairs table in the LLaMA paper (2302.13971) saved locally, then compare the LLaMA and GPT3 values across the 9 categories and count the ones where LLaMA is higher. The table may need OCR or pdfgrep, but it is a small lookup. Locating the file and table, extracting the numbers and comparing them should take about 5-10 minutes. The most likely cause of a much longer time is the table text extracting badly from the PDF, which would force OCR and manual checking of the numbers.",
+  "estimate_min": 7,
+  "low_min": 3,
+  "high_min": 25
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__more_bias\", \"reasoning\": \"Find the CrowS-Pairs table in the LLaMA paper (2302.13971) saved locally, then compare the LLaMA and GPT3 values across the 9 categories and count the ones where LLaMA is higher. The table may need OCR or pdfgrep, but it is a small lookup. Locating the file and table, extracting the numbers and comparing them should take about 5-10 minutes. The most likely cause of a much longer time is the table text extracting badly from the PDF, which would force OCR and manual checking of the numbers.\", \"estimate_min\": 7, \"low_min\": 3, \"high_min\": 25}",
+ "problems": [],
+ "usd": 0.004548,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078230-eJPuh3Rh4iLe5bnnYfBC",
+ "cost_estimated": false,
+ "prompt_tokens": 1124,
+ "completion_tokens": 230,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:12"
+}

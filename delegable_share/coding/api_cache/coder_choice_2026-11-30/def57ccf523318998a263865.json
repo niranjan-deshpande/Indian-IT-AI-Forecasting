@@ -1,0 +1,24 @@
+{
+ "key": "def57ccf523318998a263865",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "This is a new build-time feature: write a script or build step that discovers active stripes modules, merges each module's per-language translation JSON into one file per language, and places it where stripes-core can fetch it at startup. The median new-feature record is 360 minutes; this scope is moderate, with the main uncertainty being how the build integration and module discovery fit the existing tooling. The biggest risk to the timing is the build-pipeline integration across the stripes toolchain and handling key collisions or nested keys, which could make it take several times longer.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"STCOR-48\", \"reasoning\": \"This is a new build-time feature: write a script or build step that discovers active stripes modules, merges each module's per-language translation JSON into one file per language, and places it where stripes-core can fetch it at startup. The median new-feature record is 360 minutes; this scope is moderate, with the main uncertainty being how the build integration and module discovery fit the existing tooling. The biggest risk to the timing is the build-pipeline integration across the stripes toolchain and handling key collisions or nested keys, which could make it take several times longer.\", \"estimate_min\": 300, \"low_min\": 120, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.0002966,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078114-ksvnZ2uWW3CYj8SiS4Ch",
+ "cost_estimated": false,
+ "prompt_tokens": 1181,
+ "completion_tokens": 357,
+ "reasoning_tokens": 140,
+ "time": "2026-11-30T17:35:17"
+}

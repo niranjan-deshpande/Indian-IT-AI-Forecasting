@@ -1,0 +1,24 @@
+{
+ "key": "b21ca153819f3bc3353739c6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CRUC-2174",
+  "reasoning": "The stack trace points straight at a broken HQL query: `fr.ui != null` should reference `fr.uploadItem`. Fixing it means finding the query, correcting the property, and checking that editing a review with uploads works. Reproducing it and adding a test takes some extra time. The most likely cause of a much longer job is that the query is one of several affected, or that the UploadItem model needs deeper changes, such as a mapping problem or other code paths that break for uploads. This is a small bug, so I start near the low-to-median end of the bug records.",
+  "estimate_min": 60,
+  "low_min": 15,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"CRUC-2174\", \"reasoning\": \"The stack trace points straight at a broken HQL query: `fr.ui != null` should reference `fr.uploadItem`. Fixing it means finding the query, correcting the property, and checking that editing a review with uploads works. Reproducing it and adding a test takes some extra time. The most likely cause of a much longer job is that the query is one of several affected, or that the UploadItem model needs deeper changes, such as a mapping problem or other code paths that break for uploads. This is a small bug, so I start near the low-to-median end of the bug records.\", \"estimate_min\": 60, \"low_min\": 15, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.004692,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-Me0wnqHWnwpqVvZyaSGB",
+ "cost_estimated": false,
+ "prompt_tokens": 1226,
+ "completion_tokens": 224,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

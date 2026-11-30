@@ -1,0 +1,24 @@
+{
+ "key": "9e9762fed963203973923e0b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26256",
+  "reasoning": "The developer needs to reproduce the missed report trigger with exact dates enabled, trace how schedule cycles and date bounds are saved in the PHP frontend and evaluated in the C report manager, implement the fix, and verify it across weekly and monthly schedules. The task could take several times longer if the bug stems from a subtle timezone, DST, or timestamp-conversion mismatch spanning both the frontend and server scheduler that is difficult to reproduce and test without regressing other schedule options.",
+  "estimate_min": 150,
+  "low_min": 35,
+  "high_min": 660
+ },
+ "content": "{\n  \"item_id\": \"ZBX-26256\",\n  \"reasoning\": \"The developer needs to reproduce the missed report trigger with exact dates enabled, trace how schedule cycles and date bounds are saved in the PHP frontend and evaluated in the C report manager, implement the fix, and verify it across weekly and monthly schedules. The task could take several times longer if the bug stems from a subtle timezone, DST, or timestamp-conversion mismatch spanning both the frontend and server scheduler that is difficult to reproduce and test without regressing other schedule options.\",\n  \"estimate_min\": 150,\n  \"low_min\": 35,\n  \"high_min\": 660\n}",
+ "problems": [],
+ "usd": 0.0118275,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078204-q6T6UjQld6dEppAmXcmY",
+ "cost_estimated": false,
+ "prompt_tokens": 1120,
+ "completion_tokens": 1353,
+ "reasoning_tokens": 1197,
+ "time": "2026-11-30T17:36:53"
+}

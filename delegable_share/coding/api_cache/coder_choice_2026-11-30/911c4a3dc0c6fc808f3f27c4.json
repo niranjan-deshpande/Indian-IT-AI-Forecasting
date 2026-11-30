@@ -1,0 +1,24 @@
+{
+ "key": "911c4a3dc0c6fc808f3f27c4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-6992",
+  "reasoning": "A bug in xarray's Dataset internals: after the index refactor, `reset_index(drop=True)` can leave more names in `_coord_names` than in `_variables`, which breaks `DataVariables` (its `__len__` goes negative and the repr fails). The fix means finding the root inconsistency, either in `reset_index` or in how `DataVariables` derives data variables, then adding a regression test and checking related index tests. The likeliest cause of a multi-fold overrun is choosing between a root-cause fix in `reset_index` and a local fix in `DataVariables`, which needs careful checking of side effects. Estimate is a little above the bug median, given the subtle internal state involved.",
+  "estimate_min": 75,
+  "low_min": 35,
+  "high_min": 200
+ },
+ "content": "{\"item_id\": \"pydata__xarray-6992\", \"reasoning\": \"A bug in xarray's Dataset internals: after the index refactor, `reset_index(drop=True)` can leave more names in `_coord_names` than in `_variables`, which breaks `DataVariables` (its `__len__` goes negative and the repr fails). The fix means finding the root inconsistency, either in `reset_index` or in how `DataVariables` derives data variables, then adding a regression test and checking related index tests. The likeliest cause of a multi-fold overrun is choosing between a root-cause fix in `reset_index` and a local fix in `DataVariables`, which needs careful checking of side effects. Estimate is a little above the bug median, given the subtle internal state involved.\", \"estimate_min\": 75, \"low_min\": 35, \"high_min\": 200}",
+ "problems": [],
+ "usd": 0.0004221,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078127-XCWq17eogb92F74VSIMP",
+ "cost_estimated": false,
+ "prompt_tokens": 1611,
+ "completion_tokens": 522,
+ "reasoning_tokens": 245,
+ "time": "2026-11-30T17:35:30"
+}

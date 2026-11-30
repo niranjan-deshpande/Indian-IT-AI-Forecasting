@@ -1,0 +1,24 @@
+{
+ "key": "9326fae3df35a3ceb3c12ec9",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "PAGES-240",
+  "reasoning": "The task is a small UX configuration change in a Magnolia app: set an app group and position, hide an old app if present, and adjust column captions and widths/expand ratios. A developer must read the migration guidelines, edit app descriptor/configuration, and verify the UI renders correctly. The largest risk is that the column layout or hiding behaviour interacts with the old app in unexpected ways, requiring extra debugging. Typical issue-tracker task median is about 240 minutes, but this is a narrow, well-specified config task, so a shorter estimate fits better.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"PAGES-240\", \"reasoning\": \"The task is a small UX configuration change in a Magnolia app: set an app group and position, hide an old app if present, and adjust column captions and widths/expand ratios. A developer must read the migration guidelines, edit app descriptor/configuration, and verify the UI renders correctly. The largest risk is that the column layout or hiding behaviour interacts with the old app in unexpected ways, requiring extra debugging. Typical issue-tracker task median is about 240 minutes, but this is a narrow, well-specified config task, so a shorter estimate fits better.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0002247,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078110-37dDjbzFY9AikBdZAwyx",
+ "cost_estimated": false,
+ "prompt_tokens": 1102,
+ "completion_tokens": 229,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:12"
+}

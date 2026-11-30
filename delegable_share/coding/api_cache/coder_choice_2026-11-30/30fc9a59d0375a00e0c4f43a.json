@@ -1,0 +1,24 @@
+{
+ "key": "30fc9a59d0375a00e0c4f43a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The fix is in _pytest/reports.py. Serialization (_to_json) and deserialization (_from_json) of ExceptionChainRepr need to handle chained exceptions. That means serializing the chain entries (reprtraceback, reprcrash, descr), and rebuilding ReprExceptionInfo/ExceptionChainRepr on load. The existing serialization code has to be refactored into helper functions for reprtraceback and reprcrash, and the chain handled in both directions. An experienced developer would need to learn the report serialization code, write the changes, and test with xdist-style round trips. The work is moderate and fairly contained. The most likely cause of a much longer time is subtle breakage in the existing serialization (for example, reprentries of different types, or the non-chained path) that takes a lot of debugging to sort out.",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"pytest-dev__pytest-5787\", \"reasoning\": \"The fix is in _pytest/reports.py. Serialization (_to_json) and deserialization (_from_json) of ExceptionChainRepr need to handle chained exceptions. That means serializing the chain entries (reprtraceback, reprcrash, descr), and rebuilding ReprExceptionInfo/ExceptionChainRepr on load. The existing serialization code has to be refactored into helper functions for reprtraceback and reprcrash, and the chain handled in both directions. An experienced developer would need to learn the report serialization code, write the changes, and test with xdist-style round trips. The work is moderate and fairly contained. The most likely cause of a much longer time is subtle breakage in the existing serialization (for example, reprentries of different types, or the non-chained path) that takes a lot of debugging to sort out.\", \"estimate_min\": 75, \"low_min\": 30, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.007736,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078327-azUI62bAZTnxF3Fcpkye",
+ "cost_estimated": false,
+ "prompt_tokens": 2248,
+ "completion_tokens": 324,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:50"
+}

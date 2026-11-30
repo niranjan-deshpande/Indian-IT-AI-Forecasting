@@ -1,0 +1,24 @@
+{
+ "key": "d4b2e7ee78f923919d4eca72",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4713",
+  "reasoning": "This is a small UI task in the Magnolia CMS: apply sentence-case CSS transform to Find Bar result group labels, and add a configurable group label with a fallback to the app title. The main code change is small, but the customer-definable labels require a config or definition change, plus checking several app groups in the UI. The biggest risk making it take several times longer is the configuration/API design for customer-defined labels and fallback logic across apps. Typical task-type median is around 240 minutes, but this scope is narrower than a typical task, so I estimate about 120 minutes.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"MGNLUI-4713\", \"reasoning\": \"This is a small UI task in the Magnolia CMS: apply sentence-case CSS transform to Find Bar result group labels, and add a configurable group label with a fallback to the app title. The main code change is small, but the customer-definable labels require a config or definition change, plus checking several app groups in the UI. The biggest risk making it take several times longer is the configuration/API design for customer-defined labels and fallback logic across apps. Typical task-type median is around 240 minutes, but this scope is narrower than a typical task, so I estimate about 120 minutes.\", \"estimate_min\": 120, \"low_min\": 45, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.0002383,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078112-wIUvo6ctwt2PC4YoNvTE",
+ "cost_estimated": false,
+ "prompt_tokens": 1228,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:14"
+}

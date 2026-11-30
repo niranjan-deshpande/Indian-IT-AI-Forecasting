@@ -1,0 +1,24 @@
+{
+ "key": "a0c5e8e1bf1df41fe884d127",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26056",
+  "reasoning": "The main overrun risk is that the logged query is skipped because the transaction has already failed, so finding the original error may require tracing earlier template-linking operations. The developer would reproduce the unlink-and-relink sequence, fix the underlying failure or its error reporting as appropriate, and verify the result against normal template linking.",
+  "estimate_min": 180,
+  "low_min": 40,
+  "high_min": 780
+ },
+ "content": "{\n  \"item_id\": \"ZBX-26056\",\n  \"reasoning\": \"The main overrun risk is that the logged query is skipped because the transaction has already failed, so finding the original error may require tracing earlier template-linking operations. The developer would reproduce the unlink-and-relink sequence, fix the underlying failure or its error reporting as appropriate, and verify the result against normal template linking.\",\n  \"estimate_min\": 180,\n  \"low_min\": 40,\n  \"high_min\": 780\n}",
+ "problems": [],
+ "usd": 0.0038385,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078193-44QH1NIMazAwTwJjzeCE",
+ "cost_estimated": false,
+ "prompt_tokens": 1076,
+ "completion_tokens": 115,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:36"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "22d2a2af99a1fe0d6a7e9692",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "The worker must probe the blackbox endpoint with varied integer lists, form hypotheses about the hidden function, and identify which lettered candidate matches. The item is a short, self-contained exercise, so I start near the low end of the technical-exercise record. The most likely cause of a several-fold overrun is that the true function is subtle, such as an edge-case or order-dependent rule, so many rounds of distinguishing queries are needed before one candidate fits. The candidate list is not in the item text, which adds some uncertainty.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 45
+ },
+ "content": "{\"item_id\": \"metr_hypothesis_testing__mystery_function_6\", \"reasoning\": \"The worker must probe the blackbox endpoint with varied integer lists, form hypotheses about the hidden function, and identify which lettered candidate matches. The item is a short, self-contained exercise, so I start near the low end of the technical-exercise record. The most likely cause of a several-fold overrun is that the true function is subtle, such as an edge-case or order-dependent rule, so many rounds of distinguishing queries are needed before one candidate fits. The candidate list is not in the item text, which adds some uncertainty.\", \"estimate_min\": 15, \"low_min\": 5, \"high_min\": 45}",
+ "problems": [],
+ "usd": 0.0003482,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078119-Tws7nYl364sRzuh6Cgef",
+ "cost_estimated": false,
+ "prompt_tokens": 1232,
+ "completion_tokens": 450,
+ "reasoning_tokens": 220,
+ "time": "2026-11-30T17:35:21"
+}

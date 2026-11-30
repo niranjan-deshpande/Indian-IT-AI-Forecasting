@@ -1,0 +1,24 @@
+{
+ "key": "37c1945dcf3eb62cc06fffc3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-4459",
+  "reasoning": "The work involves reproducing the multi-step requisition, approval, and order fulfillment flow, locating the Pick Pack List report query or template, updating it to match the single-line no-lot behavior from the fulfill order screen, and verifying both lot and no-lot cases. The main risk of taking several times longer is finicky report template/grouping behavior (e.g., in JasperReports) or environment and test-data setup issues when reproducing the stock card and order state.",
+  "estimate_min": 90,
+  "low_min": 25,
+  "high_min": 360
+ },
+ "content": "{\n  \"item_id\": \"OLMIS-4459\",\n  \"reasoning\": \"The work involves reproducing the multi-step requisition, approval, and order fulfillment flow, locating the Pick Pack List report query or template, updating it to match the single-line no-lot behavior from the fulfill order screen, and verifying both lot and no-lot cases. The main risk of taking several times longer is finicky report template/grouping behavior (e.g., in JasperReports) or environment and test-data setup issues when reproducing the stock card and order state.\",\n  \"estimate_min\": 90,\n  \"low_min\": 25,\n  \"high_min\": 360\n}",
+ "problems": [],
+ "usd": 0.012801,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078199-OUXtlW72sx9Mzx9Rgirl",
+ "cost_estimated": false,
+ "prompt_tokens": 1104,
+ "completion_tokens": 1486,
+ "reasoning_tokens": 1327,
+ "time": "2026-11-30T17:36:48"
+}

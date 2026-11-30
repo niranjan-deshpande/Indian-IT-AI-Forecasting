@@ -1,0 +1,24 @@
+{
+ "key": "c21a512bee5bacc5d697dfa8",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_10",
+  "reasoning": "The task is a straightforward filing lookup: find Airbnb\u2019s latest 10-Q/10-K cover page and extract outstanding shares by class, then format the answer. The main risk is ambiguity about the intended filing date or class-specific counts, which could require checking multiple filings and slowing the work several-fold.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 25
+ },
+ "content": "{\"item_id\": \"vals_10\", \"reasoning\": \"The task is a straightforward filing lookup: find Airbnb\u2019s latest 10-Q/10-K cover page and extract outstanding shares by class, then format the answer. The main risk is ambiguity about the intended filing date or class-specific counts, which could require checking multiple filings and slowing the work several-fold.\", \"estimate_min\": 8, \"low_min\": 3, \"high_min\": 25}",
+ "problems": [],
+ "usd": 0.000588035,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "OpenInference",
+ "generation_id": "gen-1796078264-v2oyNOtgSQ9w71OphM7X",
+ "cost_estimated": false,
+ "prompt_tokens": 784,
+ "completion_tokens": 903,
+ "reasoning_tokens": 806,
+ "time": "2026-11-30T17:37:52"
+}

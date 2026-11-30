@@ -1,0 +1,24 @@
+{
+ "key": "c91d658e76901e8565cfec4e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "The work is a focused dependency-injection bug fix: change UiFrameworkModule to inject ContentTypeRegistry via Provider and conditionally register the custom YAML multi-construct, then verify CE builds/UI tests. The main risk is that making the module truly optional exposes hidden ContentTypeRegistry dependencies elsewhere or causes failures in test setup, which could multiply the effort.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"MGNLUI-4779\", \"reasoning\": \"The work is a focused dependency-injection bug fix: change UiFrameworkModule to inject ContentTypeRegistry via Provider and conditionally register the custom YAML multi-construct, then verify CE builds/UI tests. The main risk is that making the module truly optional exposes hidden ContentTypeRegistry dependencies elsewhere or causes failures in test setup, which could multiply the effort.\", \"estimate_min\": 120, \"low_min\": 45, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.001329624,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078127-5VtuycIpMQeMp1fQlZ0P",
+ "cost_estimated": false,
+ "prompt_tokens": 834,
+ "completion_tokens": 1942,
+ "reasoning_tokens": 1830,
+ "time": "2026-11-30T17:35:36"
+}

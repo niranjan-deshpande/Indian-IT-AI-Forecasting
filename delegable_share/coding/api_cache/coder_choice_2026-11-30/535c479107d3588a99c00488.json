@@ -1,0 +1,24 @@
+{
+ "key": "535c479107d3588a99c00488",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "reasoning": "The worker finds the LLaMA paper's common sense reasoning table (Table 3) in the local files and compares the 33B and 65B columns across BoolQ, PIQA, SIQA, HellaSwag, WinoGrande, ARC-e, ARC-c and OBQA. The answer is the tasks where 33B scores higher. This is a quick lookup and comparison. The main risk is that the PDF table text extracts poorly and needs OCR, or that the columns get misread, which could stretch the time several times over.",
+  "estimate_min": 6,
+  "low_min": 3,
+  "high_min": 20
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__33b_better_than_65b\", \"reasoning\": \"The worker finds the LLaMA paper's common sense reasoning table (Table 3) in the local files and compares the 33B and 65B columns across BoolQ, PIQA, SIQA, HellaSwag, WinoGrande, ARC-e, ARC-c and OBQA. The answer is the tasks where 33B scores higher. This is a quick lookup and comparison. The main risk is that the PDF table text extracts poorly and needs OCR, or that the columns get misread, which could stretch the time several times over.\", \"estimate_min\": 6, \"low_min\": 3, \"high_min\": 20}",
+ "problems": [],
+ "usd": 0.004674,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078230-0be8zpiz2bdVcDEMF9lK",
+ "cost_estimated": false,
+ "prompt_tokens": 1182,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:12"
+}

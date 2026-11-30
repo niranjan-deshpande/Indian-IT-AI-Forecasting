@@ -1,0 +1,24 @@
+{
+ "key": "a0c06647238565cfb0d0f869",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4713",
+  "reasoning": "The decision is to do a CSS transform now, so this is a small front-end change: add text-transform (capitalize or lowercase with first-letter uppercase) to the Find Bar result group header styles in the theme. It also involves locating the right CSS/Vaadin theme file, checking how it renders, and possibly adjusting tests. The most likely cause of a much longer time is that the labels come from several places, or the transform interacts with existing styling, which means more digging, and review or build cycles in a large codebase add overhead. Real tracker time for such tasks is usually an hour or two.",
+  "estimate_min": 75,
+  "low_min": 20,
+  "high_min": 360
+ },
+ "content": "{\"item_id\": \"MGNLUI-4713\", \"reasoning\": \"The decision is to do a CSS transform now, so this is a small front-end change: add text-transform (capitalize or lowercase with first-letter uppercase) to the Find Bar result group header styles in the theme. It also involves locating the right CSS/Vaadin theme file, checking how it renders, and possibly adjusting tests. The most likely cause of a much longer time is that the labels come from several places, or the transform interacts with existing styling, which means more digging, and review or build cycles in a large codebase add overhead. Real tracker time for such tasks is usually an hour or two.\", \"estimate_min\": 75, \"low_min\": 20, \"high_min\": 360}",
+ "problems": [],
+ "usd": 0.004826,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-yYeu6YVLayTdCtqKnsaL",
+ "cost_estimated": false,
+ "prompt_tokens": 1228,
+ "completion_tokens": 237,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:10"
+}

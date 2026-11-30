@@ -1,0 +1,24 @@
+{
+ "key": "9f5e968f4399091606a1e4c6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "The biggest source of overruns is integrating facility-specific settings with the existing order-routing and configuration mechanisms. The work likely includes persistence and validation for both destination types, credential handling, and tests; the requested setup method is not specified.",
+  "estimate_min": 480,
+  "low_min": 150,
+  "high_min": 1800
+ },
+ "content": "{\"item_id\":\"OLMIS-829\",\"reasoning\":\"The biggest source of overruns is integrating facility-specific settings with the existing order-routing and configuration mechanisms. The work likely includes persistence and validation for both destination types, credential handling, and tests; the requested setup method is not specified.\",\"estimate_min\":480,\"low_min\":150,\"high_min\":1800}",
+ "problems": [],
+ "usd": 0.0010879,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-efGN6kVxjH8Ni5AH9RyG",
+ "cost_estimated": false,
+ "prompt_tokens": 1101,
+ "completion_tokens": 206,
+ "reasoning_tokens": 123,
+ "time": "2026-11-30T17:35:09"
+}

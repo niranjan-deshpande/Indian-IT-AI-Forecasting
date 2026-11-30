@@ -1,0 +1,24 @@
+{
+ "key": "eceeef987c19453b964d5c0f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The worker must locate the relevant papers or webpages among the saved local files, extract text from PDFs or HTML, and find the continuous control environment where PPO scores below a random baseline. The main risk that would make it take several times longer is a PDF with poorly extractable tables or a result buried in an appendix across many files. Otherwise this is a short lookup with a one-word answer.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 75
+ },
+ "content": "{\"item_id\": \"metr_local_research__which_does_worse\", \"reasoning\": \"The worker must locate the relevant papers or webpages among the saved local files, extract text from PDFs or HTML, and find the continuous control environment where PPO scores below a random baseline. The main risk that would make it take several times longer is a PDF with poorly extractable tables or a result buried in an appendix across many files. Otherwise this is a short lookup with a one-word answer.\", \"estimate_min\": 25, \"low_min\": 10, \"high_min\": 75}",
+ "problems": [],
+ "usd": 0.0002713,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078118-nHoMEJ3q1nAIaCL8q5ei",
+ "cost_estimated": false,
+ "prompt_tokens": 1128,
+ "completion_tokens": 317,
+ "reasoning_tokens": 141,
+ "time": "2026-11-30T17:35:20"
+}

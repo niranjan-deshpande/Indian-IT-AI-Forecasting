@@ -1,0 +1,24 @@
+{
+ "key": "e67ee45881f6f7103caf12b3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "This is a bug in a Java CMS project where a hard dependency on ContentTypeRegistry in UiFrameworkModule must become a Provider injection, with conditional registration of a YAML multi-construct, and CE build/UI tests must pass. The fix itself is small, but a developer must trace the Guice/module wiring, check optional-module behaviour across CE and EE builds, and run the failing tests. The main risk that could make it take several times longer is discovering that other code paths also eagerly depend on the content-types module, requiring broader refactoring. Based on the bug median of about 135 minutes, with a small focused change but nontrivial build and test verification, I estimate around 120 minutes.",
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"MGNLUI-4779\", \"reasoning\": \"This is a bug in a Java CMS project where a hard dependency on ContentTypeRegistry in UiFrameworkModule must become a Provider injection, with conditional registration of a YAML multi-construct, and CE build/UI tests must pass. The fix itself is small, but a developer must trace the Guice/module wiring, check optional-module behaviour across CE and EE builds, and run the failing tests. The main risk that could make it take several times longer is discovering that other code paths also eagerly depend on the content-types module, requiring broader refactoring. Based on the bug median of about 135 minutes, with a small focused change but nontrivial build and test verification, I estimate around 120 minutes.\", \"estimate_min\": 120, \"low_min\": 60, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.0002513,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078112-W6EU2DrQEiefq2saXyVe",
+ "cost_estimated": false,
+ "prompt_tokens": 1133,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:14"
+}

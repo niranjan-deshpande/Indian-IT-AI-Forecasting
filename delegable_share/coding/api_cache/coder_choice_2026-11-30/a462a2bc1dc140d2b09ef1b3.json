@@ -1,0 +1,24 @@
+{
+ "key": "a462a2bc1dc140d2b09ef1b3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-451",
+  "reasoning": "The developer needs to trace how Okapi assigns module instance IDs, update the systemd units to undeploy the correct instance and wait for Okapi readiness, then verify startup and shutdown. The main overrun risk is finding that Okapi does not expose a reliable way to identify the deployed instance at shutdown, requiring changes to how the units track deployment state.",
+  "estimate_min": 150,
+  "low_min": 45,
+  "high_min": 480
+ },
+ "content": "{\n  \"item_id\": \"FOLIO-451\",\n  \"reasoning\": \"The developer needs to trace how Okapi assigns module instance IDs, update the systemd units to undeploy the correct instance and wait for Okapi readiness, then verify startup and shutdown. The main overrun risk is finding that Okapi does not expose a reliable way to identify the deployed instance at shutdown, requiring changes to how the units track deployment state.\",\n  \"estimate_min\": 150,\n  \"low_min\": 45,\n  \"high_min\": 480\n}",
+ "problems": [],
+ "usd": 0.00279,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078226-WIf2yhZyQuPgRnCuYdeM",
+ "cost_estimated": false,
+ "prompt_tokens": 785,
+ "completion_tokens": 122,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:09"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "514a51c01e2e6e29e2a23f34",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "UIU-175",
+  "reasoning": "The main risk is that item status is not already available in the loans data, requiring additional API integration. Otherwise, this involves replacing a table column, matching the design, and updating and checking tests.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"UIU-175\",\"reasoning\":\"The main risk is that item status is not already available in the loans data, requiring additional API integration. Otherwise, this involves replacing a table column, matching the design, and updating and checking tests.\",\"estimate_min\":150,\"low_min\":40,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.001612,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078235-5CZ8ikz5t8xdu3Q7jurc",
+ "cost_estimated": false,
+ "prompt_tokens": 792,
+ "completion_tokens": 164,
+ "reasoning_tokens": 88,
+ "time": "2026-11-30T17:37:19"
+}

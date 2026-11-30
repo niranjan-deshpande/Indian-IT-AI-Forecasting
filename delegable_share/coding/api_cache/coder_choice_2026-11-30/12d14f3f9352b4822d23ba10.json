@@ -1,0 +1,24 @@
+{
+ "key": "12d14f3f9352b4822d23ba10",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "UIU-175",
+  "reasoning": "This is a small UI story: locate the Loans page table, add an Item Status column matching the design, and remove the existing Loan status column, then update/check tests. The most likely overrun is that Item Status is not already available in the loan data and needs backend/API or data-model changes, which could multiply the effort.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 180
+ },
+ "content": "{\"item_id\":\"UIU-175\",\"reasoning\":\"This is a small UI story: locate the Loans page table, add an Item Status column matching the design, and remove the existing Loan status column, then update/check tests. The most likely overrun is that Item Status is not already available in the loan data and needs backend/API or data-model changes, which could multiply the effort.\",\"estimate_min\":45,\"low_min\":15,\"high_min\":180}",
+ "problems": [],
+ "usd": 0.0007556688,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "River",
+ "generation_id": "gen-1796078145-N0s6gSKnmuSa5HJXIYUy",
+ "cost_estimated": false,
+ "prompt_tokens": 839,
+ "completion_tokens": 1490,
+ "reasoning_tokens": 1391,
+ "time": "2026-11-30T17:35:55"
+}

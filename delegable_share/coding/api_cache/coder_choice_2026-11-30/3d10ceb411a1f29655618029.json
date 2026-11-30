@@ -1,0 +1,24 @@
+{
+ "key": "3d10ceb411a1f29655618029",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-6992",
+  "reasoning": "The developer needs to reproduce the error, trace `set_index` and `reset_index` to see how `_coord_names` and `_variables` get out of sync after the index refactor, and implement a fix with regression tests. This could take several times longer if `_coord_names` vs `_variables` invariants are violated in multiple places across the new index refactor and fixing one spot causes cascading test failures in `Dataset` and index operations.",
+  "estimate_min": 80,
+  "low_min": 25,
+  "high_min": 300
+ },
+ "content": "{\n  \"item_id\": \"pydata__xarray-6992\",\n  \"reasoning\": \"The developer needs to reproduce the error, trace `set_index` and `reset_index` to see how `_coord_names` and `_variables` get out of sync after the index refactor, and implement a fix with regression tests. This could take several times longer if `_coord_names` vs `_variables` invariants are violated in multiple places across the new index refactor and fixing one spot causes cascading test failures in `Dataset` and index operations.\",\n  \"estimate_min\": 80,\n  \"low_min\": 25,\n  \"high_min\": 300\n}",
+ "problems": [],
+ "usd": 0.012444,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078354-9p8kWVyRczVBjL3hQl42",
+ "cost_estimated": false,
+ "prompt_tokens": 1341,
+ "completion_tokens": 1391,
+ "reasoning_tokens": 1235,
+ "time": "2026-11-30T17:39:23"
+}

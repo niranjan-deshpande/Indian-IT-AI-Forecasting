@@ -1,0 +1,24 @@
+{
+ "key": "31bc615070443224fcb3532a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "Add a 'remove all' button to a Vaadin-based TokenField component, move logic out of two RemoveAllTagsAction classes (text and image), and make the action generic for content-tags. This touches UI component code, styling/i18n, and the existing actions, plus tests. The most likely cause of a several-fold overrun is the Vaadin component/client-side or theming work, or a refactor that spreads across modules and breaks existing action definitions. The task is small to medium in scope, but Magnolia's multi-module setup and review cycles add time.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"MGNLUI-5830\", \"reasoning\": \"Add a 'remove all' button to a Vaadin-based TokenField component, move logic out of two RemoveAllTagsAction classes (text and image), and make the action generic for content-tags. This touches UI component code, styling/i18n, and the existing actions, plus tests. The most likely cause of a several-fold overrun is the Vaadin component/client-side or theming work, or a refactor that spreads across modules and breaks existing action definitions. The task is small to medium in scope, but Magnolia's multi-module setup and review cycles add time.\", \"estimate_min\": 240, \"low_min\": 75, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.004588,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-q15AuTx0UAiysF2w9Ajn",
+ "cost_estimated": false,
+ "prompt_tokens": 1154,
+ "completion_tokens": 228,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

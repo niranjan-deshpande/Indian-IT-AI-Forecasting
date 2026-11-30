@@ -1,0 +1,24 @@
+{
+ "key": "3a41281b2a22225f5c79d256",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "The task is a bug fix in scikit-learn's StratifiedKFold where shuffle=True permutes fold order instead of shuffling samples within each stratum. The work involves reproducing the issue, locating the relevant code in _split.py, modifying the shuffling logic to shuffle within each class before assigning folds, and running tests to ensure correctness. The main risk of overrun is that hidden tests reveal edge cases or interactions with other cross-validation classes, requiring additional debugging and iteration.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"scikit-learn__scikit-learn-13124\", \"reasoning\": \"The task is a bug fix in scikit-learn's StratifiedKFold where shuffle=True permutes fold order instead of shuffling samples within each stratum. The work involves reproducing the issue, locating the relevant code in _split.py, modifying the shuffling logic to shuffle within each class before assigning folds, and running tests to ensure correctness. The main risk of overrun is that hidden tests reveal edge cases or interactions with other cross-validation classes, requiring additional debugging and iteration.\", \"estimate_min\": 60, \"low_min\": 20, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.007259244,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078195-BVGx0RonVEhTKKWGd3AG",
+ "cost_estimated": false,
+ "prompt_tokens": 3437,
+ "completion_tokens": 12531,
+ "reasoning_tokens": 12393,
+ "time": "2026-11-30T17:37:17"
+}

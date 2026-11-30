@@ -1,0 +1,24 @@
+{
+ "key": "f9bcc40d7a8af7676206dbae",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "This is a small markdown-to-HTML library with a pytest file. The work is to run the tests, read the failures, and fix a few bugs, probably in regexes or the handling of lists, headers and emphasis. The closest record is the self-contained technical exercises (median 25 min). The library is small and the tests give direct feedback, so I estimate about 20 minutes. The most likely cause of a several-times overrun is a subtle regex or nesting bug that needs multiple iterations, or several interacting bugs that hide each other.",
+  "estimate_min": 20,
+  "low_min": 6,
+  "high_min": 70
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__markdown\", \"reasoning\": \"This is a small markdown-to-HTML library with a pytest file. The work is to run the tests, read the failures, and fix a few bugs, probably in regexes or the handling of lists, headers and emphasis. The closest record is the self-contained technical exercises (median 25 min). The library is small and the tests give direct feedback, so I estimate about 20 minutes. The most likely cause of a several-times overrun is a subtle regex or nesting bug that needs multiple iterations, or several interacting bugs that hide each other.\", \"estimate_min\": 20, \"low_min\": 6, \"high_min\": 70}",
+ "problems": [],
+ "usd": 0.004352,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078232-Oxt7dG9uvMceEqCg73Zm",
+ "cost_estimated": false,
+ "prompt_tokens": 1051,
+ "completion_tokens": 225,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:14"
+}

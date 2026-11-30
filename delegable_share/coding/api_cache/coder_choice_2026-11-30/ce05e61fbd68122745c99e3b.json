@@ -1,0 +1,24 @@
+{
+ "key": "ce05e61fbd68122745c99e3b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5242",
+  "reasoning": "This is a bug with a clear reproduction and a proposed one-line fix (null the supervisory node on rejection). The developer must reproduce the multi-user approval flow, trace the reject and re-submit code path, make the change, verify the emergency requisition case, and add or run tests. The biggest risk is that the reject logic has side effects on approval-chain state that take longer to untangle than the stated fix suggests. Compared with the bug median of about 135 minutes, a simple fix with a known cause sits somewhat below that.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"OLMIS-5242\", \"reasoning\": \"This is a bug with a clear reproduction and a proposed one-line fix (null the supervisory node on rejection). The developer must reproduce the multi-user approval flow, trace the reject and re-submit code path, make the change, verify the emergency requisition case, and add or run tests. The biggest risk is that the reject logic has side effects on approval-chain state that take longer to untangle than the stated fix suggests. Compared with the bug median of about 135 minutes, a simple fix with a known cause sits somewhat below that.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0003405,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-xuTuiXqbehSxqrUO3xd6",
+ "cost_estimated": false,
+ "prompt_tokens": 1305,
+ "completion_tokens": 420,
+ "reasoning_tokens": 201,
+ "time": "2026-11-30T17:35:10"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "396bc964ad714123c04b5942",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytorch-model-recovery",
+  "reasoning": "An experienced PyTorch engineer needs to inspect the state dictionary and dataset, implement a matching RecoveredModel class, freeze all layers except output_layer to reduce MSE, export to TorchScript, and verify load_state_dict compatibility and state-dict differences. The main risk of a large overrun is ambiguity in reconstructing the exact forward architecture (such as activations or module nesting) from the state dict alone or debugging TorchScript load_state_dict compatibility issues.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 90
+ },
+ "content": "{\"item_id\": \"pytorch-model-recovery\", \"reasoning\": \"An experienced PyTorch engineer needs to inspect the state dictionary and dataset, implement a matching RecoveredModel class, freeze all layers except output_layer to reduce MSE, export to TorchScript, and verify load_state_dict compatibility and state-dict differences. The main risk of a large overrun is ambiguity in reconstructing the exact forward architecture (such as activations or module nesting) from the state dict alone or debugging TorchScript load_state_dict compatibility issues.\", \"estimate_min\": 25, \"low_min\": 10, \"high_min\": 90}",
+ "problems": [],
+ "usd": 0.015867,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078347-5LfNI2jF6ej9woYbj80B",
+ "cost_estimated": false,
+ "prompt_tokens": 1188,
+ "completion_tokens": 1878,
+ "reasoning_tokens": 1740,
+ "time": "2026-11-30T17:39:19"
+}

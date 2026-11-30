@@ -1,0 +1,24 @@
+{
+ "key": "d53d90001c1a9e5a44039c54",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "The work involves discovering active Stripes modules, reading and deep-merging their per-language translation JSON files, and wiring the combined output into stripes-core's startup/loading path. The main risk of a several-times-longer overrun is that active-module discovery and merge-conflict semantics require broader build/runtime tooling changes or inconsistent translation shapes.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 1200
+ },
+ "content": "{\"item_id\": \"STCOR-48\", \"reasoning\": \"The work involves discovering active Stripes modules, reading and deep-merging their per-language translation JSON files, and wiring the combined output into stripes-core's startup/loading path. The main risk of a several-times-longer overrun is that active-module discovery and merge-conflict semantics require broader build/runtime tooling changes or inconsistent translation shapes.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 1200}",
+ "problems": [],
+ "usd": 0.001809492,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078114-dwE3LelLmNjKihdS73vX",
+ "cost_estimated": false,
+ "prompt_tokens": 896,
+ "completion_tokens": 3148,
+ "reasoning_tokens": 3040,
+ "time": "2026-11-30T17:35:28"
+}

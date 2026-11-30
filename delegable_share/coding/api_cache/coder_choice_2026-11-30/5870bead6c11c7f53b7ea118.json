@@ -1,0 +1,24 @@
+{
+ "key": "5870bead6c11c7f53b7ea118",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "The worker must load GPT-2 medium, extract hidden activations for the labelled training set, fit a probe (e.g. logistic regression on a chosen layer), validate it, and predict labels for the unlabelled test pickle in the required output format. That is more than a short exercise but well within a skilled person's routine ML work. The most likely cause of a several-fold overrun is debugging activation extraction or choosing a poorly performing layer or pooling method, which would push accuracy and the score down.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 150
+ },
+ "content": "{\"item_id\": \"metr_sentiment_probe__easy\", \"reasoning\": \"The worker must load GPT-2 medium, extract hidden activations for the labelled training set, fit a probe (e.g. logistic regression on a chosen layer), validate it, and predict labels for the unlabelled test pickle in the required output format. That is more than a short exercise but well within a skilled person's routine ML work. The most likely cause of a several-fold overrun is debugging activation extraction or choosing a poorly performing layer or pooling method, which would push accuracy and the score down.\", \"estimate_min\": 45, \"low_min\": 20, \"high_min\": 150}",
+ "problems": [],
+ "usd": 0.0003322,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078119-2MIMWu245UKJHtjahC9q",
+ "cost_estimated": false,
+ "prompt_tokens": 1222,
+ "completion_tokens": 420,
+ "reasoning_tokens": 207,
+ "time": "2026-11-30T17:35:22"
+}

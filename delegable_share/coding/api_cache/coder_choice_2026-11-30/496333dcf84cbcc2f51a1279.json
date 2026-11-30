@@ -1,0 +1,24 @@
+{
+ "key": "496333dcf84cbcc2f51a1279",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CRUC-6315",
+  "reasoning": "The developer needs to locate where config.xml is written, change it to write to a temporary file and atomically replace the target on success (cleaning up on failure), and add tests simulating a mid-write IOException; this is a well-understood pattern, slightly faster than a typical tracker bug. The main risk of taking several times longer is if config.xml is written in multiple places or relies on a shared persistence/shutdown mechanism with platform-specific file-locking and rename quirks on Windows that require broader refactoring and integration testing.",
+  "estimate_min": 110,
+  "low_min": 30,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"CRUC-6315\", \"reasoning\": \"The developer needs to locate where config.xml is written, change it to write to a temporary file and atomically replace the target on success (cleaning up on failure), and add tests simulating a mid-write IOException; this is a well-understood pattern, slightly faster than a typical tracker bug. The main risk of taking several times longer is if config.xml is written in multiple places or relies on a shared persistence/shutdown mechanism with platform-specific file-locking and rename quirks on Windows that require broader refactoring and integration testing.\", \"estimate_min\": 110, \"low_min\": 30, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0105525,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078105-WDAzoMjzgx0dE5rcYZOn",
+ "cost_estimated": false,
+ "prompt_tokens": 980,
+ "completion_tokens": 1211,
+ "reasoning_tokens": 1052,
+ "time": "2026-11-30T17:35:13"
+}

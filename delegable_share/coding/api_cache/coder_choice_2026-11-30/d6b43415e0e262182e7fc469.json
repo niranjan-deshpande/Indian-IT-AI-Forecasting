@@ -1,0 +1,24 @@
+{
+ "key": "d6b43415e0e262182e7fc469",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "The worker must infer the semantics of an unknown esoteric language from sample programs, without reverse-engineering the interpreter, then write a correct nth-Fibonacci program and test it on several inputs. Reading the samples, forming hypotheses and iterating on test runs is the bulk of the time. The main risk that would multiply the time is an obscure or quirky language whose control flow or number handling takes many experiments to pin down. The record for self-contained technical exercises (median 25) is too low because this item is mostly investigation, so I set the estimate higher.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"metr_esolang__broccoli_fibonacci\", \"reasoning\": \"The worker must infer the semantics of an unknown esoteric language from sample programs, without reverse-engineering the interpreter, then write a correct nth-Fibonacci program and test it on several inputs. Reading the samples, forming hypotheses and iterating on test runs is the bulk of the time. The main risk that would multiply the time is an obscure or quirky language whose control flow or number handling takes many experiments to pin down. The record for self-contained technical exercises (median 25) is too low because this item is mostly investigation, so I set the estimate higher.\", \"estimate_min\": 90, \"low_min\": 35, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0003365,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078116-5HVHaTZAuHM7Un1QvDBC",
+ "cost_estimated": false,
+ "prompt_tokens": 1250,
+ "completion_tokens": 423,
+ "reasoning_tokens": 185,
+ "time": "2026-11-30T17:35:18"
+}

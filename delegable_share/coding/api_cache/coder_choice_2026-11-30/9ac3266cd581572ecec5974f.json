@@ -1,0 +1,24 @@
+{
+ "key": "9ac3266cd581572ecec5974f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "django__django-16032",
+  "reasoning": "This is a subtle Django ORM bug: when a subquery passed to `__in` has `annotate()` followed by `alias()`, the RHS keeps extra selected columns and the database rejects it. The fix means tracing how `annotation_select_mask` and `alias` interact in `Query` and the `In` lookup, making a small change in the right place, and running the annotations tests. The biggest risk is that the select-mask interaction across annotate and alias takes much longer to trace than the small patch suggests. The median bug in the tracker records takes about 135 minutes, and this is a focused fix in a well-known codebase, so I estimate around 90 minutes.",
+  "estimate_min": 90,
+  "low_min": 45,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"django__django-16032\", \"reasoning\": \"This is a subtle Django ORM bug: when a subquery passed to `__in` has `annotate()` followed by `alias()`, the RHS keeps extra selected columns and the database rejects it. The fix means tracing how `annotation_select_mask` and `alias` interact in `Query` and the `In` lookup, making a small change in the right place, and running the annotations tests. The biggest risk is that the select-mask interaction across annotate and alias takes much longer to trace than the small patch suggests. The median bug in the tracker records takes about 135 minutes, and this is a focused fix in a well-known codebase, so I estimate around 90 minutes.\", \"estimate_min\": 90, \"low_min\": 45, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0003834,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078128-B4kuEhmm2g7o9j7buVIF",
+ "cost_estimated": false,
+ "prompt_tokens": 1329,
+ "completion_tokens": 501,
+ "reasoning_tokens": 241,
+ "time": "2026-11-30T17:35:31"
+}

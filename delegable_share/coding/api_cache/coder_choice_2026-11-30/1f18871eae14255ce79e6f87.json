@@ -1,0 +1,24 @@
+{
+ "key": "1f18871eae14255ce79e6f87",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26056",
+  "reasoning": "The developer needs to reproduce the autoregistration and unlink-without-clear scenario, trace the C code around zbx_db_copy_template_elements and DBcopy_template_triggers to find why a prior query failed the transaction and why the error string is null, and implement and verify the fix. The biggest risk of taking several times longer is if the failed transaction stems from a deeper conflict in how Zabbix handles leftover host elements during template re-linking across multiple entity types rather than a simple missing error check.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 480
+ },
+ "content": "{\n  \"item_id\": \"ZBX-26056\",\n  \"reasoning\": \"The developer needs to reproduce the autoregistration and unlink-without-clear scenario, trace the C code around zbx_db_copy_template_elements and DBcopy_template_triggers to find why a prior query failed the transaction and why the error string is null, and implement and verify the fix. The biggest risk of taking several times longer is if the failed transaction stems from a deeper conflict in how Zabbix handles leftover host elements during template re-linking across multiple entity types rather than a simple missing error check.\",\n  \"estimate_min\": 120,\n  \"low_min\": 30,\n  \"high_min\": 480\n}",
+ "problems": [],
+ "usd": 0.0122115,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078199-bWWfQhuQraMGoj1U1M9P",
+ "cost_estimated": false,
+ "prompt_tokens": 1431,
+ "completion_tokens": 1342,
+ "reasoning_tokens": 1172,
+ "time": "2026-11-30T17:36:47"
+}

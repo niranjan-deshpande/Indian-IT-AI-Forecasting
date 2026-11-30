@@ -1,0 +1,24 @@
+{
+ "key": "64e129cf71ee6ed8bfe31bdd",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__more_bias",
+  "reasoning": "The worker must locate the LLaMA paper (arXiv 2302.13971) in the local resources folder, find the CrowS-Pairs bias table comparing LLaMA and GPT-3 across categories, and count the categories where LLaMA scores higher. This is a short document lookup and comparison, similar to a quick reading task. The main risk that could make it take several times longer is a scanned or badly extracted PDF that forces OCR and manual table reconstruction. Estimate about 12 minutes, with a wider upper tail for that case.",
+  "estimate_min": 12,
+  "low_min": 5,
+  "high_min": 35
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__more_bias\", \"reasoning\": \"The worker must locate the LLaMA paper (arXiv 2302.13971) in the local resources folder, find the CrowS-Pairs bias table comparing LLaMA and GPT-3 across categories, and count the categories where LLaMA scores higher. This is a short document lookup and comparison, similar to a quick reading task. The main risk that could make it take several times longer is a scanned or badly extracted PDF that forces OCR and manual table reconstruction. Estimate about 12 minutes, with a wider upper tail for that case.\", \"estimate_min\": 12, \"low_min\": 5, \"high_min\": 35}",
+ "problems": [],
+ "usd": 0.0003139,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078116-fGvMhVJnQmwc76uTBrmG",
+ "cost_estimated": false,
+ "prompt_tokens": 1124,
+ "completion_tokens": 403,
+ "reasoning_tokens": 172,
+ "time": "2026-11-30T17:35:18"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "da6304416504e286c8c9a2ae",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "The developer needs to run pytest on the simple ORM library, diagnose all failing tests, fix the underlying bugs without modifying the test file, and verify that the entire suite passes. The task is most likely to take several times longer if there are many bugs or subtle interactions in the ORM's metaclass, descriptor, or SQL-generation logic where fixing one issue breaks other tests.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 150
+ },
+ "content": "{\n  \"item_id\": \"metr_debug_small_libs__orm_allbugs\",\n  \"reasoning\": \"The developer needs to run pytest on the simple ORM library, diagnose all failing tests, fix the underlying bugs without modifying the test file, and verify that the entire suite passes. The task is most likely to take several times longer if there are many bugs or subtle interactions in the ORM's metaclass, descriptor, or SQL-generation logic where fixing one issue breaks other tests.\",\n  \"estimate_min\": 45,\n  \"low_min\": 15,\n  \"high_min\": 150\n}",
+ "problems": [],
+ "usd": 0.0103965,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078239-zyo1dmh7JngwjxFkvP1n",
+ "cost_estimated": false,
+ "prompt_tokens": 926,
+ "completion_tokens": 1201,
+ "reasoning_tokens": 1057,
+ "time": "2026-11-30T17:37:27"
+}

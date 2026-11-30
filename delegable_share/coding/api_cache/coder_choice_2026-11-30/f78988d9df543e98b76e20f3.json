@@ -1,0 +1,24 @@
+{
+ "key": "f78988d9df543e98b76e20f3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_25",
+  "reasoning": "Microsoft's FY2024 10-K (period ending June 30, 2024) states total employees of 228,000, of which 126,000 are in the US and 102,000 are international. The work is to find the 10-K, locate the human capital section, and compute 102/228 \u2248 44.7%. Most likely to take several times longer: the filing could present the numbers differently than expected (e.g., only 'employees' rather than 'full-time'), or the analyst might spend time reconciling the figures. Otherwise it is a quick lookup and one division.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 25
+ },
+ "content": "{\"item_id\": \"vals_25\", \"reasoning\": \"Microsoft's FY2024 10-K (period ending June 30, 2024) states total employees of 228,000, of which 126,000 are in the US and 102,000 are international. The work is to find the 10-K, locate the human capital section, and compute 102/228 \u2248 44.7%. Most likely to take several times longer: the filing could present the numbers differently than expected (e.g., only 'employees' rather than 'full-time'), or the analyst might spend time reconciling the figures. Otherwise it is a quick lookup and one division.\", \"estimate_min\": 8, \"low_min\": 3, \"high_min\": 25}",
+ "problems": [],
+ "usd": 0.004292,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078357-6Mkzan175N6uePOTgvXX",
+ "cost_estimated": false,
+ "prompt_tokens": 1041,
+ "completion_tokens": 221,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:39:19"
+}

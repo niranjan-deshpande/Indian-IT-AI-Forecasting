@@ -1,0 +1,24 @@
+{
+ "key": "236f03dcd8b71d375e7a1bc4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "This requires inspecting the existing RemoveAllTagsAction implementations, adding a remove-all button with proper value-change handling and styling to TokenFieldWrapper.TokenField, refactoring RemoveAllTagsAction to handle content-tags generically, and updating or adding tests. The main risk of taking several times longer is cross-module dependencies or Vaadin layout, CSS, and data-binding edge cases that break existing tag fields or tests.",
+  "estimate_min": 210,
+  "low_min": 60,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"MGNLUI-5830\", \"reasoning\": \"This requires inspecting the existing RemoveAllTagsAction implementations, adding a remove-all button with proper value-change handling and styling to TokenFieldWrapper.TokenField, refactoring RemoveAllTagsAction to handle content-tags generically, and updating or adding tests. The main risk of taking several times longer is cross-module dependencies or Vaadin layout, CSS, and data-binding edge cases that break existing tag fields or tests.\", \"estimate_min\": 210, \"low_min\": 60, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.0095145,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078105-s1LalPX3nyCgZxl7XHSs",
+ "cost_estimated": false,
+ "prompt_tokens": 983,
+ "completion_tokens": 1072,
+ "reasoning_tokens": 934,
+ "time": "2026-11-30T17:35:12"
+}

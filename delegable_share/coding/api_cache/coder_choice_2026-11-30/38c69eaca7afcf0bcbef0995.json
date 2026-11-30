@@ -1,0 +1,24 @@
+{
+ "key": "38c69eaca7afcf0bcbef0995",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLFE-107",
+  "reasoning": "Extend an existing React headless SPA demo with a Personalization page: an age form, a stored segment (child/adult/senior) sent to Magnolia as a cookie, header or query string, and a personalized component with three variants. This needs Magnolia-side content and config (page, personalization segments and traits, component variants) plus React code. The closest record is a tracker task or improvement, but this is a small demo, so I start below the median. The work is mostly figuring out how Magnolia's p13n reads the segment from a request in headless mode, then wiring it up and testing in the author and public instances. The thing most likely to make it take several times longer is that the headless delivery endpoint may not honor a cookie or header for traits, which would force a workaround or extra config.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 900
+ },
+ "content": "{\"item_id\":\"MGNLFE-107\",\"reasoning\":\"Extend an existing React headless SPA demo with a Personalization page: an age form, a stored segment (child/adult/senior) sent to Magnolia as a cookie, header or query string, and a personalized component with three variants. This needs Magnolia-side content and config (page, personalization segments and traits, component variants) plus React code. The closest record is a tracker task or improvement, but this is a small demo, so I start below the median. The work is mostly figuring out how Magnolia's p13n reads the segment from a request in headless mode, then wiring it up and testing in the author and public instances. The thing most likely to make it take several times longer is that the headless delivery endpoint may not honor a cookie or header for traits, which would force a workaround or extra config.\",\"estimate_min\":240,\"low_min\":90,\"high_min\":900}",
+ "problems": [],
+ "usd": 0.005648,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078225-owVuYLLpvI1YURYJmEBR",
+ "cost_estimated": false,
+ "prompt_tokens": 1404,
+ "completion_tokens": 284,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:08"
+}

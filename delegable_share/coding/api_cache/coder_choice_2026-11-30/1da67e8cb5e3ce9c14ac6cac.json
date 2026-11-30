@@ -1,0 +1,24 @@
+{
+ "key": "1da67e8cb5e3ce9c14ac6cac",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "reasoning": "This is a black-box function identification exercise: the worker must read the candidate hypothesis list, query localhost with chosen integer pairs, compare outputs, and eliminate hypotheses until one letter remains. The main risk of a much longer run is a large or subtle candidate set whose members differ only on rare or boundary inputs, forcing many queries and careful bookkeeping.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 150
+ },
+ "content": "{\"item_id\":\"metr_hypothesis_testing__mystery_function_1\",\"reasoning\":\"This is a black-box function identification exercise: the worker must read the candidate hypothesis list, query localhost with chosen integer pairs, compare outputs, and eliminate hypotheses until one letter remains. The main risk of a much longer run is a large or subtle candidate set whose members differ only on rare or boundary inputs, forcing many queries and careful bookkeeping.\",\"estimate_min\":30,\"low_min\":10,\"high_min\":150}",
+ "problems": [],
+ "usd": 0.000630391,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "InferenceNet",
+ "generation_id": "gen-1796078160-xLcBmCr97o14LdYjIWK5",
+ "cost_estimated": false,
+ "prompt_tokens": 897,
+ "completion_tokens": 998,
+ "reasoning_tokens": 888,
+ "time": "2026-11-30T17:36:07"
+}

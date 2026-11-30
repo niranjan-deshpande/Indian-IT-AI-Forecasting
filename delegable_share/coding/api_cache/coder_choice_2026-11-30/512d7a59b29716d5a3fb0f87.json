@@ -1,0 +1,24 @@
+{
+ "key": "512d7a59b29716d5a3fb0f87",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-1128",
+  "reasoning": "The main risk is that the RAML/JSON schema files reference many other schemas and the raml-util directory move could break build paths in several places, requiring a rebuild and testing of the module. Otherwise the work is mechanical: replacing symlink-based $ref entries with filename references across a handful of schema files, relocating raml-util, and verifying the build. This is a small maintenance task comparable to a simple task-type issue in a tracker, slightly above the median for a typical open-source chore.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"FOLIO-1128\", \"reasoning\": \"The main risk is that the RAML/JSON schema files reference many other schemas and the raml-util directory move could break build paths in several places, requiring a rebuild and testing of the module. Otherwise the work is mechanical: replacing symlink-based $ref entries with filename references across a handful of schema files, relocating raml-util, and verifying the build. This is a small maintenance task comparable to a simple task-type issue in a tracker, slightly above the median for a typical open-source chore.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0002149,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078114-FlxtXfXgqFlEtP6eZG6E",
+ "cost_estimated": false,
+ "prompt_tokens": 1119,
+ "completion_tokens": 206,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:15"
+}

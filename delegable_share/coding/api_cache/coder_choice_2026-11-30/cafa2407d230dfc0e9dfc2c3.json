@@ -1,0 +1,24 @@
+{
+ "key": "cafa2407d230dfc0e9dfc2c3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_07",
+  "reasoning": "This is a lookup in TKO's filings, mainly the 8-K or 10-K/10-Q covering the Endeavor asset acquisition (the Endeavor 'Owned Assets' deal, closed August 2023, with PBR and On Location). The analyst finds the filing, locates the purchase consideration note, and checks whether the answer is one total or needs summing across components (cash, equity, etc.). The thing most likely to make it take several times longer is ambiguity over which transaction or figure is meant, such as the 2023 UFC/WWE deal versus the later Endeavor asset purchases, which would mean reconciling several filings. Otherwise it is a modest search and read.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 90
+ },
+ "content": "{\"item_id\":\"vals_07\",\"reasoning\":\"This is a lookup in TKO's filings, mainly the 8-K or 10-K/10-Q covering the Endeavor asset acquisition (the Endeavor 'Owned Assets' deal, closed August 2023, with PBR and On Location). The analyst finds the filing, locates the purchase consideration note, and checks whether the answer is one total or needs summing across components (cash, equity, etc.). The thing most likely to make it take several times longer is ambiguity over which transaction or figure is meant, such as the 2023 UFC/WWE deal versus the later Endeavor asset purchases, which would mean reconciling several filings. Otherwise it is a modest search and read.\",\"estimate_min\":25,\"low_min\":10,\"high_min\":90}",
+ "problems": [],
+ "usd": 0.004652,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078357-6Mgh6ETwzMWrdXU5syqW",
+ "cost_estimated": false,
+ "prompt_tokens": 1011,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:39:19"
+}

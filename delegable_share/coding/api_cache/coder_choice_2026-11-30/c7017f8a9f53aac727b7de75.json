@@ -1,0 +1,24 @@
+{
+ "key": "c7017f8a9f53aac727b7de75",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26056",
+  "reasoning": "This is a Zabbix server bug requiring reproducing autoregistration/template linking, analyzing C server logs and database transaction code, identifying why the failed transaction leaves null template data, then fixing and verifying. The main overrun risk is a subtle database transaction/state corruption path requiring deep C debugging and multiple environment rebuilds.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 960
+ },
+ "content": "{\"item_id\": \"ZBX-26056\", \"reasoning\": \"This is a Zabbix server bug requiring reproducing autoregistration/template linking, analyzing C server logs and database transaction code, identifying why the failed transaction leaves null template data, then fixing and verifying. The main overrun risk is a subtle database transaction/state corruption path requiring deep C debugging and multiple environment rebuilds.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 960}",
+ "problems": [],
+ "usd": 0.000743195,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "OpenInference",
+ "generation_id": "gen-1796078113-ykFhIfWcUCMzAvsf2d1E",
+ "cost_estimated": false,
+ "prompt_tokens": 1200,
+ "completion_tokens": 1120,
+ "reasoning_tokens": 1017,
+ "time": "2026-11-30T17:35:22"
+}

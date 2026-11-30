@@ -1,0 +1,24 @@
+{
+ "key": "db257fb03fadd9ad12a76fdf",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__ar_report",
+  "reasoning": "The task is a single lookup: find the AR report among locally saved papers and read off the number of tasks completed by the best agent. A practiced person would search with pdfgrep or skim file names, then read the relevant passage. The main risk that could make this take several times longer is the report being a scanned image that needs OCR with tesseract or easyocr before the number can be found.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 25
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__ar_report\", \"reasoning\": \"The task is a single lookup: find the AR report among locally saved papers and read off the number of tasks completed by the best agent. A practiced person would search with pdfgrep or skim file names, then read the relevant passage. The main risk that could make this take several times longer is the report being a scanned image that needs OCR with tesseract or easyocr before the number can be found.\", \"estimate_min\": 8, \"low_min\": 3, \"high_min\": 25}",
+ "problems": [],
+ "usd": 0.0002448,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078115-D850hIuF19kNfpI1PTz4",
+ "cost_estimated": false,
+ "prompt_tokens": 1098,
+ "completion_tokens": 270,
+ "reasoning_tokens": 100,
+ "time": "2026-11-30T17:35:17"
+}

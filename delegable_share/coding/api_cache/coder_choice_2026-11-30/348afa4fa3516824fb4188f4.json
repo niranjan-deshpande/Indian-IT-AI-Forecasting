@@ -1,0 +1,24 @@
+{
+ "key": "348afa4fa3516824fb4188f4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "django__django-16032",
+  "reasoning": "The fix is in Django's ORM, in the In lookup's get_prep_lookup / process_rhs, or in Query.set_values. When the RHS is a queryset with annotations and aliases, the select fields aren't cleared properly, so the subquery returns too many columns. The known fix is small (in In.get_prep_lookup, clear the select clause and add only the pk, when has_select_fields is false). Finding it requires tracing how annotate and alias interact with the select mask and has_select_fields, which takes a fair amount of investigation for a small diff. The thing most likely to make it take several times longer is a wrong first hypothesis in the annotation mask handling, which would lead to a long debugging session across query.py.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 240
+ },
+ "content": "{\"item_id\":\"django__django-16032\",\"reasoning\":\"The fix is in Django's ORM, in the In lookup's get_prep_lookup / process_rhs, or in Query.set_values. When the RHS is a queryset with annotations and aliases, the select fields aren't cleared properly, so the subquery returns too many columns. The known fix is small (in In.get_prep_lookup, clear the select clause and add only the pk, when has_select_fields is false). Finding it requires tracing how annotate and alias interact with the select mask and has_select_fields, which takes a fair amount of investigation for a small diff. The thing most likely to make it take several times longer is a wrong first hypothesis in the annotation mask handling, which would lead to a long debugging session across query.py.\",\"estimate_min\":60,\"low_min\":20,\"high_min\":240}",
+ "problems": [],
+ "usd": 0.005398,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078328-cVwK0MqkyEaDdXoNY1lD",
+ "cost_estimated": false,
+ "prompt_tokens": 1329,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:51"
+}

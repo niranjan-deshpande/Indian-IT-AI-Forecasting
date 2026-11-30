@@ -1,0 +1,24 @@
+{
+ "key": "a2aa9cf819fb5073e91c502b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "The biggest overrun risk is an existing transfer pipeline that assumes a single global FTP destination, making facility-specific routing a broader refactor. The work involves persisting FTP and local-folder settings by facility code, extending the configuration or upload flow, and testing that approved orders resolve to the supplying depot\u2019s destination.",
+  "estimate_min": 420,
+  "low_min": 120,
+  "high_min": 1320
+ },
+ "content": "{\n  \"item_id\": \"OLMIS-829\",\n  \"reasoning\": \"The biggest overrun risk is an existing transfer pipeline that assumes a single global FTP destination, making facility-specific routing a broader refactor. The work involves persisting FTP and local-folder settings by facility code, extending the configuration or upload flow, and testing that approved orders resolve to the supplying depot\u2019s destination.\",\n  \"estimate_min\": 420,\n  \"low_min\": 120,\n  \"high_min\": 1320\n}",
+ "problems": [],
+ "usd": 0.0012358,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-WYiXxJ3EuS7bD6z9C5Lh",
+ "cost_estimated": false,
+ "prompt_tokens": 1101,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

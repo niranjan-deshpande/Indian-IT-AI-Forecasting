@@ -1,0 +1,24 @@
+{
+ "key": "78f1d718f2fe080783bbe8a0",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5242",
+  "reasoning": "The main risk of a several-fold overrun is difficulty reproducing and testing the multi-user approval workflow. The likely fix is small, but the developer must trace rejection handling and check both ordinary and emergency requisitions.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 480
+ },
+ "content": "{\"item_id\":\"OLMIS-5242\",\"reasoning\":\"The main risk of a several-fold overrun is difficulty reproducing and testing the multi-user approval workflow. The likely fix is small, but the developer must trace rejection handling and check both ordinary and emergency requisitions.\",\"estimate_min\":120,\"low_min\":30,\"high_min\":480}",
+ "problems": [],
+ "usd": 0.001611,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078109-zuiMJtbIZQt85KEJSaZc",
+ "cost_estimated": false,
+ "prompt_tokens": 926,
+ "completion_tokens": 137,
+ "reasoning_tokens": 57,
+ "time": "2026-11-30T17:35:13"
+}

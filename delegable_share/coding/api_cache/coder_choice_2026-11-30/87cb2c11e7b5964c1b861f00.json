@@ -1,0 +1,24 @@
+{
+ "key": "87cb2c11e7b5964c1b861f00",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "UIIN-57",
+  "reasoning": "This is a FOLIO ui-inventory task to add a Location filter to the search filter options, with values taken from the Settings shelving locations. It needs a new filter component, a fetch of the location list, wiring into the query/URL state and the CQL query, and some tests. The ticket says it needs to be discussed with the devs, so the real scope is vague. The most likely cause of a several-times-longer run is the unclear requirements, or backend search index limits (for example, whether locations sit on holdings or items and whether the search index supports filtering on them), which would force rework or extra back-and-forth. Typical times logged for similar tasks in this project fall around 3-5 hours.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 1000
+ },
+ "content": "{\"item_id\": \"UIIN-57\", \"reasoning\": \"This is a FOLIO ui-inventory task to add a Location filter to the search filter options, with values taken from the Settings shelving locations. It needs a new filter component, a fetch of the location list, wiring into the query/URL state and the CQL query, and some tests. The ticket says it needs to be discussed with the devs, so the real scope is vague. The most likely cause of a several-times-longer run is the unclear requirements, or backend search index limits (for example, whether locations sit on holdings or items and whether the search index supports filtering on them), which would force rework or extra back-and-forth. Typical times logged for similar tasks in this project fall around 3-5 hours.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 1000}",
+ "problems": [],
+ "usd": 0.004858,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078225-Yt0IbHJBY7wsNhZEO33R",
+ "cost_estimated": false,
+ "prompt_tokens": 1109,
+ "completion_tokens": 264,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:08"
+}

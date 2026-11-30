@@ -1,0 +1,24 @@
+{
+ "key": "f4a87b978dd50aa17e62e83c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-451",
+  "reasoning": "The work involves reading the systemd unit files, understanding how Okapi instance IDs are assigned on deploy and undeploy, rewriting the ExecStart/ExecStop logic to avoid hard-coded IDs, and adding a wait-for-Okapi loop before deployment, then testing against a running Okapi. This is a small Task-type change in infrastructure scripting, comparable to a short improvement issue. The main risk that could multiply the time is discovering that Okapi's deployment API behaves inconsistently and needing to verify undeploy behaviour across module versions.",
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"FOLIO-451\", \"reasoning\": \"The work involves reading the systemd unit files, understanding how Okapi instance IDs are assigned on deploy and undeploy, rewriting the ExecStart/ExecStop logic to avoid hard-coded IDs, and adding a wait-for-Okapi loop before deployment, then testing against a running Okapi. This is a small Task-type change in infrastructure scripting, comparable to a short improvement issue. The main risk that could multiply the time is discovering that Okapi's deployment API behaves inconsistently and needing to verify undeploy behaviour across module versions.\", \"estimate_min\": 120, \"low_min\": 60, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.0002284,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-giwzay8ndjCt5XiKqOz9",
+ "cost_estimated": false,
+ "prompt_tokens": 1099,
+ "completion_tokens": 237,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:09"
+}

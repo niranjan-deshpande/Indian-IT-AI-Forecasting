@@ -1,0 +1,24 @@
+{
+ "key": "2fd18bed476f34cb882891b6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "reasoning": "The worker needs to reproduce the bug using the provided example, trace how `rst_prolog` is prepended to source files in Sphinx and how docutils parses the resulting top-level heading with a role, implement a fix, and add regression tests. The main risk of taking several times longer is if the fix interacts subtly with docutils' docinfo, comment, or title-parsing edge cases and breaks existing Sphinx tests.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 360
+ },
+ "content": "{\"item_id\": \"sphinx-doc__sphinx-11445\", \"reasoning\": \"The worker needs to reproduce the bug using the provided example, trace how `rst_prolog` is prepended to source files in Sphinx and how docutils parses the resulting top-level heading with a role, implement a fix, and add regression tests. The main risk of taking several times longer is if the fix interacts subtly with docutils' docinfo, comment, or title-parsing edge cases and breaks existing Sphinx tests.\", \"estimate_min\": 90, \"low_min\": 30, \"high_min\": 360}",
+ "problems": [],
+ "usd": 0.0091845,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078349-2xC7PcZpv4ZHoPCSfkzx",
+ "cost_estimated": false,
+ "prompt_tokens": 1458,
+ "completion_tokens": 933,
+ "reasoning_tokens": 792,
+ "time": "2026-11-30T17:39:15"
+}

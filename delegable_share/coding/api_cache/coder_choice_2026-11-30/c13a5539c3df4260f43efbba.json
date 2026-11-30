@@ -1,0 +1,24 @@
+{
+ "key": "c13a5539c3df4260f43efbba",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__more_bias",
+  "reasoning": "This is a document-lookup/reading task: find paper 2302.13971 locally, locate its CrowS-Pairs comparison with GPT-3, and count the categories where LLaMA shows higher bias. The main risk is that the PDF is scanned or the relevant table is hard to extract, forcing OCR or manual inspection and making it several times longer.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 60
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__more_bias\", \"reasoning\": \"This is a document-lookup/reading task: find paper 2302.13971 locally, locate its CrowS-Pairs comparison with GPT-3, and count the categories where LLaMA shows higher bias. The main risk is that the PDF is scanned or the relevant table is hard to extract, forcing OCR or manual inspection and making it several times longer.\", \"estimate_min\": 12, \"low_min\": 4, \"high_min\": 60}",
+ "problems": [],
+ "usd": 0.00118974,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Together",
+ "generation_id": "gen-1796078116-RUkDBFBsuzcUBnvTfcpc",
+ "cost_estimated": false,
+ "prompt_tokens": 833,
+ "completion_tokens": 940,
+ "reasoning_tokens": 821,
+ "time": "2026-11-30T17:35:18"
+}

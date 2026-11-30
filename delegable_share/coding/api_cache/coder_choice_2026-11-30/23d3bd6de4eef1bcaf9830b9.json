@@ -1,0 +1,24 @@
+{
+ "key": "23d3bd6de4eef1bcaf9830b9",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-1128",
+  "reasoning": "The developer needs to check the referenced FOLIO-573 comments and RMB documentation, move raml-util into the ramls directory (updating any git submodule or Maven/build paths), replace symlinks with filename-based $ref values across the JSON schemas, and run the build and tests to verify RMB code generation. The main risk of taking several times longer is encountering subtle RMB schema-resolution or Maven/submodule path issues that break code generation or tests.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 360
+ },
+ "content": "{\n  \"item_id\": \"FOLIO-1128\",\n  \"reasoning\": \"The developer needs to check the referenced FOLIO-573 comments and RMB documentation, move raml-util into the ramls directory (updating any git submodule or Maven/build paths), replace symlinks with filename-based $ref values across the JSON schemas, and run the build and tests to verify RMB code generation. The main risk of taking several times longer is encountering subtle RMB schema-resolution or Maven/submodule path issues that break code generation or tests.\",\n  \"estimate_min\": 90,\n  \"low_min\": 30,\n  \"high_min\": 360\n}",
+ "problems": [],
+ "usd": 0.009795,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078228-6C97GnGTb5PCvgcIuiyV",
+ "cost_estimated": false,
+ "prompt_tokens": 975,
+ "completion_tokens": 1111,
+ "reasoning_tokens": 956,
+ "time": "2026-11-30T17:37:15"
+}

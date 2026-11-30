@@ -1,0 +1,24 @@
+{
+ "key": "df944c01dcaca312ca18b965",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "Reproduce the unchanged fold membership, trace the per-class fold assignment, and fix shuffling so it changes which samples share a fold rather than just the fold order. Add a seeded regression test and run the splitter tests; the main overrun risk is preserving stratification for uneven class sizes.",
+  "estimate_min": 80,
+  "low_min": 30,
+  "high_min": 230
+ },
+ "content": "{\n  \"item_id\": \"scikit-learn__scikit-learn-13124\",\n  \"reasoning\": \"Reproduce the unchanged fold membership, trace the per-class fold assignment, and fix shuffling so it changes which samples share a fold rather than just the fold order. Add a seeded regression test and run the splitter tests; the main overrun risk is preserving stratification for uneven class sizes.\",\n  \"estimate_min\": 80,\n  \"low_min\": 30,\n  \"high_min\": 230\n}",
+ "problems": [],
+ "usd": 0.009516,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078324-PwvLt6Hd1js8hRg7zU8V",
+ "cost_estimated": false,
+ "prompt_tokens": 3343,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:47"
+}

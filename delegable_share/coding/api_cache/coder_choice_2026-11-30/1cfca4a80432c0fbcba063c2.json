@@ -1,0 +1,24 @@
+{
+ "key": "1cfca4a80432c0fbcba063c2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The task is a focused literature lookup: search the local papers/webpages for PPO performance tables, find where PPO underperforms a random baseline on a continuous control task, and verify the exact environment name. The main risk is that the relevant result is buried in a long PDF or requires comparing multiple papers, which could make the search much longer.",
+  "estimate_min": 20,
+  "low_min": 5,
+  "high_min": 90
+ },
+ "content": "{\"item_id\": \"metr_local_research__which_does_worse\", \"reasoning\": \"The task is a focused literature lookup: search the local papers/webpages for PPO performance tables, find where PPO underperforms a random baseline on a continuous control task, and verify the exact environment name. The main risk is that the relevant result is buried in a long PDF or requires comparing multiple papers, which could make the search much longer.\", \"estimate_min\": 20, \"low_min\": 5, \"high_min\": 90}",
+ "problems": [],
+ "usd": 0.001503445,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "InferenceNet",
+ "generation_id": "gen-1796078158-csnn49iGKDBzh6Ps7gIC",
+ "cost_estimated": false,
+ "prompt_tokens": 835,
+ "completion_tokens": 2484,
+ "reasoning_tokens": 2368,
+ "time": "2026-11-30T17:36:15"
+}

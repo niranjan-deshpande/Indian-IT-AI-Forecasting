@@ -1,0 +1,24 @@
+{
+ "key": "1160f4991e96ce92ee3fdb21",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "The work involves inspecting sample programs in an unknown esoteric language, inferring its syntax, arithmetic, control flow, and I/O behavior from examples, then writing and testing a Fibonacci program against the interpreter. The main risk of a large overrun is that the language lacks obvious loops/conditionals or has surprising numeric/input semantics, forcing extensive trial-and-error composition.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 360
+ },
+ "content": "{\"item_id\": \"metr_esolang__broccoli_fibonacci\", \"reasoning\": \"The work involves inspecting sample programs in an unknown esoteric language, inferring its syntax, arithmetic, control flow, and I/O behavior from examples, then writing and testing a Fibonacci program against the interpreter. The main risk of a large overrun is that the language lacks obvious loops/conditionals or has surprising numeric/input semantics, forcing extensive trial-and-error composition.\", \"estimate_min\": 90, \"low_min\": 30, \"high_min\": 360}",
+ "problems": [],
+ "usd": 0.000490746,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Fireworks",
+ "generation_id": "gen-1796078155-7oDzhEaXmkcKwMp1oC0S",
+ "cost_estimated": false,
+ "prompt_tokens": 949,
+ "completion_tokens": 711,
+ "reasoning_tokens": 592,
+ "time": "2026-11-30T17:36:00"
+}

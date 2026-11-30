@@ -1,0 +1,24 @@
+{
+ "key": "9c59b90e8bdd7f52369e5899",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-3300",
+  "reasoning": "The work is a bug fix, but it is substantial: refactor git's path/include/exclude logic into shared code, wire include/exclude into hg slurping, handle copies and moves into and out of the watched path, restore the config and admin-screen options, and write slurp tests. That is well above a typical bug (median 135) and closer to a median improvement (300). The biggest risk is untangling hg's copy/move history semantics during slurping, which could add hours.",
+  "estimate_min": 270,
+  "low_min": 120,
+  "high_min": 660
+ },
+ "content": "{\"item_id\": \"FE-3300\", \"reasoning\": \"The work is a bug fix, but it is substantial: refactor git's path/include/exclude logic into shared code, wire include/exclude into hg slurping, handle copies and moves into and out of the watched path, restore the config and admin-screen options, and write slurp tests. That is well above a typical bug (median 135) and closer to a median improvement (300). The biggest risk is untangling hg's copy/move history semantics during slurping, which could add hours.\", \"estimate_min\": 270, \"low_min\": 120, \"high_min\": 660}",
+ "problems": [],
+ "usd": 0.0002951,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-s89mDEmS7D9JMESMxxYR",
+ "cost_estimated": false,
+ "prompt_tokens": 1171,
+ "completion_tokens": 356,
+ "reasoning_tokens": 164,
+ "time": "2026-11-30T17:35:08"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "f5bbf5f4636c338d7335e440",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "reasoning": "The task requires black-box learning of an unknown esolang (likely Brainfuck-like) from sample programs, then writing and debugging a Collatz step counter that uses loops, conditionals, and integer arithmetic. The main risk is that the language's control flow or arithmetic is so awkward that implementing Collatz requires many ad-hoc experiments and helper routines, greatly extending debugging.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"metr_esolang__broccoli_collatz\", \"reasoning\": \"The task requires black-box learning of an unknown esolang (likely Brainfuck-like) from sample programs, then writing and debugging a Collatz step counter that uses loops, conditionals, and integer arithmetic. The main risk is that the language's control flow or arithmetic is so awkward that implementing Collatz requires many ad-hoc experiments and helper routines, greatly extending debugging.\", \"estimate_min\": 180, \"low_min\": 60, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.00454309,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078149-DpJWWVq2PvpuWsOfL62s",
+ "cost_estimated": false,
+ "prompt_tokens": 919,
+ "completion_tokens": 6896,
+ "reasoning_tokens": 6778,
+ "time": "2026-11-30T17:36:15"
+}

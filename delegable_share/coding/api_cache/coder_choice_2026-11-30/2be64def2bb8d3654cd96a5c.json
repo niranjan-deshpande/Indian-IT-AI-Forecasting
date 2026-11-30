@@ -1,0 +1,24 @@
+{
+ "key": "2be64def2bb8d3654cd96a5c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "PAGES-240",
+  "reasoning": "Legacy app visibility and migrated app configuration interacting unexpectedly is the most likely cause of a several-fold overrun. The developer must check the migration conventions, adjust app placement and column definitions, and verify the resulting UI and legacy-app behavior.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 660
+ },
+ "content": "{\"item_id\":\"PAGES-240\",\"reasoning\":\"Legacy app visibility and migrated app configuration interacting unexpectedly is the most likely cause of a several-fold overrun. The developer must check the migration conventions, adjust app placement and column definitions, and verify the resulting UI and legacy-app behavior.\",\"estimate_min\":180,\"low_min\":45,\"high_min\":660}",
+ "problems": [],
+ "usd": 0.00155,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078200-e83N4aOv0554x557B8A4",
+ "cost_estimated": false,
+ "prompt_tokens": 775,
+ "completion_tokens": 155,
+ "reasoning_tokens": 73,
+ "time": "2026-11-30T17:36:45"
+}

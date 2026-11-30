@@ -1,0 +1,24 @@
+{
+ "key": "4366abbf052d4210be4fc0db",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "sphinx-doc__sphinx-8595",
+  "reasoning": "The main risk is that honoring an empty __all__ interacts unexpectedly with autodoc member-selection options. The work involves tracing that selection, fixing the empty-versus-absent distinction, and adding and running regression tests.",
+  "estimate_min": 75,
+  "low_min": 20,
+  "high_min": 240
+ },
+ "content": "{\"item_id\":\"sphinx-doc__sphinx-8595\",\"reasoning\":\"The main risk is that honoring an empty __all__ interacts unexpectedly with autodoc member-selection options. The work involves tracing that selection, fixing the empty-versus-absent distinction, and adding and running regression tests.\",\"estimate_min\":75,\"low_min\":20,\"high_min\":240}",
+ "problems": [],
+ "usd": 0.001602,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078334-TC8am30CD9auVRkD2Jfx",
+ "cost_estimated": false,
+ "prompt_tokens": 902,
+ "completion_tokens": 140,
+ "reasoning_tokens": 55,
+ "time": "2026-11-30T17:38:57"
+}

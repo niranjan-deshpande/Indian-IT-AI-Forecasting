@@ -1,0 +1,24 @@
+{
+ "key": "304d31f281bafb253bd6d6a4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The main risk is preserving compatibility across traceback formats and xdist\u2019s serialization protocol, which could require changes beyond the initial fix. The work includes tracing report serialization, preserving both explicit and implicit chains, and adding regression tests for distributed reporting.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 900
+ },
+ "content": "{\"item_id\":\"pytest-dev__pytest-5787\",\"reasoning\":\"The main risk is preserving compatibility across traceback formats and xdist\u2019s serialization protocol, which could require changes beyond the initial fix. The work includes tracing report serialization, preserving both explicit and implicit chains, and adding regression tests for distributed reporting.\",\"estimate_min\":240,\"low_min\":60,\"high_min\":900}",
+ "problems": [],
+ "usd": 0.002718,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078201-YxnSsJB7TQL36TiTaQYQ",
+ "cost_estimated": false,
+ "prompt_tokens": 1543,
+ "completion_tokens": 158,
+ "reasoning_tokens": 72,
+ "time": "2026-11-30T17:36:45"
+}

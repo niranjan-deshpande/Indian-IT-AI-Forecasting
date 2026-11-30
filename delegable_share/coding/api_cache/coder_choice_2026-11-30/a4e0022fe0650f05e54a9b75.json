@@ -1,0 +1,24 @@
+{
+ "key": "a4e0022fe0650f05e54a9b75",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CWD-1589",
+  "reasoning": "The developer would trace the picker\u2019s search, compare it with the User Browser, and verify that partial full-name matches work without breaking username or email matching. The main overrun risk is that the picker uses a different query path that cannot reuse the User Browser\u2019s matching logic.",
+  "estimate_min": 90,
+  "low_min": 25,
+  "high_min": 300
+ },
+ "content": "{\n  \"item_id\": \"CWD-1589\",\n  \"reasoning\": \"The developer would trace the picker\u2019s search, compare it with the User Browser, and verify that partial full-name matches work without breaking username or email matching. The main overrun risk is that the picker uses a different query path that cannot reuse the User Browser\u2019s matching logic.\",\n  \"estimate_min\": 90,\n  \"low_min\": 25,\n  \"high_min\": 300\n}",
+ "problems": [],
+ "usd": 0.002708,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-syWqaCNMcZ59OD2NGF3l",
+ "cost_estimated": false,
+ "prompt_tokens": 824,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

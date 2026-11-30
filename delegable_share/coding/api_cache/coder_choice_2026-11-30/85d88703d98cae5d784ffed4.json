@@ -1,0 +1,24 @@
+{
+ "key": "85d88703d98cae5d784ffed4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5064",
+  "reasoning": "This is an intermittent UI bug: the loading spinner sometimes hangs after an authorization error when an unauthorized user browses to a requisition. The main risk is that the hang is flaky and race-condition-like, so reproducing it and tracing it through the frontend's loading-state and error-handling code could take several times longer than the fix itself. Otherwise the work is a typical bug: reproduce with a multi-user setup, find the missing spinner-hide path, patch it, and verify, which fits the median bug record of about 135 minutes.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"OLMIS-5064\", \"reasoning\": \"This is an intermittent UI bug: the loading spinner sometimes hangs after an authorization error when an unauthorized user browses to a requisition. The main risk is that the hang is flaky and race-condition-like, so reproducing it and tracing it through the frontend's loading-state and error-handling code could take several times longer than the fix itself. Otherwise the work is a typical bug: reproduce with a multi-user setup, find the missing spinner-hide path, patch it, and verify, which fits the median bug record of about 135 minutes.\", \"estimate_min\": 150, \"low_min\": 60, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0003163,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-MCkqb49OsLg7aRuwDeuS",
+ "cost_estimated": false,
+ "prompt_tokens": 1268,
+ "completion_tokens": 379,
+ "reasoning_tokens": 155,
+ "time": "2026-11-30T17:35:09"
+}

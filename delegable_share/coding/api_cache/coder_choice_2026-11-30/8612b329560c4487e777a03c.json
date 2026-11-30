@@ -1,0 +1,24 @@
+{
+ "key": "8612b329560c4487e777a03c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The most likely cause of a large overrun is preserving compatibility with pytest\u2019s existing report format while adding support for exception chains. The fix involves tracing where the chain is dropped, updating serialization and deserialization, and checking that both explicit causes and implicit contexts render correctly after a report round trip.",
+  "estimate_min": 100,
+  "low_min": 35,
+  "high_min": 300
+ },
+ "content": "{\n  \"item_id\": \"pytest-dev__pytest-5787\",\n  \"reasoning\": \"The most likely cause of a large overrun is preserving compatibility with pytest\u2019s existing report format while adding support for exception chains. The fix involves tracing where the chain is dropped, updating serialization and deserialization, and checking that both explicit causes and implicit contexts render correctly after a report round trip.\",\n  \"estimate_min\": 100,\n  \"low_min\": 35,\n  \"high_min\": 300\n}",
+ "problems": [],
+ "usd": 0.00127,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078327-CBQr5xe4gcEDjOohjdpO",
+ "cost_estimated": false,
+ "prompt_tokens": 1543,
+ "completion_tokens": 111,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:50"
+}

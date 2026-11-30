@@ -1,0 +1,24 @@
+{
+ "key": "c3303cacb38c12627d3d6ace",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-6992",
+  "reasoning": "The task is to fix xarray's index refactor so that reset_index with drop=True on a multi-index no longer leaves _coord_names holding names that are missing from _variables. The worker has to reproduce the error, understand the index and coord handling in reset_index, and fix it. The real fix changed DataVariables and reset_index in dataset.py, and it needs care so other tests still pass. Most likely to take several times longer: the index refactor code is subtle, and a fix that looks right can break other behaviour (repr, drop_vars, and so on), which means iterating on the test suite. This sits near the maintainer-picked issues, which have a median of about 65 minutes, and I put it slightly above that.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"pydata__xarray-6992\", \"reasoning\": \"The task is to fix xarray's index refactor so that reset_index with drop=True on a multi-index no longer leaves _coord_names holding names that are missing from _variables. The worker has to reproduce the error, understand the index and coord handling in reset_index, and fix it. The real fix changed DataVariables and reset_index in dataset.py, and it needs care so other tests still pass. Most likely to take several times longer: the index refactor code is subtle, and a fix that looks right can break other behaviour (repr, drop_vars, and so on), which means iterating on the test suite. This sits near the maintainer-picked issues, which have a median of about 65 minutes, and I put it slightly above that.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.005982,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078326-7bfDhSGXvW1dxYAWTTzi",
+ "cost_estimated": false,
+ "prompt_tokens": 1611,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:49"
+}

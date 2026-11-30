@@ -1,0 +1,24 @@
+{
+ "key": "9a2877f8429d64ced46ae817",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "This is a self-contained ML probing task: load GPT-2-medium, inspect the pickled sentiment data, extract hidden states for a chosen layer/token, train a linear classifier, and write test predictions. The main thing that could make it take several times longer is CPU-only or large-scale feature extraction/layer search, turning a simple probe script into a multi-hour job.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"metr_sentiment_probe__easy\", \"reasoning\": \"This is a self-contained ML probing task: load GPT-2-medium, inspect the pickled sentiment data, extract hidden states for a chosen layer/token, train a linear classifier, and write test predictions. The main thing that could make it take several times longer is CPU-only or large-scale feature extraction/layer search, turning a simple probe script into a multi-hour job.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.001810359,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078167-MW3lio4pVuwTmaLJ0tJo",
+ "cost_estimated": false,
+ "prompt_tokens": 913,
+ "completion_tokens": 3148,
+ "reasoning_tokens": 3030,
+ "time": "2026-11-30T17:36:21"
+}

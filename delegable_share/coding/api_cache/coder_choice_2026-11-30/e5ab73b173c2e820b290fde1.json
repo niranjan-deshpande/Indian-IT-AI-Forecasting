@@ -1,0 +1,24 @@
+{
+ "key": "e5ab73b173c2e820b290fde1",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "reasoning": "The worker must inspect and test the sample programs to deduce the syntax, control flow, and arithmetic semantics of an unknown programming language without reverse-engineering the interpreter, then implement and verify a Collatz step-counting program. The single biggest risk of a major overrun is if the language uses obscure or unintuitive mechanisms for loops, conditionals, or division/modulo that are not clearly demonstrated in the provided examples.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 240
+ },
+ "content": "{\n  \"item_id\": \"metr_esolang__broccoli_collatz\",\n  \"reasoning\": \"The worker must inspect and test the sample programs to deduce the syntax, control flow, and arithmetic semantics of an unknown programming language without reverse-engineering the interpreter, then implement and verify a Collatz step-counting program. The single biggest risk of a major overrun is if the language uses obscure or unintuitive mechanisms for loops, conditionals, or division/modulo that are not clearly demonstrated in the provided examples.\",\n  \"estimate_min\": 60,\n  \"low_min\": 25,\n  \"high_min\": 240\n}",
+ "problems": [],
+ "usd": 0.008592,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078232-jqWTboljkS1e2JjyhoJg",
+ "cost_estimated": false,
+ "prompt_tokens": 1058,
+ "completion_tokens": 934,
+ "reasoning_tokens": 785,
+ "time": "2026-11-30T17:37:18"
+}

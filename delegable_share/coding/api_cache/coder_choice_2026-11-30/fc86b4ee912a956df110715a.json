@@ -1,0 +1,24 @@
+{
+ "key": "fc86b4ee912a956df110715a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "This is a focused UI/component feature: add a clear-all control to TokenFieldWrapper.TokenField, migrate remove-all behavior from two AI actions into the component, and make RemoveAllTagsAction handle content tags generically. A familiar developer would mainly edit Java/Vaadin UI code and run targeted tests; the main risk is hidden coupling between the UI component, the action framework, and text/image content-tag handling, which could multiply debugging time.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"MGNLUI-5830\",\"reasoning\":\"This is a focused UI/component feature: add a clear-all control to TokenFieldWrapper.TokenField, migrate remove-all behavior from two AI actions into the component, and make RemoveAllTagsAction handle content tags generically. A familiar developer would mainly edit Java/Vaadin UI code and run targeted tests; the main risk is hidden coupling between the UI component, the action framework, and text/image content-tag handling, which could multiply debugging time.\",\"estimate_min\":180,\"low_min\":60,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.0011123088,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "River",
+ "generation_id": "gen-1796078123-u6Fq86kkiw73XWsPOBV7",
+ "cost_estimated": false,
+ "prompt_tokens": 843,
+ "completion_tokens": 2232,
+ "reasoning_tokens": 2107,
+ "time": "2026-11-30T17:35:36"
+}

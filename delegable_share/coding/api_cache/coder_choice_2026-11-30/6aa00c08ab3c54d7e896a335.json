@@ -1,0 +1,24 @@
+{
+ "key": "6aa00c08ab3c54d7e896a335",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "Debug a small ORM library: run pytest, read the failures, and fix several injected bugs (the 'allbugs' variant) without editing the tests. The closest record is the self-contained technical exercises (median 25 min). A small library with multiple bugs probably takes 20-40 minutes to read, fix and recheck. The thing most likely to make it take several times longer is a subtle bug that only shows up after the other fixes, such as query building or type handling, which would need long tracing through the code.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 90
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__orm_allbugs\", \"reasoning\": \"Debug a small ORM library: run pytest, read the failures, and fix several injected bugs (the 'allbugs' variant) without editing the tests. The closest record is the self-contained technical exercises (median 25 min). A small library with multiple bugs probably takes 20-40 minutes to read, fix and recheck. The thing most likely to make it take several times longer is a subtle bug that only shows up after the other fixes, such as query building or type handling, which would need long tracing through the code.\", \"estimate_min\": 30, \"low_min\": 10, \"high_min\": 90}",
+ "problems": [],
+ "usd": 0.004278,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078231-R6kdEFKKiYYkz4rhP5tL",
+ "cost_estimated": false,
+ "prompt_tokens": 1054,
+ "completion_tokens": 217,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:13"
+}

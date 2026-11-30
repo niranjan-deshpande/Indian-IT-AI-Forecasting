@@ -1,0 +1,24 @@
+{
+ "key": "51b6a7f68c74531e1cdab67a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "BAM-658",
+  "reasoning": "A small bug in Bamboo's project dropdown: the list must be sorted case-insensitively alphabetically instead of by creation date. The fix is likely a one-line or small change to the sort in a frontend or service component, plus locating the code, adding a test, and verifying the UI. The main risk that would multiply the time is finding that the ordering comes from a shared backend query or cache used in many places, requiring wider changes and regression testing. Bug median is 135 minutes, but this looks like a simpler bug than typical, so a somewhat lower estimate is reasonable.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"BAM-658\", \"reasoning\": \"A small bug in Bamboo's project dropdown: the list must be sorted case-insensitively alphabetically instead of by creation date. The fix is likely a one-line or small change to the sort in a frontend or service component, plus locating the code, adding a test, and verifying the UI. The main risk that would multiply the time is finding that the ordering comes from a shared backend query or cache used in many places, requiring wider changes and regression testing. Bug median is 135 minutes, but this looks like a simpler bug than typical, so a somewhat lower estimate is reasonable.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0002208,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-f0HR9Q3uomZj0ik0wi1i",
+ "cost_estimated": false,
+ "prompt_tokens": 1053,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

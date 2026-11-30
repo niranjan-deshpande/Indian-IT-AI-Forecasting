@@ -1,0 +1,24 @@
+{
+ "key": "9305681be2bc24ed0c909aa2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-3300",
+  "reasoning": "The main overrun risk is Mercurial copy and move history: filtering can leave the importer without the source ancestry it expects. The developer needs to examine Git\u2019s filtering for reusable code, wire include/exclude into Mercurial ingestion, and add integration tests for changes that cross the watched-path boundary.",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 1080
+ },
+ "content": "{\n  \"item_id\": \"FE-3300\",\n  \"reasoning\": \"The main overrun risk is Mercurial copy and move history: filtering can leave the importer without the source ancestry it expects. The developer needs to examine Git\u2019s filtering for reusable code, wire include/exclude into Mercurial ingestion, and add integration tests for changes that cross the watched-path boundary.\",\n  \"estimate_min\": 360,\n  \"low_min\": 120,\n  \"high_min\": 1080\n}",
+ "problems": [],
+ "usd": 0.002786,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-oiPtlN2rj9QRcQc5kAN6",
+ "cost_estimated": false,
+ "prompt_tokens": 833,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "ca3a9e346f2e1adf2eb8ce82",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-4220",
+  "reasoning": "The developer needs to trace how FishEye/Crucible syncs users and group memberships from JIRA/LDAP when 'Force Lowercase Username' is enabled, fix the username case-normalization mismatch in group association, and add tests. Setting up the multi-system LDAP-to-JIRA-to-FishEye reproduction or uncovering deeper issues in the shared Crowd/user-management integration layer could make the task take several times longer.",
+  "estimate_min": 150,
+  "low_min": 30,
+  "high_min": 600
+ },
+ "content": "{\n  \"item_id\": \"FE-4220\",\n  \"reasoning\": \"The developer needs to trace how FishEye/Crucible syncs users and group memberships from JIRA/LDAP when 'Force Lowercase Username' is enabled, fix the username case-normalization mismatch in group association, and add tests. Setting up the multi-system LDAP-to-JIRA-to-FishEye reproduction or uncovering deeper issues in the shared Crowd/user-management integration layer could make the task take several times longer.\",\n  \"estimate_min\": 150,\n  \"low_min\": 30,\n  \"high_min\": 600\n}",
+ "problems": [],
+ "usd": 0.009981,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078079-paoi1YxQZx8pFt0AhdC7",
+ "cost_estimated": false,
+ "prompt_tokens": 974,
+ "completion_tokens": 1136,
+ "reasoning_tokens": 987,
+ "time": "2026-11-30T17:34:46"
+}

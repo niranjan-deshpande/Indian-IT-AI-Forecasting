@@ -1,0 +1,24 @@
+{
+ "key": "89b217eca87f35de85a7743c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "qemu-startup",
+  "reasoning": "The main source of a several-fold overrun is troubleshooting Alpine\u2019s boot and serial-console configuration if the login prompt does not appear over telnet. The work includes starting QEMU persistently, waiting for boot, and verifying the prompt through the requested port.",
+  "estimate_min": 40,
+  "low_min": 10,
+  "high_min": 180
+ },
+ "content": "{\"item_id\":\"qemu-startup\",\"reasoning\":\"The main source of a several-fold overrun is troubleshooting Alpine\u2019s boot and serial-console configuration if the login prompt does not appear over telnet. The work includes starting QEMU persistently, waiting for boot, and verifying the prompt through the requested port.\",\"estimate_min\":40,\"low_min\":10,\"high_min\":180}",
+ "problems": [],
+ "usd": 0.002215,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078200-EPPvacIGgxkJIyr67Pg7",
+ "cost_estimated": false,
+ "prompt_tokens": 760,
+ "completion_tokens": 291,
+ "reasoning_tokens": 204,
+ "time": "2026-11-30T17:36:48"
+}

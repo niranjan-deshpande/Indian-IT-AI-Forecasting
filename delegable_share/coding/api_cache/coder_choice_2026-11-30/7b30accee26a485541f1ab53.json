@@ -1,0 +1,24 @@
+{
+ "key": "7b30accee26a485541f1ab53",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-4459",
+  "reasoning": "This is a bug in a Jasper report template (Pick Pack List) in OpenLMIS fulfillment. The developer has to reproduce it with demo data, find the .jrxml template, and adjust the layout or grouping so that products without a lot render on one line. Jasper templates are fiddly to edit and re-check, and the change may also need a data-side fix, so it takes a while. The thing most likely to make it take several times longer is that the fix needs changes in the report's data model or query rather than just the layout, or a slow build and deploy cycle with the report services. The scale is a small-to-moderate bug, a bit above the median for quick bugs.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"OLMIS-4459\", \"reasoning\": \"This is a bug in a Jasper report template (Pick Pack List) in OpenLMIS fulfillment. The developer has to reproduce it with demo data, find the .jrxml template, and adjust the layout or grouping so that products without a lot render on one line. Jasper templates are fiddly to edit and re-check, and the change may also need a data-side fix, so it takes a while. The thing most likely to make it take several times longer is that the fix needs changes in the report's data model or query rather than just the layout, or a slow build and deploy cycle with the report services. The scale is a small-to-moderate bug, a bit above the median for quick bugs.\", \"estimate_min\": 120, \"low_min\": 40, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.005238,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078193-sS6aGRZy6KCqTNeLrBCi",
+ "cost_estimated": false,
+ "prompt_tokens": 1329,
+ "completion_tokens": 258,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:36"
+}

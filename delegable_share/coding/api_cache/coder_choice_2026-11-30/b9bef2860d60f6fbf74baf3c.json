@@ -1,0 +1,24 @@
+{
+ "key": "b9bef2860d60f6fbf74baf3c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26410",
+  "reasoning": "This is a bug report about split-brain in Zabbix HA after a node pause. A developer must reproduce it with a two-node setup, trace the HA table update and failover logic in the server code, and fix the node's re-promotion path so a recovered node goes passive. The main risk is that the root cause sits in distributed-state and timing logic, which can require long investigation and careful testing of race conditions, so the work could run several times longer than the estimate. The estimate sits a little above the bug median of 135 min, given the complexity.",
+  "estimate_min": 240,
+  "low_min": 120,
+  "high_min": 720
+ },
+ "content": "{\"item_id\": \"ZBX-26410\", \"reasoning\": \"This is a bug report about split-brain in Zabbix HA after a node pause. A developer must reproduce it with a two-node setup, trace the HA table update and failover logic in the server code, and fix the node's re-promotion path so a recovered node goes passive. The main risk is that the root cause sits in distributed-state and timing logic, which can require long investigation and careful testing of race conditions, so the work could run several times longer than the estimate. The estimate sits a little above the bug median of 135 min, given the complexity.\", \"estimate_min\": 240, \"low_min\": 120, \"high_min\": 720}",
+ "problems": [],
+ "usd": 0.0003067,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078109-LdstpRyTV32egSusZkWq",
+ "cost_estimated": false,
+ "prompt_tokens": 1262,
+ "completion_tokens": 361,
+ "reasoning_tokens": 146,
+ "time": "2026-11-30T17:35:12"
+}

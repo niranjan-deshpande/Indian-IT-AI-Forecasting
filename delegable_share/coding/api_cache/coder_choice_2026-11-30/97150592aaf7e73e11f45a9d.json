@@ -1,0 +1,24 @@
+{
+ "key": "97150592aaf7e73e11f45a9d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "This is a new feature in stripes-core: implement a merge of translation JSON files from all active stripes modules into per-language files, likely as a build-time script plus integration with loading. The main risk is that discovering active modules and hooking into the runtime fetch/build pipeline may require broader changes than a simple merge script.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 960
+ },
+ "content": "{\"item_id\": \"STCOR-48\", \"reasoning\": \"This is a new feature in stripes-core: implement a merge of translation JSON files from all active stripes modules into per-language files, likely as a build-time script plus integration with loading. The main risk is that discovering active modules and hooking into the runtime fetch/build pipeline may require broader changes than a simple merge script.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 960}",
+ "problems": [],
+ "usd": 0.0022795,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Ionstream",
+ "generation_id": "gen-1796078142-Q6HDZcOlgMrlUuhqROYI",
+ "cost_estimated": false,
+ "prompt_tokens": 896,
+ "completion_tokens": 3165,
+ "reasoning_tokens": 3063,
+ "time": "2026-11-30T17:35:58"
+}

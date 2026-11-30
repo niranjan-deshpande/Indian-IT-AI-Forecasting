@@ -1,0 +1,24 @@
+{
+ "key": "5dfd6dfdf2b9f95dea43ba6f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5242",
+  "reasoning": "The task is a narrowly scoped bug fix: clear the requisition's supervisory node when it is rejected, then verify that regular and emergency approval visibility behaves correctly. The main risk of overrun is that rejection may flow through multiple workflow/state-machine paths or require broader test changes, making the fix larger than the one-line change implied.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"OLMIS-5242\", \"reasoning\": \"The task is a narrowly scoped bug fix: clear the requisition's supervisory node when it is rejected, then verify that regular and emergency approval visibility behaves correctly. The main risk of overrun is that rejection may flow through multiple workflow/state-machine paths or require broader test changes, making the fix larger than the one-line change implied.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.001526175,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Cohere",
+ "generation_id": "gen-1796078105-i41DnPTliNngjpbBSpGg",
+ "cost_estimated": false,
+ "prompt_tokens": 993,
+ "completion_tokens": 2019,
+ "reasoning_tokens": 1911,
+ "time": "2026-11-30T17:35:14"
+}

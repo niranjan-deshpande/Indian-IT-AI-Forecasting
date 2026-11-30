@@ -1,0 +1,24 @@
+{
+ "key": "183a9eabd80f1d2c7d2225a2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The main risk that could make this take several times longer is that the answer is buried in a long paper or spread across several locally saved PDFs and webpages, so finding the PPO-versus-random table means reading many pages. Otherwise the work is opening the documents, searching for PPO results against a random baseline across continuous control environments, and checking which environment shows PPO below random, which fits the self-contained technical exercise record (median about 25 minutes).",
+  "estimate_min": 20,
+  "low_min": 6,
+  "high_min": 60
+ },
+ "content": "{\"item_id\":\"metr_local_research__which_does_worse\",\"reasoning\":\"The main risk that could make this take several times longer is that the answer is buried in a long paper or spread across several locally saved PDFs and webpages, so finding the PPO-versus-random table means reading many pages. Otherwise the work is opening the documents, searching for PPO results against a random baseline across continuous control environments, and checking which environment shows PPO below random, which fits the self-contained technical exercise record (median about 25 minutes).\",\"estimate_min\":20,\"low_min\":6,\"high_min\":60}",
+ "problems": [],
+ "usd": 0.0003023,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078109-QrMKOvuawPZGAWSKysju",
+ "cost_estimated": false,
+ "prompt_tokens": 1128,
+ "completion_tokens": 379,
+ "reasoning_tokens": 180,
+ "time": "2026-11-30T17:35:11"
+}

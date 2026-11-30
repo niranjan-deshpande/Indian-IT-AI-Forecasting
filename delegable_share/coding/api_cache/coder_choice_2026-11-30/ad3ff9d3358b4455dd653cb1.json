@@ -1,0 +1,24 @@
+{
+ "key": "ad3ff9d3358b4455dd653cb1",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "This new feature needs a build or merge step that finds the en.json (and other language) files across all active stripes modules, merges them into one file per language, and makes stripes-core load that file at startup. The main risk is that the build integration and runtime loading touch several modules and the tooling around them, which could push the work well past the typical new-feature median of about 360 minutes. I estimate around 300 minutes, close to the tracker's new-feature median, since a developer who knows the project can build the merge script quickly.",
+  "estimate_min": 300,
+  "low_min": 120,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"STCOR-48\", \"reasoning\": \"This new feature needs a build or merge step that finds the en.json (and other language) files across all active stripes modules, merges them into one file per language, and makes stripes-core load that file at startup. The main risk is that the build integration and runtime loading touch several modules and the tooling around them, which could push the work well past the typical new-feature median of about 360 minutes. I estimate around 300 minutes, close to the tracker's new-feature median, since a developer who knows the project can build the merge script quickly.\", \"estimate_min\": 300, \"low_min\": 120, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.0002976,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-IHIu0iFDROSDFF8m7oQi",
+ "cost_estimated": false,
+ "prompt_tokens": 1181,
+ "completion_tokens": 359,
+ "reasoning_tokens": 154,
+ "time": "2026-11-30T17:35:10"
+}

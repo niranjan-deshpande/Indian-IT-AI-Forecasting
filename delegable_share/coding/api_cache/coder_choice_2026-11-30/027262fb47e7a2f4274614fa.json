@@ -1,0 +1,24 @@
+{
+ "key": "027262fb47e7a2f4274614fa",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "The worker has a clear MCVE to reproduce the MergeError, so the work involves inspecting `to_unstacked_dataset` and `to_stacked_array`, fixing how the stacked dimension coordinate is dropped or squeezed for single-dimension variables, and adding regression tests. The main risk of taking several times longer is if the fix breaks existing MultiIndex or multi-dimensional unstacking tests and requires rethinking how coordinates are preserved during the roundtrip.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 240
+ },
+ "content": "{\n  \"item_id\": \"pydata__xarray-4094\",\n  \"reasoning\": \"The worker has a clear MCVE to reproduce the MergeError, so the work involves inspecting `to_unstacked_dataset` and `to_stacked_array`, fixing how the stacked dimension coordinate is dropped or squeezed for single-dimension variables, and adding regression tests. The main risk of taking several times longer is if the fix breaks existing MultiIndex or multi-dimensional unstacking tests and requires rethinking how coordinates are preserved during the roundtrip.\",\n  \"estimate_min\": 75,\n  \"low_min\": 25,\n  \"high_min\": 240\n}",
+ "problems": [],
+ "usd": 0.009063,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078356-FYIRwcWxzzEpDmVSzE09",
+ "cost_estimated": false,
+ "prompt_tokens": 1492,
+ "completion_tokens": 910,
+ "reasoning_tokens": 755,
+ "time": "2026-11-30T17:39:22"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "2c5266e942e368d05327fd82",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__markdown",
+  "reasoning": "The worker runs the pytest suite on a small markdown-to-HTML converter, reads the failing tests, locates the bugs in the converter code, and fixes them without editing the tests. A skilled developer would likely need to trace a few parsing or rendering bugs, each taking a few minutes. The main factor that could make this take several times longer is several interacting bugs or subtle markdown edge-case semantics that the tests check, which would require much more tracing.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__markdown\", \"reasoning\": \"The worker runs the pytest suite on a small markdown-to-HTML converter, reads the failing tests, locates the bugs in the converter code, and fixes them without editing the tests. A skilled developer would likely need to trace a few parsing or rendering bugs, each taking a few minutes. The main factor that could make this take several times longer is several interacting bugs or subtle markdown edge-case semantics that the tests check, which would require much more tracing.\", \"estimate_min\": 20, \"low_min\": 8, \"high_min\": 60}",
+ "problems": [],
+ "usd": 0.0002621,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078118-u68nxcaMGjKx1HSM99V2",
+ "cost_estimated": false,
+ "prompt_tokens": 1051,
+ "completion_tokens": 314,
+ "reasoning_tokens": 113,
+ "time": "2026-11-30T17:35:20"
+}

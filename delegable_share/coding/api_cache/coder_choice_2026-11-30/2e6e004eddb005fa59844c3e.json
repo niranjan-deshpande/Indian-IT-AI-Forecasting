@@ -1,0 +1,24 @@
+{
+ "key": "2e6e004eddb005fa59844c3e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MAGNOLIA-6741",
+  "reasoning": "This is a backport of an existing fix to the 5.4.x branch, but the item text itself describes an undecided design question, so the developer must understand the light module descriptor handling in the config workspace, apply or adapt the fix on the older branch, and test it. Backports are usually smaller than the original fix, but 5.4.x code may differ and need adapting. The thing most likely to make it take several times longer is that the original fix does not apply cleanly, which would mean reworking the module registration and observation logic and its tests.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"MAGNOLIA-6741\", \"reasoning\": \"This is a backport of an existing fix to the 5.4.x branch, but the item text itself describes an undecided design question, so the developer must understand the light module descriptor handling in the config workspace, apply or adapt the fix on the older branch, and test it. Backports are usually smaller than the original fix, but 5.4.x code may differ and need adapting. The thing most likely to make it take several times longer is that the original fix does not apply cleanly, which would mean reworking the module registration and observation logic and its tests.\", \"estimate_min\": 120, \"low_min\": 30, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.004688,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078225-96luvHBIXzzTJ3MBdIV0",
+ "cost_estimated": false,
+ "prompt_tokens": 1264,
+ "completion_tokens": 216,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:07"
+}

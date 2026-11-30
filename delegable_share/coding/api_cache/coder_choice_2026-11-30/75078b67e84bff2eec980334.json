@@ -1,0 +1,24 @@
+{
+ "key": "75078b67e84bff2eec980334",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "This is a document-lookup question. The worker searches the locally saved papers and webpages (probably the PPO paper's MuJoCo results or a benchmark comparison) for a continuous control environment where PPO scores below a random baseline, then returns the environment name. Extracting text from PDFs and finding the right table takes some effort. The main risk is that the answer sits in a table or figure that is hard to parse, or that several papers give conflicting numbers, which would force a lot of cross-checking.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 50
+ },
+ "content": "{\"item_id\":\"metr_local_research__which_does_worse\",\"reasoning\":\"This is a document-lookup question. The worker searches the locally saved papers and webpages (probably the PPO paper's MuJoCo results or a benchmark comparison) for a continuous control environment where PPO scores below a random baseline, then returns the environment name. Extracting text from PDFs and finding the right table takes some effort. The main risk is that the answer sits in a table or figure that is hard to parse, or that several papers give conflicting numbers, which would force a lot of cross-checking.\",\"estimate_min\":15,\"low_min\":5,\"high_min\":50}",
+ "problems": [],
+ "usd": 0.004336,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078196-xRqEL8UhSdVmKyzg1uKA",
+ "cost_estimated": false,
+ "prompt_tokens": 1128,
+ "completion_tokens": 208,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:38"
+}

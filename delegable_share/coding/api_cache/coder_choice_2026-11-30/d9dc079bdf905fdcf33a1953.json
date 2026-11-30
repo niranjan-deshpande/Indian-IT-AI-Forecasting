@@ -1,0 +1,24 @@
+{
+ "key": "d9dc079bdf905fdcf33a1953",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "video-processing",
+  "reasoning": "The main risk, which could make this take several times longer, is that the example video gives no ground-truth takeoff and landing frames, so the detector must be tuned by manually inspecting frames and validating across varied jumps. The rest is reading the spec, extracting frames with cv2, building a motion or background-subtraction signal for the runner and hurdle, locating takeoff and landing from that signal, writing the TOML file, and testing on the example. That is a sizeable single-script analysis task for a skilled developer, well above a typical quick exercise.",
+  "estimate_min": 120,
+  "low_min": 60,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"video-processing\", \"reasoning\": \"The main risk, which could make this take several times longer, is that the example video gives no ground-truth takeoff and landing frames, so the detector must be tuned by manually inspecting frames and validating across varied jumps. The rest is reading the spec, extracting frames with cv2, building a motion or background-subtraction signal for the runner and hurdle, locating takeoff and landing from that signal, writing the TOML file, and testing on the example. That is a sizeable single-script analysis task for a skilled developer, well above a typical quick exercise.\", \"estimate_min\": 120, \"low_min\": 60, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.0003919,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078124-CJ6ZjtdVFh6z0KCyIlkd",
+ "cost_estimated": false,
+ "prompt_tokens": 1424,
+ "completion_tokens": 499,
+ "reasoning_tokens": 280,
+ "time": "2026-11-30T17:35:27"
+}

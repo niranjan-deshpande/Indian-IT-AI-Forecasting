@@ -1,0 +1,24 @@
+{
+ "key": "154a4881d8f34673e2e66752",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "mailman",
+  "reasoning": "This means configuring Mailman3 (mailman.cfg with the Postfix MTA and LMTP settings), setting up the Postfix transport maps, creating the domain and list with an open subscription policy, and routing local delivery to /var/mail. Then I'd test the join, leave and post flows with the provided eval script. Mailman3/Postfix integration is fiddly: the Postfix alias and transport maps, the LMTP port, the REST API, and starting the services without systemd in a container. The most likely cause of a several-times overrun is debugging mail delivery or the confirmation-reply flow, for example Postfix not delivering to the Mailman LMTP, or runner and service startup problems. A skilled person who knows Mailman would take about 60-90 minutes.",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"mailman\", \"reasoning\": \"This means configuring Mailman3 (mailman.cfg with the Postfix MTA and LMTP settings), setting up the Postfix transport maps, creating the domain and list with an open subscription policy, and routing local delivery to /var/mail. Then I'd test the join, leave and post flows with the provided eval script. Mailman3/Postfix integration is fiddly: the Postfix alias and transport maps, the LMTP port, the REST API, and starting the services without systemd in a container. The most likely cause of a several-times overrun is debugging mail delivery or the confirmation-reply flow, for example Postfix not delivering to the Mailman LMTP, or runner and service startup problems. A skilled person who knows Mailman would take about 60-90 minutes.\", \"estimate_min\": 75, \"low_min\": 30, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.005564,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078323-3ENnOis9sZbm0dNkOAHO",
+ "cost_estimated": false,
+ "prompt_tokens": 1307,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:46"
+}

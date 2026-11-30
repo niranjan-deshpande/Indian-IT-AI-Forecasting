@@ -1,0 +1,24 @@
+{
+ "key": "20ebf8f263e1013127dc54d3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-4459",
+  "reasoning": "The main risk is that the report\u2019s line-grouping logic or test environment is difficult to trace, especially because reproduction requires a multi-step order workflow. The developer must locate and fix the no-lot rendering behavior, then check both no-lot and lot-assigned cases.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 720
+ },
+ "content": "{\"item_id\":\"OLMIS-4459\",\"reasoning\":\"The main risk is that the report\u2019s line-grouping logic or test environment is difficult to trace, especially because reproduction requires a multi-step order workflow. The developer must locate and fix the no-lot rendering behavior, then check both no-lot and lot-assigned cases.\",\"estimate_min\":180,\"low_min\":45,\"high_min\":720}",
+ "problems": [],
+ "usd": 0.001668,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-K0Z1GW4R5QSWHIRlVut6",
+ "cost_estimated": false,
+ "prompt_tokens": 913,
+ "completion_tokens": 151,
+ "reasoning_tokens": 59,
+ "time": "2026-11-30T17:35:08"
+}

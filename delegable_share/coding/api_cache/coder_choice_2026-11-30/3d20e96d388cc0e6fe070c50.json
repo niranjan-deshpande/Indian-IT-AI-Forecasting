@@ -1,0 +1,24 @@
+{
+ "key": "3d20e96d388cc0e6fe070c50",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The work is a focused document-research task: locate the locally saved paper(s) or webpage(s) that compare PPO against a random baseline on continuous-control environments, then identify the environment where PPO underperforms. The most likely source of a large overrun is that the relevant comparison is only shown in learning curves or is spread across multiple documents, forcing manual extraction and cross-checking.",
+  "estimate_min": 20,
+  "low_min": 7,
+  "high_min": 60
+ },
+ "content": "{\"item_id\": \"metr_local_research__which_does_worse\", \"reasoning\": \"The work is a focused document-research task: locate the locally saved paper(s) or webpage(s) that compare PPO against a random baseline on continuous-control environments, then identify the environment where PPO underperforms. The most likely source of a large overrun is that the relevant comparison is only shown in learning curves or is spread across multiple documents, forcing manual extraction and cross-checking.\", \"estimate_min\": 20, \"low_min\": 7, \"high_min\": 60}",
+ "problems": [],
+ "usd": 0.001549205,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "InferenceNet",
+ "generation_id": "gen-1796078121-lQWy2fPRhXSh19s97beT",
+ "cost_estimated": false,
+ "prompt_tokens": 835,
+ "completion_tokens": 2540,
+ "reasoning_tokens": 2415,
+ "time": "2026-11-30T17:35:38"
+}

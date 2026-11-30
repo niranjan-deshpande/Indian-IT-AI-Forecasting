@@ -1,0 +1,25 @@
+{
+ "key": "2cbb0d0f043581f968a4a0ef",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CRUC-2174",
+  "reasoning": "This is a bug report: a HQL query in the Crucible model references a non-existent property 'ui' on CrucibleRevision, causing an exception when editing a review with uploads. The fix involves reproducing the connector-created review, tracing the mis-created UploadItems versus PatchItems, correcting the query's property name or join, and verifying the edit works. The main risk is that the root cause in the connector's item creation turns out to be a larger problem than the query error. Bug median in the tracker records is about 135 minutes, and this looks like a modest, well-localised defect.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 330,
+  "primary_risk": "The root cause may lie in the connector's creation of UploadItems instead of PatchItems, which would widen the investigation considerably."
+ },
+ "content": "{\"item_id\": \"CRUC-2174\", \"reasoning\": \"This is a bug report: a HQL query in the Crucible model references a non-existent property 'ui' on CrucibleRevision, causing an exception when editing a review with uploads. The fix involves reproducing the connector-created review, tracing the mis-created UploadItems versus PatchItems, correcting the query's property name or join, and verifying the edit works. The main risk is that the root cause in the connector's item creation turns out to be a larger problem than the query error. Bug median in the tracker records is about 135 minutes, and this looks like a modest, well-localised defect.\", \"estimate_min\": 120, \"low_min\": 45, \"high_min\": 330, \"primary_risk\": \"The root cause may lie in the connector's creation of UploadItems instead of PatchItems, which would widen the investigation considerably.\"}",
+ "problems": [],
+ "usd": 0.0002636,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-oMbnYvxbucCNiFH4cJej",
+ "cost_estimated": false,
+ "prompt_tokens": 1226,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

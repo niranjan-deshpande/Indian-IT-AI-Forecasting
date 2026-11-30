@@ -1,0 +1,24 @@
+{
+ "key": "75ea286501ac66791983502d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-567",
+  "reasoning": "This is an infrastructure/availability bug: confirm the demo site is down, investigate whether the AWS instance, DNS, or service is failing, and restore it. The main overrun risk is limited AWS/operations access or an unclear root cause that requires escalation, which could turn a simple restart into hours of debugging.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"FOLIO-567\", \"reasoning\": \"This is an infrastructure/availability bug: confirm the demo site is down, investigate whether the AWS instance, DNS, or service is failing, and restore it. The main overrun risk is limited AWS/operations access or an unclear root cause that requires escalation, which could turn a simple restart into hours of debugging.\", \"estimate_min\": 60, \"low_min\": 20, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.00063054,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Together",
+ "generation_id": "gen-1796078136-9bmfF4DhU70zwXgEWEmy",
+ "cost_estimated": false,
+ "prompt_tokens": 841,
+ "completion_tokens": 472,
+ "reasoning_tokens": 370,
+ "time": "2026-11-30T17:35:38"
+}

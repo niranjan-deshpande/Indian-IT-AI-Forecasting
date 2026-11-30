@@ -1,0 +1,24 @@
+{
+ "key": "4d4aab85e23e2086fdfc3cc9",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The work is to trace how pytest serializes failure reports for xdist, identify that chained exceptions need to be represented via the exception-chain representation, and extend report serialization/deserialization so both cause and context chains survive worker-to-master transfer. The main risk is the serialization format being delicate and requiring both chained and non-chained reports to round-trip correctly without breaking existing tests.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"pytest-dev__pytest-5787\", \"reasoning\": \"The work is to trace how pytest serializes failure reports for xdist, identify that chained exceptions need to be represented via the exception-chain representation, and extend report serialization/deserialization so both cause and context chains survive worker-to-master transfer. The main risk is the serialization format being delicate and requiring both chained and non-chained reports to round-trip correctly without breaking existing tests.\", \"estimate_min\": 90, \"low_min\": 30, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.0030732288,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "River",
+ "generation_id": "gen-1796078212-kd6mqOD6lYnqXfMjnk5X",
+ "cost_estimated": false,
+ "prompt_tokens": 1808,
+ "completion_tokens": 6076,
+ "reasoning_tokens": 5951,
+ "time": "2026-11-30T17:37:27"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "166d0ac8d55ebdf122f37bc3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "The biggest overrun risk is discovering that the active module list is only available after the build step that would generate the locale files. The work involves finding the right integration point, merging translation JSON into one file per language, and checking that stripes-core can load those files at startup.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 960
+ },
+ "content": "{\n  \"item_id\": \"STCOR-48\",\n  \"reasoning\": \"The biggest overrun risk is discovering that the active module list is only available after the build step that would generate the locale files. The work involves finding the right integration point, merging translation JSON into one file per language, and checking that stripes-core can load those files at startup.\",\n  \"estimate_min\": 240,\n  \"low_min\": 75,\n  \"high_min\": 960\n}",
+ "problems": [],
+ "usd": 0.002732,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078194-r8QVI0Ku4BckNwk2ZML8",
+ "cost_estimated": false,
+ "prompt_tokens": 836,
+ "completion_tokens": 106,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:36"
+}

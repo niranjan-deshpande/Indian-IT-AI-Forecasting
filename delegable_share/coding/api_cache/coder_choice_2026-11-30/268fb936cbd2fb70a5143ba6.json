@@ -1,0 +1,24 @@
+{
+ "key": "268fb936cbd2fb70a5143ba6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "adaptive-rejection-sampler",
+  "reasoning": "The main risk is debugging envelope construction and numerical stability across bounded and unbounded domains, which could take several times the estimate. Implementing and validating the sampler also requires input checks, log-concavity detection, modular statistical tests, and a sample output file.",
+  "estimate_min": 480,
+  "low_min": 150,
+  "high_min": 1500
+ },
+ "content": "{\"item_id\":\"adaptive-rejection-sampler\",\"reasoning\":\"The main risk is debugging envelope construction and numerical stability across bounded and unbounded domains, which could take several times the estimate. Implementing and validating the sampler also requires input checks, log-concavity detection, modular statistical tests, and a sample output file.\",\"estimate_min\":480,\"low_min\":150,\"high_min\":1500}",
+ "problems": [],
+ "usd": 0.00266925,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078302-U8G8ZoSjDV4OCiBgvIbb",
+ "cost_estimated": false,
+ "prompt_tokens": 1244,
+ "completion_tokens": 223,
+ "reasoning_tokens": 133,
+ "time": "2026-11-30T17:38:27"
+}

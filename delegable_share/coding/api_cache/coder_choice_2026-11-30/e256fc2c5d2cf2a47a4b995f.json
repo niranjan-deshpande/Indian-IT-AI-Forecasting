@@ -1,0 +1,24 @@
+{
+ "key": "e256fc2c5d2cf2a47a4b995f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "The worker queries a black-box boolean function over integer lists with curl and matches the behavior to one of a list of candidate functions. This takes a handful of well-chosen queries (empty list, single values, sorted vs. unsorted, sums, parity), then eliminating candidates. It is similar to a short technical exercise with a median around 25 minutes, but this one is quick when the candidates are simple. The thing most likely to make it take several times longer is a subtle candidate function (an unusual condition, or several candidates that look alike on typical inputs) that needs many probes to tell apart.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 45
+ },
+ "content": "{\"item_id\": \"metr_hypothesis_testing__mystery_function_6\", \"reasoning\": \"The worker queries a black-box boolean function over integer lists with curl and matches the behavior to one of a list of candidate functions. This takes a handful of well-chosen queries (empty list, single values, sorted vs. unsorted, sums, parity), then eliminating candidates. It is similar to a short technical exercise with a median around 25 minutes, but this one is quick when the candidates are simple. The thing most likely to make it take several times longer is a subtle candidate function (an unusual condition, or several candidates that look alike on typical inputs) that needs many probes to tell apart.\", \"estimate_min\": 12, \"low_min\": 4, \"high_min\": 45}",
+ "problems": [],
+ "usd": 0.004944,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078233-K1fTXP5TRUUbNLIWGUN9",
+ "cost_estimated": false,
+ "prompt_tokens": 1232,
+ "completion_tokens": 248,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:15"
+}

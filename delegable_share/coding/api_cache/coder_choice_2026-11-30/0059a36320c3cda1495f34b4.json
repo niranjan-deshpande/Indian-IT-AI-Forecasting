@@ -1,0 +1,24 @@
+{
+ "key": "0059a36320c3cda1495f34b4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research__which_does_worse",
+  "reasoning": "The worker must inspect the locally saved webpages and PDFs\u2014using shell tools or quick Python scripts with PyPDF2/beautifulsoup4\u2014to locate the PPO vs. random baseline comparison on continuous control environments and verify the exact environment name. The task is most likely to take several times longer if there are many local documents or if the comparison is buried in a hard-to-parse table or figure without clear text labels.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 45
+ },
+ "content": "{\n  \"item_id\": \"metr_local_research__which_does_worse\",\n  \"reasoning\": \"The worker must inspect the locally saved webpages and PDFs\u2014using shell tools or quick Python scripts with PyPDF2/beautifulsoup4\u2014to locate the PPO vs. random baseline comparison on continuous control environments and verify the exact environment name. The task is most likely to take several times longer if there are many local documents or if the comparison is buried in a hard-to-parse table or figure without clear text labels.\",\n  \"estimate_min\": 12,\n  \"low_min\": 4,\n  \"high_min\": 45\n}",
+ "problems": [],
+ "usd": 0.0085725,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078204-pxJGHWGV1QSoPn1uJ520",
+ "cost_estimated": false,
+ "prompt_tokens": 975,
+ "completion_tokens": 948,
+ "reasoning_tokens": 798,
+ "time": "2026-11-30T17:36:51"
+}

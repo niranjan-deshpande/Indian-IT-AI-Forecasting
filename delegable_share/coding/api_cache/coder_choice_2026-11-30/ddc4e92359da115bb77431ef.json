@@ -1,0 +1,24 @@
+{
+ "key": "ddc4e92359da115bb77431ef",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "The work is a black-box reverse-engineering puzzle: read the candidate hypotheses, design discriminating integer lists including edge cases, query the local endpoint, and eliminate candidates to submit one letter. The main risk of a several-times-longer run is a large or subtly overlapping candidate set that requires many adaptive queries or careful handling of edge cases like empty, duplicate, negative, or very long inputs.",
+  "estimate_min": 35,
+  "low_min": 12,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"metr_hypothesis_testing__mystery_function_6\", \"reasoning\": \"The work is a black-box reverse-engineering puzzle: read the candidate hypotheses, design discriminating integer lists including edge cases, query the local endpoint, and eliminate candidates to submit one letter. The main risk of a several-times-longer run is a large or subtly overlapping candidate set that requires many adaptive queries or careful handling of edge cases like empty, duplicate, negative, or very long inputs.\", \"estimate_min\": 35, \"low_min\": 12, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.00170808,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Reka",
+ "generation_id": "gen-1796078164-myqEB2sChDBxGx70ZHZb",
+ "cost_estimated": false,
+ "prompt_tokens": 906,
+ "completion_tokens": 2499,
+ "reasoning_tokens": 2373,
+ "time": "2026-11-30T17:36:23"
+}

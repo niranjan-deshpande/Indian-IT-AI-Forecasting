@@ -1,0 +1,24 @@
+{
+ "key": "59ddef0382583a2c6143bd93",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-4459",
+  "reasoning": "This is a targeted reporting bug: the Pick Pack List report must suppress a separate lot line when no lot exists, likely requiring changes to the report query/template and testing through the fulfillment flow. The most likely thing to make it take several times longer is if the report logic is shared or the no-lot case requires deeper query/grouping changes and full regression testing.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"OLMIS-4459\", \"reasoning\": \"This is a targeted reporting bug: the Pick Pack List report must suppress a separate lot line when no lot exists, likely requiring changes to the report query/template and testing through the fulfillment flow. The most likely thing to make it take several times longer is if the report logic is shared or the no-lot case requires deeper query/grouping changes and full regression testing.\", \"estimate_min\": 120, \"low_min\": 45, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0012846,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Fireworks",
+ "generation_id": "gen-1796078105-8lqdsEuVkBUAMHeFpVtP",
+ "cost_estimated": false,
+ "prompt_tokens": 1006,
+ "completion_tokens": 819,
+ "reasoning_tokens": 704,
+ "time": "2026-11-30T17:35:11"
+}

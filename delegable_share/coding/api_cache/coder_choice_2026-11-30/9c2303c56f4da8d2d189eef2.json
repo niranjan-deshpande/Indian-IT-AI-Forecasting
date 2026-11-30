@@ -1,0 +1,24 @@
+{
+ "key": "9c2303c56f4da8d2d189eef2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-5830",
+  "reasoning": "Add a clear-all button to the shared TokenField, adapt the existing tag-removal actions to use the generic behavior, and verify that clearing updates the bound value. The main overrun risk is that the text and image tagging paths persist changes differently, requiring extra integration work.",
+  "estimate_min": 150,
+  "low_min": 50,
+  "high_min": 480
+ },
+ "content": "{\n  \"item_id\": \"MGNLUI-5830\",\n  \"reasoning\": \"Add a clear-all button to the shared TokenField, adapt the existing tag-removal actions to use the generic behavior, and verify that clearing updates the bound value. The main overrun risk is that the text and image tagging paths persist changes differently, requiring extra integration work.\",\n  \"estimate_min\": 150,\n  \"low_min\": 50,\n  \"high_min\": 480\n}",
+ "problems": [],
+ "usd": 0.002656,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-3rXRezotAlt8VAp6wTG5",
+ "cost_estimated": false,
+ "prompt_tokens": 793,
+ "completion_tokens": 107,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

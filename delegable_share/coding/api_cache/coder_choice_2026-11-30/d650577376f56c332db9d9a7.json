@@ -1,0 +1,24 @@
+{
+ "key": "d650577376f56c332db9d9a7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "The bug report already identifies the root cause and likely fix\u2014switching ContentTypeRegistry injection in UiFrameworkModule to a Provider and conditionally registering the YAML multi-construct\u2014so an experienced Magnolia developer mainly needs to implement the optional binding, update or add tests, and verify CE builds and UI tests pass. The main risk of taking several times longer is if Guice injection or classloading still fails when the content-types module is absent, or if CE UI tests reveal additional hidden dependencies on content-types classes.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"MGNLUI-4779\", \"reasoning\": \"The bug report already identifies the root cause and likely fix\u2014switching ContentTypeRegistry injection in UiFrameworkModule to a Provider and conditionally registering the YAML multi-construct\u2014so an experienced Magnolia developer mainly needs to implement the optional binding, update or add tests, and verify CE builds and UI tests pass. The main risk of taking several times longer is if Guice injection or classloading still fails when the content-types module is absent, or if CE UI tests reveal additional hidden dependencies on content-types classes.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.0090285,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078213-xF3zEFalDBKV3mpv4wlO",
+ "cost_estimated": false,
+ "prompt_tokens": 964,
+ "completion_tokens": 1011,
+ "reasoning_tokens": 857,
+ "time": "2026-11-30T17:37:00"
+}

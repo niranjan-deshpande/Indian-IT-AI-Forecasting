@@ -1,0 +1,24 @@
+{
+ "key": "2cfaa7b623f36866285b4a44",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-3300",
+  "reasoning": "This is a feature addition disguised as a bug: implementing include/exclude support for Mercurial, abstracting git's existing logic, and handling tricky copy/move edge cases into/out of watched paths, plus tests. The most likely cause of a several-times-longer duration is that git's logic may not abstract cleanly and hg's copy/move semantics may require significant rework and debugging.",
+  "estimate_min": 480,
+  "low_min": 180,
+  "high_min": 1440
+ },
+ "content": "{\"item_id\": \"FE-3300\", \"reasoning\": \"This is a feature addition disguised as a bug: implementing include/exclude support for Mercurial, abstracting git's existing logic, and handling tricky copy/move edge cases into/out of watched paths, plus tests. The most likely cause of a several-times-longer duration is that git's logic may not abstract cleanly and hg's copy/move semantics may require significant rework and debugging.\", \"estimate_min\": 480, \"low_min\": 180, \"high_min\": 1440}",
+ "problems": [],
+ "usd": 0.0006516,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Fireworks",
+ "generation_id": "gen-1796078105-7IvVS7HMeylVhyUt0tIh",
+ "cost_estimated": false,
+ "prompt_tokens": 904,
+ "completion_tokens": 860,
+ "reasoning_tokens": 739,
+ "time": "2026-11-30T17:35:11"
+}

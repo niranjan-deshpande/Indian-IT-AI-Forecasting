@@ -1,0 +1,24 @@
+{
+ "key": "d78e4b3fe9079dbd1c3e46c7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24708",
+  "reasoning": "A UI rendering bug in the Zabbix graph widget's hover tooltip: the developer must reproduce it with the two-template setup, locate the tooltip background and text rendering code (likely in the frontend JS/CSS for the SVG graph), apply a fix, and verify across the affected scenarios. This is a typical bug-sized task, roughly the median bug record. The main risk that would make it take several times longer is the root cause sitting in shared rendering code with side effects on other graph types, requiring regression checks.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"ZBX-24708\", \"reasoning\": \"A UI rendering bug in the Zabbix graph widget's hover tooltip: the developer must reproduce it with the two-template setup, locate the tooltip background and text rendering code (likely in the frontend JS/CSS for the SVG graph), apply a fix, and verify across the affected scenarios. This is a typical bug-sized task, roughly the median bug record. The main risk that would make it take several times longer is the root cause sitting in shared rendering code with side effects on other graph types, requiring regression checks.\", \"estimate_min\": 150, \"low_min\": 60, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.0002264,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-Qg2fstVisl1WwFKVmeyF",
+ "cost_estimated": false,
+ "prompt_tokens": 1184,
+ "completion_tokens": 216,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:10"
+}

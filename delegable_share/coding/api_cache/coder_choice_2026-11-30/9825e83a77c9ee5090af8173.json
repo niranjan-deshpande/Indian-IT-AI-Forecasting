@@ -1,0 +1,24 @@
+{
+ "key": "9825e83a77c9ee5090af8173",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "Reproduce the bootstrap crash, trace it through the modified major-heap sweep code, then rebuild and run the basic tests after fixing it. The biggest overrun risk is that a corrupted free-space run goes unnoticed until much later in bootstrap, making the original bad write hard to locate.",
+  "estimate_min": 150,
+  "low_min": 35,
+  "high_min": 650
+ },
+ "content": "{\n  \"item_id\": \"fix-ocaml-gc\",\n  \"reasoning\": \"Reproduce the bootstrap crash, trace it through the modified major-heap sweep code, then rebuild and run the basic tests after fixing it. The biggest overrun risk is that a corrupted free-space run goes unnoticed until much later in bootstrap, making the original bad write hard to locate.\",\n  \"estimate_min\": 150,\n  \"low_min\": 35,\n  \"high_min\": 650\n}",
+ "problems": [],
+ "usd": 0.00266,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078321-TFzkJJlFuuo8m2yXJngr",
+ "cost_estimated": false,
+ "prompt_tokens": 785,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:43"
+}

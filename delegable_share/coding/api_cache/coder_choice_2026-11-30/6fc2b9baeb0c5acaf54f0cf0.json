@@ -1,0 +1,24 @@
+{
+ "key": "6fc2b9baeb0c5acaf54f0cf0",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-1128",
+  "reasoning": "This is a refactor of mod-feesfines RAML and JSON schemas. The $ref entries need to change from symlink-style paths to plain filenames, raml-util has to move into the ramls directory, and the references and build config have to be updated and the build tested. The work is mostly mechanical, but there are many schema files, and the build and tests can break in unexpected ways. The issue could take several times longer if RMB generation or the build fails after the move, for example through path problems in pom.xml, or through changes to the Java code or tests. For FOLIO housekeeping tasks like this, I'd put the typical time at about 2 hours.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"FOLIO-1128\", \"reasoning\": \"This is a refactor of mod-feesfines RAML and JSON schemas. The $ref entries need to change from symlink-style paths to plain filenames, raml-util has to move into the ramls directory, and the references and build config have to be updated and the build tested. The work is mostly mechanical, but there are many schema files, and the build and tests can break in unexpected ways. The issue could take several times longer if RMB generation or the build fails after the move, for example through path problems in pom.xml, or through changes to the Java code or tests. For FOLIO housekeeping tasks like this, I'd put the typical time at about 2 hours.\", \"estimate_min\": 120, \"low_min\": 40, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.004748,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-JcPEeTtFjytZbUYv3FyQ",
+ "cost_estimated": false,
+ "prompt_tokens": 1119,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:10"
+}

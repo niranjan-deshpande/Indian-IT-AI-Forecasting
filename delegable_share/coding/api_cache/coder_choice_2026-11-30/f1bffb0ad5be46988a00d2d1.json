@@ -1,0 +1,24 @@
+{
+ "key": "f1bffb0ad5be46988a00d2d1",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "The fix is in DataArray.to_unstacked_dataset in xarray. For single-dim variables, selecting each variable by label leaves a scalar coordinate 'y' that conflicts when the variables are merged. The usual fix is to drop that coordinate with squeeze and drop=True, e.g. `.sel({variable_dim: k}).squeeze(drop=True)`. Reproducing the error, tracing the cause in the stacking and unstacking code, and checking existing tests would take a competent developer about 30-40 minutes. The thing most likely to make it take several times longer is finding that the straightforward drop breaks other cases, such as multi-index levels or stacked dims of varying sizes, which would mean reworking the approach and running the wider test suite.",
+  "estimate_min": 35,
+  "low_min": 12,
+  "high_min": 120
+ },
+ "content": "{\"item_id\": \"pydata__xarray-4094\", \"reasoning\": \"The fix is in DataArray.to_unstacked_dataset in xarray. For single-dim variables, selecting each variable by label leaves a scalar coordinate 'y' that conflicts when the variables are merged. The usual fix is to drop that coordinate with squeeze and drop=True, e.g. `.sel({variable_dim: k}).squeeze(drop=True)`. Reproducing the error, tracing the cause in the stacking and unstacking code, and checking existing tests would take a competent developer about 30-40 minutes. The thing most likely to make it take several times longer is finding that the straightforward drop breaks other cases, such as multi-index levels or stacked dims of varying sizes, which would mean reworking the approach and running the wider test suite.\", \"estimate_min\": 35, \"low_min\": 12, \"high_min\": 120}",
+ "problems": [],
+ "usd": 0.006556,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078328-9w0GsHHLWhRp1Q8cyfFN",
+ "cost_estimated": false,
+ "prompt_tokens": 1778,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:51"
+}

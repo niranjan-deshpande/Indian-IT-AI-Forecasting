@@ -1,0 +1,24 @@
+{
+ "key": "652063bece814c1a890d6b92",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_25",
+  "reasoning": "The expert opens Microsoft's FY2024 10-K, finds the Human Capital section's full-time employee split by geography (about 122,000 U.S. and 106,000 outside the U.S. of roughly 228,000 total), and computes the percentage while stating the numbers. The main risk is hunting through a long filing or reconciling a differently defined figure, which could add considerable time. Compared with the research-style records, this is a short lookup-and-calculate task, so the estimate sits well below the bug-issue median.",
+  "estimate_min": 15,
+  "low_min": 8,
+  "high_min": 35
+ },
+ "content": "{\"item_id\": \"vals_25\", \"reasoning\": \"The expert opens Microsoft's FY2024 10-K, finds the Human Capital section's full-time employee split by geography (about 122,000 U.S. and 106,000 outside the U.S. of roughly 228,000 total), and computes the percentage while stating the numbers. The main risk is hunting through a long filing or reconciling a differently defined figure, which could add considerable time. Compared with the research-style records, this is a short lookup-and-calculate task, so the estimate sits well below the bug-issue median.\", \"estimate_min\": 15, \"low_min\": 8, \"high_min\": 35}",
+ "problems": [],
+ "usd": 0.0003216,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078133-mil0KS7DgFjM2ogR5b5h",
+ "cost_estimated": false,
+ "prompt_tokens": 1041,
+ "completion_tokens": 435,
+ "reasoning_tokens": 222,
+ "time": "2026-11-30T17:35:35"
+}

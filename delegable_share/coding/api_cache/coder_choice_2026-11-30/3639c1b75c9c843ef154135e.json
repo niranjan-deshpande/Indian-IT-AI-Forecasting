@@ -1,0 +1,24 @@
+{
+ "key": "3639c1b75c9c843ef154135e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "This is a security-related bug report where editing a host PSK key in the frontend breaks the proxy's encrypted connection because identities collide. A developer must reproduce the scenario, trace the PSK lookup and key-storage logic across frontend and server/proxy code, decide on a fix (likely enforcing unique identities or correcting which key is used), implement it, and add tests. The main risk that could make this take several times longer is the PSK identity/key lookup touching the server-proxy security path, requiring careful design and regression testing across multiple components.",
+  "estimate_min": 300,
+  "low_min": 150,
+  "high_min": 780
+ },
+ "content": "{\"item_id\": \"ZBX-24500\", \"reasoning\": \"This is a security-related bug report where editing a host PSK key in the frontend breaks the proxy's encrypted connection because identities collide. A developer must reproduce the scenario, trace the PSK lookup and key-storage logic across frontend and server/proxy code, decide on a fix (likely enforcing unique identities or correcting which key is used), implement it, and add tests. The main risk that could make this take several times longer is the PSK identity/key lookup touching the server-proxy security path, requiring careful design and regression testing across multiple components.\", \"estimate_min\": 300, \"low_min\": 150, \"high_min\": 780}",
+ "problems": [],
+ "usd": 0.0002429,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078110-tpr2tLJMfaJAS7Ta6BGH",
+ "cost_estimated": false,
+ "prompt_tokens": 1314,
+ "completion_tokens": 223,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:11"
+}

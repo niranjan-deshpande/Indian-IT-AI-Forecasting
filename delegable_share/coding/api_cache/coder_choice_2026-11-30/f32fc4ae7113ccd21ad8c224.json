@@ -1,0 +1,24 @@
+{
+ "key": "f32fc4ae7113ccd21ad8c224",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The developer needs to trace how pytest serializes and deserializes test report `longrepr` objects in `_pytest/reports.py` and `_pytest/_code/code.py`, extend the serialization to preserve `ExceptionChainRepr` chains (both explicit `from` and implicit chaining), and write tests verifying round-trip fidelity. The main thing likely to make this take several times longer is hitting subtle edge cases in nested traceback/locals serialization or backward-compatibility constraints with how `pytest-xdist` consumes the serialized report dictionary.",
+  "estimate_min": 105,
+  "low_min": 35,
+  "high_min": 330
+ },
+ "content": "{\n  \"item_id\": \"pytest-dev__pytest-5787\",\n  \"reasoning\": \"The developer needs to trace how pytest serializes and deserializes test report `longrepr` objects in `_pytest/reports.py` and `_pytest/_code/code.py`, extend the serialization to preserve `ExceptionChainRepr` chains (both explicit `from` and implicit chaining), and write tests verifying round-trip fidelity. The main thing likely to make this take several times longer is hitting subtle edge cases in nested traceback/locals serialization or backward-compatibility constraints with how `pytest-xdist` consumes the serialized report dictionary.\",\n  \"estimate_min\": 105,\n  \"low_min\": 35,\n  \"high_min\": 330\n}",
+ "problems": [],
+ "usd": 0.0145065,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078208-yecfLO29opJwK5yA0OpE",
+ "cost_estimated": false,
+ "prompt_tokens": 1896,
+ "completion_tokens": 1555,
+ "reasoning_tokens": 1380,
+ "time": "2026-11-30T17:36:58"
+}

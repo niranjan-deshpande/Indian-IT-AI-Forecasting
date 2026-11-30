@@ -1,0 +1,24 @@
+{
+ "key": "575af48d7938d6a001afa066",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "reasoning": "The cause is in sphinx/util/rst.py: prepend_prolog checks docinfo with a field-list regex, and the title line starting with `:mod:` matches it. The prolog is then inserted between the title and its underline. The fix is to tighten the docinfo regex so it doesn't match role usage, then add a test. The code change is small, but finding the cause means reproducing, debugging prepend_prolog, and understanding docutils' handling of field lists. The thing most likely to make it take several times longer is a regex fix that breaks existing prolog or docinfo tests and needs rework. That fits the 65-minute median for issues picked as two hours or less.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"sphinx-doc__sphinx-11445\", \"reasoning\": \"The cause is in sphinx/util/rst.py: prepend_prolog checks docinfo with a field-list regex, and the title line starting with `:mod:` matches it. The prolog is then inserted between the title and its underline. The fix is to tighten the docinfo regex so it doesn't match role usage, then add a test. The code change is small, but finding the cause means reproducing, debugging prepend_prolog, and understanding docutils' handling of field lists. The thing most likely to make it take several times longer is a regex fix that breaks existing prolog or docinfo tests and needs rework. That fits the 65-minute median for issues picked as two hours or less.\", \"estimate_min\": 60, \"low_min\": 20, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.006208,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078326-MzBVadOisNBDls8EtEeY",
+ "cost_estimated": false,
+ "prompt_tokens": 1754,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:48"
+}

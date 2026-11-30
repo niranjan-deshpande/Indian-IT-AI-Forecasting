@@ -1,0 +1,24 @@
+{
+ "key": "908264d6959ea2e05b2a80c7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5064",
+  "reasoning": "The developer needs to reproduce an intermittent UI bug involving two user sessions and requisition syncing, trace the frontend route or error-handling logic that leaves the loading spinner active, implement a fix, and verify it with tests. The main risk of taking several times longer is difficulty reliably reproducing and diagnosing a subtle race condition between asynchronous HTTP error interceptors and UI route state transitions.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"OLMIS-5064\", \"reasoning\": \"The developer needs to reproduce an intermittent UI bug involving two user sessions and requisition syncing, trace the frontend route or error-handling logic that leaves the loading spinner active, implement a fix, and verify it with tests. The main risk of taking several times longer is difficulty reliably reproducing and diagnosing a subtle race condition between asynchronous HTTP error interceptors and UI route state transitions.\", \"estimate_min\": 120, \"low_min\": 30, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.010089,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078112-RZR6cFtgIVKP0Eq0mZrV",
+ "cost_estimated": false,
+ "prompt_tokens": 1061,
+ "completion_tokens": 1133,
+ "reasoning_tokens": 1009,
+ "time": "2026-11-30T17:35:20"
+}

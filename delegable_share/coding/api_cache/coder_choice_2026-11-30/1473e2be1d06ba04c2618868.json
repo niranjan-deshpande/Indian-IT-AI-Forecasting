@@ -1,0 +1,24 @@
+{
+ "key": "1473e2be1d06ba04c2618868",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26056",
+  "reasoning": "This is a bug report in a large C monitoring server. The developer must reproduce a multi-step autoregistration, unlink, and agent-restart sequence, then trace the template-copy code path through DB transaction handling to find why the failed-transaction query leads to 'cannot link template(s) (null)'. The fix and a regression check add more time. The bug median of 135 min is the closest record, and this root-cause hunt in a complex server codebase pushes it higher. The biggest risk to the estimate is that the failed-transaction root cause sits deep in the DB layer and takes several times longer to trace.",
+  "estimate_min": 180,
+  "low_min": 75,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"ZBX-26056\", \"reasoning\": \"This is a bug report in a large C monitoring server. The developer must reproduce a multi-step autoregistration, unlink, and agent-restart sequence, then trace the template-copy code path through DB transaction handling to find why the failed-transaction query leads to 'cannot link template(s) (null)'. The fix and a regression check add more time. The bug median of 135 min is the closest record, and this root-cause hunt in a complex server codebase pushes it higher. The biggest risk to the estimate is that the failed-transaction root cause sits deep in the DB layer and takes several times longer to trace.\", \"estimate_min\": 180, \"low_min\": 75, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.0003579,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-qOx07XleMoBtTJ6LscID",
+ "cost_estimated": false,
+ "prompt_tokens": 1584,
+ "completion_tokens": 399,
+ "reasoning_tokens": 157,
+ "time": "2026-11-30T17:35:11"
+}

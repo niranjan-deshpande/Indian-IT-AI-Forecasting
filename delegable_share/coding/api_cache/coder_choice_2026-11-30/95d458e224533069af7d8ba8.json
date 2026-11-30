@@ -1,0 +1,24 @@
+{
+ "key": "95d458e224533069af7d8ba8",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-2596",
+  "reasoning": "This is a bug report: an error message appears after authorizing an LMIS form even though the action succeeds. The developer must reproduce it, trace the authorization flow and the error-handling path (likely a frontend or API response issue), fix it, and verify. The most likely cause of a multi-fold overrun is that the error stems from a backend race or a cloned-issue dependency that needs coordination across modules. Typical bug resolution in such trackers is around 2 hours, so I estimate about 135 minutes.",
+  "estimate_min": 135,
+  "low_min": 60,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"OLMIS-2596\", \"reasoning\": \"This is a bug report: an error message appears after authorizing an LMIS form even though the action succeeds. The developer must reproduce it, trace the authorization flow and the error-handling path (likely a frontend or API response issue), fix it, and verify. The most likely cause of a multi-fold overrun is that the error stems from a backend race or a cloned-issue dependency that needs coordination across modules. Typical bug resolution in such trackers is around 2 hours, so I estimate about 135 minutes.\", \"estimate_min\": 135, \"low_min\": 60, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.000219,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-PkIurvdvJWnmdqiIrpYV",
+ "cost_estimated": false,
+ "prompt_tokens": 1130,
+ "completion_tokens": 212,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

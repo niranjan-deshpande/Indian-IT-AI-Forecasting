@@ -1,0 +1,24 @@
+{
+ "key": "9d13fd03ceb484540fcc0eab",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-567",
+  "reasoning": "The developer needs to check the AWS EC2 instance status, inspect server logs and running services, and restore the demo site before verifying it is back online. It could take several times longer if the outage stems from a broken deployment, corrupted state, or infrastructure misconfiguration requiring a full environment rebuild rather than a simple restart.",
+  "estimate_min": 60,
+  "low_min": 15,
+  "high_min": 360
+ },
+ "content": "{\n  \"item_id\": \"FOLIO-567\",\n  \"reasoning\": \"The developer needs to check the AWS EC2 instance status, inspect server logs and running services, and restore the demo site before verifying it is back online. It could take several times longer if the outage stems from a broken deployment, corrupted state, or infrastructure misconfiguration requiring a full environment rebuild rather than a simple restart.\",\n  \"estimate_min\": 60,\n  \"low_min\": 15,\n  \"high_min\": 360\n}",
+ "problems": [],
+ "usd": 0.0099255,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078220-XF4gqNhHVNry5Ji7XhYC",
+ "cost_estimated": false,
+ "prompt_tokens": 987,
+ "completion_tokens": 1126,
+ "reasoning_tokens": 1002,
+ "time": "2026-11-30T17:37:07"
+}

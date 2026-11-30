@@ -1,0 +1,24 @@
+{
+ "key": "d679928e0605fa6291c57600",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_16",
+  "reasoning": "The analyst pulls Airbnb's revenue and Gross Booking Value for FY2022-2024 from the 10-Ks or earnings releases, which means finding about six numbers. They divide revenue by GBV for each year and write a one-sentence comment on the trend. This is quick lookup work, though finding GBV in the filings takes a little time. The thing most likely to make it take several times longer is a mismatch between sources, such as GBV restated or defined differently across filings, or confusion over which revenue and GBV figures to use, which would force extra checking.",
+  "estimate_min": 15,
+  "low_min": 7,
+  "high_min": 45
+ },
+ "content": "{\"item_id\": \"vals_16\", \"reasoning\": \"The analyst pulls Airbnb's revenue and Gross Booking Value for FY2022-2024 from the 10-Ks or earnings releases, which means finding about six numbers. They divide revenue by GBV for each year and write a one-sentence comment on the trend. This is quick lookup work, though finding GBV in the filings takes a little time. The thing most likely to make it take several times longer is a mismatch between sources, such as GBV restated or defined differently across filings, or confusion over which revenue and GBV figures to use, which would force extra checking.\", \"estimate_min\": 15, \"low_min\": 7, \"high_min\": 45}",
+ "problems": [],
+ "usd": 0.004378,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078356-KDYfZVQcbU1kgcVbJvTS",
+ "cost_estimated": false,
+ "prompt_tokens": 1059,
+ "completion_tokens": 226,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:39:18"
+}

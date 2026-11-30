@@ -1,0 +1,24 @@
+{
+ "key": "79f8feea5d06b83628b4481e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24708",
+  "reasoning": "This is a UI bug in Zabbix's Graph widget where hover tooltip rendering has a broken background and mixed text, so the developer needs to reproduce it, locate the hover/SVG/CSS rendering logic, apply a fix, and verify it in relevant themes. The most likely thing to make it take much longer is that the root cause lies in shared graph-rendering code or a browser/theme-specific layout issue rather than a simple local CSS rule.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"ZBX-24708\", \"reasoning\": \"This is a UI bug in Zabbix's Graph widget where hover tooltip rendering has a broken background and mixed text, so the developer needs to reproduce it, locate the hover/SVG/CSS rendering logic, apply a fix, and verify it in relevant themes. The most likely thing to make it take much longer is that the root cause lies in shared graph-rendering code or a browser/theme-specific layout issue rather than a simple local CSS rule.\", \"estimate_min\": 180, \"low_min\": 45, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.00082614,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Together",
+ "generation_id": "gen-1796078114-ViY1Mh0RzXfPjFrreaHI",
+ "cost_estimated": false,
+ "prompt_tokens": 893,
+ "completion_tokens": 622,
+ "reasoning_tokens": 490,
+ "time": "2026-11-30T17:35:16"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "1eefc320354eca70a78fdab8",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "BAM-658",
+  "reasoning": "The developer needs to locate the backend endpoint or frontend component populating the project creation dropdown, update its sorting to be case-insensitive alphabetical, and add or update tests to verify the ordering. This could take several times longer if the dropdown relies on a shared, cached, or paginated project service where changing the sort order affects other callers or requires extensive integration testing.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 240
+ },
+ "content": "{\n  \"item_id\": \"BAM-658\",\n  \"reasoning\": \"The developer needs to locate the backend endpoint or frontend component populating the project creation dropdown, update its sorting to be case-insensitive alphabetical, and add or update tests to verify the ordering. This could take several times longer if the dropdown relies on a shared, cached, or paginated project service where changing the sort order affects other callers or requires extensive integration testing.\",\n  \"estimate_min\": 60,\n  \"low_min\": 20,\n  \"high_min\": 240\n}",
+ "problems": [],
+ "usd": 0.009729,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078105-2c4M5jO0r0jlsYWblQMp",
+ "cost_estimated": false,
+ "prompt_tokens": 921,
+ "completion_tokens": 1113,
+ "reasoning_tokens": 982,
+ "time": "2026-11-30T17:35:12"
+}

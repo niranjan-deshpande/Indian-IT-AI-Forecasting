@@ -1,0 +1,24 @@
+{
+ "key": "d71a6b73eb4a394f913a9825",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MAGNOLIA-6741",
+  "reasoning": "This is a backport of a bug fix for light module descriptor cleanup in Magnolia CMS. The developer needs to port the existing fix to 5.4.x, adapt tests, and verify that removing a light module directory no longer leaves the config node or that it is cleaned up as intended. The main risk is branch divergence or subtle lifecycle/dependency side effects in 5.4.x that make the backport require broader changes.",
+  "estimate_min": 120,
+  "low_min": 45,
+  "high_min": 360
+ },
+ "content": "{\"item_id\": \"MAGNOLIA-6741\", \"reasoning\": \"This is a backport of a bug fix for light module descriptor cleanup in Magnolia CMS. The developer needs to port the existing fix to 5.4.x, adapt tests, and verify that removing a light module directory no longer leaves the config node or that it is cleaned up as intended. The main risk is branch divergence or subtle lifecycle/dependency side effects in 5.4.x that make the backport require broader changes.\", \"estimate_min\": 120, \"low_min\": 45, \"high_min\": 360}",
+ "problems": [],
+ "usd": 0.002083146,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Cohere",
+ "generation_id": "gen-1796078127-WxmNwiNsa7sxWvEiMimA",
+ "cost_estimated": false,
+ "prompt_tokens": 962,
+ "completion_tokens": 3021,
+ "reasoning_tokens": 2891,
+ "time": "2026-11-30T17:35:42"
+}

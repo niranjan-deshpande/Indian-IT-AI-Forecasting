@@ -1,0 +1,24 @@
+{
+ "key": "cedfae47829f267be742268e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CRUC-6315",
+  "reasoning": "The main risk is that config persistence has platform-specific or recovery constraints that complicate an atomic-write fix. The developer must locate the shutdown write path, preserve the previous config on write failure, and test disk-full and normal-write behavior.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 780
+ },
+ "content": "{\"item_id\":\"CRUC-6315\",\"reasoning\":\"The main risk is that config persistence has platform-specific or recovery constraints that complicate an atomic-write fix. The developer must locate the shutdown write path, preserve the previous config on write failure, and test disk-full and normal-write behavior.\",\"estimate_min\":180,\"low_min\":45,\"high_min\":780}",
+ "problems": [],
+ "usd": 0.001565,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-gif8JvL3DYnEovAWvz5y",
+ "cost_estimated": false,
+ "prompt_tokens": 800,
+ "completion_tokens": 153,
+ "reasoning_tokens": 69,
+ "time": "2026-11-30T17:35:09"
+}

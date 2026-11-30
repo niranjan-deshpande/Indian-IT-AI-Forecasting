@@ -1,0 +1,24 @@
+{
+ "key": "b5846052a7bfa305b1151752",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-5064",
+  "reasoning": "This is a frontend authorization/error-state bug with a clear but intermittent reproduction involving multiple users and server sync, so the developer must reproduce the spinner hang, trace the loading-state handling, implement a fix, and verify the error message reliably hides the spinner. The main overrun risk is that the issue is a race condition or authorization-flow bug that is difficult to reproduce consistently, which could require much deeper investigation than the visible steps suggest.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"OLMIS-5064\",\"reasoning\":\"This is a frontend authorization/error-state bug with a clear but intermittent reproduction involving multiple users and server sync, so the developer must reproduce the spinner hang, trace the loading-state handling, implement a fix, and verify the error message reliably hides the spinner. The main overrun risk is that the issue is a race condition or authorization-flow bug that is difficult to reproduce consistently, which could require much deeper investigation than the visible steps suggest.\",\"estimate_min\":180,\"low_min\":60,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.00076674,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Together",
+ "generation_id": "gen-1796078110-Zn2vH8KvObYZDaTyDYY0",
+ "cost_estimated": false,
+ "prompt_tokens": 943,
+ "completion_tokens": 560,
+ "reasoning_tokens": 440,
+ "time": "2026-11-30T17:35:11"
+}

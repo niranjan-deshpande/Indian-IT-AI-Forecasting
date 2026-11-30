@@ -1,0 +1,24 @@
+{
+ "key": "e81f1690dfcc4df30cb48884",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "qemu-startup",
+  "reasoning": "The work is a short command-line job: pick the right qemu-system invocation for the ISO, expose the serial console over telnet on port 6665 (for example with a chardev telnet server and backgrounding), then confirm the login prompt appears. The biggest risk that could make it take several times longer is an unexpected environment problem, such as qemu being missing, no KVM access, or the guest's console not reaching the telnet port, which would need debugging. Otherwise it is roughly 15-20 minutes of setup, checking, and a quick verification, with boot waiting not counted.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60
+ },
+ "content": "{\"item_id\": \"qemu-startup\", \"reasoning\": \"The work is a short command-line job: pick the right qemu-system invocation for the ISO, expose the serial console over telnet on port 6665 (for example with a chardev telnet server and backgrounding), then confirm the login prompt appears. The biggest risk that could make it take several times longer is an unexpected environment problem, such as qemu being missing, no KVM access, or the guest's console not reaching the telnet port, which would need debugging. Otherwise it is roughly 15-20 minutes of setup, checking, and a quick verification, with boot waiting not counted.\", \"estimate_min\": 20, \"low_min\": 8, \"high_min\": 60}",
+ "problems": [],
+ "usd": 0.0003223,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078121-b8B0twxa9npVeQyWr1SP",
+ "cost_estimated": false,
+ "prompt_tokens": 1048,
+ "completion_tokens": 435,
+ "reasoning_tokens": 204,
+ "time": "2026-11-30T17:35:23"
+}

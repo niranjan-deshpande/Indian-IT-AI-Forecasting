@@ -1,0 +1,24 @@
+{
+ "key": "af218e34c1c108568f739114",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "A developer on the OpenLMIS project must add configurable FTP and local-folder transfer properties tied to facilities, which means backend model and persistence changes, API endpoints, validation, and likely a UI or upload mechanism, plus tests. This resembles a new feature story in a tracker, so I start near the new-feature median of about 6 hours but trim somewhat since the scope is a bounded set of fields. The main risk is that the 'FTP details upload' mechanism and the interaction with existing supply line and facility code logic expand the work considerably. Biggest driver of a longer time: the upload/import path and its validation and test coverage across FTP and local variants.",
+  "estimate_min": 300,
+  "low_min": 150,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"OLMIS-829\", \"reasoning\": \"A developer on the OpenLMIS project must add configurable FTP and local-folder transfer properties tied to facilities, which means backend model and persistence changes, API endpoints, validation, and likely a UI or upload mechanism, plus tests. This resembles a new feature story in a tracker, so I start near the new-feature median of about 6 hours but trim somewhat since the scope is a bounded set of fields. The main risk is that the 'FTP details upload' mechanism and the interaction with existing supply line and facility code logic expand the work considerably. Biggest driver of a longer time: the upload/import path and its validation and test coverage across FTP and local variants.\", \"estimate_min\": 300, \"low_min\": 150, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.0002927,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-3W8dUWL7gV84QAzxIKCG",
+ "cost_estimated": false,
+ "prompt_tokens": 1612,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

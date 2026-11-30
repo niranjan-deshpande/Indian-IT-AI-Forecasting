@@ -1,0 +1,24 @@
+{
+ "key": "91e06fcf333d0c867ef5fe1d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-1128",
+  "reasoning": "This is a refactoring task in mod-feesfines. The $ref entries in the JSON schemas have to change from the symlink method to filenames, and raml-util has to move into the ramls directory. Along the way the RAML files, the submodule path and the build config need updating, and the module has to be built and tested. The edits are mechanical, but the work still means reading the FOLIO-573 and RMB docs and fixing any build or test breakage. That puts it close to the median for a 'task' in FOLIO. The thing most likely to make it take several times longer is breakage in the RMB code generation, or in the submodule and path changes, which can mean long debugging.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 480
+ },
+ "content": "{\"item_id\": \"FOLIO-1128\", \"reasoning\": \"This is a refactoring task in mod-feesfines. The $ref entries in the JSON schemas have to change from the symlink method to filenames, and raml-util has to move into the ramls directory. Along the way the RAML files, the submodule path and the build config need updating, and the module has to be built and tested. The edits are mechanical, but the work still means reading the FOLIO-573 and RMB docs and fixing any build or test breakage. That puts it close to the median for a 'task' in FOLIO. The thing most likely to make it take several times longer is breakage in the RMB code generation, or in the submodule and path changes, which can mean long debugging.\", \"estimate_min\": 120, \"low_min\": 40, \"high_min\": 480}",
+ "problems": [],
+ "usd": 0.004818,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078227-q91GqGv72U1UGDbbHP0C",
+ "cost_estimated": false,
+ "prompt_tokens": 1119,
+ "completion_tokens": 258,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:10"
+}

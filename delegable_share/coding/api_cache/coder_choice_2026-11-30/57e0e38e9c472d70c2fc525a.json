@@ -1,0 +1,24 @@
+{
+ "key": "57e0e38e9c472d70c2fc525a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "The worker must inspect the sample programs and run black-box tests with the interpreter to deduce the syntax, data model, arithmetic, and control-flow semantics of an unknown language, then implement and debug a Fibonacci program handling edge cases like n=0 and n=1. The main risk of taking several times longer is encountering cryptic or counterintuitive language semantics\u2014especially around loops, branching, or memory\u2014that are not clearly illustrated by the sample programs and require extensive trial-and-error to infer.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 210
+ },
+ "content": "{\"item_id\": \"metr_esolang__broccoli_fibonacci\", \"reasoning\": \"The worker must inspect the sample programs and run black-box tests with the interpreter to deduce the syntax, data model, arithmetic, and control-flow semantics of an unknown language, then implement and debug a Fibonacci program handling edge cases like n=0 and n=1. The main risk of taking several times longer is encountering cryptic or counterintuitive language semantics\u2014especially around loops, branching, or memory\u2014that are not clearly illustrated by the sample programs and require extensive trial-and-error to infer.\", \"estimate_min\": 60, \"low_min\": 20, \"high_min\": 210}",
+ "problems": [],
+ "usd": 0.0093285,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078238-Ek3kQzDKa3Qy8xDqE4qW",
+ "cost_estimated": false,
+ "prompt_tokens": 1064,
+ "completion_tokens": 1031,
+ "reasoning_tokens": 877,
+ "time": "2026-11-30T17:37:25"
+}

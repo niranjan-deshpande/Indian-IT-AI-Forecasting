@@ -1,0 +1,24 @@
+{
+ "key": "9d029ecdcc3d67ab88b0f1d4",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "This involves running the provided pytest suite, diagnosing failing ORM behavior, and editing the small library without touching tests. The main risk is a cascading core bug or many independent seeded errors that make the test failures interact and require deep tracing.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__orm_allbugs\", \"reasoning\": \"This involves running the provided pytest suite, diagnosing failing ORM behavior, and editing the small library without touching tests. The main risk is a cascading core bug or many independent seeded errors that make the test failures interact and require deep tracing.\", \"estimate_min\": 60, \"low_min\": 20, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.000798255,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "InferenceNet",
+ "generation_id": "gen-1796078118-APF647NWx9gjVT5jkp2u",
+ "cost_estimated": false,
+ "prompt_tokens": 785,
+ "completion_tokens": 1297,
+ "reasoning_tokens": 1203,
+ "time": "2026-11-30T17:35:27"
+}

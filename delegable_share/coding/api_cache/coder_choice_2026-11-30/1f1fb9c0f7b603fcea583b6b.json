@@ -1,0 +1,24 @@
+{
+ "key": "1f1fb9c0f7b603fcea583b6b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The worker must reproduce the xdist failure, inspect pytest's report serialization for longrepr objects, and add support for chained exceptions (e.g., ExceptionChainRepr) in both serialization and deserialization. The main risk is missing a serialization path or breaking the expected JSON schema, which would require extra debugging and test runs.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"pytest-dev__pytest-5787\", \"reasoning\": \"The worker must reproduce the xdist failure, inspect pytest's report serialization for longrepr objects, and add support for chained exceptions (e.g., ExceptionChainRepr) in both serialization and deserialization. The main risk is missing a serialization path or breaking the expected JSON schema, which would require extra debugging and test runs.\", \"estimate_min\": 90, \"low_min\": 30, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.024438696,
+ "tries": 3,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Cohere",
+ "generation_id": "gen-1796078230-twQEgXIZUVP2HDfC6h3g",
+ "cost_estimated": false,
+ "prompt_tokens": 1808,
+ "completion_tokens": 7026,
+ "reasoning_tokens": 6913,
+ "time": "2026-11-30T17:37:39"
+}

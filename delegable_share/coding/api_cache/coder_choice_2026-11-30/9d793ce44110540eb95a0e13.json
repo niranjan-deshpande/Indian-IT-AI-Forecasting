@@ -1,0 +1,24 @@
+{
+ "key": "9d793ce44110540eb95a0e13",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "The developer must add a per-facility FTP/local-folder configuration: a data model and migration, a backend API to store and validate host, port, credentials and path, and tests tied to facility codes. The biggest risk to duration is the password handling and integration with the existing order-transfer code, which could add several hours. This sits near the median new-feature record, slightly above it for the multi-part scope.",
+  "estimate_min": 300,
+  "low_min": 150,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"OLMIS-829\", \"reasoning\": \"The developer must add a per-facility FTP/local-folder configuration: a data model and migration, a backend API to store and validate host, port, credentials and path, and tests tied to facility codes. The biggest risk to duration is the password handling and integration with the existing order-transfer code, which could add several hours. This sits near the median new-feature record, slightly above it for the multi-part scope.\", \"estimate_min\": 300, \"low_min\": 150, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.0003197,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-hgKrAiaURI9coLZIQsIl",
+ "cost_estimated": false,
+ "prompt_tokens": 1612,
+ "completion_tokens": 317,
+ "reasoning_tokens": 146,
+ "time": "2026-11-30T17:35:07"
+}

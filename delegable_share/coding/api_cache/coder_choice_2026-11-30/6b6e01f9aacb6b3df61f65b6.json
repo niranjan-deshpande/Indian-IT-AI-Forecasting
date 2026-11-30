@@ -1,0 +1,24 @@
+{
+ "key": "6b6e01f9aacb6b3df61f65b6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "The main risk is that the crash is a subtle heap-corruption bug in the run-length-compressed free-space sweeping, which can take hours to localise with gdb, assertions, and heap checks before the cause is clear. Otherwise the work is building the compiler from HACKING.adoc, reproducing the bootstrap crash, tracing it to the sweeper's free-space bookkeeping, patching it, rebuilding, and running the basic testsuite. This is closer to a hard bug in an unfamiliar large codebase than to a typical tracker bug, so I put the median well above the bug median.",
+  "estimate_min": 150,
+  "low_min": 50,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"fix-ocaml-gc\", \"reasoning\": \"The main risk is that the crash is a subtle heap-corruption bug in the run-length-compressed free-space sweeping, which can take hours to localise with gdb, assertions, and heap checks before the cause is clear. Otherwise the work is building the compiler from HACKING.adoc, reproducing the bootstrap crash, tracing it to the sweeper's free-space bookkeeping, patching it, rebuilding, and running the basic testsuite. This is closer to a hard bug in an unfamiliar large codebase than to a typical tracker bug, so I put the median well above the bug median.\", \"estimate_min\": 150, \"low_min\": 50, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0003169,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078120-Npa94TpiaY5uQrPet5Kn",
+ "cost_estimated": false,
+ "prompt_tokens": 1104,
+ "completion_tokens": 413,
+ "reasoning_tokens": 168,
+ "time": "2026-11-30T17:35:23"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "8be9364c37dc7a7557939579",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-4220",
+  "reasoning": "This is a bug in an LDAP-to-JIRA-to-FishEye sync path where forced lowercase usernames break group association for mixed-case LDAP users. The developer must reproduce a multi-system directory setup, trace where username case normalization diverges from group membership lookup, fix it, and verify across the sync and login flows. The bug median of 135 minutes fits a moderately involved cross-system auth issue, so I estimate about 150 minutes. The main risk is that the case-handling bug spans several components and the reproduction environment is slow to set up, which could push the time several times higher.",
+  "estimate_min": 150,
+  "low_min": 70,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"FE-4220\", \"reasoning\": \"This is a bug in an LDAP-to-JIRA-to-FishEye sync path where forced lowercase usernames break group association for mixed-case LDAP users. The developer must reproduce a multi-system directory setup, trace where username case normalization diverges from group membership lookup, fix it, and verify across the sync and login flows. The bug median of 135 minutes fits a moderately involved cross-system auth issue, so I estimate about 150 minutes. The main risk is that the case-handling bug spans several components and the reproduction environment is slow to set up, which could push the time several times higher.\", \"estimate_min\": 150, \"low_min\": 70, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0003129,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078079-XHqHNCnmybSpYaFpqGZ6",
+ "cost_estimated": false,
+ "prompt_tokens": 1144,
+ "completion_tokens": 397,
+ "reasoning_tokens": 159,
+ "time": "2026-11-30T17:34:42"
+}

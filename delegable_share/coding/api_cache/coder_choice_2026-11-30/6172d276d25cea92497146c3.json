@@ -1,0 +1,24 @@
+{
+ "key": "6172d276d25cea92497146c3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "The main risk is preserving stratification and reproducibility across existing cases while changing the shuffle logic. The worker needs to reproduce the issue, correct the per-class randomization, and add and run regression tests for shuffled and unshuffled splits.",
+  "estimate_min": 150,
+  "low_min": 45,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"scikit-learn__scikit-learn-13124\",\"reasoning\":\"The main risk is preserving stratification and reproducibility across existing cases while changing the shuffle logic. The worker needs to reproduce the issue, correct the per-class randomization, and add and run regression tests for shuffled and unshuffled splits.\",\"estimate_min\":150,\"low_min\":45,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.005258,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078325-LWMUIwzE3tWhZqxnrGrY",
+ "cost_estimated": false,
+ "prompt_tokens": 3343,
+ "completion_tokens": 216,
+ "reasoning_tokens": 124,
+ "time": "2026-11-30T17:38:50"
+}

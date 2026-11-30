@@ -1,0 +1,24 @@
+{
+ "key": "098f2f7d3415503a040a991c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "The main risk is that PSK identity handling crosses permission boundaries and multiple configuration paths, requiring a broader fix than a single validation check. The developer must reproduce the proxy disconnection, prevent conflicting key updates without exposing restricted information, and test both agent and proxy behavior.",
+  "estimate_min": 360,
+  "low_min": 75,
+  "high_min": 1500
+ },
+ "content": "{\"item_id\":\"ZBX-24500\",\"reasoning\":\"The main risk is that PSK identity handling crosses permission boundaries and multiple configuration paths, requiring a broader fix than a single validation check. The developer must reproduce the proxy disconnection, prevent conflicting key updates without exposing restricted information, and test both agent and proxy behavior.\",\"estimate_min\":360,\"low_min\":75,\"high_min\":1500}",
+ "problems": [],
+ "usd": 0.00184,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-0dodE9zkfDsPKkWnFVjw",
+ "cost_estimated": false,
+ "prompt_tokens": 910,
+ "completion_tokens": 186,
+ "reasoning_tokens": 95,
+ "time": "2026-11-30T17:35:09"
+}

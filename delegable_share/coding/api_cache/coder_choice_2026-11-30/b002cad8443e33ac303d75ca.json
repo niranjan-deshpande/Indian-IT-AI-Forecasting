@@ -1,0 +1,24 @@
+{
+ "key": "b002cad8443e33ac303d75ca",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-2596",
+  "reasoning": "The developer needs to reproduce the LMIS form authorization flow, trace why a success state is followed by an error message (likely a failing post-authorization call, UI promise handling, or backend side effect), implement a fix, and add tests. The main risk of taking several times longer is if the error stems from an intermittent race condition or an environment-specific data state that is difficult to reproduce.",
+  "estimate_min": 135,
+  "low_min": 25,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"OLMIS-2596\", \"reasoning\": \"The developer needs to reproduce the LMIS form authorization flow, trace why a success state is followed by an error message (likely a failing post-authorization call, UI promise handling, or backend side effect), implement a fix, and add tests. The main risk of taking several times longer is if the error stems from an intermittent race condition or an environment-specific data state that is difficult to reproduce.\", \"estimate_min\": 135, \"low_min\": 25, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.0085545,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078112-BB6LMjtSE7hHYR9I0xW3",
+ "cost_estimated": false,
+ "prompt_tokens": 973,
+ "completion_tokens": 946,
+ "reasoning_tokens": 815,
+ "time": "2026-11-30T17:35:18"
+}

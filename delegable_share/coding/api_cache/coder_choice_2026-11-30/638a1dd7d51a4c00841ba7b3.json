@@ -1,0 +1,24 @@
+{
+ "key": "638a1dd7d51a4c00841ba7b3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "The worker must probe a black-box endpoint with integer lists via curl and work out which of several candidate functions matches the outputs, then submit one letter. The main risk that could make this take several times longer is a subtle predicate (e.g., a property that only shows up on specific lengths, orderings, or value ranges) that forces many rounds of targeted queries to separate similar candidates. Otherwise, a few dozen queries and some reasoning should suffice, so I estimate about 20 minutes.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60
+ },
+ "content": "{\"item_id\":\"metr_hypothesis_testing__mystery_function_6\",\"reasoning\":\"The worker must probe a black-box endpoint with integer lists via curl and work out which of several candidate functions matches the outputs, then submit one letter. The main risk that could make this take several times longer is a subtle predicate (e.g., a property that only shows up on specific lengths, orderings, or value ranges) that forces many rounds of targeted queries to separate similar candidates. Otherwise, a few dozen queries and some reasoning should suffice, so I estimate about 20 minutes.\",\"estimate_min\":20,\"low_min\":8,\"high_min\":60}",
+ "problems": [],
+ "usd": 0.0003047,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078110-gkqtVBjv5Z6ANwLcKrHS",
+ "cost_estimated": false,
+ "prompt_tokens": 1232,
+ "completion_tokens": 363,
+ "reasoning_tokens": 139,
+ "time": "2026-11-30T17:35:12"
+}

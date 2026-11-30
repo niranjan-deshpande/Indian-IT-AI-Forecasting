@@ -1,0 +1,24 @@
+{
+ "key": "b06979e226ce65c3974da54e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "merge-diff-arc-agi-task",
+  "reasoning": "The worker must initialize a git repo, fetch two bundles into branches, merge them with conflict resolution, and then infer and implement a generalizable 2D-grid transformation in algo.py matching /app/examples.json and verify it. The one thing most likely to make this take several times longer is if the ARC-AGI-style pattern in examples.json is subtle or tricky to deduce and generalize without edge-case bugs.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 180
+ },
+ "content": "{\n  \"item_id\": \"merge-diff-arc-agi-task\",\n  \"reasoning\": \"The worker must initialize a git repo, fetch two bundles into branches, merge them with conflict resolution, and then infer and implement a generalizable 2D-grid transformation in algo.py matching /app/examples.json and verify it. The one thing most likely to make this take several times longer is if the ARC-AGI-style pattern in examples.json is subtle or tricky to deduce and generalize without edge-case bugs.\",\n  \"estimate_min\": 45,\n  \"low_min\": 15,\n  \"high_min\": 180\n}",
+ "problems": [],
+ "usd": 0.01038,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078338-ToDEnEtCXK88jCYYc1s3",
+ "cost_estimated": false,
+ "prompt_tokens": 1225,
+ "completion_tokens": 1139,
+ "reasoning_tokens": 987,
+ "time": "2026-11-30T17:39:06"
+}

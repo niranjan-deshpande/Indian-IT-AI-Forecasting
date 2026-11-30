@@ -1,0 +1,24 @@
+{
+ "key": "36659909fc34c2504aada46c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "BAM-658",
+  "reasoning": "The main overrun risk is that the dropdown gets its options from a shared or paginated query, so changing the order may require checking other callers. Otherwise, this is a small bug fix: find where the options are populated, apply case-insensitive alphabetical sorting, and verify the result with mixed-case project names.",
+  "estimate_min": 55,
+  "low_min": 20,
+  "high_min": 180
+ },
+ "content": "{\n  \"item_id\": \"BAM-658\",\n  \"reasoning\": \"The main overrun risk is that the dropdown gets its options from a shared or paginated query, so changing the order may require checking other callers. Otherwise, this is a small bug fix: find where the options are populated, apply case-insensitive alphabetical sorting, and verify the result with mixed-case project names.\",\n  \"estimate_min\": 55,\n  \"low_min\": 20,\n  \"high_min\": 180\n}",
+ "problems": [],
+ "usd": 0.002624,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-MwaIHd049GLw6lJpcxmX",
+ "cost_estimated": false,
+ "prompt_tokens": 747,
+ "completion_tokens": 113,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "a86eab32f0ac9b9fed22d8b2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-3300",
+  "reasoning": "Despite being filed as a bug, this requires studying and abstracting Git's include/exclude logic for reuse, integrating it into Mercurial slurping with special handling for copies and moves across the watched boundary, and adding slurp tests. The main risk of taking several times longer is if Mercurial's copy, move, and missing-ancestor semantics in FishEye's indexing model differ enough from Git's that the shared abstraction breaks down or uncovers subtle edge-case bugs.",
+  "estimate_min": 300,
+  "low_min": 90,
+  "high_min": 960
+ },
+ "content": "{\"item_id\": \"FE-3300\", \"reasoning\": \"Despite being filed as a bug, this requires studying and abstracting Git's include/exclude logic for reuse, integrating it into Mercurial slurping with special handling for copies and moves across the watched boundary, and adding slurp tests. The main risk of taking several times longer is if Mercurial's copy, move, and missing-ancestor semantics in FishEye's indexing model differ enough from Git's that the shared abstraction breaks down or uncovers subtle edge-case bugs.\", \"estimate_min\": 300, \"low_min\": 90, \"high_min\": 960}",
+ "problems": [],
+ "usd": 0.010491,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078105-r0HE3av5Q2gbHRzzRjnY",
+ "cost_estimated": false,
+ "prompt_tokens": 1009,
+ "completion_tokens": 1197,
+ "reasoning_tokens": 1048,
+ "time": "2026-11-30T17:35:13"
+}

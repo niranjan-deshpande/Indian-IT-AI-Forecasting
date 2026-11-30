@@ -1,0 +1,24 @@
+{
+ "key": "5b92bca17cca00f0e517e2ed",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "The supplied reproducer makes this a focused bug fix: trace why unstacking leaves conflicting `y` coordinates, correct the handling, and add a round-trip regression test. The main overrun risk is that the fix behaves differently for datasets mixing single- and multi-dimensional variables, requiring deeper investigation of MultiIndex coordinate handling.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 175
+ },
+ "content": "{\n  \"item_id\": \"pydata__xarray-4094\",\n  \"reasoning\": \"The supplied reproducer makes this a focused bug fix: trace why unstacking leaves conflicting `y` coordinates, correct the handling, and add a round-trip regression test. The main overrun risk is that the fix behaves differently for datasets mixing single- and multi-dimensional variables, requiring deeper investigation of MultiIndex coordinate handling.\",\n  \"estimate_min\": 60,\n  \"low_min\": 20,\n  \"high_min\": 175\n}",
+ "problems": [],
+ "usd": 0.0044035,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078327-Q4YEKpwh5fVjgPCkHcX3",
+ "cost_estimated": false,
+ "prompt_tokens": 1286,
+ "completion_tokens": 119,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:50"
+}

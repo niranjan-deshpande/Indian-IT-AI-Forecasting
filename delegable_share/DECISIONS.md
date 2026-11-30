@@ -14,6 +14,23 @@ Changes to `SPEC.md` (v2) agreed since it was written, and the record of what wa
 - **Page build.** `build_page.py` needs all four run names (`pilot_v4c bpo_v1 comp_v1 more_v1`);
   with fewer it stops on unknown tokens in `page_text.md`.
 
+## 2026-11-30 — Coder-choice trial: six API models on 70 validation items (rough first look)
+
+User's candidates: GPT-6.2 Sol, GPT-6.1 Terra, Claude Sonnet 5.5, Claude Haiku 5.5, DeepSeek V4.1
+Flash, Gemini 4 Hydrogen. Prompt version E, one item per call, the 70-item validation sub-sample,
+plus a repeat call on 20 items. Measures fixed beforehand in `calibration/coder_choice/PLAN.md`;
+results in `calibration/coder_choice/RESULTS.md`. Cost $2.10. Not yet a decision on the models.
+
+- All 540 calls returned valid answers (DeepSeek needed 3 re-samples).
+- No model or trio removes the level difference between kinds of work: spread across sources
+  is a factor of 2.2 to 2.6 for every coder (Jira issues ×0.26–0.49, SWE-bench ×2.0–4.7).
+- Sonnet 5.5, Sol 6.2 and Hydrogen are the most accurate (mean typical error ×2.40, ×2.41, ×2.56;
+  range coverage 58–63%) and the most stable (repeat calls a median factor of 1.00 apart).
+  Terra and DeepSeek run higher in level and err more (×2.96, ×2.73); Haiku's ranges are too
+  narrow (coverage 40%).
+- Sonnet 5.5 used no reasoning tokens and Sol 6.2 almost none, despite effort high/medium.
+  DeepSeek was served by ten different hosting providers across the 70 calls.
+
 ## 2026-11-30 — API coder harness (`scripts/coder.py`)
 
 Built and tested the harness every API coder will go through (IMPLEMENTATION_PLAN sections 5

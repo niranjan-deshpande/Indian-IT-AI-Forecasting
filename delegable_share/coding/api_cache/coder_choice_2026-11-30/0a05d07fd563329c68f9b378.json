@@ -1,0 +1,24 @@
+{
+ "key": "0a05d07fd563329c68f9b378",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-1128",
+  "reasoning": "This is a mechanical refactor in mod-feesfines: update JSON schema $refs from symlink-style references to filename references and move raml-util under the ramls directory, then run build/tests to confirm generated APIs still work. The main overrun risk is that relocating raml-util and updating references may touch more schemas, RAML files, or build/submodule configuration than the short description implies, causing repeated build failures.",
+  "estimate_min": 60,
+  "low_min": 20,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"FOLIO-1128\", \"reasoning\": \"This is a mechanical refactor in mod-feesfines: update JSON schema $refs from symlink-style references to filename references and move raml-util under the ramls directory, then run build/tests to confirm generated APIs still work. The main overrun risk is that relocating raml-util and updating references may touch more schemas, RAML files, or build/submodule configuration than the short description implies, causing repeated build failures.\", \"estimate_min\": 60, \"low_min\": 20, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.001859338,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "InferenceNet",
+ "generation_id": "gen-1796078111-K1AVdn7n0lDeGazbzinP",
+ "cost_estimated": false,
+ "prompt_tokens": 846,
+ "completion_tokens": 3055,
+ "reasoning_tokens": 2922,
+ "time": "2026-11-30T17:35:30"
+}

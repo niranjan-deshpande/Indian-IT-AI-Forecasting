@@ -1,0 +1,24 @@
+{
+ "key": "b21fbd40f50bae335a83960b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The bug is that xdist's report serialization (`_report_to_json`/`_from_json` in pytest's runner reports) drops the exception chain, so only the last exception is shown. A developer familiar with the codebase must find where the longrepr is serialized, recursively serialize and rebuild the chained `ExceptionChainRepr` entries, and add tests. The biggest risk making it take several times longer is getting the exact chain structure and hidden-test expectations right in the serialization format. Estimate is in line with a moderate pytest bug, between the maintainer-issue and general-bug records.",
+  "estimate_min": 90,
+  "low_min": 45,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"pytest-dev__pytest-5787\", \"reasoning\": \"The bug is that xdist's report serialization (`_report_to_json`/`_from_json` in pytest's runner reports) drops the exception chain, so only the last exception is shown. A developer familiar with the codebase must find where the longrepr is serialized, recursively serialize and rebuild the chained `ExceptionChainRepr` entries, and add tests. The biggest risk making it take several times longer is getting the exact chain structure and hidden-test expectations right in the serialization format. Estimate is in line with a moderate pytest bug, between the maintainer-issue and general-bug records.\", \"estimate_min\": 90, \"low_min\": 45, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0004843,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078127-PwETbfkWXjFMsEULvwtb",
+ "cost_estimated": false,
+ "prompt_tokens": 2248,
+ "completion_tokens": 519,
+ "reasoning_tokens": 273,
+ "time": "2026-11-30T17:35:30"
+}

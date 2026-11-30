@@ -1,0 +1,24 @@
+{
+ "key": "6368c86f0ed523edd78b7181",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "UIU-175",
+  "reasoning": "This is a small front-end change in the FOLIO ui-users Loans page: add an Item Status column that shows the item's status and remove the existing loan Status column. It needs locating the loans table component, adding a column formatter and translation key, updating column ordering and widths, and adjusting tests. The loan data likely already includes item status. The most likely cause of a much longer time is that item status isn't in the loan data from the API, or the design and sorting need extra work, plus review and test fixes.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 480
+ },
+ "content": "{\"item_id\":\"UIU-175\",\"reasoning\":\"This is a small front-end change in the FOLIO ui-users Loans page: add an Item Status column that shows the item's status and remove the existing loan Status column. It needs locating the loans table component, adding a column formatter and translation key, updating column ordering and widths, and adjusting tests. The loan data likely already includes item status. The most likely cause of a much longer time is that item status isn't in the loan data from the API, or the design and sorting need extra work, plus review and test fixes.\",\"estimate_min\":120,\"low_min\":35,\"high_min\":480}",
+ "problems": [],
+ "usd": 0.004204,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078228-mGneIpklnqb6ehxTRvVV",
+ "cost_estimated": false,
+ "prompt_tokens": 1122,
+ "completion_tokens": 196,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:10"
+}

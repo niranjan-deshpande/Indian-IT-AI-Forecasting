@@ -1,0 +1,24 @@
+{
+ "key": "2322b880fdd50979fe549183",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "UIU-175",
+  "reasoning": "This story involves locating the Loans table component(s) in ui-users, removing the Loan status column, adding the Item status column with appropriate i18n labels and formatting, and updating the corresponding UI tests. The main thing likely to make it take several times longer is if the item status data is missing from the existing API payload or if updating brittle UI and integration tests across loan views requires extensive debugging.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"UIU-175\", \"reasoning\": \"This story involves locating the Loans table component(s) in ui-users, removing the Loan status column, adding the Item status column with appropriate i18n labels and formatting, and updating the corresponding UI tests. The main thing likely to make it take several times longer is if the item status data is missing from the existing API payload or if updating brittle UI and integration tests across loan views requires extensive debugging.\", \"estimate_min\": 120, \"low_min\": 40, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0103455,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078231-k7LTpfMyLcgsZ8YSQzWO",
+ "cost_estimated": false,
+ "prompt_tokens": 967,
+ "completion_tokens": 1186,
+ "reasoning_tokens": 1053,
+ "time": "2026-11-30T17:37:18"
+}

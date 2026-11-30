@@ -1,0 +1,24 @@
+{
+ "key": "6c0a9fb072bc7c6dd07c676e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "The biggest risk of an overrun is that several test failures stem from interacting bugs in the ORM, making it hard to isolate each root cause. The worker needs to run the supplied tests, trace the failures into the library, patch the implementation, and verify that the full suite passes without changing the tests.",
+  "estimate_min": 50,
+  "low_min": 15,
+  "high_min": 180
+ },
+ "content": "{\n  \"item_id\": \"metr_debug_small_libs__orm_allbugs\",\n  \"reasoning\": \"The biggest risk of an overrun is that several test failures stem from interacting bugs in the ORM, making it hard to isolate each root cause. The worker needs to run the supplied tests, trace the failures into the library, patch the implementation, and verify that the full suite passes without changing the tests.\",\n  \"estimate_min\": 50,\n  \"low_min\": 15,\n  \"high_min\": 180\n}",
+ "problems": [],
+ "usd": 0.002654,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078195-ohd07ew9EYgiO3HjatV3",
+ "cost_estimated": false,
+ "prompt_tokens": 747,
+ "completion_tokens": 116,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:38"
+}

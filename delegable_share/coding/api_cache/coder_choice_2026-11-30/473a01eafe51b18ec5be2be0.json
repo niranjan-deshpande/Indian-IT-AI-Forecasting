@@ -1,0 +1,24 @@
+{
+ "key": "473a01eafe51b18ec5be2be0",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "The bug is that Zabbix's server-side PSK cache keys by identity, so two entities sharing an identity with different keys conflict. The fix probably means adding frontend validation (reject a PSK identity already used with a different key) or changing server-side handling. Reproducing it, finding where the PSK is validated in the frontend (the API for hosts and proxies), writing the check and testing it should take a few hours. The Zabbix tracker is also fairly slow, and the design may need discussion. The main risk is that the fix needs server-side or cross-component changes, or a design decision on how to handle the conflict, which would take several times longer.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 900
+ },
+ "content": "{\"item_id\":\"ZBX-24500\",\"reasoning\":\"The bug is that Zabbix's server-side PSK cache keys by identity, so two entities sharing an identity with different keys conflict. The fix probably means adding frontend validation (reject a PSK identity already used with a different key) or changing server-side handling. Reproducing it, finding where the PSK is validated in the frontend (the API for hosts and proxies), writing the check and testing it should take a few hours. The Zabbix tracker is also fairly slow, and the design may need discussion. The main risk is that the fix needs server-side or cross-component changes, or a design decision on how to handle the conflict, which would take several times longer.\",\"estimate_min\":180,\"low_min\":45,\"high_min\":900}",
+ "problems": [],
+ "usd": 0.005098,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-hhQWOSvIF8isLjX4u49R",
+ "cost_estimated": false,
+ "prompt_tokens": 1314,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "28159a4be355ba8a03da981f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-25824",
+  "reasoning": "The work involves reproducing the SNMP/proxy flapping scenario, tracing how unreachable poller scheduling bypasses discovery rule update intervals, patching the poller logic, and verifying the fix without regressing normal discovery. The main overrun risk is that the root cause is a deeper scheduler or regression from ZBX-22864 rather than a local condition, requiring broader changes and longer testing.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 1200
+ },
+ "content": "{\"item_id\": \"ZBX-25824\", \"reasoning\": \"The work involves reproducing the SNMP/proxy flapping scenario, tracing how unreachable poller scheduling bypasses discovery rule update intervals, patching the poller logic, and verifying the fix without regressing normal discovery. The main overrun risk is that the root cause is a deeper scheduler or regression from ZBX-22864 rather than a local condition, requiring broader changes and longer testing.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 1200}",
+ "problems": [],
+ "usd": 0.00212265,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078117-TQpKSEymIZcWhCvoJKS4",
+ "cost_estimated": false,
+ "prompt_tokens": 2668,
+ "completion_tokens": 2661,
+ "reasoning_tokens": 2543,
+ "time": "2026-11-30T17:35:28"
+}

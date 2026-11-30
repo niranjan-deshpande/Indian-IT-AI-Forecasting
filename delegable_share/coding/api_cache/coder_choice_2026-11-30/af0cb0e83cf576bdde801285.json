@@ -1,0 +1,24 @@
+{
+ "key": "af0cb0e83cf576bdde801285",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FE-4220",
+  "reasoning": "The work involves reproducing an LDAP/JIRA/FishEye sync scenario with mixed-case usernames and Force Lowercase Username enabled, then tracing and fixing how group memberships are normalized and matched during sync, plus testing the fix. The main risk is that reproducing the exact multi-system case-handling path or covering related sync code paths takes much longer.",
+  "estimate_min": 180,
+  "low_min": 60,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"FE-4220\", \"reasoning\": \"The work involves reproducing an LDAP/JIRA/FishEye sync scenario with mixed-case usernames and Force Lowercase Username enabled, then tracing and fixing how group memberships are normalized and matched during sync, plus testing the fix. The main risk is that reproducing the exact multi-system case-handling path or covering related sync code paths takes much longer.\", \"estimate_min\": 180, \"low_min\": 60, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.00135612,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "River",
+ "generation_id": "gen-1796078079-RG0n5pkRqOHJdhgUOB8h",
+ "cost_estimated": false,
+ "prompt_tokens": 853,
+ "completion_tokens": 2612,
+ "reasoning_tokens": 2502,
+ "time": "2026-11-30T17:34:56"
+}

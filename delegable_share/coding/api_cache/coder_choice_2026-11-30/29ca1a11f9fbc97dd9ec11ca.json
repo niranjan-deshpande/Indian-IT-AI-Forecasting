@@ -1,0 +1,24 @@
+{
+ "key": "29ca1a11f9fbc97dd9ec11ca",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_fibonacci",
+  "reasoning": "The worker has to infer an unknown esolang from sample programs and by experimenting with the interpreter, without reverse-engineering it. Then they write a loop-based Fibonacci program. The closest record is the self-contained technical exercises (median 25 min, long tail). The language is probably simple, but working out its semantics takes a while, and loops with multiple variables in an esoteric language need debugging. I estimate about 35 minutes. The thing most likely to make it take several times longer is an obscure language with no obvious way to hold state or loop, which would force a lot of trial and error.",
+  "estimate_min": 35,
+  "low_min": 10,
+  "high_min": 150
+ },
+ "content": "{\"item_id\": \"metr_esolang__broccoli_fibonacci\", \"reasoning\": \"The worker has to infer an unknown esolang from sample programs and by experimenting with the interpreter, without reverse-engineering it. Then they write a loop-based Fibonacci program. The closest record is the self-contained technical exercises (median 25 min, long tail). The language is probably simple, but working out its semantics takes a while, and loops with multiple variables in an esoteric language need debugging. I estimate about 35 minutes. The thing most likely to make it take several times longer is an obscure language with no obvious way to hold state or loop, which would force a lot of trial and error.\", \"estimate_min\": 35, \"low_min\": 10, \"high_min\": 150}",
+ "problems": [],
+ "usd": 0.00495,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078193-wPS4DeyX789ayjJHQt77",
+ "cost_estimated": false,
+ "prompt_tokens": 1250,
+ "completion_tokens": 245,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:36"
+}

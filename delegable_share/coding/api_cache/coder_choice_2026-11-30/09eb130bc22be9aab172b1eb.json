@@ -1,0 +1,24 @@
+{
+ "key": "09eb130bc22be9aab172b1eb",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CWD-1589",
+  "reasoning": "The fix is to extend the user picker's search in Crowd's group management so it also matches on display name or first/last name, in the same way as the User Browser search. That means finding the picker's backend action and its query (probably a search restriction built from username and email), adding a name clause, and adding or updating a test. The code is probably small, but finding the right code and checking it against a real directory could take longer. The thing most likely to make it take several times longer is that the picker's search goes through a different path, such as the REST or directory search API, which would need broader changes across directory implementations (internal, LDAP) or would not support name matching directly.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"CWD-1589\",\"reasoning\":\"The fix is to extend the user picker's search in Crowd's group management so it also matches on display name or first/last name, in the same way as the User Browser search. That means finding the picker's backend action and its query (probably a search restriction built from username and email), adding a name clause, and adding or updating a test. The code is probably small, but finding the right code and checking it against a real directory could take longer. The thing most likely to make it take several times longer is that the picker's search goes through a different path, such as the REST or directory search API, which would need broader changes across directory implementations (internal, LDAP) or would not support name matching directly.\",\"estimate_min\":120,\"low_min\":35,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.004616,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-uYWWBvXTvICEFPW1qx0X",
+ "cost_estimated": false,
+ "prompt_tokens": 1138,
+ "completion_tokens": 234,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

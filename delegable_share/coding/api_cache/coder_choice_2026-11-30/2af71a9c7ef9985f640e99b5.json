@@ -1,0 +1,24 @@
+{
+ "key": "2af71a9c7ef9985f640e99b5",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-4459",
+  "reasoning": "Reproduce the issue, trace how the Pick Pack List turns an unlotted item into two rows, and verify that the fix produces one row without changing the output for items with lots. The biggest overrun risk is that the extra row comes from shared fulfillment data rather than the report template, requiring a broader fix and regression checks.",
+  "estimate_min": 110,
+  "low_min": 35,
+  "high_min": 340
+ },
+ "content": "{\n  \"item_id\": \"OLMIS-4459\",\n  \"reasoning\": \"Reproduce the issue, trace how the Pick Pack List turns an unlotted item into two rows, and verify that the fix produces one row without changing the output for items with lots. The biggest overrun risk is that the extra row comes from shared fulfillment data rather than the report template, requiring a broader fix and regression checks.\",\n  \"estimate_min\": 110,\n  \"low_min\": 35,\n  \"high_min\": 340\n}",
+ "problems": [],
+ "usd": 0.002996,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078108-72balbBni8ZBCjQsbLoA",
+ "cost_estimated": false,
+ "prompt_tokens": 913,
+ "completion_tokens": 117,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:10"
+}

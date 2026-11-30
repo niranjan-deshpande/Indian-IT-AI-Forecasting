@@ -1,0 +1,24 @@
+{
+ "key": "f492797d67d58747f0fe866c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "The work is to load gpt-2-medium, extract hidden-state activations from a middle or last layer, fit a logistic regression on train.pkl, predict labels for the test set, and write them out. An experienced person needs a few minutes to inspect the pickles, some time to get feature extraction working on CPU or GPU, and a bit to check accuracy on a validation split. The most likely cause of a much longer time is slow CPU-only extraction, or data-format and environment problems with the transformers install. The 'easy' variant implies a simple dataset, so the score threshold should be reachable with little tuning.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 80
+ },
+ "content": "{\"item_id\": \"metr_sentiment_probe__easy\", \"reasoning\": \"The work is to load gpt-2-medium, extract hidden-state activations from a middle or last layer, fit a logistic regression on train.pkl, predict labels for the test set, and write them out. An experienced person needs a few minutes to inspect the pickles, some time to get feature extraction working on CPU or GPU, and a bit to check accuracy on a validation split. The most likely cause of a much longer time is slow CPU-only extraction, or data-format and environment problems with the transformers install. The 'easy' variant implies a simple dataset, so the score threshold should be reachable with little tuning.\", \"estimate_min\": 25, \"low_min\": 10, \"high_min\": 80}",
+ "problems": [],
+ "usd": 0.004924,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078233-0cHhePEoQemo09J60UMO",
+ "cost_estimated": false,
+ "prompt_tokens": 1222,
+ "completion_tokens": 248,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:16"
+}

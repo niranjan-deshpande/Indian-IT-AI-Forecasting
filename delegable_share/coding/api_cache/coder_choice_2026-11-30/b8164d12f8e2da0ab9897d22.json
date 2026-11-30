@@ -1,0 +1,24 @@
+{
+ "key": "b8164d12f8e2da0ab9897d22",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4779",
+  "reasoning": "Hidden dependencies on the content-types module could require broader changes and make the fix several times longer. The developer must adjust injection and conditional YAML registration, then verify builds and tests with and without the module.",
+  "estimate_min": 120,
+  "low_min": 30,
+  "high_min": 480
+ },
+ "content": "{\"item_id\":\"MGNLUI-4779\",\"reasoning\":\"Hidden dependencies on the content-types module could require broader changes and make the fix several times longer. The developer must adjust injection and conditional YAML registration, then verify builds and tests with and without the module.\",\"estimate_min\":120,\"low_min\":30,\"high_min\":480}",
+ "problems": [],
+ "usd": 0.00174,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078203-KAnQt0ZWbvO5yXbBTAek",
+ "cost_estimated": false,
+ "prompt_tokens": 790,
+ "completion_tokens": 190,
+ "reasoning_tokens": 112,
+ "time": "2026-11-30T17:36:47"
+}

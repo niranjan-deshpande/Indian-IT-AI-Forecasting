@@ -1,0 +1,24 @@
+{
+ "key": "eb18f10e7db0f4a23ff5696d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "merge-diff-arc-agi-task",
+  "reasoning": "The git portion (creating the repo, fetching two bundles into branches, merging and resolving conflicts) would take an experienced developer roughly 15-25 minutes. The larger part is inferring the 2D integer-grid transformation from the examples in /app/examples.json and writing a map function that matches hidden tests exactly; the main risk that could make this take several times longer is failing to find the underlying rule and having to iterate on hypotheses. That puts the total around an hour, with a wide upper tail.",
+  "estimate_min": 60,
+  "low_min": 25,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"merge-diff-arc-agi-task\", \"reasoning\": \"The git portion (creating the repo, fetching two bundles into branches, merging and resolving conflicts) would take an experienced developer roughly 15-25 minutes. The larger part is inferring the 2D integer-grid transformation from the examples in /app/examples.json and writing a map function that matches hidden tests exactly; the main risk that could make this take several times longer is failing to find the underlying rule and having to iterate on hypotheses. That puts the total around an hour, with a wide upper tail.\", \"estimate_min\": 60, \"low_min\": 25, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.000359,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078121-YmL9sAeHAj9cXnToP1gb",
+ "cost_estimated": false,
+ "prompt_tokens": 1500,
+ "completion_tokens": 418,
+ "reasoning_tokens": 202,
+ "time": "2026-11-30T17:35:24"
+}

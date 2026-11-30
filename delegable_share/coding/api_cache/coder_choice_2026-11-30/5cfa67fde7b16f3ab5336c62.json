@@ -1,0 +1,24 @@
+{
+ "key": "5cfa67fde7b16f3ab5336c62",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-451",
+  "reasoning": "The developer needs to update the systemd units to wait for Okapi readiness and use the actual deployment instance ID when undeploying, then verify the start/stop lifecycle. The biggest overrun risk is discovering that the instance ID cannot be recovered reliably across separate systemd start and stop invocations without changing the deployment helper.",
+  "estimate_min": 150,
+  "low_min": 45,
+  "high_min": 540
+ },
+ "content": "{\"item_id\":\"FOLIO-451\",\"reasoning\":\"The developer needs to update the systemd units to wait for Okapi readiness and use the actual deployment instance ID when undeploying, then verify the start/stop lifecycle. The biggest overrun risk is discovering that the instance ID cannot be recovered reliably across separate systemd start and stop invocations without changing the deployment helper.\",\"estimate_min\":150,\"low_min\":45,\"high_min\":540}",
+ "problems": [],
+ "usd": 0.00257,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078108-kdGgKbuks8QoVF26S2VF",
+ "cost_estimated": false,
+ "prompt_tokens": 785,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:10"
+}

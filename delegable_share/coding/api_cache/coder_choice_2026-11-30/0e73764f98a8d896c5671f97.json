@@ -1,0 +1,24 @@
+{
+ "key": "0e73764f98a8d896c5671f97",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-6085",
+  "reasoning": "A small bug in OpenLMIS notification digest templates: a message property or template has an escaped '\\\\n' where '\\n' is needed. The fix is probably a one-line change, but finding where the string is defined and how it's processed (e.g. properties files, Java string handling, Velocity/Thymeleaf templates) takes some time. Verifying it needs a local run or a test, and a PR also takes some time. The thing most likely to make it take several times longer is that the escaping happens in several layers (translation messages in a different repo, digest template, email vs. other channels), which would turn it into a multi-repo change with a hard-to-reproduce test setup.",
+  "estimate_min": 75,
+  "low_min": 25,
+  "high_min": 360
+ },
+ "content": "{\"item_id\": \"OLMIS-6085\", \"reasoning\": \"A small bug in OpenLMIS notification digest templates: a message property or template has an escaped '\\\\\\\\n' where '\\\\n' is needed. The fix is probably a one-line change, but finding where the string is defined and how it's processed (e.g. properties files, Java string handling, Velocity/Thymeleaf templates) takes some time. Verifying it needs a local run or a test, and a PR also takes some time. The thing most likely to make it take several times longer is that the escaping happens in several layers (translation messages in a different repo, digest template, email vs. other channels), which would turn it into a multi-repo change with a hard-to-reproduce test setup.\", \"estimate_min\": 75, \"low_min\": 25, \"high_min\": 360}",
+ "problems": [],
+ "usd": 0.004862,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-Vg3O0BsGptNb3w4ycXsO",
+ "cost_estimated": false,
+ "prompt_tokens": 1126,
+ "completion_tokens": 261,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:11"
+}

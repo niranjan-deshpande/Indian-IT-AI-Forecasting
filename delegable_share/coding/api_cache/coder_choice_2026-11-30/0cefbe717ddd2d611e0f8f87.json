@@ -1,0 +1,24 @@
+{
+ "key": "0cefbe717ddd2d611e0f8f87",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "Zabbix stores PSK identity/value pairs in a shared config cache, so the same identity with a different key from a host overwrites the proxy's key. The fix is probably a frontend validation in the host form that rejects a PSK identity already in use by another host or proxy with a different key, or a server-side check. The developer has to reproduce the bug, find the validation code in the PHP frontend (CHost/CProxy APIs), add the check, and test it. The main risk is that the fix needs a design decision, or has to be done in both frontend and server, which would multiply the time. Zabbix issue timings are around the bug median of 135 min, and this one is probably a bit above that because of cross-component checks.",
+  "estimate_min": 180,
+  "low_min": 40,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"ZBX-24500\", \"reasoning\": \"Zabbix stores PSK identity/value pairs in a shared config cache, so the same identity with a different key from a host overwrites the proxy's key. The fix is probably a frontend validation in the host form that rejects a PSK identity already in use by another host or proxy with a different key, or a server-side check. The developer has to reproduce the bug, find the validation code in the PHP frontend (CHost/CProxy APIs), add the check, and test it. The main risk is that the fix needs a design decision, or has to be done in both frontend and server, which would multiply the time. Zabbix issue timings are around the bug median of 135 min, and this one is probably a bit above that because of cross-component checks.\", \"estimate_min\": 180, \"low_min\": 40, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.005348,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078196-Z2i5oJ7wv1m4JK9kAJnT",
+ "cost_estimated": false,
+ "prompt_tokens": 1314,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:39"
+}

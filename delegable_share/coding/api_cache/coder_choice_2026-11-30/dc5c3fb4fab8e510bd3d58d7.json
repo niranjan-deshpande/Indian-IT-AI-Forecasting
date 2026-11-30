@@ -1,0 +1,24 @@
+{
+ "key": "dc5c3fb4fab8e510bd3d58d7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "django__django-11400",
+  "reasoning": "This is a small bug fix in django/contrib/admin/filters.py: the related-field list filters should fall back to the related model's Meta.ordering and pass ordering through to field.get_choices. The code change is only a few lines, but a developer must read the filter classes, confirm the ordering semantics, and check the admin filter tests. The main risk is that ordering edge cases across field types or test expectations take longer to pin down than the diff suggests. The closest record is a bug report (median 135 min), but this fix is much smaller than a typical tracker bug, so I put it lower. The item most likely to make it take several times longer is working out the correct ordering semantics and test expectations across related field types.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 150
+ },
+ "content": "{\"item_id\": \"django__django-11400\", \"reasoning\": \"This is a small bug fix in django/contrib/admin/filters.py: the related-field list filters should fall back to the related model's Meta.ordering and pass ordering through to field.get_choices. The code change is only a few lines, but a developer must read the filter classes, confirm the ordering semantics, and check the admin filter tests. The main risk is that ordering edge cases across field types or test expectations take longer to pin down than the diff suggests. The closest record is a bug report (median 135 min), but this fix is much smaller than a typical tracker bug, so I put it lower. The item most likely to make it take several times longer is working out the correct ordering semantics and test expectations across related field types.\", \"estimate_min\": 45, \"low_min\": 20, \"high_min\": 150}",
+ "problems": [],
+ "usd": 0.0003788,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078129-nXvDphrYL3ffWvlYv4QI",
+ "cost_estimated": false,
+ "prompt_tokens": 1293,
+ "completion_tokens": 499,
+ "reasoning_tokens": 232,
+ "time": "2026-11-30T17:35:32"
+}

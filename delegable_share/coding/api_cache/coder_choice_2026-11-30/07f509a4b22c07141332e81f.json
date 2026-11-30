@@ -1,0 +1,24 @@
+{
+ "key": "07f509a4b22c07141332e81f",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "multi-source-data-merger",
+  "reasoning": "This is a data-wrangling script: load JSON, CSV and Parquet, rename fields, normalize dates to YYYY-MM-DD, merge by user_id with priority, write Parquet, and build a conflict report. The work is routine, but the input data must be inspected first. Messy details such as mixed date formats, whitespace or case differences in emails, null values, duplicate ids and string-typed ids need handling and checking. The one thing most likely to make it take several times longer is hidden data messiness, such as many date formats or ambiguous conflict semantics, which would force repeated iteration against unknown tests. This sits near the median of the self-contained technical exercises, a bit higher because of the several formats and the checking.",
+  "estimate_min": 35,
+  "low_min": 15,
+  "high_min": 120
+ },
+ "content": "{\"item_id\": \"multi-source-data-merger\", \"reasoning\": \"This is a data-wrangling script: load JSON, CSV and Parquet, rename fields, normalize dates to YYYY-MM-DD, merge by user_id with priority, write Parquet, and build a conflict report. The work is routine, but the input data must be inspected first. Messy details such as mixed date formats, whitespace or case differences in emails, null values, duplicate ids and string-typed ids need handling and checking. The one thing most likely to make it take several times longer is hidden data messiness, such as many date formats or ambiguous conflict semantics, which would force repeated iteration against unknown tests. This sits near the median of the self-contained technical exercises, a bit higher because of the several formats and the checking.\", \"estimate_min\": 35, \"low_min\": 15, \"high_min\": 120}",
+ "problems": [],
+ "usd": 0.006054,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078321-ADoiUSgqzJlWXiA1LNKu",
+ "cost_estimated": false,
+ "prompt_tokens": 1617,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:43"
+}

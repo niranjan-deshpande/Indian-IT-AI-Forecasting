@@ -1,0 +1,24 @@
+{
+ "key": "30fbcc6a69d1d31c5fd38a8c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytorch-model-recovery",
+  "reasoning": "The worker must inspect a PyTorch state_dict and dataset, infer and implement the matching model, freeze all layers except output_layer, optimize only that layer to beat the original MSE, and export a TorchScript model whose state_dict differs only in output_layer. The main risk is that the state_dict is ambiguous about activations/padding or that TorchScript/state-dict compatibility requires repeated debugging, which could stretch the job well beyond a straightforward MLP case.",
+  "estimate_min": 75,
+  "low_min": 30,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"pytorch-model-recovery\", \"reasoning\": \"The worker must inspect a PyTorch state_dict and dataset, infer and implement the matching model, freeze all layers except output_layer, optimize only that layer to beat the original MSE, and export a TorchScript model whose state_dict differs only in output_layer. The main risk is that the state_dict is ambiguous about activations/padding or that TorchScript/state-dict compatibility requires repeated debugging, which could stretch the job well beyond a straightforward MLP case.\", \"estimate_min\": 75, \"low_min\": 30, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.00208747,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078195-tEgfp5DuUom31VT6osTW",
+ "cost_estimated": false,
+ "prompt_tokens": 1046,
+ "completion_tokens": 3081,
+ "reasoning_tokens": 2947,
+ "time": "2026-11-30T17:36:49"
+}

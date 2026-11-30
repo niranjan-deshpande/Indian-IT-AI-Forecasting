@@ -1,0 +1,24 @@
+{
+ "key": "1490ca1e43727313c5b4d4ba",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "The main risk is that the dataset format or model environment requires substantial debugging before usable features can be extracted. The worker must inspect the data, extract GPT-2 representations, fit and check a sentiment probe, and write predictions in the required format.",
+  "estimate_min": 120,
+  "low_min": 35,
+  "high_min": 420
+ },
+ "content": "{\"item_id\":\"metr_sentiment_probe__easy\",\"reasoning\":\"The main risk is that the dataset format or model environment requires substantial debugging before usable features can be extracted. The worker must inspect the data, extract GPT-2 representations, fit and check a sentiment probe, and write predictions in the required format.\",\"estimate_min\":120,\"low_min\":35,\"high_min\":420}",
+ "problems": [],
+ "usd": 0.001798,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078329-wiyk723UqfKPtFQpLmge",
+ "cost_estimated": false,
+ "prompt_tokens": 873,
+ "completion_tokens": 185,
+ "reasoning_tokens": 98,
+ "time": "2026-11-30T17:38:54"
+}

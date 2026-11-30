@@ -1,0 +1,24 @@
+{
+ "key": "7e205fd0cdf6ea5fdde2e2e6",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26256",
+  "reasoning": "This is a bug in Zabbix's scheduled reports: exact-date schedules never trigger report generation, while the weekly-without-dates case works. The developer must reproduce it with the web service setup, trace the scheduling and date-handling logic in the server/web code, fix it, and test the weekly and monthly exact-date cases. Bug medians in trackers are around 135 minutes, but this involves an unfamiliar scheduling path in a large codebase, so I put it above that. The biggest risk to the estimate is that the root cause sits in deep date or timezone logic, which could multiply the investigation time.",
+  "estimate_min": 180,
+  "low_min": 75,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"ZBX-26256\", \"reasoning\": \"This is a bug in Zabbix's scheduled reports: exact-date schedules never trigger report generation, while the weekly-without-dates case works. The developer must reproduce it with the web service setup, trace the scheduling and date-handling logic in the server/web code, fix it, and test the weekly and monthly exact-date cases. Bug medians in trackers are around 135 minutes, but this involves an unfamiliar scheduling path in a large codebase, so I put it above that. The biggest risk to the estimate is that the root cause sits in deep date or timezone logic, which could multiply the investigation time.\", \"estimate_min\": 180, \"low_min\": 75, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.0003341,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078109-wpuJLj2dKdjBJjOexobX",
+ "cost_estimated": false,
+ "prompt_tokens": 1326,
+ "completion_tokens": 403,
+ "reasoning_tokens": 158,
+ "time": "2026-11-30T17:35:12"
+}

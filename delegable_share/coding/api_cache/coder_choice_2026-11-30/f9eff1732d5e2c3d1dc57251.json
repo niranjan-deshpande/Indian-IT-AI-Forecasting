@@ -1,0 +1,24 @@
+{
+ "key": "f9eff1732d5e2c3d1dc57251",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "merge-diff-arc-agi-task",
+  "reasoning": "The work requires setting up a git repo, fetching two bundles into branches (possibly inspecting refs), merging and resolving conflicts, then inferring the grid transformation from /app/examples.json and implementing/checking map in algo.py. The main risk for a several-times-longer run is an ambiguous or complex ARC-style mapping in examples.json; secondary risk is bundle ref/conflict resolution issues.",
+  "estimate_min": 90,
+  "low_min": 25,
+  "high_min": 300
+ },
+ "content": "{\"item_id\":\"merge-diff-arc-agi-task\",\"reasoning\":\"The work requires setting up a git repo, fetching two bundles into branches (possibly inspecting refs), merging and resolving conflicts, then inferring the grid transformation from /app/examples.json and implementing/checking map in algo.py. The main risk for a several-times-longer run is an ambiguous or complex ARC-style mapping in examples.json; secondary risk is bundle ref/conflict resolution issues.\",\"estimate_min\":90,\"low_min\":25,\"high_min\":300}",
+ "problems": [],
+ "usd": 0.001488117,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078175-pdaqV7P3c4PSMqHEqaCF",
+ "cost_estimated": false,
+ "prompt_tokens": 1065,
+ "completion_tokens": 2566,
+ "reasoning_tokens": 2453,
+ "time": "2026-11-30T17:36:26"
+}

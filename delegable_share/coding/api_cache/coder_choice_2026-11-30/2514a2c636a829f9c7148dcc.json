@@ -1,0 +1,24 @@
+{
+ "key": "2514a2c636a829f9c7148dcc",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "The developer needs to run pytest, inspect the failing tests and the small ORM codebase, and diagnose and fix all bugs without modifying the test file. The main risk of taking several times longer is encountering multiple subtle or interconnected bugs (such as in SQL query generation, relationship handling, or state management) where fixing one test breaks others.",
+  "estimate_min": 40,
+  "low_min": 10,
+  "high_min": 150
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__orm_allbugs\", \"reasoning\": \"The developer needs to run pytest, inspect the failing tests and the small ORM codebase, and diagnose and fix all bugs without modifying the test file. The main risk of taking several times longer is encountering multiple subtle or interconnected bugs (such as in SQL query generation, relationship handling, or state management) where fixing one test breaks others.\", \"estimate_min\": 40, \"low_min\": 10, \"high_min\": 150}",
+ "problems": [],
+ "usd": 0.009354,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078204-RLsCX5r76OdknqKD2K9A",
+ "cost_estimated": false,
+ "prompt_tokens": 926,
+ "completion_tokens": 1062,
+ "reasoning_tokens": 940,
+ "time": "2026-11-30T17:36:51"
+}

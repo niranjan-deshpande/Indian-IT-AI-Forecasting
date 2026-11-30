@@ -1,0 +1,24 @@
+{
+ "key": "7ac4dd7e325518239203b9b2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "distribution-search",
+  "reasoning": "The main risk of a several-fold overrun is choosing an ill-conditioned parameterization that makes the numerical solver stall. A compact distribution with a few groups of equal probabilities keeps the search small; the remaining work is to save the array and verify its length, positivity, normalization, and both KL tolerances.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 90
+ },
+ "content": "{\n  \"item_id\": \"distribution-search\",\n  \"reasoning\": \"The main risk of a several-fold overrun is choosing an ill-conditioned parameterization that makes the numerical solver stall. A compact distribution with a few groups of equal probabilities keeps the search small; the remaining work is to save the array and verify its length, positivity, normalization, and both KL tolerances.\",\n  \"estimate_min\": 30,\n  \"low_min\": 12,\n  \"high_min\": 90\n}",
+ "problems": [],
+ "usd": 0.003008,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078322-MnfeBgVkh6hrZLMiItUk",
+ "cost_estimated": false,
+ "prompt_tokens": 959,
+ "completion_tokens": 109,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:44"
+}

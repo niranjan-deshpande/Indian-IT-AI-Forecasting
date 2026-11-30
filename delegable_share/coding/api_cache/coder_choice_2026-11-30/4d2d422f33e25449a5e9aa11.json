@@ -1,0 +1,24 @@
+{
+ "key": "4d2d422f33e25449a5e9aa11",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "django__django-16032",
+  "reasoning": "The main risk is a subtle interaction between annotation masks and subquery field selection that causes regressions elsewhere. The work involves tracing ORM query construction, fixing the selection clearing, and testing the supplied case and related combinations.",
+  "estimate_min": 180,
+  "low_min": 40,
+  "high_min": 600
+ },
+ "content": "{\"item_id\":\"django__django-16032\",\"reasoning\":\"The main risk is a subtle interaction between annotation masks and subquery field selection that causes regressions elsewhere. The work involves tracing ORM query construction, fixing the selection clearing, and testing the supplied case and related combinations.\",\"estimate_min\":180,\"low_min\":40,\"high_min\":600}",
+ "problems": [],
+ "usd": 0.001759,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078337-rfsv72e34fOpbly3uY4z",
+ "cost_estimated": false,
+ "prompt_tokens": 929,
+ "completion_tokens": 166,
+ "reasoning_tokens": 85,
+ "time": "2026-11-30T17:39:02"
+}

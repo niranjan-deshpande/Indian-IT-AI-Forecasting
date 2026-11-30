@@ -1,0 +1,24 @@
+{
+ "key": "1a85a2776b2c5d00d2803ece",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_esolang__broccoli_collatz",
+  "reasoning": "The worker must infer an unknown esolang ('broccoli') from sample programs without reverse-engineering the interpreter, then write a Collatz step counter. That needs experimenting to learn the semantics, including loops, conditionals, and parity and division, which may be awkward in an esoteric language. Once the language is understood, the program itself is short. The time goes mostly on inferring the language and debugging. The main risk is a language with very limited primitives, such as no direct modulo or division, which would make the parity test and halving laborious and could take several times longer than estimated. This sits near the upper-middle of the 'self-contained technical exercises' distribution (median 25, 90th percentile 330).",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 200
+ },
+ "content": "{\"item_id\": \"metr_esolang__broccoli_collatz\", \"reasoning\": \"The worker must infer an unknown esolang ('broccoli') from sample programs without reverse-engineering the interpreter, then write a Collatz step counter. That needs experimenting to learn the semantics, including loops, conditionals, and parity and division, which may be awkward in an esoteric language. Once the language is understood, the program itself is short. The time goes mostly on inferring the language and debugging. The main risk is a language with very limited primitives, such as no direct modulo or division, which would make the parity test and halving laborious and could take several times longer than estimated. This sits near the upper-middle of the 'self-contained technical exercises' distribution (median 25, 90th percentile 330).\", \"estimate_min\": 45, \"low_min\": 15, \"high_min\": 200}",
+ "problems": [],
+ "usd": 0.005234,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078229-fws8ql1qDPKJScLs9lob",
+ "cost_estimated": false,
+ "prompt_tokens": 1227,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:12"
+}

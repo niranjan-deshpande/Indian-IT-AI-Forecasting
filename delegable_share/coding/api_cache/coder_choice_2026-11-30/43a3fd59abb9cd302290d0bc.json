@@ -1,0 +1,24 @@
+{
+ "key": "43a3fd59abb9cd302290d0bc",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "vals_25",
+  "reasoning": "The work is a focused filing lookup and simple percentage calculation: find Microsoft's FY2024 10-K employee count, identify U.S. vs. international full-time employees (likely 106,000 outside the U.S. and 228,000 total), then compute 106,000 / 228,000. The main overrun risk is that the filing does not state the geographic split exactly where expected, forcing cross-checking with other filings or web sources.",
+  "estimate_min": 10,
+  "low_min": 5,
+  "high_min": 30
+ },
+ "content": "{\"item_id\": \"vals_25\", \"reasoning\": \"The work is a focused filing lookup and simple percentage calculation: find Microsoft's FY2024 10-K employee count, identify U.S. vs. international full-time employees (likely 106,000 outside the U.S. and 228,000 total), then compute 106,000 / 228,000. The main overrun risk is that the filing does not state the geographic split exactly where expected, forcing cross-checking with other filings or web sources.\", \"estimate_min\": 10, \"low_min\": 5, \"high_min\": 30}",
+ "problems": [],
+ "usd": 0.0010551,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Ionstream",
+ "generation_id": "gen-1796078266-cIrdSCtQAw3YuH2hJ58x",
+ "cost_estimated": false,
+ "prompt_tokens": 780,
+ "completion_tokens": 1449,
+ "reasoning_tokens": 1318,
+ "time": "2026-11-30T17:37:55"
+}

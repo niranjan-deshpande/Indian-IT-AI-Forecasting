@@ -1,0 +1,24 @@
+{
+ "key": "4d1b21802dc3eacdcae72a6b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "mailman",
+  "reasoning": "This involves configuring Mailman3 (mailman.cfg), creating a list with open subscription policy, integrating Postfix to route list addresses to Mailman, starting services, and verifying join/leave/post via local mailboxes. The main overrun risk is the Postfix\u2013Mailman integration (transport maps, LMTP/aliases, permissions) requiring several debugging cycles.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"mailman\", \"reasoning\": \"This involves configuring Mailman3 (mailman.cfg), creating a list with open subscription policy, integrating Postfix to route list addresses to Mailman, starting services, and verifying join/leave/post via local mailboxes. The main overrun risk is the Postfix\u2013Mailman integration (transport maps, LMTP/aliases, permissions) requiring several debugging cycles.\", \"estimate_min\": 90, \"low_min\": 30, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.00394139,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078186-W6Vqy9GDZ8XKj7jxstDF",
+ "cost_estimated": false,
+ "prompt_tokens": 944,
+ "completion_tokens": 5963,
+ "reasoning_tokens": 5853,
+ "time": "2026-11-30T17:36:52"
+}

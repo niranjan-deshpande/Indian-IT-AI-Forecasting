@@ -1,0 +1,24 @@
+{
+ "key": "14137dae6bd8745e99b9f713",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "multi-source-data-merger",
+  "reasoning": "The main risk of a several-fold overrun is inconsistent or malformed values across the source files, especially dates and missing fields. A data professional would inspect the inputs, implement schema mapping, priority merging and conflict reporting, then validate the output files and types.",
+  "estimate_min": 90,
+  "low_min": 35,
+  "high_min": 270
+ },
+ "content": "{\"item_id\":\"multi-source-data-merger\",\"reasoning\":\"The main risk of a several-fold overrun is inconsistent or malformed values across the source files, especially dates and missing fields. A data professional would inspect the inputs, implement schema mapping, priority merging and conflict reporting, then validate the output files and types.\",\"estimate_min\":90,\"low_min\":35,\"high_min\":270}",
+ "problems": [],
+ "usd": 0.002328,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078288-UgbXSWD29iwFalXKisZE",
+ "cost_estimated": false,
+ "prompt_tokens": 1131,
+ "completion_tokens": 183,
+ "reasoning_tokens": 95,
+ "time": "2026-11-30T17:38:12"
+}

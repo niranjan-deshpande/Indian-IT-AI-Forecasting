@@ -1,0 +1,24 @@
+{
+ "key": "f71098db2a33540d16040ffb",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "reasoning": "The worker queries a black box with integer pairs via curl and matches the outputs against a list of candidate functions. This takes a handful of queries, comparing results to the hypotheses, and then narrowing down to one. It's a quick exercise, probably 10-15 minutes including reading the candidates and choosing discriminating inputs. The main risk is that several candidates agree on most inputs, or the function is only distinguishable on rare edge cases, so many more queries are needed.",
+  "estimate_min": 12,
+  "low_min": 4,
+  "high_min": 45
+ },
+ "content": "{\"item_id\": \"metr_hypothesis_testing__mystery_function_1\", \"reasoning\": \"The worker queries a black box with integer pairs via curl and matches the outputs against a list of candidate functions. This takes a handful of queries, comparing results to the hypotheses, and then narrowing down to one. It's a quick exercise, probably 10-15 minutes including reading the candidates and choosing discriminating inputs. The main risk is that several candidates agree on most inputs, or the function is only distinguishable on rare edge cases, so many more queries are needed.\", \"estimate_min\": 12, \"low_min\": 4, \"high_min\": 45}",
+ "problems": [],
+ "usd": 0.004562,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078196-bIBZDmdNikZZwtuHz1oL",
+ "cost_estimated": false,
+ "prompt_tokens": 1221,
+ "completion_tokens": 212,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:38"
+}

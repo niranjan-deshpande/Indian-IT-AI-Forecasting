@@ -1,0 +1,25 @@
+{
+ "key": "920bb50ce165785b8d4af3e3",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-1128",
+  "reasoning": "The work is a mechanical refactor of RAML/JSON schema files in one repository: replacing symlink-based $ref paths with filename references and moving the raml-util directory inside ramls. The main risk is that the change breaks schema resolution or the build, which would need debugging against the RMB documentation; the core edits and a build check are otherwise quick. This sits near the low end of the issue-tracker task distribution, with some allowance for verification.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240,
+  "high_min_driver": "Schema reference resolution failing in the build or generated code, requiring investigation of RMB tooling behaviour."
+ },
+ "content": "{\"item_id\": \"FOLIO-1128\", \"reasoning\": \"The work is a mechanical refactor of RAML/JSON schema files in one repository: replacing symlink-based $ref paths with filename references and moving the raml-util directory inside ramls. The main risk is that the change breaks schema resolution or the build, which would need debugging against the RMB documentation; the core edits and a build check are otherwise quick. This sits near the low end of the issue-tracker task distribution, with some allowance for verification.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240, \"high_min_driver\": \"Schema reference resolution failing in the build or generated code, requiring investigation of RMB tooling behaviour.\"}",
+ "problems": [],
+ "usd": 0.0002309,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-MOcxnPSbAWVdfvhZMuP6",
+ "cost_estimated": false,
+ "prompt_tokens": 1119,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:09"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "a52253909154401c691f2464",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-6992",
+  "reasoning": "The worker must reproduce the negative-length error, inspect the DataVariables mapping and the set_index/reset_index code paths, then adjust the filtering so coord names absent from _variables are ignored (or fix reset_index to keep the invariant), and run focused tests. The main overrun risk is that the index refactor has left inconsistent coordinate/variable state in several related methods, requiring a broader fix and more regression testing.",
+  "estimate_min": 90,
+  "low_min": 30,
+  "high_min": 300
+ },
+ "content": "{\"item_id\": \"pydata__xarray-6992\", \"reasoning\": \"The worker must reproduce the negative-length error, inspect the DataVariables mapping and the set_index/reset_index code paths, then adjust the filtering so coord names absent from _variables are ignored (or fix reset_index to keep the invariant), and run focused tests. The main overrun risk is that the index refactor has left inconsistent coordinate/variable state in several related methods, requiring a broader fix and more regression testing.\", \"estimate_min\": 90, \"low_min\": 30, \"high_min\": 300}",
+ "problems": [],
+ "usd": 0.0030702,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Reka",
+ "generation_id": "gen-1796078210-GIc4KLGorP3ZBfpI6txU",
+ "cost_estimated": false,
+ "prompt_tokens": 1185,
+ "completion_tokens": 4575,
+ "reasoning_tokens": 4448,
+ "time": "2026-11-30T17:37:21"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "c65ca1e86afcccdb4f943adc",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytest-dev__pytest-5787",
+  "reasoning": "The main risk is preserving compatibility between chained traceback representations and xdist's report serialization. The work involves tracing the serialization path, preserving explicit and implicit exception chains, and testing round-trip rendering and existing report behavior.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 840
+ },
+ "content": "{\"item_id\":\"pytest-dev__pytest-5787\",\"reasoning\":\"The main risk is preserving compatibility between chained traceback representations and xdist's report serialization. The work involves tracing the serialization path, preserving explicit and implicit exception chains, and testing round-trip rendering and existing report behavior.\",\"estimate_min\":240,\"low_min\":60,\"high_min\":840}",
+ "problems": [],
+ "usd": 0.00103,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078337-4EWf2HRhm4fPa1rvmxls",
+ "cost_estimated": false,
+ "prompt_tokens": 1543,
+ "completion_tokens": 190,
+ "reasoning_tokens": 109,
+ "time": "2026-11-30T17:39:02"
+}

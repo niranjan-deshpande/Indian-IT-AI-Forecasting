@@ -1,0 +1,24 @@
+{
+ "key": "a119644445599604218ce517",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "This is a new-feature story in the OpenLMIS microservices (likely the fulfillment service). It needs a new entity for FTP/local transfer properties keyed by facility, plus a DB migration, REST endpoints with validation and RAML docs, and tests. Facility lookup by code adds some work. It is a moderate story with the usual design discussion, which would push it above the 'two hours or less' maintainer-picked set. The one thing most likely to make it take several times longer is unclear design, such as where the properties live or how they are consumed and secured (password storage), which could mean rework and review cycles.",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 1200
+ },
+ "content": "{\"item_id\":\"OLMIS-829\",\"reasoning\":\"This is a new-feature story in the OpenLMIS microservices (likely the fulfillment service). It needs a new entity for FTP/local transfer properties keyed by facility, plus a DB migration, REST endpoints with validation and RAML docs, and tests. Facility lookup by code adds some work. It is a moderate story with the usual design discussion, which would push it above the 'two hours or less' maintainer-picked set. The one thing most likely to make it take several times longer is unclear design, such as where the properties live or how they are consumed and secured (password storage), which could mean rework and review cycles.\",\"estimate_min\":360,\"low_min\":120,\"high_min\":1200}",
+ "problems": [],
+ "usd": 0.005604,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-0p0yBYskh665yxPFJJ4V",
+ "cost_estimated": false,
+ "prompt_tokens": 1612,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

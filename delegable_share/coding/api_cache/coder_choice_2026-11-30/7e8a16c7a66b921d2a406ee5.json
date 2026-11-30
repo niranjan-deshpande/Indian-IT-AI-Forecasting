@@ -1,0 +1,24 @@
+{
+ "key": "7e8a16c7a66b921d2a406ee5",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24708",
+  "reasoning": "The developer needs to reproduce the multi-template setup, trace the Graph widget's frontend JS/CSS hover tooltip rendering to see why duplicate item names cause mismeasured backgrounds and overlapping text, and implement and test a fix. It could take several times longer if the issue lies in Zabbix's shared SVG graph or hintbox component and requires broader refactoring or cross-theme regression testing.",
+  "estimate_min": 105,
+  "low_min": 25,
+  "high_min": 480
+ },
+ "content": "{\n  \"item_id\": \"ZBX-24708\",\n  \"reasoning\": \"The developer needs to reproduce the multi-template setup, trace the Graph widget's frontend JS/CSS hover tooltip rendering to see why duplicate item names cause mismeasured backgrounds and overlapping text, and implement and test a fix. It could take several times longer if the issue lies in Zabbix's shared SVG graph or hintbox component and requires broader refactoring or cross-theme regression testing.\",\n  \"estimate_min\": 105,\n  \"low_min\": 25,\n  \"high_min\": 480\n}",
+ "problems": [],
+ "usd": 0.0114225,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078203-1FFt5VjBo75aan7dObZk",
+ "cost_estimated": false,
+ "prompt_tokens": 1015,
+ "completion_tokens": 1320,
+ "reasoning_tokens": 1178,
+ "time": "2026-11-30T17:36:52"
+}

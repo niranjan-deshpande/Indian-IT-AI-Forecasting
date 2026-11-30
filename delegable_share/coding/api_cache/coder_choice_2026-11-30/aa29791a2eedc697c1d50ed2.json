@@ -1,0 +1,24 @@
+{
+ "key": "aa29791a2eedc697c1d50ed2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-6085",
+  "reasoning": "This is a straightforward bug fix to locate the requisition digest notification message or template, replace the double-escaped newline with a single newline, and update or run tests to verify the URL renders on a new line. It would take several times longer if the escaping happens across multiple layers\u2014such as localization files, JSON serialization, or the email/notification rendering pipeline\u2014requiring end-to-end debugging.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 180
+ },
+ "content": "{\n  \"item_id\": \"OLMIS-6085\",\n  \"reasoning\": \"This is a straightforward bug fix to locate the requisition digest notification message or template, replace the double-escaped newline with a single newline, and update or run tests to verify the URL renders on a new line. It would take several times longer if the escaping happens across multiple layers\u2014such as localization files, JSON serialization, or the email/notification rendering pipeline\u2014requiring end-to-end debugging.\",\n  \"estimate_min\": 45,\n  \"low_min\": 15,\n  \"high_min\": 180\n}",
+ "problems": [],
+ "usd": 0.009756,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078112-RgODWue2w2DVXlALNuoG",
+ "cost_estimated": false,
+ "prompt_tokens": 969,
+ "completion_tokens": 1107,
+ "reasoning_tokens": 965,
+ "time": "2026-11-30T17:35:20"
+}

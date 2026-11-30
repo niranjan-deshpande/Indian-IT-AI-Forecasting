@@ -1,0 +1,24 @@
+{
+ "key": "74bce843262f6a1aaae70ad5",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26410",
+  "reasoning": "A Zabbix HA split-brain bug in the HA manager (C code). After a pause, the old active node resumes and does not detect that it lost its active status. The work is to reproduce this with a paused VM, find the missing check in the HA manager's lock/status update logic, make the fix, and test failover scenarios. The code area is small, but the timing-dependent reproduction and the need to avoid breaking HA behavior add effort. Closest record is the bug row (median 135), nudged up slightly for the HA subtleties. The thing most likely to make it take several times longer is that the race has a deeper design cause, such as the node's own clock or DB-time handling, so the fix needs rework and extensive testing.",
+  "estimate_min": 150,
+  "low_min": 40,
+  "high_min": 700
+ },
+ "content": "{\"item_id\": \"ZBX-26410\", \"reasoning\": \"A Zabbix HA split-brain bug in the HA manager (C code). After a pause, the old active node resumes and does not detect that it lost its active status. The work is to reproduce this with a paused VM, find the missing check in the HA manager's lock/status update logic, make the fix, and test failover scenarios. The code area is small, but the timing-dependent reproduction and the need to avoid breaking HA behavior add effort. Closest record is the bug row (median 135), nudged up slightly for the HA subtleties. The thing most likely to make it take several times longer is that the race has a deeper design cause, such as the node's own clock or DB-time handling, so the fix needs rework and extensive testing.\", \"estimate_min\": 150, \"low_min\": 40, \"high_min\": 700}",
+ "problems": [],
+ "usd": 0.005274,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078197-Bcs6dBIg4AU1tU1YvvEM",
+ "cost_estimated": false,
+ "prompt_tokens": 1262,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:40"
+}

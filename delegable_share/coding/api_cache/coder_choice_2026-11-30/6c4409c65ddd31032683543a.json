@@ -1,0 +1,24 @@
+{
+ "key": "6c4409c65ddd31032683543a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "This requires investigating how stripes-core discovers active modules and configures its build pipeline, then implementing a build step (likely via webpack or a build script) to merge per-language JSON translation files from all active modules into a single servable file per language and testing it across dev and production builds. The main risk of taking several times longer is unexpected complexity integrating with the webpack dev-server and build pipeline, such as module resolution quirks, hot reloading, or handling key collisions and nested JSON structures across modules.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 900
+ },
+ "content": "{\n  \"item_id\": \"STCOR-48\",\n  \"reasoning\": \"This requires investigating how stripes-core discovers active modules and configures its build pipeline, then implementing a build step (likely via webpack or a build script) to merge per-language JSON translation files from all active modules into a single servable file per language and testing it across dev and production builds. The main risk of taking several times longer is unexpected complexity integrating with the webpack dev-server and build pipeline, such as module resolution quirks, hot reloading, or handling key collisions and nested JSON structures across modules.\",\n  \"estimate_min\": 240,\n  \"low_min\": 75,\n  \"high_min\": 900\n}",
+ "problems": [],
+ "usd": 0.009816,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078112-Ja4AXY8Iz1nnUERAzcOQ",
+ "cost_estimated": false,
+ "prompt_tokens": 1029,
+ "completion_tokens": 1103,
+ "reasoning_tokens": 941,
+ "time": "2026-11-30T17:35:20"
+}

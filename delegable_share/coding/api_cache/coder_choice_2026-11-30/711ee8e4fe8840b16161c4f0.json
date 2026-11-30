@@ -1,0 +1,24 @@
+{
+ "key": "711ee8e4fe8840b16161c4f0",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pydata__xarray-4094",
+  "reasoning": "This is a bug report in xarray's stacking code: `to_unstacked_dataset` fails with a MergeError when the stacked variables have only one dimension, because a coordinate conflicts during the merge. The worker must reproduce the error, trace it through `to_stacked_array`/`to_unstacked_dataset`, and fix the coordinate handling without breaking existing roundtrips, then check it against the MCVE. The closest record is a bug issue (median ~135 min), but the fix is localized and the MCVE is short, so I estimate somewhat below that. The main risk is that the single-dimension coordinate handling is subtle and the fix touches several code paths, which could make it take several times longer.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"pydata__xarray-4094\", \"reasoning\": \"This is a bug report in xarray's stacking code: `to_unstacked_dataset` fails with a MergeError when the stacked variables have only one dimension, because a coordinate conflicts during the merge. The worker must reproduce the error, trace it through `to_stacked_array`/`to_unstacked_dataset`, and fix the coordinate handling without breaking existing roundtrips, then check it against the MCVE. The closest record is a bug issue (median ~135 min), but the fix is localized and the MCVE is short, so I estimate somewhat below that. The main risk is that the single-dimension coordinate handling is subtle and the fix touches several code paths, which could make it take several times longer.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0004303,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078127-WZiURoMPmNDPfosrS2sS",
+ "cost_estimated": false,
+ "prompt_tokens": 1778,
+ "completion_tokens": 505,
+ "reasoning_tokens": 227,
+ "time": "2026-11-30T17:35:30"
+}

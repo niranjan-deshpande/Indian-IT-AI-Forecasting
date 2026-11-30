@@ -1,0 +1,24 @@
+{
+ "key": "a2dcdfcfeab03ecd7c5b0784",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "sphinx-doc__sphinx-11445",
+  "reasoning": "The main risk is that inserting the prolog interacts subtly with Docutils field-list and title parsing, requiring a broader fix than the reproduction suggests. The work involves reproducing the failure, tracing prolog insertion, and adding regression tests for both headings and existing prolog behavior.",
+  "estimate_min": 135,
+  "low_min": 35,
+  "high_min": 540
+ },
+ "content": "{\"item_id\":\"sphinx-doc__sphinx-11445\",\"reasoning\":\"The main risk is that inserting the prolog interacts subtly with Docutils field-list and title parsing, requiring a broader fix than the reproduction suggests. The work involves reproducing the failure, tracing prolog insertion, and adding regression tests for both headings and existing prolog behavior.\",\"estimate_min\":135,\"low_min\":35,\"high_min\":540}",
+ "problems": [],
+ "usd": 0.002443,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078330-y55n8VkxYs8lErqO9Mn2",
+ "cost_estimated": false,
+ "prompt_tokens": 1247,
+ "completion_tokens": 177,
+ "reasoning_tokens": 81,
+ "time": "2026-11-30T17:38:54"
+}

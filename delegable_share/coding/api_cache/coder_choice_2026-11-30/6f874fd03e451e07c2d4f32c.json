@@ -1,0 +1,24 @@
+{
+ "key": "6f874fd03e451e07c2d4f32c",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CRUC-6315",
+  "reasoning": "Trace the shutdown save path, change it to replace config.xml only after a successful write, and verify that a failed write leaves the original file readable. The biggest overrun risk is legacy filesystem compatibility that makes safe replacement harder than a local change.",
+  "estimate_min": 135,
+  "low_min": 40,
+  "high_min": 450
+ },
+ "content": "{\n  \"item_id\": \"CRUC-6315\",\n  \"reasoning\": \"Trace the shutdown save path, change it to replace config.xml only after a successful write, and verify that a failed write leaves the original file readable. The biggest overrun risk is legacy filesystem compatibility that makes safe replacement harder than a local change.\",\n  \"estimate_min\": 135,\n  \"low_min\": 40,\n  \"high_min\": 450\n}",
+ "problems": [],
+ "usd": 0.0026,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078105-ITw9Sfw3yBoxkSB4y6r6",
+ "cost_estimated": false,
+ "prompt_tokens": 800,
+ "completion_tokens": 100,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:07"
+}

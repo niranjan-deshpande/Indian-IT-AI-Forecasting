@@ -1,0 +1,24 @@
+{
+ "key": "04f3e8ef2bcfbf4d2a775f4d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-25824",
+  "reasoning": "The developer needs to inspect ZBX-22864 and recent poller changes, reproduce the SNMP flapping and timeout behavior through a proxy, trace how the unreachable poller and configuration cache reschedule discovery items upon host recovery, and implement and test a fix in Zabbix's C codebase. The main risk of a major overrun is difficulty reproducing the timing-dependent flapping state or discovering that the scheduling bug is tied to deeper poller state-machine interactions that require careful refactoring to avoid regressions.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 900
+ },
+ "content": "{\n  \"item_id\": \"ZBX-25824\",\n  \"reasoning\": \"The developer needs to inspect ZBX-22864 and recent poller changes, reproduce the SNMP flapping and timeout behavior through a proxy, trace how the unreachable poller and configuration cache reschedule discovery items upon host recovery, and implement and test a fix in Zabbix's C codebase. The main risk of a major overrun is difficulty reproducing the timing-dependent flapping state or discovering that the scheduling bug is tied to deeper poller state-machine interactions that require careful refactoring to avoid regressions.\",\n  \"estimate_min\": 180,\n  \"low_min\": 45,\n  \"high_min\": 900\n}",
+ "problems": [],
+ "usd": 0.0143205,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078206-CgMjGxk4l6OpF27xvwBy",
+ "cost_estimated": false,
+ "prompt_tokens": 3132,
+ "completion_tokens": 1283,
+ "reasoning_tokens": 1119,
+ "time": "2026-11-30T17:36:54"
+}

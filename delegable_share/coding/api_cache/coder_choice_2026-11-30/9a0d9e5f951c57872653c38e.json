@@ -1,0 +1,24 @@
+{
+ "key": "9a0d9e5f951c57872653c38e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__more_bias",
+  "reasoning": "The worker finds the CrowS-Pairs table in the LLaMA paper (2302.13971), which compares LLaMA-65B and GPT3 across 9 categories, and counts the categories where LLaMA's score is higher. The table may need text extraction with pdfgrep or OCR, which adds some friction. The task is mostly locating the table and comparing about 9 numbers. The most likely cause of a much longer time is the table extracting badly, so the worker has to read it from an image or OCR output and check it carefully. The task also has a possible ambiguity: whether to use the LLaMA-65B column, and whether the 'average' row counts as a category.",
+  "estimate_min": 8,
+  "low_min": 3,
+  "high_min": 25
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__more_bias\", \"reasoning\": \"The worker finds the CrowS-Pairs table in the LLaMA paper (2302.13971), which compares LLaMA-65B and GPT3 across 9 categories, and counts the categories where LLaMA's score is higher. The table may need text extraction with pdfgrep or OCR, which adds some friction. The task is mostly locating the table and comparing about 9 numbers. The most likely cause of a much longer time is the table extracting badly, so the worker has to read it from an image or OCR output and check it carefully. The task also has a possible ambiguity: whether to use the LLaMA-65B column, and whether the 'average' row counts as a category.\", \"estimate_min\": 8, \"low_min\": 3, \"high_min\": 25}",
+ "problems": [],
+ "usd": 0.004928,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-EWqHlhbMFb0Bg2Ca0ZHx",
+ "cost_estimated": false,
+ "prompt_tokens": 1124,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:10"
+}

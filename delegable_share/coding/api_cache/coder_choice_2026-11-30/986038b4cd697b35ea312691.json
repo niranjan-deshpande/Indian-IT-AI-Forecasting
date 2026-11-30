@@ -1,0 +1,24 @@
+{
+ "key": "986038b4cd697b35ea312691",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "BAM-658",
+  "reasoning": "The task is a small UI bug: change the project chooser dropdown from creation-date order to case-insensitive alphabetical order. The work involves locating the dropdown population/comparator, adjusting sorting, and checking related tests; the thing most likely to make it take longer is discovering the dropdown is a shared/cached picker with locale-sensitive or test-dependent ordering behavior.",
+  "estimate_min": 45,
+  "low_min": 15,
+  "high_min": 180
+ },
+ "content": "{\"item_id\": \"BAM-658\", \"reasoning\": \"The task is a small UI bug: change the project chooser dropdown from creation-date order to case-insensitive alphabetical order. The work involves locating the dropdown population/comparator, adjusting sorting, and checking related tests; the thing most likely to make it take longer is discovering the dropdown is a shared/cached picker with locale-sensitive or test-dependent ordering behavior.\", \"estimate_min\": 45, \"low_min\": 15, \"high_min\": 180}",
+ "problems": [],
+ "usd": 0.0008574,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Together",
+ "generation_id": "gen-1796078105-fvj6La31zCwfJTvZZPiJ",
+ "cost_estimated": false,
+ "prompt_tokens": 782,
+ "completion_tokens": 519,
+ "reasoning_tokens": 408,
+ "time": "2026-11-30T17:35:07"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "56e0fc593919a84bad6da608",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-25824",
+  "reasoning": "This is a bug report about SNMP discovery items being re-polled every minute on a flapping host instead of at their 1h interval, which overloads the device. A Zabbix developer would need to reproduce it with an SNMP simulator and flapping connectivity, trace the unreachable-poller and item rescheduling logic in the server/proxy code, then write and test a fix. The likeliest cause of a several-times overrun is that the scheduling bug sits in the interaction between unreachable-host handling and discovery item state, which takes a long time to isolate and reproduce reliably. The estimate sits above the bug median of 135 because of the deep scheduler investigation and the reproduction setup.",
+  "estimate_min": 240,
+  "low_min": 90,
+  "high_min": 720
+ },
+ "content": "{\"item_id\": \"ZBX-25824\", \"reasoning\": \"This is a bug report about SNMP discovery items being re-polled every minute on a flapping host instead of at their 1h interval, which overloads the device. A Zabbix developer would need to reproduce it with an SNMP simulator and flapping connectivity, trace the unreachable-poller and item rescheduling logic in the server/proxy code, then write and test a fix. The likeliest cause of a several-times overrun is that the scheduling bug sits in the interaction between unreachable-host handling and discovery item state, which takes a long time to isolate and reproduce reliably. The estimate sits above the bug median of 135 because of the deep scheduler investigation and the reproduction setup.\", \"estimate_min\": 240, \"low_min\": 90, \"high_min\": 720}",
+ "problems": [],
+ "usd": 0.0005763,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078109-Yldnij2RKdb974Ss4eym",
+ "cost_estimated": false,
+ "prompt_tokens": 3403,
+ "completion_tokens": 472,
+ "reasoning_tokens": 202,
+ "time": "2026-11-30T17:35:12"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "d4eb8ea2b2f7bc81e402d44d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "This is a new-feature story in OpenLMIS (Java/Spring microservices). It needs a new entity for transfer properties (FTP or local folder) tied to a facility by code, a repository, a REST API with validation, a DB migration, and tests, and possibly a way to load the data or integrate it with order-file transfer. The scope is moderate, with some ambiguity over where the data lives and whether upload or import is needed. The thing most likely to make it take several times longer is that the design is unclear, for example password encryption, bulk upload, or integration with the fulfillment service, which would add review iterations and cross-service work. Typical logged time for this kind of story is a few hours to a couple of days.",
+  "estimate_min": 360,
+  "low_min": 120,
+  "high_min": 1500
+ },
+ "content": "{\"item_id\":\"OLMIS-829\",\"reasoning\":\"This is a new-feature story in OpenLMIS (Java/Spring microservices). It needs a new entity for transfer properties (FTP or local folder) tied to a facility by code, a repository, a REST API with validation, a DB migration, and tests, and possibly a way to load the data or integrate it with order-file transfer. The scope is moderate, with some ambiguity over where the data lives and whether upload or import is needed. The thing most likely to make it take several times longer is that the design is unclear, for example password encryption, bulk upload, or integration with the fulfillment service, which would add review iterations and cross-service work. Typical logged time for this kind of story is a few hours to a couple of days.\",\"estimate_min\":360,\"low_min\":120,\"high_min\":1500}",
+ "problems": [],
+ "usd": 0.005904,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-IvFn48ZqKFlNpcTdbBvj",
+ "cost_estimated": false,
+ "prompt_tokens": 1612,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

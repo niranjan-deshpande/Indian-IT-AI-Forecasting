@@ -1,0 +1,24 @@
+{
+ "key": "9c5cb26db56e1b6ccc3e1452",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26410",
+  "reasoning": "The biggest overrun risk is discovering that the recovered node can reclaim active status through multiple HA state transitions, requiring a broader fix than a single guard. The developer needs to reproduce the pause-and-resume sequence, trace and fix the stale node's state transition, and verify that the recovered node stays passive without breaking normal failover.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 1000
+ },
+ "content": "{\n  \"item_id\": \"ZBX-26410\",\n  \"reasoning\": \"The biggest overrun risk is discovering that the recovered node can reclaim active status through multiple HA state transitions, requiring a broader fix than a single guard. The developer needs to reproduce the pause-and-resume sequence, trace and fix the stale node's state transition, and verify that the recovered node stays passive without breaking normal failover.\",\n  \"estimate_min\": 240,\n  \"low_min\": 60,\n  \"high_min\": 1000\n}",
+ "problems": [],
+ "usd": 0.00297,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078196-pMIdsjAfqyPrk8GcRqPv",
+ "cost_estimated": false,
+ "prompt_tokens": 895,
+ "completion_tokens": 118,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:39"
+}

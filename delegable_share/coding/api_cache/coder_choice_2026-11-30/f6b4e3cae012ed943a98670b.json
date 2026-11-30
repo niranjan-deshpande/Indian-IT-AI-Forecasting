@@ -1,0 +1,24 @@
+{
+ "key": "f6b4e3cae012ed943a98670b",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "pytorch-model-recovery",
+  "reasoning": "Inspect the state dict keys and shapes, write a matching RecoveredModel (likely an encoder-decoder or transformer-like structure with an output_layer), and load the weights. Then compute the MSE, fine-tune only output_layer with a few steps of gradient descent or a least-squares solve, and save as TorchScript. The main risk is an ambiguous architecture (e.g. a transformer with unknown activations or hyperparameters), where reconstructing the forward pass takes trial and error; TorchScript scripting quirks and the requirement that state dicts match also add some debugging. An experienced person would finish this in about 25 minutes.",
+  "estimate_min": 25,
+  "low_min": 10,
+  "high_min": 90
+ },
+ "content": "{\"item_id\":\"pytorch-model-recovery\",\"reasoning\":\"Inspect the state dict keys and shapes, write a matching RecoveredModel (likely an encoder-decoder or transformer-like structure with an output_layer), and load the weights. Then compute the MSE, fine-tune only output_layer with a few steps of gradient descent or a least-squares solve, and save as TorchScript. The main risk is an ambiguous architecture (e.g. a transformer with unknown activations or hyperparameters), where reconstructing the forward pass takes trial and error; TorchScript scripting quirks and the requirement that state dicts match also add some debugging. An experienced person would finish this in about 25 minutes.\",\"estimate_min\":25,\"low_min\":10,\"high_min\":90}",
+ "problems": [],
+ "usd": 0.005438,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078324-hkQU4vZUvJCDIUeIDqHW",
+ "cost_estimated": false,
+ "prompt_tokens": 1434,
+ "completion_tokens": 257,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:46"
+}

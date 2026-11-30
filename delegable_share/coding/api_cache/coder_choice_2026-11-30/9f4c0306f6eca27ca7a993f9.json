@@ -1,0 +1,24 @@
+{
+ "key": "9f4c0306f6eca27ca7a993f9",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-451",
+  "reasoning": "The developer needs to inspect the systemd service files and Okapi's module deployment API, update the unit files to handle module instance IDs properly during undeploy and wait for Okapi readiness on startup, and test the full service lifecycle. The task could take several times longer if the service files are duplicated across many separate module repositories or if debugging systemd and Okapi startup/undeploy edge cases proves tricky.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 720
+ },
+ "content": "{\n  \"item_id\": \"FOLIO-451\",\n  \"reasoning\": \"The developer needs to inspect the systemd service files and Okapi's module deployment API, update the unit files to handle module instance IDs properly during undeploy and wait for Okapi readiness on startup, and test the full service lifecycle. The task could take several times longer if the service files are duplicated across many separate module repositories or if debugging systemd and Okapi startup/undeploy edge cases proves tricky.\",\n  \"estimate_min\": 180,\n  \"low_min\": 45,\n  \"high_min\": 720\n}",
+ "problems": [],
+ "usd": 0.0097335,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078112-cnUBLmz5KgovR2ve13bz",
+ "cost_estimated": false,
+ "prompt_tokens": 954,
+ "completion_tokens": 1107,
+ "reasoning_tokens": 964,
+ "time": "2026-11-30T17:35:19"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "5da9def97578fcf8d2159fd7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "This is a feature story in an enterprise logistics codebase requiring new configuration entities/migrations for FTP and local folder transfer properties tied to facility codes, API/service logic with validation, and unit/integration tests, which aligns with the typical 6-hour median for new feature issues. The main risk of taking several times longer is ambiguity over whether credential encryption, CSV bulk upload, UI screens, or cross-service integration with the reference data and fulfillment services are also expected.",
+  "estimate_min": 360,
+  "low_min": 90,
+  "high_min": 1440
+ },
+ "content": "{\n  \"item_id\": \"OLMIS-829\",\n  \"reasoning\": \"This is a feature story in an enterprise logistics codebase requiring new configuration entities/migrations for FTP and local folder transfer properties tied to facility codes, API/service logic with validation, and unit/integration tests, which aligns with the typical 6-hour median for new feature issues. The main risk of taking several times longer is ambiguity over whether credential encryption, CSV bulk upload, UI screens, or cross-service integration with the reference data and fulfillment services are also expected.\",\n  \"estimate_min\": 360,\n  \"low_min\": 90,\n  \"high_min\": 1440\n}",
+ "problems": [],
+ "usd": 0.009555,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078105-RSeOWGBQFAk4IvmUAkUe",
+ "cost_estimated": false,
+ "prompt_tokens": 1290,
+ "completion_tokens": 1016,
+ "reasoning_tokens": 859,
+ "time": "2026-11-30T17:35:12"
+}

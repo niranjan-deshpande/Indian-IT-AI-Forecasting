@@ -1,0 +1,24 @@
+{
+ "key": "fbd7e831781c0e595e073a03",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "CRUC-6315",
+  "reasoning": "The fix is to make the config.xml write atomic: write to a temp file, check for errors, then rename over the original, and keep a backup. This touches one code path, but it needs care around disk-full errors, atomic rename behavior across platforms, and testing. Bug records give a median of about 135 minutes, and this is a fairly contained fix, so I start slightly below that. The thing most likely to make it take several times longer is that config writing happens in several places, or that Crucible's config handling (e.g. a shared framework/Atlassian config library) is tangled up with the write path, so the fix spreads across modules and needs platform-specific handling and tests.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 600
+ },
+ "content": "{\"item_id\": \"CRUC-6315\", \"reasoning\": \"The fix is to make the config.xml write atomic: write to a temp file, check for errors, then rename over the original, and keep a backup. This touches one code path, but it needs care around disk-full errors, atomic rename behavior across platforms, and testing. Bug records give a median of about 135 minutes, and this is a fairly contained fix, so I start slightly below that. The thing most likely to make it take several times longer is that config writing happens in several places, or that Crucible's config handling (e.g. a shared framework/Atlassian config library) is tangled up with the write path, so the fix spreads across modules and needs platform-specific handling and tests.\", \"estimate_min\": 120, \"low_min\": 40, \"high_min\": 600}",
+ "problems": [],
+ "usd": 0.00482,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078105-Tyrcd24cnHFKsnPI3lkq",
+ "cost_estimated": false,
+ "prompt_tokens": 1135,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:08"
+}

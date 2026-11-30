@@ -1,0 +1,24 @@
+{
+ "key": "5f22478ac16733c82dbedbcd",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "qemu-startup",
+  "reasoning": "The main source of overruns is getting Alpine to present a login prompt on the serial console. The work is to boot QEMU with that console exposed on the requested telnet port, verify the prompt is reachable, and leave the VM running in the background.",
+  "estimate_min": 18,
+  "low_min": 5,
+  "high_min": 55
+ },
+ "content": "{\"item_id\":\"qemu-startup\",\"reasoning\":\"The main source of overruns is getting Alpine to present a login prompt on the serial console. The work is to boot QEMU with that console exposed on the requested telnet port, verify the prompt is reachable, and leave the VM running in the background.\",\"estimate_min\":18,\"low_min\":5,\"high_min\":55}",
+ "problems": [],
+ "usd": 0.00238,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078196-apXOkAE9tQPYKoKRosEU",
+ "cost_estimated": false,
+ "prompt_tokens": 760,
+ "completion_tokens": 86,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:38"
+}

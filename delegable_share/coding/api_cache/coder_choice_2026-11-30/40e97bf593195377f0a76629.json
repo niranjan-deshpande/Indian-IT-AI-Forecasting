@@ -1,0 +1,24 @@
+{
+ "key": "40e97bf593195377f0a76629",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_local_research_tex__33b_better_than_65b",
+  "reasoning": "The task is a quick literature lookup: find the LLaMA paper PDF, extract the common-sense reasoning table, and compare zero-shot scores for 33B vs 65B. The main risk is that the PDF is scanned or the table layout is hard to parse, requiring OCR or manual cross-checking.",
+  "estimate_min": 10,
+  "low_min": 3,
+  "high_min": 30
+ },
+ "content": "{\"item_id\": \"metr_local_research_tex__33b_better_than_65b\", \"reasoning\": \"The task is a quick literature lookup: find the LLaMA paper PDF, extract the common-sense reasoning table, and compare zero-shot scores for 33B vs 65B. The main risk is that the PDF is scanned or the table layout is hard to parse, requiring OCR or manual cross-checking.\", \"estimate_min\": 10, \"low_min\": 3, \"high_min\": 30}",
+ "problems": [],
+ "usd": 0.001951,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Ionstream",
+ "generation_id": "gen-1796078147-DnJYu7OfTfEEOD7FAfqZ",
+ "cost_estimated": false,
+ "prompt_tokens": 881,
+ "completion_tokens": 2700,
+ "reasoning_tokens": 2585,
+ "time": "2026-11-30T17:36:00"
+}

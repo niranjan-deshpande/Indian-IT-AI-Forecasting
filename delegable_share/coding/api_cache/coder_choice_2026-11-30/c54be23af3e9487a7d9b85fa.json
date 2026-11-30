@@ -1,0 +1,24 @@
+{
+ "key": "c54be23af3e9487a7d9b85fa",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "FOLIO-451",
+  "reasoning": "The developer must trace how module instance IDs are assigned, update deployment and undeployment handling and add a wait for Okapi, then verify the service lifecycle. The main risk is that reliably recovering the correct instance ID across restarts requires broader changes or difficult integration testing.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 960
+ },
+ "content": "{\"item_id\":\"FOLIO-451\",\"reasoning\":\"The developer must trace how module instance IDs are assigned, update deployment and undeployment handling and add a wait for Okapi, then verify the service lifecycle. The main risk is that reliably recovering the correct instance ID across restarts requires broader changes or difficult integration testing.\",\"estimate_min\":240,\"low_min\":60,\"high_min\":960}",
+ "problems": [],
+ "usd": 0.001645,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078233-utrEr4SHBBcH9ajuFbhO",
+ "cost_estimated": false,
+ "prompt_tokens": 785,
+ "completion_tokens": 172,
+ "reasoning_tokens": 82,
+ "time": "2026-11-30T17:37:18"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "977d97ed4e5887be1dc5460e",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "OLMIS-829",
+  "reasoning": "This story requires adding facility-specific FTP/local folder configuration fields (host, port, username, password, paths) tied to facility codes, likely touching the data model, migrations, REST API, admin UI, validation, and tests. The most likely cause of a several-times-longer duration is that securely storing and integrating these credentials may require broader changes to existing facility/supply-line models, permissions, or services than the acceptance criteria imply.",
+  "estimate_min": 600,
+  "low_min": 150,
+  "high_min": 2400
+ },
+ "content": "{\"item_id\": \"OLMIS-829\", \"reasoning\": \"This story requires adding facility-specific FTP/local folder configuration fields (host, port, username, password, paths) tied to facility codes, likely touching the data model, migrations, REST API, admin UI, validation, and tests. The most likely cause of a several-times-longer duration is that securely storing and integrating these credentials may require broader changes to existing facility/supply-line models, permissions, or services than the acceptance criteria imply.\", \"estimate_min\": 600, \"low_min\": 150, \"high_min\": 2400}",
+ "problems": [],
+ "usd": 0.001642263,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Wafer",
+ "generation_id": "gen-1796078105-4CH9tOQH9lWExkHAzDru",
+ "cost_estimated": false,
+ "prompt_tokens": 1183,
+ "completion_tokens": 2790,
+ "reasoning_tokens": 2663,
+ "time": "2026-11-30T17:35:17"
+}

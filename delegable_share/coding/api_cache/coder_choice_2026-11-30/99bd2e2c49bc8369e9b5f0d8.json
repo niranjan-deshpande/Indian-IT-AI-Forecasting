@@ -1,0 +1,24 @@
+{
+ "key": "99bd2e2c49bc8369e9b5f0d8",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "scikit-learn__scikit-learn-13124",
+  "reasoning": "This is a bug in a large library where StratifiedKFold with shuffle=True only permutes the order of batches instead of shuffling samples within each class before fold assignment. The worker must read `_make_test_folds`, reproduce the behaviour, change the shuffling so each stratum is permuted before splitting, check that the docs match, and confirm existing tests still pass. That is a focused but non-trivial change in an unfamiliar code path, closer to the maintainer-timed small-issue record than to a typical developer-logged bug. The biggest risk is that the fix has to preserve backward-compatible behaviour or reconcile the docs with the intended semantics, which could push the work well past the estimate.",
+  "estimate_min": 90,
+  "low_min": 45,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"scikit-learn__scikit-learn-13124\", \"reasoning\": \"This is a bug in a large library where StratifiedKFold with shuffle=True only permutes the order of batches instead of shuffling samples within each class before fold assignment. The worker must read `_make_test_folds`, reproduce the behaviour, change the shuffling so each stratum is permuted before splitting, check that the docs match, and confirm existing tests still pass. That is a focused but non-trivial change in an unfamiliar code path, closer to the maintainer-timed small-issue record than to a typical developer-logged bug. The biggest risk is that the fix has to preserve backward-compatible behaviour or reconcile the docs with the intended semantics, which could push the work well past the estimate.\", \"estimate_min\": 90, \"low_min\": 45, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.000656,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078125-YDSjhv3mAS1qALetwErq",
+ "cost_estimated": false,
+ "prompt_tokens": 4070,
+ "completion_tokens": 498,
+ "reasoning_tokens": 215,
+ "time": "2026-11-30T17:35:28"
+}

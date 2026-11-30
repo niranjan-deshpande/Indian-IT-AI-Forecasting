@@ -1,0 +1,24 @@
+{
+ "key": "1fddbf1ddc93147db476ded5",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-26256",
+  "reasoning": "Reproduce the missed reports in a working Zabbix setup, trace how the scheduler handles weekly and monthly date restrictions, and verify the fix against unrestricted schedules. The biggest overrun risk is an intermittent calendar-boundary bug that requires controlled-clock testing to reproduce.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 720
+ },
+ "content": "{\n  \"item_id\": \"ZBX-26256\",\n  \"reasoning\": \"Reproduce the missed reports in a working Zabbix setup, trace how the scheduler handles weekly and monthly date restrictions, and verify the fix against unrestricted schedules. The biggest overrun risk is an intermittent calendar-boundary bug that requires controlled-clock testing to reproduce.\",\n  \"estimate_min\": 180,\n  \"low_min\": 45,\n  \"high_min\": 720\n}",
+ "problems": [],
+ "usd": 0.002882,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078196-8PoJqa5Hpg9LKD40wija",
+ "cost_estimated": false,
+ "prompt_tokens": 926,
+ "completion_tokens": 103,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:38"
+}

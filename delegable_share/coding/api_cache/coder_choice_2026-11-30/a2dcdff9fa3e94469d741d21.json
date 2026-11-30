@@ -1,0 +1,24 @@
+{
+ "key": "a2dcdff9fa3e94469d741d21",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "The work involves building the OCaml compiler, reproducing the bootstrap crash caused by the new run-length compressed free-space sweeping in the major heap, debugging the runtime GC invariant violation, applying a fix, and re-running the basic testsuite. The most likely cause of a much longer duration is a subtle heap-corruption bug that only manifests after many allocation cycles, making root-cause isolation slow.",
+  "estimate_min": 240,
+  "low_min": 60,
+  "high_min": 1200
+ },
+ "content": "{\"item_id\": \"fix-ocaml-gc\", \"reasoning\": \"The work involves building the OCaml compiler, reproducing the bootstrap crash caused by the new run-length compressed free-space sweeping in the major heap, debugging the runtime GC invariant violation, applying a fix, and re-running the basic testsuite. The most likely cause of a much longer duration is a subtle heap-corruption bug that only manifests after many allocation cycles, making root-cause isolation slow.\", \"estimate_min\": 240, \"low_min\": 60, \"high_min\": 1200}",
+ "problems": [],
+ "usd": 0.002373225,
+ "tries": 1,
+ "model_returned": "deepseek/deepseek-v4.1-flash",
+ "provider": "Cohere",
+ "generation_id": "gen-1796078174-bXb8J5TV4SbSuEhmXNDH",
+ "cost_estimated": false,
+ "prompt_tokens": 819,
+ "completion_tokens": 3540,
+ "reasoning_tokens": 3422,
+ "time": "2026-11-30T17:36:35"
+}

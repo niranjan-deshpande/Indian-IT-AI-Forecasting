@@ -1,0 +1,24 @@
+{
+ "key": "52b3eba8821e0005cc4c7639",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "ZBX-24500",
+  "reasoning": "Reproducing and fixing this requires setting up a Zabbix server, proxy, and agent with PSK encryption, then investigating both the PHP API validation and the C server configuration cache/TLS PSK lookup to prevent a host's PSK update from overwriting or conflicting with a proxy's PSK identity. The main risk of taking several times longer is needing to refactor how PSK identities are scoped in the C TLS cache and API while preserving backward compatibility for existing setups.",
+  "estimate_min": 180,
+  "low_min": 45,
+  "high_min": 720
+ },
+ "content": "{\n  \"item_id\": \"ZBX-24500\",\n  \"reasoning\": \"Reproducing and fixing this requires setting up a Zabbix server, proxy, and agent with PSK encryption, then investigating both the PHP API validation and the C server configuration cache/TLS PSK lookup to prevent a host's PSK update from overwriting or conflicting with a proxy's PSK identity. The main risk of taking several times longer is needing to refactor how PSK identities are scoped in the C TLS cache and API while preserving backward compatibility for existing setups.\",\n  \"estimate_min\": 180,\n  \"low_min\": 45,\n  \"high_min\": 720\n}",
+ "problems": [],
+ "usd": 0.011694,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078105-WIupNdNZrEec2LUPNZMb",
+ "cost_estimated": false,
+ "prompt_tokens": 1091,
+ "completion_tokens": 1341,
+ "reasoning_tokens": 1182,
+ "time": "2026-11-30T17:35:14"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "b4ade735b751aa51b6802420",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "An experienced ML engineer needs to inspect the pickle files, write a script to extract hidden-state activations from gpt-2-medium (handling tokenization/padding), fit and validate a linear probe such as logistic regression, and format the test predictions. The task could take several times longer if there are environment/OOM issues or if initial probe accuracy is poor and requires iterating over different layers, token positions, or preprocessing.",
+  "estimate_min": 30,
+  "low_min": 12,
+  "high_min": 100
+ },
+ "content": "{\n  \"item_id\": \"metr_sentiment_probe__easy\",\n  \"reasoning\": \"An experienced ML engineer needs to inspect the pickle files, write a script to extract hidden-state activations from gpt-2-medium (handling tokenization/padding), fit and validate a linear probe such as logistic regression, and format the test predictions. The task could take several times longer if there are environment/OOM issues or if initial probe accuracy is poor and requires iterating over different layers, token positions, or preprocessing.\",\n  \"estimate_min\": 30,\n  \"low_min\": 12,\n  \"high_min\": 100\n}",
+ "problems": [],
+ "usd": 0.0088245,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078247-G37PYyT0Yg1Eps0osfGP",
+ "cost_estimated": false,
+ "prompt_tokens": 1053,
+ "completion_tokens": 966,
+ "reasoning_tokens": 819,
+ "time": "2026-11-30T17:37:33"
+}

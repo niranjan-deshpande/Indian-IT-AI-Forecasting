@@ -1,0 +1,24 @@
+{
+ "key": "a940706cd900c5b509dc37bf",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "MGNLUI-4713",
+  "reasoning": "A Task-type issue in a Java/CSS UI project: apply a CSS text-transform (sentence case) to Find Bar group labels, add default labels for App, Top hits, and Pages/Assets/Stories/Tours, and provide a configurable group label with a fallback to the app title. The core CSS change is small, but the customer-defined label mechanism touches the app definition and i18n code, plus testing across apps. The largest risk is that the configuration/fallback design requires a wider code path than the CSS change suggests, which could multiply the time. Median task-type time in the tracker records is about 240 minutes, but this scope is narrower than a typical task, so I estimate somewhat below that.",
+  "estimate_min": 150,
+  "low_min": 60,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"MGNLUI-4713\", \"reasoning\": \"A Task-type issue in a Java/CSS UI project: apply a CSS text-transform (sentence case) to Find Bar group labels, add default labels for App, Top hits, and Pages/Assets/Stories/Tours, and provide a configurable group label with a fallback to the app title. The core CSS change is small, but the customer-defined label mechanism touches the app definition and i18n code, plus testing across apps. The largest risk is that the configuration/fallback design requires a wider code path than the CSS change suggests, which could multiply the time. Median task-type time in the tracker records is about 240 minutes, but this scope is narrower than a typical task, so I estimate somewhat below that.\", \"estimate_min\": 150, \"low_min\": 60, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.0002603,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078107-wSU6wOl9bVwegPONNyO5",
+ "cost_estimated": false,
+ "prompt_tokens": 1228,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:09"
+}

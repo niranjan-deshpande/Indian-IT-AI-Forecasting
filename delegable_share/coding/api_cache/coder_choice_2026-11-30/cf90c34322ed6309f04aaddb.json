@@ -1,0 +1,24 @@
+{
+ "key": "cf90c34322ed6309f04aaddb",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "video-processing",
+  "reasoning": "The work is writing a classical CV script with only cv2 and numpy to detect takeoff and landing frames in a fixed-camera hurdle video. The first frame is a clean background, so background subtraction gives a foreground mask. From the mask I would track the athlete's centroid or lowest point over time, find the jump as a vertical rise (the bounding-box top or bottom leaves its running baseline), and set takeoff and landing from that. There is only one example video and no ground truth labels, so I have to inspect frames by hand to decide what counts as takeoff and landing, and the hidden tests probably allow a frame tolerance. Tuning thresholds, handling shadows and noise, and checking against the example would take a couple of hours. The most likely cause of a much longer time is the example giving too little signal, or the hurdle occluding the athlete, so that heuristics need many iterations to match the expected frames on unseen videos.",
+  "estimate_min": 120,
+  "low_min": 40,
+  "high_min": 420
+ },
+ "content": "{\"item_id\": \"video-processing\", \"reasoning\": \"The work is writing a classical CV script with only cv2 and numpy to detect takeoff and landing frames in a fixed-camera hurdle video. The first frame is a clean background, so background subtraction gives a foreground mask. From the mask I would track the athlete's centroid or lowest point over time, find the jump as a vertical rise (the bounding-box top or bottom leaves its running baseline), and set takeoff and landing from that. There is only one example video and no ground truth labels, so I have to inspect frames by hand to decide what counts as takeoff and landing, and the hidden tests probably allow a frame tolerance. Tuning thresholds, handling shadows and noise, and checking against the example would take a couple of hours. The most likely cause of a much longer time is the example giving too little signal, or the hurdle occluding the athlete, so that heuristics need many iterations to match the expected frames on unseen videos.\", \"estimate_min\": 120, \"low_min\": 40, \"high_min\": 420}",
+ "problems": [],
+ "usd": 0.006268,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078323-mZDmHJVoIAJWW2xUfITr",
+ "cost_estimated": false,
+ "prompt_tokens": 1424,
+ "completion_tokens": 342,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:38:47"
+}

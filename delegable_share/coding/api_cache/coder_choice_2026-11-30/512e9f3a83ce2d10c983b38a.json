@@ -1,0 +1,24 @@
+{
+ "key": "512e9f3a83ce2d10c983b38a",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "distribution-search",
+  "reasoning": "The main risk is finding a numerically stable distribution parameterization that satisfies both KL targets simultaneously. An experienced practitioner would likely construct a small number of probability groups, solve for their parameters with SciPy, then save and verify the full array.",
+  "estimate_min": 60,
+  "low_min": 15,
+  "high_min": 210
+ },
+ "content": "{\"item_id\":\"distribution-search\",\"reasoning\":\"The main risk is finding a numerically stable distribution parameterization that satisfies both KL targets simultaneously. An experienced practitioner would likely construct a small number of probability groups, solve for their parameters with SciPy, then save and verify the full array.\",\"estimate_min\":60,\"low_min\":15,\"high_min\":210}",
+ "problems": [],
+ "usd": 0.003149,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078292-83aMH8jV4amZaW3Gm6Q6",
+ "cost_estimated": false,
+ "prompt_tokens": 959,
+ "completion_tokens": 438,
+ "reasoning_tokens": 356,
+ "time": "2026-11-30T17:38:22"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "4733c32d2210df8e84737c28",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "fix-ocaml-gc",
+  "reasoning": "The developer needs to inspect the recent GC sweeping and free-space run-length compression changes, reproduce the compiler bootstrap crash, fix the heap management bug, and verify both bootstrapping and the basic testsuite pass. The one thing most likely to make this take several times longer is if the GC bug causes subtle, delayed heap corruption that is difficult to trace back to the faulty sweep logic.",
+  "estimate_min": 150,
+  "low_min": 35,
+  "high_min": 540
+ },
+ "content": "{\"item_id\": \"fix-ocaml-gc\", \"reasoning\": \"The developer needs to inspect the recent GC sweeping and free-space run-length compression changes, reproduce the compiler bootstrap crash, fix the heap management bug, and verify both bootstrapping and the basic testsuite pass. The one thing most likely to make this take several times longer is if the GC bug causes subtle, delayed heap corruption that is difficult to trace back to the faulty sweep logic.\", \"estimate_min\": 150, \"low_min\": 35, \"high_min\": 540}",
+ "problems": [],
+ "usd": 0.0113115,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078336-HeygPp5Nu2XGUMfkYmP3",
+ "cost_estimated": false,
+ "prompt_tokens": 946,
+ "completion_tokens": 1319,
+ "reasoning_tokens": 1194,
+ "time": "2026-11-30T17:39:05"
+}

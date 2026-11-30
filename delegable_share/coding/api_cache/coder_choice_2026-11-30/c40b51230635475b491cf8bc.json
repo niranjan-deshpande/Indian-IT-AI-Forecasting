@@ -1,0 +1,24 @@
+{
+ "key": "c40b51230635475b491cf8bc",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_6",
+  "reasoning": "An experienced developer would read the candidate hypotheses, design distinguishing integer-list inputs, and query the local blackbox endpoint via curl or a small Python script until only one hypothesis matches. The main risk of taking several times longer is if the candidate list is large or contains subtle edge-case differences that require implementing the functions in a script and searching extensively for inputs that separate them.",
+  "estimate_min": 15,
+  "low_min": 5,
+  "high_min": 60
+ },
+ "content": "{\n  \"item_id\": \"metr_hypothesis_testing__mystery_function_6\",\n  \"reasoning\": \"An experienced developer would read the candidate hypotheses, design distinguishing integer-list inputs, and query the local blackbox endpoint via curl or a small Python script until only one hypothesis matches. The main risk of taking several times longer is if the candidate list is large or contains subtle edge-case differences that require implementing the functions in a script and searching extensively for inputs that separate them.\",\n  \"estimate_min\": 15,\n  \"low_min\": 5,\n  \"high_min\": 60\n}",
+ "problems": [],
+ "usd": 0.0084525,
+ "tries": 1,
+ "model_returned": "google/gemini-4-hydrogen",
+ "provider": "Google",
+ "generation_id": "gen-1796078206-33Ds4YlCYwz6M6H3GxRC",
+ "cost_estimated": false,
+ "prompt_tokens": 1050,
+ "completion_tokens": 917,
+ "reasoning_tokens": 777,
+ "time": "2026-11-30T17:36:52"
+}

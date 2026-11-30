@@ -1,0 +1,24 @@
+{
+ "key": "ad1c3912c7cd61c9440170a7",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "STCOR-48",
+  "reasoning": "This is a build-tooling feature in stripes-core. It needs a webpack or build-time step that collects translations/*.json from each enabled module, merges them per language, and makes the result loadable by stripes-core at startup. The work includes understanding how modules are discovered, writing the merge plugin or loader, wiring it into the config, and testing it. The scope is moderately open, and the closest record is new-feature issues with a median of about 360 minutes. A developer already familiar with the codebase could do it faster, since it is a fairly small plugin. The thing most likely to make it take several times longer is key-namespace conflicts and integration with the runtime loading and the webpack config, which could mean redesigning how modules prefix their keys.",
+  "estimate_min": 240,
+  "low_min": 75,
+  "high_min": 900
+ },
+ "content": "{\"item_id\": \"STCOR-48\", \"reasoning\": \"This is a build-tooling feature in stripes-core. It needs a webpack or build-time step that collects translations/*.json from each enabled module, merges them per language, and makes the result loadable by stripes-core at startup. The work includes understanding how modules are discovered, writing the merge plugin or loader, wiring it into the config, and testing it. The scope is moderately open, and the closest record is new-feature issues with a median of about 360 minutes. A developer already familiar with the codebase could do it faster, since it is a fairly small plugin. The thing most likely to make it take several times longer is key-namespace conflicts and integration with the runtime loading and the webpack config, which could mean redesigning how modules prefix their keys.\", \"estimate_min\": 240, \"low_min\": 75, \"high_min\": 900}",
+ "problems": [],
+ "usd": 0.005172,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078108-aL8JtAOvHRTUiNKxZVbx",
+ "cost_estimated": false,
+ "prompt_tokens": 1181,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:11"
+}

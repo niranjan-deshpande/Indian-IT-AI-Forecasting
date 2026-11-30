@@ -1,0 +1,24 @@
+{
+ "key": "459f6d4edbb6043f186e74d2",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_hypothesis_testing__mystery_function_1",
+  "reasoning": "The worker must probe a local black-box endpoint with curl, form and test hypotheses about a hidden integer-pair function, then match it to one of several candidate functions. The task is short and quick to run, but the one thing most likely to make it take several times longer is an obscure or subtle function (e.g., a modular or digit-based condition) that needs many targeted queries before the candidates can be told apart. Estimate about 20 minutes of active work.",
+  "estimate_min": 20,
+  "low_min": 8,
+  "high_min": 60
+ },
+ "content": "{\"item_id\": \"metr_hypothesis_testing__mystery_function_1\", \"reasoning\": \"The worker must probe a local black-box endpoint with curl, form and test hypotheses about a hidden integer-pair function, then match it to one of several candidate functions. The task is short and quick to run, but the one thing most likely to make it take several times longer is an obscure or subtle function (e.g., a modular or digit-based condition) that needs many targeted queries before the candidates can be told apart. Estimate about 20 minutes of active work.\", \"estimate_min\": 20, \"low_min\": 8, \"high_min\": 60}",
+ "problems": [],
+ "usd": 0.0002921,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078118-z5nkkR95coLoyYJdgm4P",
+ "cost_estimated": false,
+ "prompt_tokens": 1221,
+ "completion_tokens": 340,
+ "reasoning_tokens": 138,
+ "time": "2026-11-30T17:35:21"
+}

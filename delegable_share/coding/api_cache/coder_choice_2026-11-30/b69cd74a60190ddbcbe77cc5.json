@@ -1,0 +1,24 @@
+{
+ "key": "b69cd74a60190ddbcbe77cc5",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "This is a small ORM library with several planted bugs ('allbugs'). The work is to run pytest, read the failures, and fix each bug without touching the tests. That fits the 'self-contained technical exercises' record, with a median of about 25 minutes. Several bugs across one small library probably take 20-40 minutes, so I estimate 30. The thing most likely to make it take several times longer is a subtle bug, such as in SQL generation or type handling, that is masked by other failures or needs careful reading of the tests to understand the intended behavior.",
+  "estimate_min": 30,
+  "low_min": 10,
+  "high_min": 90
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__orm_allbugs\", \"reasoning\": \"This is a small ORM library with several planted bugs ('allbugs'). The work is to run pytest, read the failures, and fix each bug without touching the tests. That fits the 'self-contained technical exercises' record, with a median of about 25 minutes. Several bugs across one small library probably take 20-40 minutes, so I estimate 30. The thing most likely to make it take several times longer is a subtle bug, such as in SQL generation or type handling, that is masked by other failures or needs careful reading of the tests to understand the intended behavior.\", \"estimate_min\": 30, \"low_min\": 10, \"high_min\": 90}",
+ "problems": [],
+ "usd": 0.004458,
+ "tries": 1,
+ "model_returned": "anthropic/claude-sonnet-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078196-Dx1y0p1nb7zg2Lsc0ndY",
+ "cost_estimated": false,
+ "prompt_tokens": 1054,
+ "completion_tokens": 235,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:36:38"
+}

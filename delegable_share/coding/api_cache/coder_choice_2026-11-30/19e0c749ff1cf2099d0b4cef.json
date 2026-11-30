@@ -1,0 +1,24 @@
+{
+ "key": "19e0c749ff1cf2099d0b4cef",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "The worker must run a test file for a small ORM library, find every failing test, and fix the underlying bugs in the library code without editing the tests. The main risk that could make this take several times longer is subtle bugs spread across query building, SQL generation, or relationship handling that only show up through interacting test failures. Otherwise, a skilled developer would read the failures, trace each to a bug, fix it and rerun, which fits the self-contained exercise records near their median with extra time for multiple bugs.",
+  "estimate_min": 45,
+  "low_min": 20,
+  "high_min": 150
+ },
+ "content": "{\"item_id\": \"metr_debug_small_libs__orm_allbugs\", \"reasoning\": \"The worker must run a test file for a small ORM library, find every failing test, and fix the underlying bugs in the library code without editing the tests. The main risk that could make this take several times longer is subtle bugs spread across query building, SQL generation, or relationship handling that only show up through interacting test failures. Otherwise, a skilled developer would read the failures, trace each to a bug, fix it and rerun, which fits the self-contained exercise records near their median with extra time for multiple bugs.\", \"estimate_min\": 45, \"low_min\": 20, \"high_min\": 150}",
+ "problems": [],
+ "usd": 0.0002964,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078109-WGcnPHS4ivVL2ZUpi8PB",
+ "cost_estimated": false,
+ "prompt_tokens": 1054,
+ "completion_tokens": 382,
+ "reasoning_tokens": 166,
+ "time": "2026-11-30T17:35:12"
+}

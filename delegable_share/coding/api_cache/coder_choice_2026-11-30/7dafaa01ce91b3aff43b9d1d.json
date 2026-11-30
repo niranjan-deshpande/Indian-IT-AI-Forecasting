@@ -1,0 +1,24 @@
+{
+ "key": "7dafaa01ce91b3aff43b9d1d",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_debug_small_libs__orm_allbugs",
+  "reasoning": "The work involves running the tests, tracing failures through the ORM, fixing the implementation, and rerunning the suite. Multiple interacting defects or obscure failing cases are the most likely cause of a several-fold overrun.",
+  "estimate_min": 75,
+  "low_min": 20,
+  "high_min": 300
+ },
+ "content": "{\"item_id\":\"metr_debug_small_libs__orm_allbugs\",\"reasoning\":\"The work involves running the tests, tracing failures through the ORM, fixing the implementation, and rerunning the suite. Multiple interacting defects or obscure failing cases are the most likely cause of a several-fold overrun.\",\"estimate_min\":75,\"low_min\":20,\"high_min\":300}",
+ "problems": [],
+ "usd": 0.001552,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.1-terra",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078198-a8dIIBCiEwILzEQhaYsI",
+ "cost_estimated": false,
+ "prompt_tokens": 747,
+ "completion_tokens": 161,
+ "reasoning_tokens": 78,
+ "time": "2026-11-30T17:36:42"
+}

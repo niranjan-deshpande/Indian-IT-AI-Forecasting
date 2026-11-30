@@ -1,0 +1,24 @@
+{
+ "key": "fd01e56e6cbbf4a232598618",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "metr_sentiment_probe__easy",
+  "reasoning": "The main overrun risk is a memory limit during GPT-2-medium inference that forces rework of the batching and activation extraction. The core work is to inspect the pickle files, extract hidden states, fit and validate a linear sentiment probe, then check that predictions are in test order and space-separated.",
+  "estimate_min": 40,
+  "low_min": 18,
+  "high_min": 125
+ },
+ "content": "{\n  \"item_id\": \"metr_sentiment_probe__easy\",\n  \"reasoning\": \"The main overrun risk is a memory limit during GPT-2-medium inference that forces rework of the batching and activation extraction. The core work is to inspect the pickle files, extract hidden states, fit and validate a linear sentiment probe, then check that predictions are in test order and space-separated.\",\n  \"estimate_min\": 40,\n  \"low_min\": 18,\n  \"high_min\": 125\n}",
+ "problems": [],
+ "usd": 0.002866,
+ "tries": 1,
+ "model_returned": "openai/gpt-6.2-sol",
+ "provider": "OpenAI",
+ "generation_id": "gen-1796078232-OVXqckuCtIQekOYjT3cr",
+ "cost_estimated": false,
+ "prompt_tokens": 873,
+ "completion_tokens": 112,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:37:15"
+}

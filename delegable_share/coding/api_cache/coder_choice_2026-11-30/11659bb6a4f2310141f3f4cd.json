@@ -1,0 +1,24 @@
+{
+ "key": "11659bb6a4f2310141f3f4cd",
+ "cached": false,
+ "ok": true,
+ "parsed": {
+  "item_id": "UIU-175",
+  "reasoning": "A small UI change on the Loans page: add a column for item status per the attached design and remove the existing loan status column. This involves reading the design, editing the table component and possibly the data mapping to supply item status, then a quick visual and regression check. The main risk that could make it take several times longer is the item status data not already being available to the Loans view, requiring backend or API changes. Otherwise it is a short front-end task, comparable to a small improvement issue.",
+  "estimate_min": 90,
+  "low_min": 40,
+  "high_min": 240
+ },
+ "content": "{\"item_id\": \"UIU-175\", \"reasoning\": \"A small UI change on the Loans page: add a column for item status per the attached design and remove the existing loan status column. This involves reading the design, editing the table component and possibly the data mapping to supply item status, then a quick visual and regression check. The main risk that could make it take several times longer is the item status data not already being available to the Loans view, requiring backend or API changes. Otherwise it is a short front-end task, comparable to a small improvement issue.\", \"estimate_min\": 90, \"low_min\": 40, \"high_min\": 240}",
+ "problems": [],
+ "usd": 0.0002057,
+ "tries": 1,
+ "model_returned": "anthropic/claude-haiku-5.5",
+ "provider": "Claude Platform on AWS",
+ "generation_id": "gen-1796078115-JjWckfgz4dKTXAl9Mkwr",
+ "cost_estimated": false,
+ "prompt_tokens": 1122,
+ "completion_tokens": 187,
+ "reasoning_tokens": 0,
+ "time": "2026-11-30T17:35:16"
+}
