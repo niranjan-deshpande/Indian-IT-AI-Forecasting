@@ -41,7 +41,7 @@ main way to save usage. Large fan-outs with the Workflow tool need the user's go
 ## Files
 
 ```
-prompts/stage1_unit_schema.md, stage1b_duplicates.md, stage23_combined.md, benchmark_times.md
+prompts/stage1_unit_schema.md, stage1b_duplicates.md, stage1c_stages.md (draft, not yet used), stage23_combined.md, benchmark_times.md
                                     the coder instructions in use (stage2_features.md and
                                     stage3_match.md are the parts stage23_combined.md is built from)
 coding/stage1/<run>/                per-occupation unit files; <run>_terra/ the GPT pass;

@@ -9,9 +9,50 @@ Changes to `SPEC.md` (v2) agreed since it was written, and the record of what wa
 - **Time prompt.** No version adopted. Version E (records table plus percentile range) is the
   candidate; the published results still use v1 and will be re-run once a version is final.
 - **Benchmark match.** Drives large swings for single tasks and has no ground truth yet.
-- **Live-service parameters** q and λ are still placeholders.
+- **Live-service rule.** A pass-or-fail rule is agreed (30 Nov entry) but not yet in
+  `delegable.py`, which still uses q and λ. It needs a human success rate per live unit.
 - **Page build.** `build_page.py` needs all four run names (`pilot_v4c bpo_v1 comp_v1 more_v1`);
   with fewer it stops on unknown tokens in `page_text.md`.
+
+## 2026-11-30 — Stretched-times scenario removed; new live-service rule agreed
+
+- **Removed** the two "decompressed spread" scenarios (all time estimates stretched by 1/0.37)
+  from `delegable.py`, `horizons.py` and `build_page.py`, and the sentences citing them from
+  `page_text_long.md` (user agreed). Reason: the slope of truth on estimate is 1.44, so the
+  scenario over-corrected. Horizons and all four runs were regenerated; every remaining row is
+  identical to before.
+- **Agreed, not yet coded:** live service is delegated when the agent's average success rate
+  over conversations of that kind is at least the human success rate less 5 percentage points.
+  Each live unit passes or fails as a whole; hours saved are π(1−κ)h; ρ is not applied to live
+  work. This replaces q and λ. The human success rate is a new LLM-coded input, to be tested
+  against benchmarks with a human baseline. A scratch run at bars of 80/85/90% gave a mean S of
+  13.8/12.9/12.2% over the 79 occupations (13.2% under the old rule); Customer Service
+  Representatives 38/20/18%.
+
+- **Agreed, drafted, not yet run:** long work items are split into stages before the model is
+  applied (`prompts/stage1c_stages.md`). Gate: coded median length of 4 hours or more (306 of
+  the discrete items, 28% of discrete weight). This is how the model covers a person who keeps
+  direction of a long job and hands over stages of it. A larger change (the person cuts any
+  item into chunks of a chosen size) was considered and dropped. To test first: two coders,
+  twice each, on about 30 long items.
+- **Open:** the assistance saving κ rests on 2023 to 2025 studies and is fixed over time. No
+  clean 2026 study exists (METR, 24 Feb 2026, judged its repeat trial unreliable because
+  developers would not work without AI). Doubling κ moves mean D from 40% to 37%, S from 13.2%
+  to 8.8%, and the saving against a no-AI worker from 24.3% to 30.9%.
+- **Agreed:** report the saving against a worker with no AI (κ plus the delegation saving)
+  beside S. Not yet in the code.
+- **Agreed:** how benchmarks are brought to a common date will be chosen by a backtest between
+  the pooled rate, a rate per domain, and a mapping from the Epoch Capabilities Index. Not run.
+
+- **Plan of record:** `IMPLEMENTATION_PLAN.md` (the user's rewritten version, with corrections).
+  Further choices agreed on 30 Nov: code a random sample of 2,000 statements (400 occupations
+  drawn by employment, 5 statements each drawn by importance) instead of every statement;
+  restart coder validation with API coders, keeping earlier results as pilot evidence; test the
+  benchmark match by rewording, plus a correctness check against Mercor's benchmark-map tags if
+  they can be downloaded; no hand labels; cross-country results and the wage-and-agent-cost
+  variant deferred until the US results are finished; uncertainty ranges include sampling error.
+- **Proposed, awaiting agreement:** anchor each benchmark's horizon at its last score between
+  10% and 90% and extrapolate from there, whichever date-alignment method wins the backtest.
 
 ## 2026-11-29 — Goal restated; earlier stages archived
 
@@ -59,7 +100,7 @@ clearly worse, range coverage near 80%.
 - Findings and files: `calibration/README.md`. In short: ranking is at human level, the level
   differs by kind of work by about a factor of 2, wording does not fix that, ranges can be widened.
 - The "decompressed" scenario (stretch by 1/0.37) over-corrects: the slope of truth on estimate is
-  1.44 pooled. Not yet removed from `delegable.py`.
+  1.44 pooled. Removed on 30 Nov (entry above).
 
 
 ## 2026-11-10 — Second wave (more_v1): 50 more occupations

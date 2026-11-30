@@ -22,15 +22,12 @@ from collections import defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 M = {"low": 1.0, "medium": 3.0, "high": 10.0}
-COMPRESSION = 0.37          # must match horizons.py; decompression widens spread, keeps p50
-BASE = dict(hcol="H_today_min", months_ahead=0, variant="base", beta=0.84, rho_tests=1.0, q=0.03, lam=1.0, fallback=False, decomp=False)
+BASE = dict(hcol="H_today_min", months_ahead=0, variant="base", beta=0.84, rho_tests=1.0, q=0.03, lam=1.0, fallback=False)
 SCENARIOS = {
     "base": {},
     "base, rho 0.5 (tests/state)": dict(rho_tests=0.5),
     "beta 0.6": dict(variant="beta_lo", beta=0.60),
     "beta 1.0": dict(variant="beta_hi", beta=1.00),
-    "decompressed spread, both sides": dict(variant="base_decomp", decomp=True),
-    "decompressed spread, benchmarks only": dict(variant="base_decomp"),
     "lambda 0.25": dict(lam=0.25),
     "lambda 3": dict(lam=3.0),
     "fill from 2nd match": dict(fallback=True),
@@ -49,8 +46,6 @@ def lognormal_fit(p10, p50, p90):
 
 def item_D(f, H, rho, p):
     mu, sd = lognormal_fit(float(f["length_p10"]), float(f["length_p50"]), float(f["length_p90"]))
-    if p["decomp"]:
-        sd /= COMPRESSION
     mh = mu + sd * sd                      # hours-weighted
     a, b = float(f["review_a"]), float(f["review_b"])
     kap, m = float(f["kappa"]), M.get(f["context"], 3.0)

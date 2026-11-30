@@ -57,8 +57,6 @@ SCEN_LABEL = {  # long label, short label (narrow screens)
     "base": ("Baseline: ρ = 1, aligned to today", "Baseline"),
     "base, rho 0.5 (tests/state)": ("ρ = 0.5 for test- and state-graded benchmarks", "ρ = 0.5"),
     "latest observed H (no date alignment)": ("No date alignment (latest observed horizons)", "No alignment"),
-    "decompressed spread, both sides": ("Spread of times widened, both sides", "Widen, both"),
-    "decompressed spread, benchmarks only": ("Spread of times widened, benchmark items only", "Widen, bench."),
     "beta 0.6": ("Slope β = 0.6 (baseline 0.84)", "β = 0.6"),
     "beta 1.0": ("Slope β = 1.0", "β = 1.0"),
     "lambda 0.25": ("Failure cost λ = 0.25 (live items)", "λ = 0.25"),
@@ -459,7 +457,6 @@ def tokens(pilot):
         if not k:
             continue
         for sc, suf in [(BASE, ""), (RHO5, "5"), ("latest observed H (no date alignment)", "_noalign"),
-                        ("decompressed spread, both sides", "_decomp"), ("decompressed spread, benchmarks only", "_decompb"),
                         ("lambda 3", "_lam3"), ("lambda 0.25", "_lam025"), ("beta 0.6", "_b06"), ("beta 1.0", "_b10"),
                         ("+12 months (pooled trend)", "_12m"), ("fill from 2nd match", "_fill")]:
             t[f"{k}_S{suf}"] = pct(a[(sc, occ)]["S"])
@@ -485,16 +482,12 @@ def tokens(pilot):
         mt = pilot.match.loc[c.index]
         parts.append(c[(mt.best_match == "partial")].weight.sum() / c.weight.sum())
     t["partial_lo"], t["partial_hi"] = f"{100 * min(parts):.0f}", pct(max(parts))
-    # item ranges by benchmark, and the decompression stretch
+    # item ranges by benchmark
     c = pilot.coded()
     for bm in ("gdpval", "itbench_sre"):
         v = c[c.benchmark == bm].S
         t[f"{bm}_S_lo"], t[f"{bm}_S_hi"], t[f"{bm}_n"] = pct(v.min()), pct(v.max()), str(len(v))
     t["S_item_max"] = pct(c.S.max())
-    ff = pilot.feats.loc[c.index]
-    ratio = ((ff.length_p90.map(math.log) - ff.length_p10.map(math.log)) / DL.COMPRESSION).map(math.exp)
-    t["decomp_ratio"] = f"{round(ratio.median(), -1):.0f}"
-    t["compression"] = f"{DL.COMPRESSION:.2f}"
     # counts
     tasks = pd.read_csv(DS / "data" / "pilot_tasks.csv")
     t["n_statements"] = str(int(tasks.im.notna().sum()))

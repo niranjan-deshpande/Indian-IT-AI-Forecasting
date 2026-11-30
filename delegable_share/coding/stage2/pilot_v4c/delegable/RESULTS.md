@@ -10,8 +10,6 @@ Headline measure: S; D alongside. Headline rows: the first two (ρ = 1, and ρ =
 | base, rho 0.5 (tests/state) | S 9% · D 44% (eq D 42%; unc 1%) | S 10% · D 23% (eq D 25%; unc 0%) | S 11% · D 54% (eq D 54%; unc 4%) |
 | beta 0.6 | S 25% · D 63% (eq D 63%; unc 1%) | S 38% · D 88% (eq D 87%; unc 0%) | S 23% · D 83% (eq D 83%; unc 4%) |
 | beta 1.0 | S 18% · D 53% (eq D 52%; unc 1%) | S 31% · D 83% (eq D 82%; unc 0%) | S 12% · D 54% (eq D 54%; unc 4%) |
-| decompressed spread, both sides | S 9% · D 29% (eq D 28%; unc 1%) | S 14% · D 43% (eq D 43%; unc 0%) | S 3% · D 12% (eq D 12%; unc 4%) |
-| decompressed spread, benchmarks only | S 27% · D 61% (eq D 60%; unc 1%) | S 40% · D 87% (eq D 86%; unc 0%) | S 21% · D 72% (eq D 71%; unc 4%) |
 | lambda 0.25 | S 21% · D 59% (eq D 58%; unc 1%) | S 40% · D 86% (eq D 86%; unc 0%) | S 15% · D 66% (eq D 66%; unc 4%) |
 | lambda 3 | S 20% · D 56% (eq D 55%; unc 1%) | S 22% · D 69% (eq D 69%; unc 0%) | S 15% · D 66% (eq D 66%; unc 4%) |
 | fill from 2nd match | S 21% · D 58% (eq D 58%; unc 0%) | S 33% · D 85% (eq D 85%; unc 0%) | S 15% · D 66% (eq D 66%; unc 0%) |

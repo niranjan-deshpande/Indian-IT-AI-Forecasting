@@ -84,6 +84,9 @@ distinctive claim is about timing, which a single cross-section does not test.
 
 ## What to do next
 
+Superseded in part on 30 Nov: validation restarts with API coders, and the tests are specified in
+`../IMPLEMENTATION_PLAN.md` section 6. The list below is the earlier plan.
+
 1. Rebuild the tracker-issue part of Set A as many projects with a few issues each, in both
    validation and test (needs the user's go-ahead because it changes the test set).
 2. Run Set B, since it asks the production question.

@@ -9,7 +9,7 @@ Niranjan's outline of 29 Nov 2026. The right-hand column says what exists for ea
 | **Methodology 2: parameters from data** | How each data-estimable parameter is estimated. | Benchmark scores, horizons and the doubling time: `benchmarks/HORIZONS.md`, `scripts/horizons.py` |
 | **Methodology 3: parameters from LLMs** | The procedure for the rest, with validation and held-out test results **for each parameter separately**, not for the model as a whole. | Procedure: `prompts/`, `PILOT_LESSONS.md`. Results so far for human time only: `calibration/README.md`. Test set unused. |
 | **Results 1: predictions** | The model's predictions across the economy, with many charts and the interesting findings. | 79 hand-picked occupations: `page_text.md`. Not yet the whole economy. |
-| **Results 2: developing economies** | A section on developing economies, the focus of the SPAR project. | Not started. Needs occupation mix by country. |
+| **Results 2: developing economies** | A section on developing economies, the focus of the SPAR project. | Deferred on 30 Nov until the US results are finished (see `IMPLEMENTATION_PLAN.md` section 9). |
 | **Results 3: against ground truth** | How the predictions compare with the outcome data we have. | First pass against the Anthropic Economic Index: `calibration/aei/NOTE.md` |
 
 ## Agreed additions (29 Nov 2026)
