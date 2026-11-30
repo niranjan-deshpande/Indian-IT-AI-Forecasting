@@ -79,11 +79,13 @@ $$S = \int s(h)\,g(h)\,dh, \qquad D = \int \mathbb{1}\{s(h) > 0\}\,g(h)\,dh.$$
 An occupation's S and D are averages over its work items, weighted by O\*NET's importance rating.[^weights]
 
 ::: details Live calls and chats
-In a live call or chat, nobody reviews the agent's reply before the customer hears it, so for these items (the "live service" type in Section 3) the rule changes. The agent handles the conversation. The firm checks a share $q$ = {{q}} of conversations at the usual review time. When the agent fails, a worker takes over and redoes the work with AI help, and the firm also pays a penalty $\lambda h$ for the customer's bad experience. The saving is then
+In a live call or chat, nobody reviews the agent's reply before the customer hears it, so for these items (the "live service" type in Section 3) the rule changes. We treat the firm as testing the agent on many simulated conversations of that kind, with the matched benchmark standing in for the test, and deploying it for the whole kind of work if it does about as well as its staff. The agent passes if its average success rate over conversations, $\bar\pi$, reaches a bar: the staff's own success rate less five percentage points. We have not yet estimated staff success rates, so for now the bar is fixed at {{live_bar}}%, and Section 2 varies it to {{live_bar_lo}}% and {{live_bar_hi}}%. The test uses the benchmark's own grading, so ρ does not apply.
 
-$$\pi(h)(1-\kappa)h \;-\; q\,(a+b\,h) \;-\; \big(1-\pi(h)\big)\,\lambda h .$$
+If the kind of work passes, every conversation goes to the agent, and the saving on a conversation of length $h$ is
 
-Unlike the standard rule, failure now costs something, so items the agent often gets wrong stop being delegated. We set $\lambda$ = {{lam}}: a failed conversation costs the firm as much again as the conversation itself. This is a judgment call, and Section 2 varies it from 0.25 to 3.
+$$\pi(h)(1-\kappa)h .$$
+
+Only successful conversations count. A failed one comes back to a person, who handles it with AI help as before. If the kind of work fails the test, it stays with staff and the saving is zero.
 :::
 
 ### Why S is the headline and not D
@@ -101,12 +103,12 @@ In other words, D counts the hours where the firm makes an attempt, and S counts
 ### By occupation
 
 ::: figure headline
-**Figure 3.** S and D by occupation in both reliability cases. Other settings at baseline: horizons moved to today, β = {{beta}}, λ = {{lam}}.
+**Figure 3.** S and D by occupation in both reliability cases. Other settings at baseline: horizons moved to today, β = {{beta}}, bar for live work {{live_bar}}%.
 :::
 
-Customer service has the highest S with ρ = 1 ({{cs_S}}). Its items are short (the median typical item takes {{cs_p50}} minutes), and most are matched to benchmarks of customer-service conversations such as τ-Voice, where the best agent's horizon today is about {{hz_tau_voice_today}}. So agents usually succeed.
+Customer service and user support have the highest S with ρ = 1 ({{cs_S}} and {{us_S}}). Its items are short (the median typical item takes {{cs_p50}} minutes), and most are matched to benchmarks of customer-service conversations such as τ-Voice, where the best agent's horizon today is about {{hz_tau_voice_today}}. So agents usually succeed.
 
-Customer service also falls furthest when ρ = 0.5, to {{cs_S5}}. Of its coded weight, {{cs_rhoshare}} is matched to benchmarks graded by state checks, where the chance of acceptance can now never exceed one half. And {{cs_live}} of its weight is live calls. For a live call to be worth handing over, the agent has to succeed more than about {{live_thresh_lo}}–{{live_thresh_hi}} of the time,[^thresh] so with ρ = 0.5 {{live_r5_zero}} live item drops to zero.
+When ρ = 0.5, customer service falls to {{cs_S5}}. Of its coded weight, {{cs_rhoshare}} is matched to benchmarks graded by state checks, where the chance of acceptance can now never exceed one half. Its live calls, {{cs_live}} of its weight, do not move with ρ, because the test for live work uses the benchmark's own grading.
 
 QA has the lowest S ({{qa_S}}). Its items are long (median typical item {{qa_p50}} minutes, against {{us_p50}} for user support), and many are matched to software benchmarks whose horizons are a few hours, such as SWEeper-Bench ({{hz_sweeper_bench_today}}) and ITBench SRE ({{hz_itbench_sre_today}}). QA moves least under ρ = 0.5, because only {{qa_rhoshare}} of its coded weight is on benchmarks graded by tests or state checks.
 
@@ -129,7 +131,7 @@ The {{gdpval_n}} written items matched to GDPval (ticket answers, test procedure
 - Reliability (ρ), discussed above. This is the case we report next to the baseline.
 - Date alignment. Benchmarks were last scored at different times, from {{hz_crmarena_pro_date}} (CRMArena-Pro) to this month. We move each benchmark's latest horizon forward to today at a pooled doubling time of {{pooled}} months.[^pooled] For old benchmarks this is a big step: CRMArena-Pro's horizon goes from {{hz_crmarena_pro_latest}} to {{hz_crmarena_pro_today}}. Without alignment, S is {{us_S_noalign}}, {{cs_S_noalign}} and {{qa_S_noalign}}. The aligned numbers assume each kind of work kept improving at the pooled rate after its benchmark was last scored; the unaligned ones assume it stopped.
 - The slope β. A flatter success curve (β = 0.6) helps long items most, and QA's S rises to {{qa_S_b06}}.
-- The failure penalty λ. With λ = 3, customer service's S falls to {{cs_S_lam3}}. The other two occupations have little live work and barely move.
+- The bar for live work. At {{live_bar_lo}}%, customer service's S is {{cs_S_live80}}; at {{live_bar_hi}}%, it is {{cs_S_live90}}. The other two occupations have little live work and barely move.
 - Filling uncovered items from the coders' second-choice benchmark changes no occupation's S.
 - One year from now, if every horizon keeps growing at the pooled rate, S would be {{us_S_12m}}, {{cs_S_12m}} and {{qa_S_12m}}.
 
@@ -215,7 +217,7 @@ Giving the coders reference items with known times fixed the level of their esti
 - ρ is a guess outside code. The one study behind ρ = 0.5 is about pull requests that pass tests.[^rho] We have no evidence for benchmarks graded by state checks, which carry most of customer service's weight.
 - Score data are uneven. Some benchmarks were last scored in early 2025. For a few, scores came from third-party copies of the leaderboard because the official page wasn't reachable, and some release dates come from secondary sources.
 - Scaffolds are mixed. We kept the best reported result per model, including custom agent systems (τ-bench banking's top entry is one). Horizons therefore partly reflect how much effort went into scaffolding each benchmark, which differs across benchmarks.
-- λ is a judgment call. It only affects live service, but that is {{cs_live}} of customer service's weight.
+- The bar for live work is a placeholder until staff success rates are estimated. It only affects live service, but that is {{cs_live}} of customer service's weight.
 - The coders' time estimates are off by a typical factor of 2.5 against recorded times, and by different amounts for different kinds of work. An earlier version of this page showed a case that stretched every estimate by a fixed factor. We dropped it because a later check found the estimates much less compressed than that case assumed.
 - Context barely varies. {{n_medium}} of the {{n_coded}} coded items are rated medium and {{n_high}} high, so $m$ is close to a constant. Either most firm work really does need some client knowledge, or the question doesn't separate items well.
 - The model leaves out the cost of running the agent, partial use of rejected output, errors found after acceptance, and firms splitting long tasks into shorter ones. Leaving out the first and third makes S too high; leaving out the other two makes it too low.
@@ -233,16 +235,16 @@ Giving the coders reference items with known times fixed the level of their esti
 | κ, time saved by assisting | software {{kappa_sw}}, computer use {{kappa_cu}}, text {{kappa_text}} | Assist studies on 2023–25 models |
 | a + bh, review time | Fitted per item to coders' review minutes (median b {{review_b_med}}, median a {{review_a_med}} min) | Coders |
 | m, context stretch | low {{m_low}}, medium {{m_med}}, high {{m_high}} | METR: outside contractors took 5–18 times longer than maintainers |
-| q, share of live conversations checked | {{q}} | Placeholder, still to source |
-| λ, failure penalty for live items | {{lam}} × item length (also 0.25 and 3) | Judgment |
+| Bar for live work: agent's average success rate | {{live_bar}}% (also {{live_bar_lo}}% and {{live_bar_hi}}%) | Placeholder for the staff success rate less 5 points, to be coded |
 | Doubling time for date alignment | {{pooled}} months | Median over benchmarks with at least four frontier models |
 | Item lengths | Lognormal through the coded p10, p50 and p90 | Coders |
 :::
 
 ### Decisions so far
 
+- 30 November 2026. Live service passes or fails as a whole kind of work: the agent's average success rate must come within five points of its staff's (for now, a fixed bar of {{live_bar}}%). This replaces sampled checks and a failure penalty, whose values we could not source. A best match that the coders rated "none" now counts as uncovered.
 - 10 November 2026. S is the headline, with D alongside. Both reliability cases are reported side by side. Horizons are moved to today at the pooled doubling time.
-- 10 November. Horizons come from overall scores for every benchmark, so one method is used throughout. Items without a horizon are left out and reported, not filled. Live service uses q = {{q}} and λ = {{lam}}. We keep the best reported result per model, custom scaffolds included.
+- 10 November. Horizons come from overall scores for every benchmark, so one method is used throughout. Items without a horizon are left out and reported, not filled. Live service used sampled checks (3% of conversations) and a failure penalty of λ = 1 (replaced on 30 November). We keep the best reported result per model, custom scaffolds included.
 - 9 November. ρ = 1 for every benchmark in the baseline, with 0.5 for test- and state-graded benchmarks as the second case. An earlier draft set ρ by grading method, but that would have built an unmeasured difference between kinds of work into the comparison.
 - 9 November. β is fixed and only horizons are estimated. Benchmark item times come from the same coders as the work-item lengths. Reference items in the prompt were dropped, since they fixed the level but not the compression.
 - 9 November. Review time is a line fitted to each item's own coded review minutes. A lookup by stakes was dropped because review time didn't rise with stakes in the coded data.
@@ -263,7 +265,6 @@ Giving the coders reference items with known times fixed the level of their esti
 [^ex1]: GDPval's horizon today is {{hz_gdpval_today}}. The item needs medium client knowledge, which multiplies its effective length by {{m_med}}, so the {{ex1_hmin}}-minute ticket counts as a {{ex1_eff}}-minute GDPval item.
 [^hours]: The coders' percentiles describe items by count. Long items take up more of the hours than their count suggests, so we weight by hours. For a lognormal with log-mean $\mu$ and log-spread $\sigma$, that moves the log-mean to $\mu + \sigma^2$.
 [^weights]: O\*NET rates each task's importance from 1 to 5. Where a statement is split into parts, each part gets the statement's rating times its share of the statement's time. Importance isn't time, so these averages are not shares of an occupation's working hours, which O\*NET doesn't report.
-[^thresh]: A live item pays only if $\pi(1-\kappa) > (1-\pi)\lambda$, ignoring the small sampled review, which means $\pi > \lambda/(1-\kappa+\lambda)$. With λ = {{lam}} and κ = {{kappa_cu}} or {{kappa_text}}, that is {{live_thresh_lo}}–{{live_thresh_hi}}.
 [^pooled]: The median of the benchmarks' own doubling times, over the benchmarks with at least four models that each set a new best horizon. Most benchmarks' own trends rest on too few points to use alone.
 [^stage1]: Where the two models disagreed, an Opus adjudicator decided. Shown both codings, each model mostly kept its own, and the adjudicator sided with Claude more often than with Terra, which may be self-preference. At the occupation level the type shares are within 3 points of Terra's, except user support's live share, which Terra puts higher.
 [^combine]: Medians for numbers and ordered categories; for domain, the median κ. For the benchmark, the most common first choice, rated with the lowest rating among the coders who chose it. Where all three coders picked different benchmarks, an Opus adjudicator chose.

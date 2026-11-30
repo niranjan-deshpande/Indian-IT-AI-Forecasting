@@ -9,10 +9,32 @@ Changes to `SPEC.md` (v2) agreed since it was written, and the record of what wa
 - **Time prompt.** No version adopted. Version E (records table plus percentile range) is the
   candidate; the published results still use v1 and will be re-run once a version is final.
 - **Benchmark match.** Drives large swings for single tasks and has no ground truth yet.
-- **Live-service rule.** A pass-or-fail rule is agreed (30 Nov entry) but not yet in
-  `delegable.py`, which still uses q and λ. It needs a human success rate per live unit.
-- **Page build.** `build_page.py` needs all four run names (`pilot_v4c bpo_v1 comp_v1 more_v1`);
-  with fewer it stops on unknown tokens in `page_text.md`.
+- **Live-service bar.** The pass-or-fail rule is coded with a fixed bar of 85% (80% and 90% as
+  scenarios). It still needs a human success rate per kind of live work.
+- **Page build.** `build_page.py` needs all four run names (`pilot_v4c bpo_v1 comp_v1 more_v1`).
+  With the pilot alone it stops on unknown tokens; with two or three it silently writes a page
+  missing those occupations.
+
+## 2026-11-30 — Model changes coded: live-service rule, saving against no AI, "none" ratings
+
+`delegable.py`, all four runs regenerated, page rebuilt (not pushed).
+
+- **Live service passes or fails as a kind of work.** The agent's average success over
+  conversations (count-weighted) must reach a bar, the staff success rate less 5 points. Until
+  staff rates are coded the bar is 85%, with 80% and 90% as scenarios. ρ is not applied. If it
+  passes, D = 1 and S = the hours-weighted mean of π(1−κ); if not, D = S = 0. q, λ and the two λ
+  scenarios are removed. The bar is a new choice: the middle of the three agreed thresholds.
+- **New output S_noAI = κ + S** on scored work (0 on unscored), in items.csv, RESULTS.md (S0)
+  and timeline.csv. Not yet shown on the page.
+- **A best match the coders rated "none" is uncovered** (one item, comp_v1 7286b).
+- **Check against the 30 Nov scratch run.** Averaging over the 79 occupations with uncovered
+  weight counted as zero (as the scratch run did), mean S is 13.8 / 12.8 / 12.2% at bars of
+  80 / 85 / 90% (scratch: 13.8 / 12.9 / 12.2%; the 0.1 is the 7286b fix). Customer Service
+  Representatives 38 / 20 / 18% and Telemarketers 60 / 35 / 35%, as in the scratch run. Mean
+  S_noAI is 21.8% at the 85% bar. With uncovered weight left out instead (the page's
+  convention), mean S is 15.0% (old rule 15.3%).
+- Pilot on the page: customer service S 33% → 20% (ρ = 1) and 10% → 14% (ρ = 0.5, since live
+  work no longer takes ρ). Two sentences that ranked customer service first were reworded.
 
 ## 2026-11-30 — Coder-choice trial: six API models on 70 validation items (rough first look)
 
@@ -79,7 +101,7 @@ Management Analysts, GDPval). To fix with the model changes.
   developers would not work without AI). Doubling κ moves mean D from 40% to 37%, S from 13.2%
   to 8.8%, and the saving against a no-AI worker from 24.3% to 30.9%.
 - **Agreed:** report the saving against a worker with no AI (κ plus the delegation saving)
-  beside S. Not yet in the code.
+  beside S. Coded the same day (entry above).
 - **Agreed:** how benchmarks are brought to a common date will be chosen by a backtest between
   the pooled rate, a rate per domain, and a mapping from the Epoch Capabilities Index. Not run.
 

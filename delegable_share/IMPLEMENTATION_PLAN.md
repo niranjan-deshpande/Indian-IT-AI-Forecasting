@@ -81,7 +81,7 @@ The acceptance probability needed to break even is (a + b·h) / ((1 − κ)h). I
 
 A firm cannot review a live conversation before the customer sees it. Instead, we model the firm as testing the agent on many simulated conversations and deciding whether to deploy it for that kind of work. The matched benchmark stands in for this test.
 
-**Settled (agreed 30 Nov; the model code still uses the earlier rule).** A kind of live work passes if the agent’s average success rate π̄ is within five percentage points of the firm’s staff on the same test, or better.
+**Settled (agreed and coded 30 Nov, with a fixed bar of 85% until staff success rates are coded).** A kind of live work passes if the agent’s average success rate π̄ is within five percentage points of the firm’s staff on the same test, or better.
 
 ```latex
 \bar{\pi} \;\ge\; \pi^{\text{human}} - 0.05

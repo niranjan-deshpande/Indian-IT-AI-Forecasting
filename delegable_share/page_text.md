@@ -83,7 +83,7 @@ Everything else comes from LLMs reading O\*NET. Two Claude models and one GPT mo
 
 ## What moves the numbers
 
-- **How strict the reviewer is.** Benchmarks graded by tests or state checks pass some work a real reviewer would reject. If the reviewer accepts only half of it, S for customer service falls from {{cs_S}} to {{cs_S5}}, since all of its benchmarks are graded that way.
+- **How strict the reviewer is.** Benchmarks graded by tests or state checks pass some work a real reviewer would reject. If the reviewer accepts only half of it, S for customer service falls from {{cs_S}} to {{cs_S5}}. All of its benchmarks are graded that way, but its live calls are unaffected, because they are judged by a separate test that uses the benchmark's own grading.
 - **Lining up dates.** Benchmarks were last scored between early 2025 and this month. I move each one's best result forward to today at a doubling time of {{pooled}} months.[^pooled] Without that step, S for the pilot occupations is {{us_S_noalign}}, {{cs_S_noalign}} and {{qa_S_noalign}}, instead of {{us_S}}, {{cs_S}} and {{qa_S}}.
 - **Squeezed time estimates.** The LLMs rank items by length well, but squeeze their estimates toward an hour or two. Using the same LLMs on both sides cancels much of this, but not all.
 
@@ -103,6 +103,6 @@ To check the measure, I also ran sixteen occupations picked by hand: five that s
 **Figure 6.** S over time, averaged within each group, on the same pooled trend as Figure 3.
 :::
 
-[^live]: Nobody checks a call before the customer hears it. So for live work the firm reviews a sample of contacts, and a failed contact adds a cost for the customer's bad experience, set to {{lam}} times the contact's length.
+[^live]: Nobody checks a call before the customer hears it. So for live work we treat the firm as testing the agent on many simulated conversations (the matched benchmark stands in for that test) and handing over the whole kind of work only if the agent succeeds nearly as often as its staff. Until we estimate staff success rates, the bar is {{live_bar}}% (varied to {{live_bar_lo}}% and {{live_bar_hi}}%). Only successful conversations count as time saved.
 [^fit]: The slope of success against log length is fixed at METR's estimate. Only the horizon is fitted, so that the predicted success over a sample of 24 items matches each model's overall score.
 [^pooled]: The median of the benchmarks' own doubling times, over benchmarks with at least four successive record-setting models.

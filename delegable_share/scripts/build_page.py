@@ -19,7 +19,7 @@ Inputs (all read, never written):
   coding/bench_times/validation{,_anchored}/estimates.csv   blind time estimates vs published times
   data/pilot_tasks.csv                      for the count of rated pilot statements
   data/comparison_tasks.csv, more_tasks.csv, occupation_descriptions.csv   groups and hover text
-Model settings (beta, q, lambda, m levels) and the snapshot date TODAY are imported from
+Model settings (beta, the live-work bar, m levels) and the snapshot date TODAY are imported from
 scripts/delegable.py so the page and the numbers cannot drift apart.
 
 Text conventions (page_text.md): as in archive/03_health_check/health_check_text.md, plus
@@ -65,8 +65,8 @@ SCEN_LABEL = {  # long label, short label (narrow screens)
     "latest observed H (no date alignment)": ("No date alignment (latest observed horizons)", "No alignment"),
     "beta 0.6": ("Slope β = 0.6 (baseline 0.84)", "β = 0.6"),
     "beta 1.0": ("Slope β = 1.0", "β = 1.0"),
-    "lambda 0.25": ("Failure cost λ = 0.25 (live items)", "λ = 0.25"),
-    "lambda 3": ("Failure cost λ = 3 (live items)", "λ = 3"),
+    "live bar 80%": ("Bar for live work 80% (baseline 85%)", "Live bar 80%"),
+    "live bar 90%": ("Bar for live work 90%", "Live bar 90%"),
     "fill from 2nd match": ("Uncovered items take their second match", "2nd match"),
     "+12 months (pooled trend)": ("One year ahead (pooled trend)", "+12 months"),
 }
@@ -463,7 +463,7 @@ def tokens(pilot):
         if not k:
             continue
         for sc, suf in [(BASE, ""), (RHO5, "5"), ("latest observed H (no date alignment)", "_noalign"),
-                        ("lambda 3", "_lam3"), ("lambda 0.25", "_lam025"), ("beta 0.6", "_b06"), ("beta 1.0", "_b10"),
+                        ("live bar 80%", "_live80"), ("live bar 90%", "_live90"), ("beta 0.6", "_b06"), ("beta 1.0", "_b10"),
                         ("+12 months (pooled trend)", "_12m"), ("fill from 2nd match", "_fill")]:
             t[f"{k}_S{suf}"] = pct(a[(sc, occ)]["S"])
             t[f"{k}_D{suf}"] = pct(a[(sc, occ)]["D"])
@@ -512,15 +512,10 @@ def tokens(pilot):
     # model settings, from delegable.py
     t["beta"] = f"{DL.BASE['beta']:.2f}"
     t["beta_doubling"] = f"{DL.BASE['beta'] * math.log(2):.2f}"
-    t["q"] = pct(DL.BASE["q"])
-    t["lam"] = f"{DL.BASE['lam']:g}"
+    t["live_bar"] = f"{100 * DL.BASE['live_bar']:.0f}"
+    t["live_bar_lo"] = f"{100 * {**DL.BASE, **DL.SCENARIOS['live bar 80%']}['live_bar']:.0f}"
+    t["live_bar_hi"] = f"{100 * {**DL.BASE, **DL.SCENARIOS['live bar 90%']}['live_bar']:.0f}"
     t["m_low"], t["m_med"], t["m_high"] = (f"{DL.M[x]:g}" for x in ("low", "medium", "high"))
-    # live items under rho = 0.5: the agent must succeed more often than lam / (1 - kappa + lam)
-    live = f.loc[pilot.base[pilot.base.type == "LIVE_SERVICE"].index]
-    th = [DL.BASE["lam"] / (1 - k + DL.BASE["lam"]) for k in live.kappa]
-    t["live_thresh_lo"], t["live_thresh_hi"] = f"{100 * min(th):.0f}", pct(max(th))
-    r5 = pilot.items[(pilot.items.scenario == RHO5) & (pilot.items.type == "LIVE_SERVICE")]
-    t["live_r5_zero"] = "every" if (r5.D.fillna(0) == 0).all() else "most"
     # worked examples
     for n, iid in enumerate(EXAMPLES, 1):
         fe, it = f.loc[iid], pilot.base.loc[iid]
